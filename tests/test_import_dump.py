@@ -49,6 +49,30 @@ class DumpImportTests(unittest.TestCase):
         parsed = parse_document(Path('Assembly/Example.cs'), cleaned)
         self.assertEqual(next(d.name for d in parsed.declarations if d.kind == 'field'), 'data')
 
+
+    def test_rva_array_initializer_payload_is_removed(self):
+        source = ('internal sealed class <PrivateImplementationDetails>\\n'
+                  '{\\n'
+                  '    private static readonly __StaticArrayInitTypeSize=16 data = new byte[] '
+                  '//Field offset: 0x0 || Has Field RVA (address hidden for diffability)\\n'
+                  '    {\\n'
+                  '        0x41, 0x42, 0x43\\n'
+                  '    };\\n'
+                  '    private int following; //Field offset: 0x10\\n'
+                  '}\\n')
+        cleaned = sanitize_source(source)
+
+        self.assertIn('__StaticArrayInitTypeSize=16 data; //Field offset: 0x0', cleaned)
+        self.assertIn('private int following; //Field offset: 0x10', cleaned)
+        self.assertNotIn('0x41, 0x42, 0x43', cleaned)
+        self.assertEqual(len(cleaned.splitlines()), len(source.splitlines()))
+        self.assertEqual(sanitize_source(cleaned), cleaned)
+
+        from sdk_tools.parser import parse_document
+        parsed = parse_document(Path('Assembly/PrivateDetails.cs'), cleaned)
+        fields = [d.name for d in parsed.declarations if d.kind == 'field']
+        self.assertEqual(fields, ['data', 'following'])
+
     def test_publication_check_rejects_raw_values(self):
         check_spec = importlib.util.spec_from_file_location('metadata_check', Path(__file__).resolve().parents[1] / 'scripts/check.py')
         check_module = importlib.util.module_from_spec(check_spec)
