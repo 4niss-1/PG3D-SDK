@@ -1,12 +1,12 @@
 namespace UnityEngine.AddressableAssets;
 
-public class AssetReferenceAtlasedSprite : AssetReferenceT<Sprite>
+public class AssetReferenceAtlasedSprite
 {
 
 	public AssetReferenceAtlasedSprite(string guid) { }
 
-	public virtual bool ValidateAsset(object obj) { }
+	public override bool ValidateAsset(Object obj) { }
 
-	public virtual bool ValidateAsset(string path) { }
+	public override bool ValidateAsset(string path) { }
 
 }

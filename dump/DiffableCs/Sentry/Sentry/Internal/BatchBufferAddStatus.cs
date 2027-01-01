@@ -1,6 +1,6 @@
 namespace Sentry.Internal;
 
-internal enum BatchBufferAddStatus : byte
+internal enum BatchBufferAddStatus
 {
 	AddedFirst = 0,
 	Added = 1,

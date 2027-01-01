@@ -2,17 +2,17 @@ namespace System.IO;
 
 internal sealed class PinnedBufferMemoryStream : UnmanagedMemoryStream
 {
-	private Byte[] _array; //Field offset: 0x68
+	private byte[] _array; //Field offset: 0x68
 	private GCHandle _pinningHandle; //Field offset: 0x70
 
-	internal PinnedBufferMemoryStream(Byte[] array) { }
+	internal PinnedBufferMemoryStream(byte[] array) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public virtual int Read(Span<Byte> buffer) { }
+	public override int Read(Span<byte> buffer) { }
 
-	public virtual void Write(ReadOnlySpan<Byte> buffer) { }
+	public override void Write(ReadOnlySpan<byte> buffer) { }
 
 }

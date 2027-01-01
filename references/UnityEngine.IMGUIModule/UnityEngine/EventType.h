@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_665f2e3d246b0d50069d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/EventType.cs"sv;
 inline constexpr std::array<Declaration, 39> declarations{{
-    {"UnityEngine"sv, "enum"sv, "EventType"sv, "public enum EventType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "EventType"sv, "public enum EventType"sv, ""sv, 3, -1},
     {"UnityEngine.EventType"sv, "enum_value"sv, "MouseDown"sv, "MouseDown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.EventType"sv, "enum_value"sv, "MouseUp"sv, "MouseUp = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.EventType"sv, "enum_value"sv, "MouseMove"sv, "MouseMove = 2,"sv, ""sv, 7, -1},

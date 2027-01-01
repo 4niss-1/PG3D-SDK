@@ -4,27 +4,27 @@ namespace UnityEngine.VFX;
 [RequiredByNativeCode]
 public sealed class VFXSpawnerState : IDisposable
 {
-	private IntPtr m_Ptr; //Field offset: 0x10
+	private nint m_Ptr; //Field offset: 0x10
 	private bool m_Owner; //Field offset: 0x18
 	private VFXEventAttribute m_WrapEventAttribute; //Field offset: 0x20
 
-	internal VFXSpawnerState(IntPtr ptr, bool owner) { }
+	internal VFXSpawnerState(nint ptr, bool owner) { }
 
 	[RequiredByNativeCode]
 	internal static VFXSpawnerState CreateSpawnerStateWrapper() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[NativeMethod(IsThreadSafe = True)]
-	private static void Internal_Destroy(IntPtr ptr) { }
+	private static void Internal_Destroy(nint ptr) { }
 
 	private void PrepareWrapper() { }
 
 	private void Release() { }
 
 	[RequiredByNativeCode]
-	internal void SetWrapValue(IntPtr ptrToSpawnerState, IntPtr ptrToEventAttribute) { }
+	internal void SetWrapValue(nint ptrToSpawnerState, nint ptrToEventAttribute) { }
 
 }

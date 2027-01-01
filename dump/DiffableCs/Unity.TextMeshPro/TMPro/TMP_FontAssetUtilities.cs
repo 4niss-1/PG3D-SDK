@@ -3,7 +3,7 @@ namespace TMPro;
 public class TMP_FontAssetUtilities
 {
 	private static readonly TMP_FontAssetUtilities s_Instance; //Field offset: 0x0
-	private static HashSet<Int32> k_SearchedAssets; //Field offset: 0x8
+	private static HashSet<int> k_SearchedAssets; //Field offset: 0x8
 
 	public static TMP_FontAssetUtilities instance
 	{
@@ -24,7 +24,7 @@ public class TMP_FontAssetUtilities
 
 	internal static uint GetCodePoint(string text, ref int index) { }
 
-	internal static uint GetCodePoint(UInt32[] codesPoints, ref int index) { }
+	internal static uint GetCodePoint(uint[] codesPoints, ref int index) { }
 
 	public static TMP_SpriteCharacter GetSpriteCharacterFromSpriteAsset(uint unicode, TMP_SpriteAsset spriteAsset, bool includeFallbacks) { }
 

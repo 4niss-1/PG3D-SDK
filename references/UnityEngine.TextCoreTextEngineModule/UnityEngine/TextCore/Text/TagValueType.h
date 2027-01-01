@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_97e7750657117a26b91e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/TagValueType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "enum"sv, "TagValueType"sv, "internal enum TagValueType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore.Text"sv, "enum"sv, "TagValueType"sv, "internal enum TagValueType"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.Text.TagValueType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextCore.Text.TagValueType"sv, "enum_value"sv, "NumericalValue"sv, "NumericalValue = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.Text.TagValueType"sv, "enum_value"sv, "StringValue"sv, "StringValue = 2,"sv, ""sv, 7, -1},

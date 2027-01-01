@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct Length : IEquatable<Length>
 {
-	public class PropertyBag : ContainerPropertyBag<Length>
+	internal class PropertyBag
 	{
-		private class UnitProperty : Property<Length, LengthUnit>
+		private class UnitProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct Length : IEquatable<Length>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct Length : IEquatable<Length>
 			public UnitProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual LengthUnit GetValue(ref Length container) { }
+			public override LengthUnit GetValue(ref Length container) { }
 
-			public virtual void SetValue(ref Length container, LengthUnit value) { }
+			public override void SetValue(ref Length container, LengthUnit value) { }
 
 		}
 
-		private class ValueProperty : Property<Length, Single>
+		private class ValueProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct Length : IEquatable<Length>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,14 +63,14 @@ public struct Length : IEquatable<Length>
 			public ValueProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual float GetValue(ref Length container) { }
+			public override float GetValue(ref Length container) { }
 
-			public virtual void SetValue(ref Length container, float value) { }
+			public override void SetValue(ref Length container, float value) { }
 
 		}
 
@@ -79,7 +79,7 @@ public struct Length : IEquatable<Length>
 
 	}
 
-	private enum Unit : int
+	private enum Unit
 	{
 		Pixel = 0,
 		Percent = 1,
@@ -113,15 +113,15 @@ public struct Length : IEquatable<Length>
 
 	public static Length Auto() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Length other) { }
+	public bool Equals(Length other) { }
 
 	public LengthUnit get_unit() { }
 
 	public float get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsAuto() { }
 
@@ -141,6 +141,6 @@ public struct Length : IEquatable<Length>
 
 	public void set_value(float value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

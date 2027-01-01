@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.TypeInitializationException"sv, "method"sv, "TypeInitializationException"sv, "internal TypeInitializationException(string fullTypeName, string message, Exception innerException) { }"sv, ""sv, 16, -1},
     {"System.TypeInitializationException"sv, "method"sv, "TypeInitializationException"sv, "internal TypeInitializationException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 18, -1},
     {"System.TypeInitializationException"sv, "method"sv, "get_TypeName"sv, "public string get_TypeName() { }"sv, ""sv, 20, -1},
-    {"System.TypeInitializationException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 22, -1},
+    {"System.TypeInitializationException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 22, -1},
 }};
 }

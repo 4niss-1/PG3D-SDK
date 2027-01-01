@@ -68,7 +68,7 @@ public class Input
 	internal static bool simulateTouchEnabled
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	public static int touchCount

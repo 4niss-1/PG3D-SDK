@@ -1,7 +1,7 @@
 namespace System.Xml.Schema;
 
 [Flags]
-internal enum XsdDateTimeFlags : int
+internal enum XsdDateTimeFlags
 {
 	DateTime = 1,
 	Time = 2,

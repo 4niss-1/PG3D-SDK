@@ -21,8 +21,8 @@ public sealed class ConfigXmlDocument : XmlDocument, IConfigErrorInfo
 
 	public void LoadSingleElement(string filename, XmlTextReader sourceReader) { }
 
-	private override string System.Configuration.Internal.IConfigErrorInfo.get_Filename() { }
+	private string System.Configuration.Internal.IConfigErrorInfo.get_Filename() { }
 
-	private override int System.Configuration.Internal.IConfigErrorInfo.get_LineNumber() { }
+	private int System.Configuration.Internal.IConfigErrorInfo.get_LineNumber() { }
 
 }

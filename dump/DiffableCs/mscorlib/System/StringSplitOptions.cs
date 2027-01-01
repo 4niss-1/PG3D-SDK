@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-public enum StringSplitOptions : int
+public enum StringSplitOptions
 {
 	None = 0,
 	RemoveEmptyEntries = 1,

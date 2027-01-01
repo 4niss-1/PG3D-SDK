@@ -6,9 +6,9 @@ internal static class FileSystemEnumerableFactory
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static FindTransform<String> <>9__3_0; //Field offset: 0x8
-		public static FindTransform<String> <>9__4_0; //Field offset: 0x10
-		public static FindTransform<String> <>9__5_0; //Field offset: 0x18
+		public static FindTransform<string> <>9__3_0; //Field offset: 0x8
+		public static FindTransform<string> <>9__4_0; //Field offset: 0x10
+		public static FindTransform<string> <>9__5_0; //Field offset: 0x18
 		public static FindTransform<FileInfo> <>9__6_0; //Field offset: 0x20
 		public static FindTransform<DirectoryInfo> <>9__7_0; //Field offset: 0x28
 		public static FindTransform<FileSystemInfo> <>9__8_0; //Field offset: 0x30
@@ -103,7 +103,7 @@ internal static class FileSystemEnumerableFactory
 
 	}
 
-	private static readonly Char[] s_unixEscapeChars; //Field offset: 0x0
+	private static readonly char[] s_unixEscapeChars; //Field offset: 0x0
 
 	private static FileSystemEnumerableFactory() { }
 
@@ -113,14 +113,14 @@ internal static class FileSystemEnumerableFactory
 
 	internal static IEnumerable<FileSystemInfo> FileSystemInfos(string directory, string expression, EnumerationOptions options) { }
 
-	private static bool MatchesPattern(string expression, ReadOnlySpan<Char> name, EnumerationOptions options) { }
+	private static bool MatchesPattern(string expression, ReadOnlySpan<char> name, EnumerationOptions options) { }
 
 	internal static void NormalizeInputs(ref string directory, ref string expression, EnumerationOptions options) { }
 
-	internal static IEnumerable<String> UserDirectories(string directory, string expression, EnumerationOptions options) { }
+	internal static IEnumerable<string> UserDirectories(string directory, string expression, EnumerationOptions options) { }
 
-	internal static IEnumerable<String> UserEntries(string directory, string expression, EnumerationOptions options) { }
+	internal static IEnumerable<string> UserEntries(string directory, string expression, EnumerationOptions options) { }
 
-	internal static IEnumerable<String> UserFiles(string directory, string expression, EnumerationOptions options) { }
+	internal static IEnumerable<string> UserFiles(string directory, string expression, EnumerationOptions options) { }
 
 }

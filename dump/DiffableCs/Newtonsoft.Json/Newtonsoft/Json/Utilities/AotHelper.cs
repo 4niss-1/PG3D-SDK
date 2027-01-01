@@ -5,7 +5,7 @@ namespace Newtonsoft.Json.Utilities;
 public static class AotHelper
 {
 	[CompilerGenerated]
-	private sealed class <>c__1
+	private sealed class <>c__1`1
 	{
 		[Nullable(0)]
 		public static readonly <>c__1<T> <>9; //Field offset: 0x0
@@ -21,7 +21,7 @@ public static class AotHelper
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__2
+	private sealed class <>c__2`1
 	{
 		[Nullable(0)]
 		public static readonly <>c__2<T> <>9; //Field offset: 0x0
@@ -37,7 +37,7 @@ public static class AotHelper
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__3
+	private sealed class <>c__3`2
 	{
 		[Nullable(0)]
 		public static readonly <>c__3<TKey, TValue> <>9; //Field offset: 0x0

@@ -15,28 +15,28 @@ public class IMGUIContainer : VisualElement, IDisposable
 
 	}
 
-	public struct NotUITKScope : IDisposable
+	internal struct NotUITKScope : IDisposable
 	{
 		private bool wasUITK; //Field offset: 0x0
 
 		public NotUITKScope() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
-	public struct UITKScope : IDisposable
+	internal struct UITKScope : IDisposable
 	{
 		private bool wasUITK; //Field offset: 0x0
 
 		public UITKScope() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<IMGUIContainer, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -44,7 +44,7 @@ public class IMGUIContainer : VisualElement, IDisposable
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -55,7 +55,7 @@ public class IMGUIContainer : VisualElement, IDisposable
 	internal static readonly BindingId contextTypeProperty; //Field offset: 0x98
 	public static readonly string ussClassName; //Field offset: 0x130
 	internal static readonly string ussFoldoutChildDepthClassName; //Field offset: 0x138
-	internal static readonly List<String> ussFoldoutChildDepthClassNames; //Field offset: 0x140
+	internal static readonly List<string> ussFoldoutChildDepthClassNames; //Field offset: 0x140
 	private static readonly ProfilerMarker k_OnGUIMarker; //Field offset: 0x148
 	private static readonly ProfilerMarker k_ImmediateCallbackMarker; //Field offset: 0x150
 	private static Event s_DefaultMeasureEvent; //Field offset: 0x158
@@ -86,10 +86,10 @@ public class IMGUIContainer : VisualElement, IDisposable
 
 	private LayoutCache cache
 	{
-		private get { } //Length: 123
+		 get { } //Length: 123
 	}
 
-	public virtual bool canGrabFocus
+	public override bool canGrabFocus
 	{
 		 get { } //Length: 41
 	}
@@ -111,30 +111,30 @@ public class IMGUIContainer : VisualElement, IDisposable
 	internal bool focusOnlyIfHasFocusableControls
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal ObjectGUIState guiState
 	{
-		internal get { } //Length: 188
+		 get { } //Length: 188
 	}
 
 	internal Rect lastWorldClip
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 14
+		 get { } //Length: 14
 		[CompilerGenerated]
-		internal set { } //Length: 11
+		 set { } //Length: 11
 	}
 
 	private float layoutMeasuredHeight
 	{
-		private get { } //Length: 44
+		 get { } //Length: 44
 	}
 
 	private float layoutMeasuredWidth
 	{
-		private get { } //Length: 44
+		 get { } //Length: 44
 	}
 
 	public Action onGUIHandler
@@ -152,19 +152,19 @@ public class IMGUIContainer : VisualElement, IDisposable
 	[CompilerGenerated]
 	private void <DoOnGUI>b__61_0() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposeManaged) { }
+	protected virtual void Dispose(bool disposeManaged) { }
 
 	private void DoIMGUIRepaint() { }
 
-	protected private virtual Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
+	protected internal override Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
 
 	private void DoOnGUI(Event evt, Matrix4x4 parentTransform, Rect clippingRect, bool isComputingLayout, Rect layoutSize, Action onGUIHandler, bool canAffectFocus = true) { }
 
 	private LayoutCache get_cache() { }
 
-	public virtual bool get_canGrabFocus() { }
+	public override bool get_canGrabFocus() { }
 
 	public ContextType get_contextType() { }
 
@@ -190,11 +190,11 @@ public class IMGUIContainer : VisualElement, IDisposable
 
 	[EventInterest(EventInterestOptionsInternal::TriggeredByOS (426094))]
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(NavigationMoveEvent), typeof(NavigationSubmitEvent), typeof(NavigationCancelEvent), typeof(BlurEvent), typeof(FocusEvent), typeof(DetachFromPanelEvent), typeof(AttachToPanelEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	[EventInterest(EventInterestOptionsInternal::TriggeredByOS (426094))]
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(NavigationMoveEvent), typeof(NavigationSubmitEvent), typeof(NavigationCancelEvent), typeof(BlurEvent), typeof(FocusEvent), typeof(DetachFromPanelEvent), typeof(AttachToPanelEvent)})]
-	internal virtual void HandleEventBubbleUpDisabled(EventBase evt) { }
+	internal override void HandleEventBubbleUpDisabled(EventBase evt) { }
 
 	internal bool HandleIMGUIEvent(Event e, bool canAffectFocus) { }
 

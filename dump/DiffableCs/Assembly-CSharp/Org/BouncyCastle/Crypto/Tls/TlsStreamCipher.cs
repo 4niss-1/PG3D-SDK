@@ -11,14 +11,14 @@ public class TlsStreamCipher : TlsCipher
 
 	public TlsStreamCipher(TlsContext context, IStreamCipher clientWriteCipher, IStreamCipher serverWriteCipher, IDigest clientWriteDigest, IDigest serverWriteDigest, int cipherKeySize, bool usesNonce) { }
 
-	protected override void CheckMac(long seqNo, byte type, Byte[] recBuf, int recStart, int recEnd, Byte[] calcBuf, int calcOff, int calcLen) { }
+	protected virtual void CheckMac(long seqNo, byte type, byte[] recBuf, int recStart, int recEnd, byte[] calcBuf, int calcOff, int calcLen) { }
 
-	public override Byte[] DecodeCiphertext(long seqNo, byte type, Byte[] ciphertext, int offset, int len) { }
+	public virtual byte[] DecodeCiphertext(long seqNo, byte type, byte[] ciphertext, int offset, int len) { }
 
-	public override Byte[] EncodePlaintext(long seqNo, byte type, Byte[] plaintext, int offset, int len) { }
+	public virtual byte[] EncodePlaintext(long seqNo, byte type, byte[] plaintext, int offset, int len) { }
 
-	public override int GetPlaintextLimit(int ciphertextLimit) { }
+	public virtual int GetPlaintextLimit(int ciphertextLimit) { }
 
-	protected override void UpdateIV(IStreamCipher cipher, bool forEncryption, long seqNo) { }
+	protected virtual void UpdateIV(IStreamCipher cipher, bool forEncryption, long seqNo) { }
 
 }

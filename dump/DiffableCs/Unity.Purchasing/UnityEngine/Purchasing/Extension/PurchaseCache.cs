@@ -9,12 +9,12 @@ internal class PurchaseCache : IPurchaseCache, IReadOnlyPurchaseCache
 
 	internal PurchaseCache() { }
 
-	public override void Add(Order order) { }
+	public void Add(Order order) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override ReadOnlyObservableCollection<Order> GetOrders() { }
+	public ReadOnlyObservableCollection<Order> GetOrders() { }
 
-	public override void Remove(Order order) { }
+	public void Remove(Order order) { }
 
 }

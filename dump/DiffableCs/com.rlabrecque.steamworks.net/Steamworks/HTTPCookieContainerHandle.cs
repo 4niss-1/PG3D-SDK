@@ -9,13 +9,13 @@ public struct HTTPCookieContainerHandle : IEquatable<HTTPCookieContainerHandle>,
 
 	public HTTPCookieContainerHandle(uint value) { }
 
-	public override int CompareTo(HTTPCookieContainerHandle other) { }
+	public int CompareTo(HTTPCookieContainerHandle other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HTTPCookieContainerHandle other) { }
+	public bool Equals(HTTPCookieContainerHandle other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HTTPCookieContainerHandle x, HTTPCookieContainerHandle y) { }
 
@@ -25,6 +25,6 @@ public struct HTTPCookieContainerHandle : IEquatable<HTTPCookieContainerHandle>,
 
 	public static bool op_Inequality(HTTPCookieContainerHandle x, HTTPCookieContainerHandle y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

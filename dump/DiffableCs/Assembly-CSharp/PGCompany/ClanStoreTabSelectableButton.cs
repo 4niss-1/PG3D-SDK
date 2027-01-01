@@ -5,6 +5,6 @@ public sealed class ClanStoreTabSelectableButton : SelectableButton
 
 	public ClanStoreTabSelectableButton() { }
 
-	public virtual void Select(bool 丗丑丕业不丂丑丐丂) { }
+	public override void Select(bool 上丏丁且业三世上七) { }
 
 }

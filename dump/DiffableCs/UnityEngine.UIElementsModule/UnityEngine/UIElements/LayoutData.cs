@@ -37,15 +37,15 @@ internal struct LayoutData : IStyleDataGroup<LayoutData>, IEquatable<LayoutData>
 	public Length top; //Field offset: 0xC4
 	public Length width; //Field offset: 0xCC
 
-	public override LayoutData Copy() { }
+	public LayoutData Copy() { }
 
-	public override void CopyFrom(ref LayoutData other) { }
+	public void CopyFrom(ref LayoutData other) { }
 
-	public override bool Equals(LayoutData other) { }
+	public bool Equals(LayoutData other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(LayoutData lhs, LayoutData rhs) { }
 

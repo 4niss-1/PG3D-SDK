@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f5dab044b550e5a97b23 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.IO.Compression/System/IO/Compression/BrotliEncoderOperation.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.IO.Compression"sv, "enum"sv, "BrotliEncoderOperation"sv, "internal enum BrotliEncoderOperation : int"sv, ""sv, 3, -1},
+    {"System.IO.Compression"sv, "enum"sv, "BrotliEncoderOperation"sv, "internal enum BrotliEncoderOperation"sv, ""sv, 3, -1},
     {"System.IO.Compression.BrotliEncoderOperation"sv, "enum_value"sv, "Process"sv, "Process = 0,"sv, ""sv, 5, -1},
     {"System.IO.Compression.BrotliEncoderOperation"sv, "enum_value"sv, "Flush"sv, "Flush = 1,"sv, ""sv, 6, -1},
     {"System.IO.Compression.BrotliEncoderOperation"sv, "enum_value"sv, "Finish"sv, "Finish = 2,"sv, ""sv, 7, -1},

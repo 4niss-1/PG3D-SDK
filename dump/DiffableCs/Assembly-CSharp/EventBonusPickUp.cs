@@ -5,8 +5,8 @@ internal sealed class EventBonusPickUp : PGBehaviour
 
 	public EventBonusPickUp() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private void 丑上丒与世上丄丝东(Player_move_c 且丈丂下万专丆丅丅) { }
+	private void 丁丑与万上丈三丂下(Player_move_c 丘丂三丕与丛东一业) { }
 
 }

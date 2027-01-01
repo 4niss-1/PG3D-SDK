@@ -8,18 +8,18 @@ public class TbsCertificateList : Asn1Encodable
 		{
 			private readonly IEnumerator e; //Field offset: 0x10
 
-			public override object Current
+			public object Current
 			{
 				 get { } //Length: 141
 			}
 
 			internal RevokedCertificatesEnumerator(IEnumerator e) { }
 
-			public override object get_Current() { }
+			public object get_Current() { }
 
-			public override bool MoveNext() { }
+			public bool MoveNext() { }
 
-			public override void Reset() { }
+			public void Reset() { }
 
 		}
 
@@ -27,7 +27,7 @@ public class TbsCertificateList : Asn1Encodable
 
 		internal RevokedCertificatesEnumeration(IEnumerable en) { }
 
-		public override IEnumerator GetEnumerator() { }
+		public IEnumerator GetEnumerator() { }
 
 	}
 
@@ -99,6 +99,6 @@ public class TbsCertificateList : Asn1Encodable
 
 	public CrlEntry[] GetRevokedCertificates() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

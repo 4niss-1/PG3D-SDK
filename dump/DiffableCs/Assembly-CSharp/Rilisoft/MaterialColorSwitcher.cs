@@ -4,7 +4,7 @@ namespace Rilisoft;
 public class MaterialColorSwitcher : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐丘丑上丂丞丑七丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三下丏丕丌上丕专丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -15,40 +15,40 @@ public class MaterialColorSwitcher : MonoBehaviour
 		private Color <color>5__3; //Field offset: 0x40
 		private float <elapsed>5__4; //Field offset: 0x50
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丐丘丑上丂丞丑七丝(int <>1__state) { }
+		public 三下丏丕丌上丕专丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private bool 一万丟丅丌丆丐万丌; //Field offset: 0x20
-	private int 一丏专丛专七丂丅三; //Field offset: 0x24
-	private Material 万且丈丅丈丒专业一; //Field offset: 0x28
+	private bool 万丆丛丕万丗专丏下; //Field offset: 0x20
+	private int 丞且丙东万且丆丏丄; //Field offset: 0x24
+	private Material 世丐丂丝丄丗丘丐世; //Field offset: 0x28
 	public List<Color> Colors; //Field offset: 0x30
 	public float ToColorTime; //Field offset: 0x38
 
@@ -60,7 +60,7 @@ public class MaterialColorSwitcher : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丐丘丑上丂丞丑七丝))]
-	private IEnumerator 丗万业丏丒丄丙一万(int 丏丄不丟丆一丙不万, float 丄且丙丐上丞丅且丅) { }
+	[IteratorStateMachine(typeof(三下丏丕丌上丕专丁))]
+	private IEnumerator 丏专丈不三丛丕丏丑(int 且丒世七丐下东丛三, float 丐业丁丞不丕且与七) { }
 
 }

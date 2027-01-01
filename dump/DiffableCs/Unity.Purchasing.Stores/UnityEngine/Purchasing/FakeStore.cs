@@ -6,7 +6,7 @@ internal class FakeStore : JsonStore, INativeStore
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ConfirmedOrder, IEnumerable`1<CartItem>> <>9__21_0; //Field offset: 0x8
+		public static Func<ConfirmedOrder, IEnumerable<CartItem>> <>9__21_0; //Field offset: 0x8
 		public static Func<CartItem, Product> <>9__21_1; //Field offset: 0x10
 
 		private static <>c() { }
@@ -54,7 +54,7 @@ internal class FakeStore : JsonStore, INativeStore
 
 	}
 
-	internal enum DialogType : int
+	protected enum DialogType
 	{
 		Purchase = 0,
 		FetchProducts = 1,
@@ -78,19 +78,19 @@ internal class FakeStore : JsonStore, INativeStore
 	[NullableContext(1)]
 	private void <>n__0(string id, string receipt, string transactionID) { }
 
-	public override bool CheckEntitlement(string productJSON) { }
+	public bool CheckEntitlement(string productJSON) { }
 
 	private bool CheckIfProductEntitled(ProductDefinition definition) { }
 
-	public virtual void Connect() { }
+	public override void Connect() { }
 
 	private void FakePurchase(ProductDefinition productDefinition, string developerPayload) { }
 
-	public override void FetchExistingPurchases() { }
+	public void FetchExistingPurchases() { }
 
-	public override void FetchProducts(string json) { }
+	public void FetchProducts(string json) { }
 
-	public override void FinishTransaction(string productJSON, string transactionID) { }
+	public void FinishTransaction(string productJSON, string transactionID) { }
 
 	[CompilerGenerated]
 	public string get_unavailableProductId() { }
@@ -99,11 +99,11 @@ internal class FakeStore : JsonStore, INativeStore
 
 	private ProductDefinition ParseProductDefinition(string productJSON) { }
 
-	private ProductType ParseProductType(Dictionary<String, Object> dictionary) { }
+	private ProductType ParseProductType(Dictionary<string, object> dictionary) { }
 
-	public override void Purchase(string productJson, string optionsJson) { }
+	public void Purchase(string productJson, string optionsJson) { }
 
-	protected override bool StartUI(object model, DialogType dialogType, Action<Boolean, T> callback) { }
+	protected virtual bool StartUI(object model, DialogType dialogType, Action<bool, T> callback) { }
 
 	public void StoreFetchProducts(ReadOnlyCollection<ProductDefinition> productDefinitions) { }
 

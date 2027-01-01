@@ -12,14 +12,14 @@ public abstract class XmlSchemaExternal : XmlSchemaObject
 	[XmlIgnore]
 	internal Uri BaseUri
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal Compositor Compositor
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[XmlAttribute("id", DataType = "ID")]
@@ -30,10 +30,10 @@ public abstract class XmlSchemaExternal : XmlSchemaObject
 	}
 
 	[XmlIgnore]
-	internal virtual string IdAttribute
+	internal override string IdAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
@@ -58,7 +58,7 @@ public abstract class XmlSchemaExternal : XmlSchemaObject
 
 	public string get_Id() { }
 
-	internal virtual string get_IdAttribute() { }
+	internal override string get_IdAttribute() { }
 
 	public XmlSchema get_Schema() { }
 
@@ -70,12 +70,12 @@ public abstract class XmlSchemaExternal : XmlSchemaObject
 
 	public void set_Id(string value) { }
 
-	internal virtual void set_IdAttribute(string value) { }
+	internal override void set_IdAttribute(string value) { }
 
 	public void set_Schema(XmlSchema value) { }
 
 	public void set_SchemaLocation(string value) { }
 
-	internal virtual void SetUnhandledAttributes(XmlAttribute[] moreAttributes) { }
+	internal override void SetUnhandledAttributes(XmlAttribute[] moreAttributes) { }
 
 }

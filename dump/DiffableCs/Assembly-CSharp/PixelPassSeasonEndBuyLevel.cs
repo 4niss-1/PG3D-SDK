@@ -3,40 +3,40 @@
 internal sealed class PixelPassSeasonEndBuyLevel : SimpleBunner
 {
 	[CompilerGenerated]
-	private sealed class 丛东丕七丗丝丂下东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丗丞丈七与丈丝七 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PixelPassSeasonEndBuyLevel <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛东丕七丗丝丂下东(int <>1__state) { }
+		public 丗丗丞丈七与丈丝七(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -62,22 +62,22 @@ internal sealed class PixelPassSeasonEndBuyLevel : SimpleBunner
 	private GameObject characterHolder; //Field offset: 0xA8
 	[SerializeField]
 	private StoreCharacterHelper character; //Field offset: 0xB0
-	private int 上丄丘世丘丈丁丌丞; //Field offset: 0xB8
-	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0xC0
-	private bool 三丝三丑丗丅世丅七; //Field offset: 0xC8
-	private bool 丁丗丐丛三专业上上; //Field offset: 0xC9
+	private int 世丄丝七专丐丘与万; //Field offset: 0xB8
+	private 东丒丗三丒丈下一专 不丁丌丝上与丅世一; //Field offset: 0xC0
+	private bool 且下与丂丟丂世与丝; //Field offset: 0xC8
+	private bool 丟下丛丗丟丌丕丟丂; //Field offset: 0xC9
 	[SerializeField]
 	private float delay; //Field offset: 0xCC
-	private Coroutine 丈丙业一丝且丟七丅; //Field offset: 0xD0
+	private Coroutine 丈丐专丝丈丙丒与丁; //Field offset: 0xD0
 
-	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
+	internal 东丒丗三丒丈下一专 丅专一丌丈东三丁一
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public PixelPassSeasonEndBuyLevel() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
 	private void OnDisable() { }
 
@@ -93,23 +93,23 @@ internal sealed class PixelPassSeasonEndBuyLevel : SimpleBunner
 
 	public void U_OnReleasRemoveLevel() { }
 
-	private void 丁世丙丛丏丄专丛丂() { }
+	private void 丂丙一七与丞丞一且() { }
 
-	private void 丄且东丘专三东丐丟() { }
+	private void 丅七万丘东与丁丐丐() { }
 
-	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
+	internal void 丅丞与业世七丂万丂(东丒丗三丒丈下一专 丐丁七丒下丅万丐丆) { }
 
-	private void 与丒丐三下丂丕丗世() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	private void 丐且丆且一下丒丄丟() { }
 
-	private void 专业丌七丙丈丂七丘() { }
+	private void 且丝丄东丘丅专万丏() { }
 
-	internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙) { }
+	private void 丕丏丛丄丙丏丂且丁() { }
 
-	private void 丙不下丌不丁丗丂丄() { }
+	internal 东丒丗三丒丈下一专 世丕丒丁丁下且丝丁() { }
 
-	[IteratorStateMachine(typeof(丛东丕七丗丝丂下东))]
-	private IEnumerator 业丆丛丟世丙丅丕丌() { }
+	[IteratorStateMachine(typeof(丗丗丞丈七与丈丝七))]
+	private IEnumerator 丛不丛且丘丞丂丙万() { }
 
 }

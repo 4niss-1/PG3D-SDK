@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d01402e2062378a85a47 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ParseFlags.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"System"sv, "enum"sv, "ParseFlags"sv, "internal enum ParseFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "ParseFlags"sv, "internal enum ParseFlags"sv, "[Flags]"sv, 4, -1},
     {"System.ParseFlags"sv, "enum_value"sv, "HaveYear"sv, "HaveYear = 1,"sv, ""sv, 6, -1},
     {"System.ParseFlags"sv, "enum_value"sv, "HaveMonth"sv, "HaveMonth = 2,"sv, ""sv, 7, -1},
     {"System.ParseFlags"sv, "enum_value"sv, "HaveDay"sv, "HaveDay = 4,"sv, ""sv, 8, -1},

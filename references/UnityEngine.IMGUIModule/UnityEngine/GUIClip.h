@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/GUIClip.cs"sv;
 inline constexpr std::array<Declaration, 29> declarations{{
     {"UnityEngine"sv, "class"sv, "GUIClip"sv, "internal sealed class GUIClip"sv, "[NativeHeader(\"Modules/IMGUI/GUIState.h\")] [NativeHeader(\"Modules/IMGUI/GUIClip.h\")] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\", \"UnityEditor.UIBuilderModule\"})]"sv, 6, -1},
-    {"UnityEngine.GUIClip"sv, "struct"sv, "ParentClipScope"sv, "public struct ParentClipScope : IDisposable"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\", \"UnityEditor.UIBuilderModule\"})]"sv, 9, -1},
+    {"UnityEngine.GUIClip"sv, "struct"sv, "ParentClipScope"sv, "internal struct ParentClipScope : IDisposable"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\", \"UnityEditor.UIBuilderModule\"})]"sv, 9, -1},
     {"UnityEngine.GUIClip.ParentClipScope"sv, "field"sv, "m_Disposed"sv, "private bool m_Disposed; //Field offset: 0x0"sv, ""sv, 11, 0},
     {"UnityEngine.GUIClip.ParentClipScope"sv, "method"sv, "ParentClipScope"sv, "public ParentClipScope(Matrix4x4 objectTransform, Rect clipRect) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.GUIClip.ParentClipScope"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.GUIClip.ParentClipScope"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 15, -1},
     {"UnityEngine.GUIClip"sv, "property"sv, "visibleRect"sv, "internal static Rect visibleRect"sv, ""sv, 20, -1},
-    {"UnityEngine.GUIClip.visibleRect"sv, "accessor"sv, "get"sv, "internal get { } //Length: 60"sv, "[FreeFunction(\"GetGUIState().m_CanvasGUIState.m_GUIClipState.GetVisibleRect\")]"sv, 23, -1},
+    {"UnityEngine.GUIClip.visibleRect"sv, "accessor"sv, "get"sv, "get { } //Length: 60"sv, "[FreeFunction(\"GetGUIState().m_CanvasGUIState.m_GUIClipState.GetVisibleRect\")]"sv, 23, -1},
     {"UnityEngine.GUIClip"sv, "method"sv, "get_visibleRect"sv, "internal static Rect get_visibleRect() { }"sv, "[FreeFunction(\"GetGUIState().m_CanvasGUIState.m_GUIClipState.GetVisibleRect\")]"sv, 27, -1},
     {"UnityEngine.GUIClip"sv, "method"sv, "get_visibleRect_Injected"sv, "private static void get_visibleRect_Injected(out Rect ret) { }"sv, ""sv, 29, -1},
     {"UnityEngine.GUIClip"sv, "method"sv, "GetMatrix"sv, "internal static Matrix4x4 GetMatrix() { }"sv, "[FreeFunction(\"GetGUIState().m_CanvasGUIState.m_GUIClipState.GetUserMatrix\")]"sv, 32, -1},

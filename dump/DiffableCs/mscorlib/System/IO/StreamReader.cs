@@ -6,23 +6,23 @@ public class StreamReader : TextReader
 	private struct <ReadAsyncInternal>d__66 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncValueTaskMethodBuilder<Int32> <>t__builder; //Field offset: 0x8
+		public AsyncValueTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
 		public StreamReader <>4__this; //Field offset: 0x28
-		public Memory<Char> buffer; //Field offset: 0x30
+		public Memory<char> buffer; //Field offset: 0x30
 		public CancellationToken cancellationToken; //Field offset: 0x40
 		private int <charsRead>5__2; //Field offset: 0x48
 		private bool <readToUserBuffer>5__3; //Field offset: 0x4C
-		private Byte[] <tmpByteBuffer>5__4; //Field offset: 0x50
+		private byte[] <tmpByteBuffer>5__4; //Field offset: 0x50
 		private Stream <tmpStream>5__5; //Field offset: 0x58
 		private int <count>5__6; //Field offset: 0x60
-		private ConfiguredTaskAwaiter<Int32> <>u__1; //Field offset: 0x68
+		private ConfiguredTaskAwaiter<int> <>u__1; //Field offset: 0x68
 		private int <n>5__7; //Field offset: 0x78
-		private ConfiguredValueTaskAwaiter<Int32> <>u__2; //Field offset: 0x80
+		private ConfiguredValueTaskAwaiter<int> <>u__2; //Field offset: 0x80
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -30,16 +30,16 @@ public class StreamReader : TextReader
 	private struct <ReadBufferAsync>d__69 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Int32> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
 		public StreamReader <>4__this; //Field offset: 0x20
-		private Byte[] <tmpByteBuffer>5__2; //Field offset: 0x28
+		private byte[] <tmpByteBuffer>5__2; //Field offset: 0x28
 		private Stream <tmpStream>5__3; //Field offset: 0x30
-		private ConfiguredValueTaskAwaiter<Int32> <>u__1; //Field offset: 0x38
+		private ConfiguredValueTaskAwaiter<int> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -47,50 +47,50 @@ public class StreamReader : TextReader
 	private struct <ReadToEndAsyncInternal>d__63 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public StreamReader <>4__this; //Field offset: 0x20
 		private StringBuilder <sb>5__2; //Field offset: 0x28
-		private ConfiguredTaskAwaiter<Int32> <>u__1; //Field offset: 0x30
+		private ConfiguredTaskAwaiter<int> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	private class NullStreamReader : StreamReader
 	{
 
-		public virtual Stream BaseStream
+		public override Stream BaseStream
 		{
 			 get { } //Length: 78
 		}
 
-		public virtual Encoding CurrentEncoding
+		public override Encoding CurrentEncoding
 		{
 			 get { } //Length: 7
 		}
 
 		internal NullStreamReader() { }
 
-		protected virtual void Dispose(bool disposing) { }
+		protected override void Dispose(bool disposing) { }
 
-		public virtual Stream get_BaseStream() { }
+		public override Stream get_BaseStream() { }
 
-		public virtual Encoding get_CurrentEncoding() { }
+		public override Encoding get_CurrentEncoding() { }
 
-		public virtual int Peek() { }
+		public override int Peek() { }
 
-		public virtual int Read() { }
+		public override int Read() { }
 
-		public virtual int Read(Char[] buffer, int index, int count) { }
+		public override int Read(char[] buffer, int index, int count) { }
 
-		internal virtual int ReadBuffer() { }
+		internal override int ReadBuffer() { }
 
-		public virtual string ReadLine() { }
+		public override string ReadLine() { }
 
-		public virtual string ReadToEnd() { }
+		public override string ReadToEnd() { }
 
 	}
 
@@ -98,8 +98,8 @@ public class StreamReader : TextReader
 	private Stream _stream; //Field offset: 0x18
 	private Encoding _encoding; //Field offset: 0x20
 	private Decoder _decoder; //Field offset: 0x28
-	private Byte[] _byteBuffer; //Field offset: 0x30
-	private Char[] _charBuffer; //Field offset: 0x38
+	private byte[] _byteBuffer; //Field offset: 0x30
+	private char[] _charBuffer; //Field offset: 0x38
 	private int _charPos; //Field offset: 0x40
 	private int _charLen; //Field offset: 0x44
 	private int _byteLen; //Field offset: 0x48
@@ -111,12 +111,12 @@ public class StreamReader : TextReader
 	private bool _closable; //Field offset: 0x57
 	private Task _asyncReadTask; //Field offset: 0x58
 
-	public override Stream BaseStream
+	public virtual Stream BaseStream
 	{
 		 get { } //Length: 5
 	}
 
-	public override Encoding CurrentEncoding
+	public virtual Encoding CurrentEncoding
 	{
 		 get { } //Length: 5
 	}
@@ -128,7 +128,7 @@ public class StreamReader : TextReader
 
 	internal bool LeaveOpen
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static StreamReader() { }
@@ -157,7 +157,7 @@ public class StreamReader : TextReader
 
 	private void CheckAsyncTaskInProgress() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	private void CompressBuffer(int n) { }
 
@@ -165,11 +165,11 @@ public class StreamReader : TextReader
 
 	private void DetectEncoding() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public override Stream get_BaseStream() { }
+	public virtual Stream get_BaseStream() { }
 
-	public override Encoding get_CurrentEncoding() { }
+	public virtual Encoding get_CurrentEncoding() { }
 
 	public bool get_EndOfStream() { }
 
@@ -181,36 +181,36 @@ public class StreamReader : TextReader
 
 	private bool IsPreamble() { }
 
-	public virtual int Peek() { }
+	public override int Peek() { }
 
-	public virtual int Read(Char[] buffer, int index, int count) { }
+	public override int Read(char[] buffer, int index, int count) { }
 
-	public virtual int Read(Span<Char> buffer) { }
+	public override int Read(Span<char> buffer) { }
 
-	public virtual int Read() { }
+	public override int Read() { }
 
 	[AsyncStateMachine(typeof(<ReadAsyncInternal>d__66))]
-	internal virtual ValueTask<Int32> ReadAsyncInternal(Memory<Char> buffer, CancellationToken cancellationToken) { }
+	internal override ValueTask<int> ReadAsyncInternal(Memory<char> buffer, CancellationToken cancellationToken) { }
 
-	public virtual int ReadBlock(Char[] buffer, int index, int count) { }
+	public override int ReadBlock(char[] buffer, int index, int count) { }
 
-	private int ReadBuffer(Span<Char> userBuffer, out bool readToUserBuffer) { }
+	private int ReadBuffer(Span<char> userBuffer, out bool readToUserBuffer) { }
 
-	internal override int ReadBuffer() { }
+	internal virtual int ReadBuffer() { }
 
 	[AsyncStateMachine(typeof(<ReadBufferAsync>d__69))]
-	private Task<Int32> ReadBufferAsync() { }
+	private Task<int> ReadBufferAsync() { }
 
-	public virtual string ReadLine() { }
+	public override string ReadLine() { }
 
-	private int ReadSpan(Span<Char> buffer) { }
+	private int ReadSpan(Span<char> buffer) { }
 
-	public virtual string ReadToEnd() { }
+	public override string ReadToEnd() { }
 
-	public virtual Task<String> ReadToEndAsync() { }
+	public override Task<string> ReadToEndAsync() { }
 
 	[AsyncStateMachine(typeof(<ReadToEndAsyncInternal>d__63))]
-	private Task<String> ReadToEndAsyncInternal() { }
+	private Task<string> ReadToEndAsyncInternal() { }
 
 	private static void ThrowAsyncIOInProgress() { }
 

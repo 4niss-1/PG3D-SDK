@@ -6,13 +6,13 @@ public struct RTime32 : IEquatable<RTime32>, IComparable<RTime32>
 
 	public RTime32(uint value) { }
 
-	public override int CompareTo(RTime32 other) { }
+	public int CompareTo(RTime32 other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(RTime32 other) { }
+	public bool Equals(RTime32 other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(RTime32 x, RTime32 y) { }
 
@@ -22,6 +22,6 @@ public struct RTime32 : IEquatable<RTime32>, IComparable<RTime32>
 
 	public static bool op_Inequality(RTime32 x, RTime32 y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

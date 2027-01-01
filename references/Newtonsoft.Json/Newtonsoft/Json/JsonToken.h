@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_59848d600948ee4c7902 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/JsonToken.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "JsonToken"sv, "public enum JsonToken : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "JsonToken"sv, "public enum JsonToken"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.JsonToken"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.JsonToken"sv, "enum_value"sv, "StartObject"sv, "StartObject = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.JsonToken"sv, "enum_value"sv, "StartArray"sv, "StartArray = 2,"sv, ""sv, 7, -1},

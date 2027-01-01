@@ -5,8 +5,8 @@ public sealed class SafeRegistryHandle : SafeHandleZeroOrMinusOneIsInvalid
 
 	internal SafeRegistryHandle() { }
 
-	public SafeRegistryHandle(IntPtr preexistingHandle, bool ownsHandle) { }
+	public SafeRegistryHandle(nint preexistingHandle, bool ownsHandle) { }
 
-	protected virtual bool ReleaseHandle() { }
+	protected override bool ReleaseHandle() { }
 
 }

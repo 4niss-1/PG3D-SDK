@@ -25,6 +25,6 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Rendering.UI.DebugUIHandlerPersistentCanvas"sv, "method"sv, "Clear"sv, "internal void Clear() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerPersistentCanvas"sv, "method"sv, "IsEmpty"sv, "internal bool IsEmpty() { }"sv, ""sv, 36, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerPersistentCanvas"sv, "method"sv, "Toggle"sv, "internal void Toggle(Value widget, string displayName = null) { }"sv, ""sv, 38, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerPersistentCanvas"sv, "method"sv, "Toggle"sv, "internal void Toggle(ValueTuple widget, Nullable<Int32> forceTupleIndex = null) { }"sv, ""sv, 40, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerPersistentCanvas"sv, "method"sv, "Toggle"sv, "internal void Toggle(ValueTuple widget, Nullable<int> forceTupleIndex = null) { }"sv, ""sv, 40, -1},
 }};
 }

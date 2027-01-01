@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BuildLevelUI.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
     {""sv, "class"sv, "BuildLevelUI"sv, "public class BuildLevelUI : PGBehaviour"sv, ""sv, 3, -1},
-    {"BuildLevelUI"sv, "field"sv, "丒丒丛丅七丂专三丛"sv, "private 三丑丏丑丕丅丕与不 丒丒丛丅七丂专三丛; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"BuildLevelUI"sv, "field"sv, "丆上不丑不不丂且丗"sv, "private 七上丒一丒不上丛七 丆上不丑不不丂且丗; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"BuildLevelUI"sv, "field"sv, "levelLabel"sv, "private UILabel levelLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"BuildLevelUI"sv, "field"sv, "expPointsLabel"sv, "private UILabel expPointsLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"BuildLevelUI"sv, "field"sv, "expPointsBar"sv, "private UISprite expPointsBar; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
@@ -24,13 +24,13 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"BuildLevelUI"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 29, -1},
     {"BuildLevelUI"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 31, -1},
     {"BuildLevelUI"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 33, -1},
-    {"BuildLevelUI"sv, "method"sv, "丅一丐且丟丐丌东世"sv, "private void 丅一丐且丟丐丌东世() { }"sv, ""sv, 35, -1},
-    {"BuildLevelUI"sv, "method"sv, "专丐丑丆七丑丅一东"sv, "private void 专丐丑丆七丑丅一东() { }"sv, ""sv, 37, -1},
-    {"BuildLevelUI"sv, "method"sv, "且七丅丌丁丆丁且上"sv, "private void 且七丅丌丁丆丁且上(int 丄丐丅丙业三丘丒一) { }"sv, ""sv, 39, -1},
-    {"BuildLevelUI"sv, "method"sv, "且七丅丌丁丆丁且上"sv, "private void 且七丅丌丁丆丁且上(bool 丞丛一下丛丘丈丒丌) { }"sv, ""sv, 41, -1},
-    {"BuildLevelUI"sv, "method"sv, "且七丅丌丁丆丁且上"sv, "private void 且七丅丌丁丆丁且上() { }"sv, ""sv, 43, -1},
-    {"BuildLevelUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(三丑丏丑丕丅丕与不 万丘不丄丑丗丘丆丛) { }"sv, ""sv, 45, -1},
-    {"BuildLevelUI"sv, "method"sv, "丛丌丏丅丝丕丈丂丄"sv, "private void 丛丌丏丅丝丕丈丂丄(int 丟上下不一业东万上) { }"sv, ""sv, 47, -1},
-    {"BuildLevelUI"sv, "method"sv, "丞东不丑丒丄上世且"sv, "private void 丞东不丑丒丄上世且(int 丈丐丑丌丕丒丏丂与) { }"sv, ""sv, 49, -1},
+    {"BuildLevelUI"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(七上丒一丒不上丛七 业三丏东丁上不丏且) { }"sv, ""sv, 35, -1},
+    {"BuildLevelUI"sv, "method"sv, "丏与丝丕丏三一丟丙"sv, "private void 丏与丝丕丏三一丟丙() { }"sv, ""sv, 37, -1},
+    {"BuildLevelUI"sv, "method"sv, "丏丑不丞下丛丙专丑"sv, "private void 丏丑不丞下丛丙专丑(int 丌专不丟丐丞不业万) { }"sv, ""sv, 39, -1},
+    {"BuildLevelUI"sv, "method"sv, "丏丑不丞下丛丙专丑"sv, "private void 丏丑不丞下丛丙专丑(bool 丞丞三丂丈业不丟万) { }"sv, ""sv, 41, -1},
+    {"BuildLevelUI"sv, "method"sv, "丏丑不丞下丛丙专丑"sv, "private void 丏丑不丞下丛丙专丑() { }"sv, ""sv, 43, -1},
+    {"BuildLevelUI"sv, "method"sv, "丒丒专丁丕专丌七上"sv, "private void 丒丒专丁丕专丌七上() { }"sv, ""sv, 45, -1},
+    {"BuildLevelUI"sv, "method"sv, "业丏丛丁丁丝丛不三"sv, "private void 业丏丛丁丁丝丛不三(int 业上丘丏丕不下上丆) { }"sv, ""sv, 47, -1},
+    {"BuildLevelUI"sv, "method"sv, "丟丝丄且下丛且业丐"sv, "private void 丟丝丄且下丛且业丐(int 丕丘丆丛丁丛下丈丄) { }"sv, ""sv, 49, -1},
 }};
 }

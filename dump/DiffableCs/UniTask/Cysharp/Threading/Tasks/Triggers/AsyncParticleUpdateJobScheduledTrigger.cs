@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncParticleUpdateJobScheduledTrigger : AsyncTriggerBase<ParticleSystemJobData>
+public sealed class AsyncParticleUpdateJobScheduledTrigger
 {
 
 	public AsyncParticleUpdateJobScheduledTrigger() { }

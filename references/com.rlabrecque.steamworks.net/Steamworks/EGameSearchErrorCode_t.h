@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_89b3f5bf54e89fe5e2e9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EGameSearchErrorCode_t.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"Steamworks"sv, "enum"sv, "EGameSearchErrorCode_t"sv, "public enum EGameSearchErrorCode_t : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EGameSearchErrorCode_t"sv, "public enum EGameSearchErrorCode_t"sv, ""sv, 3, -1},
     {"Steamworks.EGameSearchErrorCode_t"sv, "enum_value"sv, "k_EGameSearchErrorCode_OK"sv, "k_EGameSearchErrorCode_OK = 1,"sv, ""sv, 5, -1},
     {"Steamworks.EGameSearchErrorCode_t"sv, "enum_value"sv, "k_EGameSearchErrorCode_Failed_Search_Already_In_Progress"sv, "k_EGameSearchErrorCode_Failed_Search_Already_In_Progress = 2,"sv, ""sv, 6, -1},
     {"Steamworks.EGameSearchErrorCode_t"sv, "enum_value"sv, "k_EGameSearchErrorCode_Failed_No_Search_In_Progress"sv, "k_EGameSearchErrorCode_Failed_No_Search_In_Progress = 3,"sv, ""sv, 7, -1},

@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal enum StyleEnumType : int
+internal enum StyleEnumType
 {
 	Align = 0,
 	Axis = 1,

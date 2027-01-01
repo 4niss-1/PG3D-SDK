@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum GraphicsFenceType : int
+public enum GraphicsFenceType
 {
 	AsyncQueueSynchronisation = 0,
 	CPUSynchronisation = 1,

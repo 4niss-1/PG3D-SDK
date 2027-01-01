@@ -3,44 +3,44 @@
 public class PlaceableItemUpgradeUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛丐且三三上丁丄丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丁丒丆丟东丙丙丐 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PlaceableItemUpgradeUI <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛丐且三三上丁丄丛(int <>1__state) { }
+		public 丒丁丒丆丟东丙丙丐(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private PlaceableItemSettings 专丝丑业丆丅丁与一; //Field offset: 0x50
+	private PlaceableItemSettings 不业东东丈且三丘上; //Field offset: 0x50
 	[SerializeField]
 	protected UILabel titleLabel; //Field offset: 0x58
 	[SerializeField]
@@ -69,47 +69,47 @@ public class PlaceableItemUpgradeUI : PGBehaviour
 	protected UILabel speedUpLabel; //Field offset: 0xB8
 	[SerializeField]
 	protected UILabel clanRankExpLabel; //Field offset: 0xC0
-	private Coroutine 丛丛丞丁专丞丗丑丅; //Field offset: 0xC8
+	private Coroutine 世下三丅丏丗丞丒丅; //Field offset: 0xC8
 
-	private 七丗丛丁丗与三不万 丗丘丝丁丅万丂丕业
+	private 丅万丟丂丆丙且一丂 七不上万丌丒丗丅丝
 	{
-		private get { } //Length: 129
+		 get { } //Length: 129
 	}
 
-	private 一丘专业丈丂丝业丐 丙丈丌丄上丅丘东丒
+	private 世丞一丘专业丁上万 丐丟丒丕丂上丗一丗
 	{
-		private get { } //Length: 77
+		 get { } //Length: 77
 	}
 
-	private 七丗丛丁丗与三不万 丙东一丕丗丟七不丄
+	private 丅万丟丂丆丙且一丂 丙丁下且七丘丗七丌
 	{
-		private get { } //Length: 129
+		 get { } //Length: 129
 	}
 
 	public PlaceableItemUpgradeUI() { }
 
 	public void FinishButtonPressed() { }
 
-	public void Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	public void Setup(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
 	public void SpeedUpButtonPressed() { }
 
-	private void 丆丘丕专丙与专丂下() { }
+	private void 丂不丗丗丑丐丞丕丝() { }
 
-	private void 丌丐下与丐与丛丈丒() { }
+	private 丅万丟丂丆丙且一丂 丆丌丛世东上丑业丆() { }
 
-	private void 丐不丟丗丄与丅丆丛() { }
+	private 世丞一丘专业丁上万 下不与万七上丅专丌() { }
 
-	private 七丗丛丁丗与三不万 丑丘下丐丙丄丝丏东() { }
+	[IteratorStateMachine(typeof(丒丁丒丆丟东丙丙丐))]
+	private IEnumerator 丌丑丆丗丛丛上丑丘() { }
 
-	private 一丘专业丈丂丝业丐 专丝丞丐丑丙丗丝丄() { }
+	private 丅万丟丂丆丙且一丂 与丐东丈丌丑万丞业() { }
+
+	private void 丑丆业丛丄三丌丆丐() { }
+
+	private void 丑丘三丂丒丞丛下一() { }
 
 	[CompilerGenerated]
-	private void 丕且不丞万丏不丈丂(ItemCurrencyUI 且三业与丅一丐丒丝) { }
-
-	private 七丗丛丁丗与三不万 丕东丝丁丘丅丆丆丝() { }
-
-	[IteratorStateMachine(typeof(丛丐且三三上丁丄丛))]
-	private IEnumerator 丙丕丄丈丟下东三丑() { }
+	private void 业丁丅业丘世丈上业(ItemCurrencyUI 丈丘专丁丒万丄丒丝) { }
 
 }

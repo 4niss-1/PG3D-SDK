@@ -1,7 +1,7 @@
 namespace System.Net.Http.Headers;
 
 [Flags]
-internal enum HttpHeaderKind : int
+internal enum HttpHeaderKind
 {
 	None = 0,
 	Request = 1,

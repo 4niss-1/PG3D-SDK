@@ -5,30 +5,30 @@ public abstract class UIBehaviour : MonoBehaviour
 
 	protected UIBehaviour() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	public override bool IsActive() { }
+	public virtual bool IsActive() { }
 
-	public override bool IsDestroyed() { }
+	public bool IsDestroyed() { }
 
-	protected override void OnBeforeTransformParentChanged() { }
+	protected virtual void OnBeforeTransformParentChanged() { }
 
-	protected override void OnCanvasGroupChanged() { }
+	protected virtual void OnCanvasGroupChanged() { }
 
-	protected override void OnCanvasHierarchyChanged() { }
+	protected virtual void OnCanvasHierarchyChanged() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	protected override void OnDidApplyAnimationProperties() { }
+	protected virtual void OnDidApplyAnimationProperties() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	protected override void OnRectTransformDimensionsChange() { }
+	protected virtual void OnRectTransformDimensionsChange() { }
 
-	protected override void OnTransformParentChanged() { }
+	protected virtual void OnTransformParentChanged() { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
 }

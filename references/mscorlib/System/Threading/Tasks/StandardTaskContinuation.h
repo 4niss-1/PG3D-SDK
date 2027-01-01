@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Threading.Tasks.StandardTaskContinuation"sv, "field"sv, "m_options"sv, "internal readonly TaskContinuationOptions m_options; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Threading.Tasks.StandardTaskContinuation"sv, "field"sv, "m_taskScheduler"sv, "private readonly TaskScheduler m_taskScheduler; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Threading.Tasks.StandardTaskContinuation"sv, "method"sv, "StandardTaskContinuation"sv, "internal StandardTaskContinuation(Task task, TaskContinuationOptions options, TaskScheduler scheduler) { }"sv, ""sv, 9, -1},
-    {"System.Threading.Tasks.StandardTaskContinuation"sv, "method"sv, "Run"sv, "internal virtual void Run(Task completedTask, bool bCanInlineContinuationTask) { }"sv, ""sv, 11, -1},
+    {"System.Threading.Tasks.StandardTaskContinuation"sv, "method"sv, "Run"sv, "internal override void Run(Task completedTask, bool bCanInlineContinuationTask) { }"sv, ""sv, 11, -1},
 }};
 }

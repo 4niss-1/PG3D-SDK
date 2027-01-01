@@ -6,8 +6,8 @@ internal class LiveContentAdapterClientWrapper : ILiveContentAdapterClientWrappe
 
 	public LiveContentAdapterClientWrapper() { }
 
-	public override void CreateLiveContentAdapterService(IAccessToken accessToken, IEnvironmentId environmentId, string baseUrl) { }
+	public void CreateLiveContentAdapterService(IAccessToken accessToken, IEnvironmentId environmentId, string baseUrl) { }
 
-	public override ILiveContentAdapterService GetLiveContentAdapterService() { }
+	public ILiveContentAdapterService GetLiveContentAdapterService() { }
 
 }

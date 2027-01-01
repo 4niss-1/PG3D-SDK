@@ -1,6 +1,6 @@
 namespace PGCompany.UI;
 
-internal sealed class UIGotoArmory : ViewComponent<Object>
+internal sealed class UIGotoArmory
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,22 +12,22 @@ internal sealed class UIGotoArmory : ViewComponent<Object>
 
 		public <>c() { }
 
-		internal void 丕丛丂丘丑专丅丘丐() { }
+		internal void 万丑丏下七丄万万不() { }
 
 	}
 
 	[SerializeField]
 	private CategoryNames _shopCategory; //Field offset: 0x30
-	private ShopNGUIController 不万不丐丘且丅丙下; //Field offset: 0x38
+	private ShopNGUIController 丌与丆丑专丞丕与丕; //Field offset: 0x38
 
 	public UIGotoArmory() { }
 
 	public void U_Click() { }
 
-	private void 丂不三不三丐丐丒丏() { }
+	private void 丄丟丞丗丑丝业丆万() { }
 
-	protected virtual void 不万丐业丄丘丁不丝() { }
+	protected override void 且丄丞丑不下与丄三() { }
 
-	private void 不丐丑业业丆丑丝丈() { }
+	private void 东丟丌丒丂丏丙丐与() { }
 
 }

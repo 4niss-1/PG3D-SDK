@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public enum StoreLocation : int
+public enum StoreLocation
 {
 	CurrentUser = 1,
 	LocalMachine = 2,

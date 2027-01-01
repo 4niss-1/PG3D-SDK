@@ -8,9 +8,9 @@ public class WTauNafMultiplier : AbstractECMultiplier
 
 	public WTauNafMultiplier() { }
 
-	private static AbstractF2mPoint MultiplyFromWTnaf(AbstractF2mPoint p, SByte[] u, PreCompInfo preCompInfo) { }
+	private static AbstractF2mPoint MultiplyFromWTnaf(AbstractF2mPoint p, sbyte[] u, PreCompInfo preCompInfo) { }
 
-	protected virtual ECPoint MultiplyPositive(ECPoint point, BigInteger k) { }
+	protected override ECPoint MultiplyPositive(ECPoint point, BigInteger k) { }
 
 	private AbstractF2mPoint MultiplyWTnaf(AbstractF2mPoint p, ZTauElement lambda, PreCompInfo preCompInfo, sbyte a, sbyte mu) { }
 

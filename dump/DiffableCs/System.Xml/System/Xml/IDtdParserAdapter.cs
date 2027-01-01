@@ -49,7 +49,7 @@ internal interface IDtdParserAdapter
 		 get { } //Length: 0
 	}
 
-	public Char[] ParsingBuffer
+	public char[] ParsingBuffer
 	{
 		 get { } //Length: 0
 	}
@@ -77,7 +77,7 @@ internal interface IDtdParserAdapter
 
 	public XmlNameTable get_NameTable() { }
 
-	public Char[] get_ParsingBuffer() { }
+	public char[] get_ParsingBuffer() { }
 
 	public int get_ParsingBufferLength() { }
 

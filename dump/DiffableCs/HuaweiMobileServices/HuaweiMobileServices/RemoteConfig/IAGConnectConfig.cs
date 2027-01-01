@@ -10,7 +10,7 @@ public interface IAGConnectConfig
 
 	public void Apply(ConfigValues values) { }
 
-	public void ApplyDefault(Dictionary<String, Object> map) { }
+	public void ApplyDefault(Dictionary<string, object> map) { }
 
 	public void ApplyDefault(string xmlPath) { }
 
@@ -20,13 +20,13 @@ public interface IAGConnectConfig
 
 	public ITask<ConfigValues> Fetch(long intervalSeconds) { }
 
-	public Dictionary<String, Object> GetMergedAll() { }
+	public Dictionary<string, object> GetMergedAll() { }
 
 	public string GetSource(string key) { }
 
 	public bool GetValueAsBoolean(string key) { }
 
-	public Byte[] GetValueAsByteArray(string key) { }
+	public byte[] GetValueAsByteArray(string key) { }
 
 	public double GetValueAsDouble(string key) { }
 

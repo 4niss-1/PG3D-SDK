@@ -14,10 +14,10 @@ public sealed class EditorBrowsableAttribute : Attribute
 
 	public EditorBrowsableAttribute() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public EditorBrowsableState get_State() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

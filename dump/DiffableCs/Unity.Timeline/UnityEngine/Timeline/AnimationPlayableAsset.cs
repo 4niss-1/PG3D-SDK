@@ -11,40 +11,40 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 		private int <>l__initialThreadId; //Field offset: 0x38
 		public AnimationPlayableAsset <>4__this; //Field offset: 0x40
 
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 19
+			 get { } //Length: 19
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 78
+			 get { } //Length: 78
 		}
 
 		[DebuggerHidden]
 		public <get_outputs>d__45(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
+		private IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -55,14 +55,14 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 
 	}
 
-	internal enum LoopMode : int
+	public enum LoopMode
 	{
 		UseSourceAsset = 0,
 		On = 1,
 		Off = 2,
 	}
 
-	private enum Versions : int
+	private enum Versions
 	{
 		Initial = 0,
 		RotationAsEuler = 1,
@@ -98,9 +98,9 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 	internal AppliedOffsetMode appliedOffsetMode
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public bool applyFootIK
@@ -115,12 +115,12 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 		 set { } //Length: 172
 	}
 
-	public override ClipCaps clipCaps
+	public ClipCaps clipCaps
 	{
 		 get { } //Length: 218
 	}
 
-	public virtual double duration
+	public override double duration
 	{
 		 get { } //Length: 111
 	}
@@ -133,7 +133,7 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 
 	internal bool hasRootTransforms
 	{
-		internal get { } //Length: 151
+		 get { } //Length: 151
 	}
 
 	public LoopMode loop
@@ -148,7 +148,7 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 		 set { } //Length: 4
 	}
 
-	public virtual IEnumerable<PlayableBinding> outputs
+	public override IEnumerable<PlayableBinding> outputs
 	{
 		[IteratorStateMachine(typeof(<get_outputs>d__45))]
 		 get { } //Length: 113
@@ -184,9 +184,9 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 
 	internal static Playable CreatePlayable(PlayableGraph graph, AnimationClip clip, Vector3 positionOffset, Vector3 eulerOffset, bool removeStartOffset, AppliedOffsetMode mode, bool applyFootIK, LoopMode loop) { }
 
-	public virtual Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
+	public override Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
 
-	public override void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
+	public void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
 
 	[CompilerGenerated]
 	internal AppliedOffsetMode get_appliedOffsetMode() { }
@@ -195,9 +195,9 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 
 	public AnimationClip get_clip() { }
 
-	public override ClipCaps get_clipCaps() { }
+	public ClipCaps get_clipCaps() { }
 
-	public virtual double get_duration() { }
+	public override double get_duration() { }
 
 	public Vector3 get_eulerAngles() { }
 
@@ -208,7 +208,7 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 	public MatchTargetFields get_matchTargetFields() { }
 
 	[IteratorStateMachine(typeof(<get_outputs>d__45))]
-	public virtual IEnumerable<PlayableBinding> get_outputs() { }
+	public override IEnumerable<PlayableBinding> get_outputs() { }
 
 	public Vector3 get_position() { }
 
@@ -249,8 +249,8 @@ public class AnimationPlayableAsset : PlayableAsset, ITimelineClipAsset, IProper
 
 	private static bool ShouldApplyScaleRemove(AppliedOffsetMode mode) { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
 }

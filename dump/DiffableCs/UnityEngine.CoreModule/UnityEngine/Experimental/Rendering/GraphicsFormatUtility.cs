@@ -34,7 +34,7 @@ public class GraphicsFormatUtility
 	[FreeFunction("GetGraphicsFormat_Native_Texture")]
 	internal static GraphicsFormat GetFormat(Texture texture) { }
 
-	private static GraphicsFormat GetFormat_Injected(IntPtr texture) { }
+	private static GraphicsFormat GetFormat_Injected(nint texture) { }
 
 	public static GraphicsFormat GetGraphicsFormat(RenderTextureFormat format, RenderTextureReadWrite readWrite) { }
 

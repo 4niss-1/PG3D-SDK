@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
 [Flags]
-internal enum RenderGraphState : int
+internal enum RenderGraphState
 {
 	Idle = 0,
 	RecordingGraph = 1,

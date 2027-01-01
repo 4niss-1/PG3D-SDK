@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UIElements.StyleVariable"sv, "field"sv, "sheet"sv, "public readonly StyleSheet sheet; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.UIElements.StyleVariable"sv, "field"sv, "handles"sv, "public readonly StyleValueHandle[] handles; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.UIElements.StyleVariable"sv, "method"sv, "StyleVariable"sv, "public StyleVariable(string name, StyleSheet sheet, StyleValueHandle[] handles) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.UIElements.StyleVariable"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.UIElements.StyleVariable"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 12, -1},
 }};
 }

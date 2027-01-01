@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [Flags]
-public enum CloudRegionFlag : int
+public enum CloudRegionFlag
 {
 	eu = 1,
 	us = 2,

@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.SpriteMask.sprite"sv, "accessor"sv, "get"sv, "get { } //Length: 309"sv, ""sv, 10, -1},
     {"UnityEngine.SpriteMask"sv, "method"sv, "SpriteMask"sv, "public SpriteMask() { }"sv, ""sv, 13, -1},
     {"UnityEngine.SpriteMask"sv, "method"sv, "get_sprite"sv, "public Sprite get_sprite() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.SpriteMask"sv, "method"sv, "get_sprite_Injected"sv, "private static IntPtr get_sprite_Injected(IntPtr _unity_self) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.SpriteMask"sv, "method"sv, "get_sprite_Injected"sv, "private static nint get_sprite_Injected(nint _unity_self) { }"sv, ""sv, 17, -1},
 }};
 }

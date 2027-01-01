@@ -13,14 +13,14 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "field"sv, "algorithm"sv, "private readonly string algorithm; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "field"sv, "privateKey"sv, "private readonly AsymmetricKeyParameter privateKey; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "field"sv, "random"sv, "private readonly SecureRandom random; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "property"sv, "AlgorithmDetails"sv, "public override object AlgorithmDetails"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "property"sv, "AlgorithmDetails"sv, "public object AlgorithmDetails"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory.AlgorithmDetails"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "property"sv, "SignatureAlgNames"sv, "public static IEnumerable SignatureAlgNames"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory.SignatureAlgNames"sv, "accessor"sv, "get"sv, "get { } //Length: 64"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "method"sv, "Asn1SignatureFactory"sv, "public Asn1SignatureFactory(string algorithm, AsymmetricKeyParameter privateKey) { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "method"sv, "Asn1SignatureFactory"sv, "public Asn1SignatureFactory(string algorithm, AsymmetricKeyParameter privateKey, SecureRandom random) { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "method"sv, "CreateCalculator"sv, "public override IStreamCalculator CreateCalculator() { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "method"sv, "get_AlgorithmDetails"sv, "public override object get_AlgorithmDetails() { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "method"sv, "CreateCalculator"sv, "public IStreamCalculator CreateCalculator() { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "method"sv, "get_AlgorithmDetails"sv, "public object get_AlgorithmDetails() { }"sv, ""sv, 26, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1SignatureFactory"sv, "method"sv, "get_SignatureAlgNames"sv, "public static IEnumerable get_SignatureAlgNames() { }"sv, ""sv, 28, -1},
 }};
 }

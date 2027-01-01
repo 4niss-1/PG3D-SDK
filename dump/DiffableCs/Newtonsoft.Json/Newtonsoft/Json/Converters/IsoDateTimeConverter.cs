@@ -41,7 +41,7 @@ public class IsoDateTimeConverter : DateTimeConverterBase
 
 	public DateTimeStyles get_DateTimeStyles() { }
 
-	public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
+	public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
 
 	public void set_Culture(CultureInfo value) { }
 
@@ -50,6 +50,6 @@ public class IsoDateTimeConverter : DateTimeConverterBase
 
 	public void set_DateTimeStyles(DateTimeStyles value) { }
 
-	public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
+	public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
 
 }

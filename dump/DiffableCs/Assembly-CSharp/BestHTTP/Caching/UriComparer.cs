@@ -5,8 +5,8 @@ public sealed class UriComparer : IEqualityComparer<Uri>
 
 	public UriComparer() { }
 
-	public override bool Equals(Uri x, Uri y) { }
+	public bool Equals(Uri x, Uri y) { }
 
-	public override int GetHashCode(Uri uri) { }
+	public int GetHashCode(Uri uri) { }
 
 }

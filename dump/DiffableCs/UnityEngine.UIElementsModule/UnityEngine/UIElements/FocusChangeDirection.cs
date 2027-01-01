@@ -35,9 +35,9 @@ public class FocusChangeDirection : IDisposable
 
 	protected FocusChangeDirection(int value) { }
 
-	internal override void ApplyTo(FocusController focusController, Focusable f) { }
+	internal virtual void ApplyTo(FocusController focusController, Focusable f) { }
 
-	protected override void Dispose() { }
+	protected virtual void Dispose() { }
 
 	[CompilerGenerated]
 	protected static FocusChangeDirection get_lastValue() { }
@@ -50,6 +50,6 @@ public class FocusChangeDirection : IDisposable
 
 	public static int op_Implicit(FocusChangeDirection fcd) { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 }

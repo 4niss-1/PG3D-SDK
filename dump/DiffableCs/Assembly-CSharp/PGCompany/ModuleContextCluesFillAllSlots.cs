@@ -5,14 +5,14 @@ internal class ModuleContextCluesFillAllSlots : ModuleContextCluesBase
 
 	public ModuleContextCluesFillAllSlots() { }
 
-	private void 与专丂丑丁万七东业(丒丒丏世丒东万丌专 三丅丕七丛丝丅丐丅) { }
+	internal override string 一业东七七丈丁丙丄() { }
 
-	private void 丏与丙丐下丙丟丂丘(丒丒丏世丒东万丌专 三丅丕七丛丝丅丐丅, 丈丅三丂丙丂丗丕七 万丆下丛丕丄专不丘, string 丑丙三一丁丞丂丈丕) { }
+	internal override void 丂上东丕与丛丁不丒() { }
 
-	internal virtual string 丗七丏万丟下一丅丅() { }
+	private void 万三七丏丏丄与东丐(下与丟与上丘三万丕 业丏丁丄与与丘丂上, 丒七丄丌丙丐丄丞丘 专且丂丒丈丂丌不丞, string 丂丌丁丅丕丝丝丝业) { }
 
-	internal virtual void 丘上上丕三丒专丛丁() { }
+	internal override void 丌丌丟丞丈丌下丛三() { }
 
-	internal virtual void 丙丌与三丐不且丈丅() { }
+	private void 丑丗丝丏业丄丂上丂(下与丟与上丘三万丕 业丏丁丄与与丘丂上) { }
 
 }

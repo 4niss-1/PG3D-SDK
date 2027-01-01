@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CrosshairData.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "CrosshairData"sv, "public class CrosshairData"sv, ""sv, 3, -1},
-    {"CrosshairData"sv, "class"sv, "aimSprite"sv, "internal class aimSprite"sv, ""sv, 5, -1},
+    {"CrosshairData"sv, "class"sv, "aimSprite"sv, "public class aimSprite"sv, ""sv, 5, -1},
     {"CrosshairData.aimSprite"sv, "field"sv, "offset"sv, "public Vector2 offset; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"CrosshairData.aimSprite"sv, "field"sv, "spriteName"sv, "public string spriteName; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"CrosshairData.aimSprite"sv, "field"sv, "spriteSize"sv, "public Vector2 spriteSize; //Field offset: 0x20"sv, ""sv, 9, 32},
-    {"CrosshairData.aimSprite"sv, "method"sv, "aimSprite"sv, "public aimSprite(string 丆万丘丑七专丆七且, Vector2 上丟下丈丑丛丂下丁, Vector2 丈万一丗丕专丌丌丑) { }"sv, ""sv, 11, -1},
+    {"CrosshairData.aimSprite"sv, "method"sv, "aimSprite"sv, "public aimSprite(string 丐丆不丞丕东丂不一, Vector2 一业七丛东丑东丕世, Vector2 一一丛与丝丝丅丞丏) { }"sv, ""sv, 11, -1},
     {"CrosshairData"sv, "field"sv, "center"sv, "public aimSprite center; //Field offset: 0x10"sv, ""sv, 15, 16},
     {"CrosshairData"sv, "field"sv, "down"sv, "public aimSprite down; //Field offset: 0x18"sv, ""sv, 16, 24},
     {"CrosshairData"sv, "field"sv, "ID"sv, "public int ID; //Field offset: 0x20"sv, ""sv, 17, 32},

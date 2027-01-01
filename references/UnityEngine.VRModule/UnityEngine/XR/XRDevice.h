@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VRModule/UnityEngine/XR/XRDevice.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.XR"sv, "class"sv, "XRDevice"sv, "public static class XRDevice"sv, "[NativeConditional(\"ENABLE_VR\")] [Obsolete(\"UnityEngine.VRModule is deprecated and will be removed in a future version. Please use the APIs in the UnityEngine.XRModule instead\")]"sv, 5, -1},
-    {"UnityEngine.XR.XRDevice"sv, "field"sv, "deviceLoaded"sv, "private static Action<String> deviceLoaded; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 0},
+    {"UnityEngine.XR.XRDevice"sv, "field"sv, "deviceLoaded"sv, "private static Action<string> deviceLoaded; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 0},
     {"UnityEngine.XR.XRDevice"sv, "method"sv, "InvokeDeviceLoaded"sv, "private static void InvokeDeviceLoaded(string loadedDeviceName) { }"sv, "[RequiredByNativeCode]"sv, 12, -1},
 }};
 }

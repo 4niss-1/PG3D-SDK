@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum GiftCategoryType : int
+public enum GiftCategoryType
 {
 	none = 0,
 	Coins = 1,

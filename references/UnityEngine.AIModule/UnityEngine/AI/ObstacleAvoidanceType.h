@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_687bb52cfb60d3591c2e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AIModule/UnityEngine/AI/ObstacleAvoidanceType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.AI"sv, "enum"sv, "ObstacleAvoidanceType"sv, "public enum ObstacleAvoidanceType : int"sv, "[MovedFrom(\"UnityEngine\")]"sv, 4, -1},
+    {"UnityEngine.AI"sv, "enum"sv, "ObstacleAvoidanceType"sv, "public enum ObstacleAvoidanceType"sv, "[MovedFrom(\"UnityEngine\")]"sv, 4, -1},
     {"UnityEngine.AI.ObstacleAvoidanceType"sv, "enum_value"sv, "NoObstacleAvoidance"sv, "NoObstacleAvoidance = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.AI.ObstacleAvoidanceType"sv, "enum_value"sv, "LowQualityObstacleAvoidance"sv, "LowQualityObstacleAvoidance = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.AI.ObstacleAvoidanceType"sv, "enum_value"sv, "MedQualityObstacleAvoidance"sv, "MedQualityObstacleAvoidance = 2,"sv, ""sv, 8, -1},

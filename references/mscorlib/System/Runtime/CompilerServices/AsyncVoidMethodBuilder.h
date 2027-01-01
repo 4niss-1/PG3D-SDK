@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Runtime.CompilerServices.AsyncVoidMethodBuilder"sv, "field"sv, "m_coreState"sv, "private AsyncMethodBuilderCore m_coreState; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Runtime.CompilerServices.AsyncVoidMethodBuilder"sv, "field"sv, "m_task"sv, "private Task m_task; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Runtime.CompilerServices.AsyncVoidMethodBuilder"sv, "property"sv, "Task"sv, "internal Task Task"sv, ""sv, 9, -1},
-    {"System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Task"sv, "accessor"sv, "get"sv, "internal get { } //Length: 105"sv, ""sv, 11, -1},
+    {"System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Task"sv, "accessor"sv, "get"sv, "get { } //Length: 105"sv, ""sv, 11, -1},
     {"System.Runtime.CompilerServices.AsyncVoidMethodBuilder"sv, "method"sv, "AwaitUnsafeOnCompleted"sv, "public void AwaitUnsafeOnCompleted(ref TAwaiter awaiter, ref TStateMachine stateMachine) { }"sv, ""sv, 14, -1},
     {"System.Runtime.CompilerServices.AsyncVoidMethodBuilder"sv, "method"sv, "Create"sv, "public static AsyncVoidMethodBuilder Create() { }"sv, ""sv, 16, -1},
     {"System.Runtime.CompilerServices.AsyncVoidMethodBuilder"sv, "method"sv, "get_Task"sv, "internal Task get_Task() { }"sv, ""sv, 18, -1},

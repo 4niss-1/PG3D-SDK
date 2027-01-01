@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "InvocationExpressionN"sv, "internal sealed class InvocationExpressionN : InvocationExpression"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.InvocationExpressionN"sv, "field"sv, "_arguments"sv, "private IReadOnlyList<Expression> _arguments; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"System.Linq.Expressions.InvocationExpressionN"sv, "property"sv, "ArgumentCount"sv, "public virtual int ArgumentCount"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.InvocationExpressionN"sv, "property"sv, "ArgumentCount"sv, "public override int ArgumentCount"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.InvocationExpressionN.ArgumentCount"sv, "accessor"sv, "get"sv, "get { } //Length: 70"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.InvocationExpressionN"sv, "method"sv, "InvocationExpressionN"sv, "public InvocationExpressionN(Expression lambda, IReadOnlyList<Expression> arguments, Type returnType) { }"sv, ""sv, 12, -1},
-    {"System.Linq.Expressions.InvocationExpressionN"sv, "method"sv, "get_ArgumentCount"sv, "public virtual int get_ArgumentCount() { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.InvocationExpressionN"sv, "method"sv, "GetArgument"sv, "public virtual Expression GetArgument(int index) { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.InvocationExpressionN"sv, "method"sv, "Rewrite"sv, "internal virtual InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.InvocationExpressionN"sv, "method"sv, "get_ArgumentCount"sv, "public override int get_ArgumentCount() { }"sv, ""sv, 14, -1},
+    {"System.Linq.Expressions.InvocationExpressionN"sv, "method"sv, "GetArgument"sv, "public override Expression GetArgument(int index) { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.InvocationExpressionN"sv, "method"sv, "Rewrite"sv, "internal override InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_aa00202b03499ab872be {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/com/amazon/mas/cpt/ads/AdCollapsedDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"com.amazon.mas.cpt.ads"sv, "class"sv, "AdCollapsedDelegate"sv, "public sealed class AdCollapsedDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"com.amazon.mas.cpt.ads.AdCollapsedDelegate"sv, "method"sv, "AdCollapsedDelegate"sv, "public AdCollapsedDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"com.amazon.mas.cpt.ads.AdCollapsedDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(Ad adObject, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"com.amazon.mas.cpt.ads.AdCollapsedDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"com.amazon.mas.cpt.ads.AdCollapsedDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(Ad adObject) { }"sv, ""sv, 12, -1},
+    {"com.amazon.mas.cpt.ads"sv, "property"sv, "AdCollapsedDelegate"sv, "public delegate AdCollapsedDelegate"sv, ""sv, 3, -1},
+    {"com.amazon.mas.cpt.ads.AdCollapsedDelegate"sv, "method"sv, "AdCollapsedDelegate"sv, "public AdCollapsedDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"com.amazon.mas.cpt.ads.AdCollapsedDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(Ad adObject, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"com.amazon.mas.cpt.ads.AdCollapsedDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"com.amazon.mas.cpt.ads.AdCollapsedDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Ad adObject) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -1,21 +1,21 @@
 namespace ZeroFormatter.Formatters;
 
-internal class SByteFormatter : Formatter<TTypeResolver, SByte>
+internal class SByteFormatter`1
 {
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 3
 	}
 
 	public SByteFormatter`1() { }
 
-	public virtual sbyte Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override sbyte Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, sbyte value) { }
+	public override int Serialize(ref byte[] bytes, int offset, sbyte value) { }
 
 }

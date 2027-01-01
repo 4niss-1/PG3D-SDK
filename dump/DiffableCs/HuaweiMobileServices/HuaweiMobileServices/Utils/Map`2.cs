@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Utils;
 
-public class Map : JavaObjectWrapper
+public class Map`2 : JavaObjectWrapper
 {
 	private const string CLASS_NAME; //Field offset: 0x0
 

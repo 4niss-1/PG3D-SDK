@@ -12,11 +12,11 @@ internal class PhotonObjectCacher : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丆下专东丕丘丄丌丙(VTableHolder vt) { }
+		internal bool 丟丛丗丌丙万丙世世(VTableHolder vt) { }
 
 	}
 
-	internal static List<PhotonView> 丘丗业丞丆丗七上世; //Field offset: 0x0
+	internal static List<PhotonView> 世丞与万丂丌且丝万; //Field offset: 0x0
 
 	private static PhotonObjectCacher() { }
 
@@ -25,16 +25,16 @@ internal class PhotonObjectCacher : MonoBehaviour
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::AfterSceneLoad (0))]
 	private static void SubscribeToSceneLoads() { }
 
-	internal static void 一丒万丕一丑万万丐(MonoBehaviour 丅丆丏丄七丂丑世七) { }
+	private static void 丁丈丗东丞丞丐三丏(Scene 丘业万丙丞与丐丂丏, LoadSceneMode 万上专东丝上下丐丆) { }
 
-	internal static int 不丒专丟丁丞丙丆丈() { }
+	internal static void 丅与丘三丛丙三丝丑(PhotonView 丒丗丏丂丌丌丘丟丌) { }
 
-	private static void 丏丄丛丄丕丕万世丂(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 东世丌东丈丟丝万东) { }
+	internal static void 丆丘世三专丒丏丛与(MonoBehaviour 丛且丈丕丅上下世不) { }
 
-	internal static void 丐丄上下丗丐丗下丞(MonoBehaviour 丅丆丏丄七丂丑世七) { }
+	internal static void 与丄下丞丕丘丞丈丌(PhotonView 丛且丈丕丅上下世不) { }
 
-	internal static void 丕丌世世丝丕且丘东(PhotonView 丅丆丏丄七丂丑世七) { }
+	internal static int 丒专丝不专丟七上东() { }
 
-	internal static void 丛专丏丌丆丗丞丏丒(PhotonView 三下丈丟一丁丘丕丌) { }
+	internal static void 丕万丗丙东与业丟三(MonoBehaviour 丛且丈丕丅上下世不) { }
 
 }

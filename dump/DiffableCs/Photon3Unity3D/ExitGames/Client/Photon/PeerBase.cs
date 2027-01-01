@@ -27,7 +27,7 @@ public abstract class PeerBase
 
 	}
 
-	internal enum ConnectionStateValue : byte
+	public enum ConnectionStateValue
 	{
 		Disconnected = 0,
 		Connecting = 1,
@@ -37,7 +37,7 @@ public abstract class PeerBase
 		Zombie = 6,
 	}
 
-	public enum EgMessageType : byte
+	internal enum EgMessageType
 	{
 		Init = 0,
 		InitResponse = 1,
@@ -50,12 +50,12 @@ public abstract class PeerBase
 		RawMessage = 9,
 	}
 
-	public sealed class MyAction : MulticastDelegate
+	internal delegate MyAction
 	{
 
-		public MyAction(object object, IntPtr method) { }
+		public MyAction(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
@@ -106,7 +106,7 @@ public abstract class PeerBase
 	internal string AppId; //Field offset: 0xF0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Byte[] <TcpConnectionPrefix>k__BackingField; //Field offset: 0xF8
+	private byte[] <TcpConnectionPrefix>k__BackingField; //Field offset: 0xF8
 	internal int timeBase; //Field offset: 0x100
 	internal int timeInt; //Field offset: 0x104
 	internal int timeoutInt; //Field offset: 0x108
@@ -120,57 +120,57 @@ public abstract class PeerBase
 
 	internal byte ChannelCount
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	internal string ClientVersion
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal int CommandLogSize
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	internal bool crcEnabled
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	internal DebugLevel debugOut
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	internal int DisconnectTimeout
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
-	protected private bool IsIpv6
+	protected internal bool IsIpv6
 	{
-		private get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal bool IsSendingOnlyAcks
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	internal int limitOfUnreliableCommands
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	internal IPhotonPeerListener Listener
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	internal int mtu
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	public NetworkSimulationSet NetworkSimulationSettings
@@ -185,10 +185,10 @@ public abstract class PeerBase
 
 	internal int sentCountAllowance
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
-	public internal string ServerAddress
+	public string ServerAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -198,32 +198,32 @@ public abstract class PeerBase
 
 	internal Type SocketImplementation
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	internal int timePingInterval
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal bool TrafficStatsEnabled
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	internal TrafficStatsGameLevel TrafficStatsGameLevel
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	internal TrafficStats TrafficStatsIncoming
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	internal TrafficStats TrafficStatsOutgoing
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	protected PeerBase() { }
@@ -236,7 +236,7 @@ public abstract class PeerBase
 
 	internal void DeriveSharedKey(OperationResponse operationResponse) { }
 
-	internal override bool DeserializeMessageAndCallback(Byte[] inBuff) { }
+	internal virtual bool DeserializeMessageAndCallback(byte[] inBuff) { }
 
 	internal abstract void Disconnect() { }
 
@@ -246,9 +246,9 @@ public abstract class PeerBase
 
 	internal void EnqueueDebugReturn(DebugLevel level, string debugReturn) { }
 
-	internal abstract bool EnqueueOperation(Dictionary<Byte, Object> parameters, byte opCode, bool sendReliable, byte channelId, bool encrypted, EgMessageType messageType) { }
+	internal abstract bool EnqueueOperation(Dictionary<byte, object> parameters, byte opCode, bool sendReliable, byte channelId, bool encrypted, EgMessageType messageType) { }
 
-	internal bool EnqueueOperation(Dictionary<Byte, Object> parameters, byte opCode, bool sendReliable, byte channelId, bool encrypted) { }
+	internal bool EnqueueOperation(Dictionary<byte, object> parameters, byte opCode, bool sendReliable, byte channelId, bool encrypted) { }
 
 	internal void EnqueueStatusCallback(StatusCode statusValue) { }
 
@@ -268,7 +268,7 @@ public abstract class PeerBase
 
 	internal int get_DisconnectTimeout() { }
 
-	protected private bool get_IsIpv6() { }
+	protected internal bool get_IsIpv6() { }
 
 	internal bool get_IsSendingOnlyAcks() { }
 
@@ -299,35 +299,35 @@ public abstract class PeerBase
 
 	internal TrafficStats get_TrafficStatsOutgoing() { }
 
-	private string GetHttpKeyValueString(Dictionary<String, String> dic) { }
+	private string GetHttpKeyValueString(Dictionary<string, string> dic) { }
 
 	internal void InitCallback() { }
 
-	internal override void InitEncryption(Byte[] secret) { }
+	internal virtual void InitEncryption(byte[] secret) { }
 
 	internal void InitOnce() { }
 
-	internal override void InitPeerBase() { }
+	internal virtual void InitPeerBase() { }
 
-	protected private void NetworkSimRun() { }
+	protected internal void NetworkSimRun() { }
 
 	public abstract void OnConnect() { }
 
 	internal string PepareWebSocketUrl(string serverAddress, string appId, object customData) { }
 
-	internal Byte[] PrepareConnectData(string serverAddress, string appID, object custom) { }
+	internal byte[] PrepareConnectData(string serverAddress, string appID, object custom) { }
 
-	internal abstract void ReceiveIncomingCommands(Byte[] inBuff, int dataLength) { }
+	internal abstract void ReceiveIncomingCommands(byte[] inBuff, int dataLength) { }
 
-	internal void ReceiveNetworkSimulated(Byte[] dataReceived) { }
+	internal void ReceiveNetworkSimulated(byte[] dataReceived) { }
 
-	internal override bool SendAcksOnly() { }
+	internal virtual bool SendAcksOnly() { }
 
-	internal void SendNetworkSimulated(Byte[] dataToSend) { }
+	internal void SendNetworkSimulated(byte[] dataToSend) { }
 
 	internal abstract bool SendOutgoingCommands() { }
 
-	internal abstract Byte[] SerializeOperationToMessage(byte opCode, Dictionary<Byte, Object> parameters, EgMessageType messageType, bool encrypt) { }
+	internal abstract byte[] SerializeOperationToMessage(byte opCode, Dictionary<byte, object> parameters, EgMessageType messageType, bool encrypt) { }
 
 	[CompilerGenerated]
 	internal void set_ServerAddress(string value) { }

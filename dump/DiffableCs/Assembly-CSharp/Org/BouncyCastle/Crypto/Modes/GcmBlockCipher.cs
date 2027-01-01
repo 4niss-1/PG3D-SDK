@@ -8,25 +8,25 @@ public class GcmBlockCipher : IAeadBlockCipher
 	private IGcmExponentiator exp; //Field offset: 0x20
 	private bool forEncryption; //Field offset: 0x28
 	private int macSize; //Field offset: 0x2C
-	private Byte[] nonce; //Field offset: 0x30
-	private Byte[] initialAssociatedText; //Field offset: 0x38
-	private Byte[] H; //Field offset: 0x40
-	private Byte[] J0; //Field offset: 0x48
-	private Byte[] bufBlock; //Field offset: 0x50
-	private Byte[] macBlock; //Field offset: 0x58
-	private Byte[] S; //Field offset: 0x60
-	private Byte[] S_at; //Field offset: 0x68
-	private Byte[] S_atPre; //Field offset: 0x70
-	private Byte[] counter; //Field offset: 0x78
+	private byte[] nonce; //Field offset: 0x30
+	private byte[] initialAssociatedText; //Field offset: 0x38
+	private byte[] H; //Field offset: 0x40
+	private byte[] J0; //Field offset: 0x48
+	private byte[] bufBlock; //Field offset: 0x50
+	private byte[] macBlock; //Field offset: 0x58
+	private byte[] S; //Field offset: 0x60
+	private byte[] S_at; //Field offset: 0x68
+	private byte[] S_atPre; //Field offset: 0x70
+	private byte[] counter; //Field offset: 0x78
 	private uint blocksRemaining; //Field offset: 0x80
 	private int bufOff; //Field offset: 0x84
 	private ulong totalLength; //Field offset: 0x88
-	private Byte[] atBlock; //Field offset: 0x90
+	private byte[] atBlock; //Field offset: 0x90
 	private int atBlockPos; //Field offset: 0x98
 	private ulong atLength; //Field offset: 0xA0
 	private ulong atLengthPre; //Field offset: 0xA8
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 100
 	}
@@ -35,47 +35,47 @@ public class GcmBlockCipher : IAeadBlockCipher
 
 	public GcmBlockCipher(IBlockCipher c, IGcmMultiplier m) { }
 
-	public override int DoFinal(Byte[] output, int outOff) { }
+	public int DoFinal(byte[] output, int outOff) { }
 
-	private void gCTRBlock(Byte[] block, Byte[] output, int outOff) { }
+	private void gCTRBlock(byte[] block, byte[] output, int outOff) { }
 
-	private void gCTRPartial(Byte[] buf, int off, int len, Byte[] output, int outOff) { }
+	private void gCTRPartial(byte[] buf, int off, int len, byte[] output, int outOff) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override int GetBlockSize() { }
+	public virtual int GetBlockSize() { }
 
-	public override Byte[] GetMac() { }
+	public virtual byte[] GetMac() { }
 
-	private Byte[] GetNextCounterBlock() { }
+	private byte[] GetNextCounterBlock() { }
 
-	public override int GetOutputSize(int len) { }
+	public virtual int GetOutputSize(int len) { }
 
-	public override IBlockCipher GetUnderlyingCipher() { }
+	public IBlockCipher GetUnderlyingCipher() { }
 
-	public override int GetUpdateOutputSize(int len) { }
+	public virtual int GetUpdateOutputSize(int len) { }
 
-	private void gHASH(Byte[] Y, Byte[] b, int len) { }
+	private void gHASH(byte[] Y, byte[] b, int len) { }
 
-	private void gHASHBlock(Byte[] Y, Byte[] b) { }
+	private void gHASHBlock(byte[] Y, byte[] b) { }
 
-	private void gHASHPartial(Byte[] Y, Byte[] b, int off, int len) { }
+	private void gHASHPartial(byte[] Y, byte[] b, int off, int len) { }
 
-	public override void Init(bool forEncryption, ICipherParameters parameters) { }
+	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
 
 	private void InitCipher() { }
 
-	private void OutputBlock(Byte[] output, int offset) { }
+	private void OutputBlock(byte[] output, int offset) { }
 
-	public override void ProcessAadByte(byte input) { }
+	public virtual void ProcessAadByte(byte input) { }
 
-	public override void ProcessAadBytes(Byte[] inBytes, int inOff, int len) { }
+	public virtual void ProcessAadBytes(byte[] inBytes, int inOff, int len) { }
 
-	public override int ProcessByte(byte input, Byte[] output, int outOff) { }
+	public virtual int ProcessByte(byte input, byte[] output, int outOff) { }
 
-	public override int ProcessBytes(Byte[] input, int inOff, int len, Byte[] output, int outOff) { }
+	public virtual int ProcessBytes(byte[] input, int inOff, int len, byte[] output, int outOff) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	private void Reset(bool clearMac) { }
 

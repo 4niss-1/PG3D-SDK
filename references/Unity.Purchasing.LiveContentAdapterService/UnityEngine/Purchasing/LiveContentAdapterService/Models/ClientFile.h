@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "field"sv, "<Id>k__BackingField"sv, "private readonly string <Id>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 16, 48},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "field"sv, "<Path>k__BackingField"sv, "private readonly string <Path>k__BackingField; //Field offset: 0x38"sv, "[CompilerGenerated]"sv, 18, 56},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "field"sv, "<Type>k__BackingField"sv, "private readonly ResourceType <Type>k__BackingField; //Field offset: 0x40"sv, "[CompilerGenerated]"sv, 20, 64},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "field"sv, "<VariantTag>k__BackingField"sv, "private readonly List<String> <VariantTag>k__BackingField; //Field offset: 0x48"sv, "[CompilerGenerated]"sv, 22, 72},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "field"sv, "<VariantTag>k__BackingField"sv, "private readonly List<string> <VariantTag>k__BackingField; //Field offset: 0x48"sv, "[CompilerGenerated]"sv, 22, 72},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "property"sv, "ContentHash"sv, "public string ContentHash"sv, "[DataMember(Name = \"contentHash\", EmitDefaultValue = False)] [Preserve]"sv, 26, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile.ContentHash"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 29, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "property"sv, "ContentSize"sv, "public long ContentSize"sv, "[DataMember(Name = \"contentSize\", EmitDefaultValue = False)] [Preserve]"sv, 34, -1},
@@ -31,9 +31,9 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile.Path"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 69, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "property"sv, "Type"sv, "public ResourceType Type"sv, "[DataMember(Name = \"type\", EmitDefaultValue = False)] [JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 75, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 78, -1},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "property"sv, "VariantTag"sv, "public List<String> VariantTag"sv, "[DataMember(Name = \"variantTag\", EmitDefaultValue = False)] [Preserve]"sv, 83, -1},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "property"sv, "VariantTag"sv, "public List<string> VariantTag"sv, "[DataMember(Name = \"variantTag\", EmitDefaultValue = False)] [Preserve]"sv, 83, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile.VariantTag"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 86, -1},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "ClientFile"sv, "public ClientFile(string contentHash = null, long contentSize = 0, string contentType = null, string contentUri = null, string id = null, string path = null, ResourceType type = 0, List<String> variantTag = null) { }"sv, "[Preserve]"sv, 90, -1},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "ClientFile"sv, "public ClientFile(string contentHash = null, long contentSize = 0, string contentType = null, string contentUri = null, string id = null, string path = null, ResourceType type = 0, List<string> variantTag = null) { }"sv, "[Preserve]"sv, 90, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "get_ContentHash"sv, "public string get_ContentHash() { }"sv, "[CompilerGenerated]"sv, 93, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "get_ContentSize"sv, "public long get_ContentSize() { }"sv, "[CompilerGenerated]"sv, 96, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "get_ContentType"sv, "public string get_ContentType() { }"sv, "[CompilerGenerated]"sv, 99, -1},
@@ -41,6 +41,6 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "get_Id"sv, "public string get_Id() { }"sv, "[CompilerGenerated]"sv, 105, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "get_Path"sv, "public string get_Path() { }"sv, "[CompilerGenerated]"sv, 108, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "get_Type"sv, "public ResourceType get_Type() { }"sv, "[CompilerGenerated]"sv, 111, -1},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "get_VariantTag"sv, "public List<String> get_VariantTag() { }"sv, "[CompilerGenerated]"sv, 114, -1},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ClientFile"sv, "method"sv, "get_VariantTag"sv, "public List<string> get_VariantTag() { }"sv, "[CompilerGenerated]"sv, 114, -1},
 }};
 }

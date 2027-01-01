@@ -40,7 +40,7 @@ public class PlayerConnection : ScriptableObject, IEditorPlayerConnection
 	[SerializeField]
 	private PlayerEditorConnectionEvents m_PlayerEditorConnectionEvents; //Field offset: 0x18
 	[SerializeField]
-	private List<Int32> m_connectedPlayers; //Field offset: 0x20
+	private List<int> m_connectedPlayers; //Field offset: 0x20
 	private bool m_IsInitilized; //Field offset: 0x28
 
 	public static PlayerConnection instance
@@ -62,7 +62,7 @@ public class PlayerConnection : ScriptableObject, IEditorPlayerConnection
 
 	private static PlayerConnection CreateInstance() { }
 
-	public override void DisconnectAll() { }
+	public void DisconnectAll() { }
 
 	[RequiredByNativeCode]
 	private static void DisconnectedCallback(int playerId) { }
@@ -74,24 +74,24 @@ public class PlayerConnection : ScriptableObject, IEditorPlayerConnection
 	private IPlayerEditorConnectionNative GetConnectionNativeApi() { }
 
 	[RequiredByNativeCode]
-	private static void MessageCallbackInternal(IntPtr data, ulong size, ulong guid, string messageId) { }
+	private static void MessageCallbackInternal(nint data, ulong size, ulong guid, string messageId) { }
 
 	public void OnEnable() { }
 
-	public override void Register(Guid messageId, UnityAction<MessageEventArgs> callback) { }
+	public void Register(Guid messageId, UnityAction<MessageEventArgs> callback) { }
 
-	public override void RegisterConnection(UnityAction<Int32> callback) { }
+	public void RegisterConnection(UnityAction<int> callback) { }
 
-	public override void RegisterDisconnection(UnityAction<Int32> callback) { }
+	public void RegisterDisconnection(UnityAction<int> callback) { }
 
-	public override void Send(Guid messageId, Byte[] data) { }
+	public void Send(Guid messageId, byte[] data) { }
 
-	public override bool TrySend(Guid messageId, Byte[] data) { }
+	public bool TrySend(Guid messageId, byte[] data) { }
 
-	public override void Unregister(Guid messageId, UnityAction<MessageEventArgs> callback) { }
+	public void Unregister(Guid messageId, UnityAction<MessageEventArgs> callback) { }
 
-	public override void UnregisterConnection(UnityAction<Int32> callback) { }
+	public void UnregisterConnection(UnityAction<int> callback) { }
 
-	public override void UnregisterDisconnection(UnityAction<Int32> callback) { }
+	public void UnregisterDisconnection(UnityAction<int> callback) { }
 
 }

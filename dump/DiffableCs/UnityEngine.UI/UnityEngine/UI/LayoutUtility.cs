@@ -6,14 +6,14 @@ public static class LayoutUtility
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ILayoutElement, Single> <>9__3_0; //Field offset: 0x8
-		public static Func<ILayoutElement, Single> <>9__4_0; //Field offset: 0x10
-		public static Func<ILayoutElement, Single> <>9__4_1; //Field offset: 0x18
-		public static Func<ILayoutElement, Single> <>9__5_0; //Field offset: 0x20
-		public static Func<ILayoutElement, Single> <>9__6_0; //Field offset: 0x28
-		public static Func<ILayoutElement, Single> <>9__7_0; //Field offset: 0x30
-		public static Func<ILayoutElement, Single> <>9__7_1; //Field offset: 0x38
-		public static Func<ILayoutElement, Single> <>9__8_0; //Field offset: 0x40
+		public static Func<ILayoutElement, float> <>9__3_0; //Field offset: 0x8
+		public static Func<ILayoutElement, float> <>9__4_0; //Field offset: 0x10
+		public static Func<ILayoutElement, float> <>9__4_1; //Field offset: 0x18
+		public static Func<ILayoutElement, float> <>9__5_0; //Field offset: 0x20
+		public static Func<ILayoutElement, float> <>9__6_0; //Field offset: 0x28
+		public static Func<ILayoutElement, float> <>9__7_0; //Field offset: 0x30
+		public static Func<ILayoutElement, float> <>9__7_1; //Field offset: 0x38
+		public static Func<ILayoutElement, float> <>9__8_0; //Field offset: 0x40
 
 		private static <>c() { }
 
@@ -44,9 +44,9 @@ public static class LayoutUtility
 
 	public static float GetFlexibleWidth(RectTransform rect) { }
 
-	public static float GetLayoutProperty(RectTransform rect, Func<ILayoutElement, Single> property, float defaultValue) { }
+	public static float GetLayoutProperty(RectTransform rect, Func<ILayoutElement, float> property, float defaultValue) { }
 
-	public static float GetLayoutProperty(RectTransform rect, Func<ILayoutElement, Single> property, float defaultValue, out ILayoutElement source) { }
+	public static float GetLayoutProperty(RectTransform rect, Func<ILayoutElement, float> property, float defaultValue, out ILayoutElement source) { }
 
 	public static float GetMinHeight(RectTransform rect) { }
 

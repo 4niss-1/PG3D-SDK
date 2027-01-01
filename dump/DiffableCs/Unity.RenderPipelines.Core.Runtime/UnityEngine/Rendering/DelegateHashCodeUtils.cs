@@ -11,11 +11,11 @@ internal static class DelegateHashCodeUtils
 
 		public <>c() { }
 
-		internal Dictionary<Int32, Boolean> <.cctor>b__4_0() { }
+		internal Dictionary<int, bool> <.cctor>b__4_0() { }
 
 	}
 
-	private static readonly Lazy<Dictionary`2<Int32, Boolean>> s_MethodHashCodeToSkipTargetHashMap; //Field offset: 0x0
+	private static readonly Lazy<Dictionary<int, bool>> s_MethodHashCodeToSkipTargetHashMap; //Field offset: 0x0
 
 	private static DelegateHashCodeUtils() { }
 

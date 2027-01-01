@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_576f16c8076a5276b6ce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/AmbientMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "AmbientMode"sv, "public enum AmbientMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "AmbientMode"sv, "public enum AmbientMode"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.AmbientMode"sv, "enum_value"sv, "Skybox"sv, "Skybox = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.AmbientMode"sv, "enum_value"sv, "Trilight"sv, "Trilight = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.AmbientMode"sv, "enum_value"sv, "Flat"sv, "Flat = 3,"sv, ""sv, 7, -1},

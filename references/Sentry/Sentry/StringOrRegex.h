@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Sentry.StringOrRegex"sv, "field"sv, "_string"sv, "internal readonly string _string; //Field offset: 0x18"sv, "[Nullable(2)]"sv, 11, 24},
     {"Sentry.StringOrRegex"sv, "method"sv, "StringOrRegex"sv, "public StringOrRegex(string stringOrRegex) { }"sv, ""sv, 13, -1},
     {"Sentry.StringOrRegex"sv, "method"sv, "StringOrRegex"sv, "public StringOrRegex(Regex regex) { }"sv, ""sv, 15, -1},
-    {"Sentry.StringOrRegex"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 18, -1},
-    {"Sentry.StringOrRegex"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 20, -1},
+    {"Sentry.StringOrRegex"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 18, -1},
+    {"Sentry.StringOrRegex"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 20, -1},
     {"Sentry.StringOrRegex"sv, "method"sv, "op_Implicit"sv, "public static StringOrRegex op_Implicit(string stringOrRegex) { }"sv, ""sv, 22, -1},
     {"Sentry.StringOrRegex"sv, "method"sv, "op_Implicit"sv, "public static StringOrRegex op_Implicit(Regex regex) { }"sv, ""sv, 24, -1},
-    {"Sentry.StringOrRegex"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 26, -1},
+    {"Sentry.StringOrRegex"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 26, -1},
 }};
 }

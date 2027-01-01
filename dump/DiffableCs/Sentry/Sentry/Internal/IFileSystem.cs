@@ -12,9 +12,9 @@ internal interface IFileSystem
 
 	public bool DirectoryExists(string path) { }
 
-	public IEnumerable<String> EnumerateFiles(string path) { }
+	public IEnumerable<string> EnumerateFiles(string path) { }
 
-	public IEnumerable<String> EnumerateFiles(string path, string searchPattern) { }
+	public IEnumerable<string> EnumerateFiles(string path, string searchPattern) { }
 
 	public bool FileExists(string path) { }
 

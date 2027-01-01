@@ -12,10 +12,10 @@ internal class ExitingState : State
 			public <>c__DisplayClass2_0 <>4__this; //Field offset: 0x20
 			private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -41,21 +41,21 @@ internal class ExitingState : State
 		public TimeSpan timeout; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 
 	public ExitingState(StateManager stateManager) { }
 
-	public virtual Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
+	public override Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
 
 	[AsyncStateMachine(typeof(<ExitAsync>d__2))]
-	public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
+	public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
 
-	public virtual Task KillAsync(LauncherBase p) { }
+	public override Task KillAsync(LauncherBase p) { }
 
 }

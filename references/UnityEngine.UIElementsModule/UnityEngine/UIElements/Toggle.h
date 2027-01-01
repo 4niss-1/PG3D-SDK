@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Toggle.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "Toggle"sv, "public class Toggle : BaseBoolField"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.Toggle"sv, "class"sv, "UxmlFactory"sv, "internal class UxmlFactory : UxmlFactory<Toggle, UxmlTraits>"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
+    {"UnityEngine.UIElements.Toggle"sv, "class"sv, "UxmlFactory"sv, "public class UxmlFactory"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
     {"UnityEngine.UIElements.Toggle.UxmlFactory"sv, "method"sv, "UxmlFactory"sv, "public UxmlFactory() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.Toggle"sv, "class"sv, "UxmlTraits"sv, "internal class UxmlTraits : BaseFieldTraits<Boolean, UxmlBoolAttributeDescription>"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 14, -1},
+    {"UnityEngine.UIElements.Toggle"sv, "class"sv, "UxmlTraits"sv, "public class UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 14, -1},
     {"UnityEngine.UIElements.Toggle.UxmlTraits"sv, "field"sv, "m_Text"sv, "private UxmlStringAttributeDescription m_Text; //Field offset: 0xA0"sv, ""sv, 16, 160},
     {"UnityEngine.UIElements.Toggle.UxmlTraits"sv, "method"sv, "UxmlTraits"sv, "public UxmlTraits() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.UIElements.Toggle.UxmlTraits"sv, "method"sv, "Init"sv, "public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.UIElements.Toggle.UxmlTraits"sv, "method"sv, "Init"sv, "public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 20, -1},
     {"UnityEngine.UIElements.Toggle"sv, "field"sv, "ussClassName"sv, "public static readonly string ussClassName; //Field offset: 0x0"sv, ""sv, 24, 0},
     {"UnityEngine.UIElements.Toggle"sv, "field"sv, "labelUssClassName"sv, "public static readonly string labelUssClassName; //Field offset: 0x8"sv, ""sv, 25, 8},
     {"UnityEngine.UIElements.Toggle"sv, "field"sv, "inputUssClassName"sv, "public static readonly string inputUssClassName; //Field offset: 0x10"sv, ""sv, 26, 16},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.UIElements.Toggle"sv, "method"sv, "Toggle"sv, "private static Toggle() { }"sv, ""sv, 33, -1},
     {"UnityEngine.UIElements.Toggle"sv, "method"sv, "Toggle"sv, "public Toggle() { }"sv, ""sv, 35, -1},
     {"UnityEngine.UIElements.Toggle"sv, "method"sv, "Toggle"sv, "public Toggle(string label) { }"sv, ""sv, 37, -1},
-    {"UnityEngine.UIElements.Toggle"sv, "method"sv, "InitLabel"sv, "protected virtual void InitLabel() { }"sv, ""sv, 39, -1},
-    {"UnityEngine.UIElements.Toggle"sv, "method"sv, "UpdateMixedValueContent"sv, "protected virtual void UpdateMixedValueContent() { }"sv, ""sv, 41, -1},
+    {"UnityEngine.UIElements.Toggle"sv, "method"sv, "InitLabel"sv, "protected override void InitLabel() { }"sv, ""sv, 39, -1},
+    {"UnityEngine.UIElements.Toggle"sv, "method"sv, "UpdateMixedValueContent"sv, "protected override void UpdateMixedValueContent() { }"sv, ""sv, 41, -1},
 }};
 }

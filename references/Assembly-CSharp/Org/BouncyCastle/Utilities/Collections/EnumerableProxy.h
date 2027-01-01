@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Utilities.Collections"sv, "class"sv, "EnumerableProxy"sv, "public sealed class EnumerableProxy : IEnumerable"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Utilities.Collections.EnumerableProxy"sv, "field"sv, "inner"sv, "private readonly IEnumerable inner; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Utilities.Collections.EnumerableProxy"sv, "method"sv, "EnumerableProxy"sv, "public EnumerableProxy(IEnumerable inner) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Utilities.Collections.EnumerableProxy"sv, "method"sv, "GetEnumerator"sv, "public override IEnumerator GetEnumerator() { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Utilities.Collections.EnumerableProxy"sv, "method"sv, "GetEnumerator"sv, "public IEnumerator GetEnumerator() { }"sv, ""sv, 9, -1},
 }};
 }

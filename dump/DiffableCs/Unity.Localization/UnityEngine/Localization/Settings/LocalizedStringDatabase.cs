@@ -1,17 +1,17 @@
 namespace UnityEngine.Localization.Settings;
 
-public class LocalizedStringDatabase : LocalizedDatabase<StringTable, StringTableEntry>
+public class LocalizedStringDatabase
 {
-	internal sealed class MissingTranslation : MulticastDelegate
+	public delegate MissingTranslation
 	{
 
-		public MissingTranslation(object object, IntPtr method) { }
+		public MissingTranslation(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string key, long keyId, TableReference tableReference, StringTable table, Locale locale, string noTranslationFoundMessage, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string key, long keyId, TableReference tableReference, StringTable table, Locale locale, string noTranslationFoundMessage, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(string key, long keyId, TableReference tableReference, StringTable table, Locale locale, string noTranslationFoundMessage) { }
+		public virtual void Invoke(string key, long keyId, TableReference tableReference, StringTable table, Locale locale, string noTranslationFoundMessage) { }
 
 	}
 
@@ -58,7 +58,7 @@ public class LocalizedStringDatabase : LocalizedDatabase<StringTable, StringTabl
 	[CompilerGenerated]
 	public void add_TranslationNotFound(MissingTranslation value) { }
 
-	protected private override string GenerateLocalizedString(StringTable table, StringTableEntry entry, TableReference tableReference, TableEntryReference tableEntryReference, Locale locale, IList<Object> arguments) { }
+	protected internal virtual string GenerateLocalizedString(StringTable table, StringTableEntry entry, TableReference tableReference, TableEntryReference tableEntryReference, Locale locale, IList<object> arguments) { }
 
 	public MissingTranslationBehavior get_MissingTranslationState() { }
 
@@ -66,23 +66,23 @@ public class LocalizedStringDatabase : LocalizedDatabase<StringTable, StringTabl
 
 	public SmartFormatter get_SmartFormatter() { }
 
-	public override string GetLocalizedString(TableReference tableReference, TableEntryReference tableEntryReference, IList<Object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
+	public virtual string GetLocalizedString(TableReference tableReference, TableEntryReference tableEntryReference, IList<object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
 
-	public override string GetLocalizedString(TableReference tableReference, TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0, Object[] arguments) { }
+	public virtual string GetLocalizedString(TableReference tableReference, TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0, object[] arguments) { }
 
-	public string GetLocalizedString(TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0, Object[] arguments) { }
+	public string GetLocalizedString(TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0, object[] arguments) { }
 
-	public string GetLocalizedString(TableEntryReference tableEntryReference, IList<Object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
+	public string GetLocalizedString(TableEntryReference tableEntryReference, IList<object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
 
-	public override AsyncOperationHandle<String> GetLocalizedStringAsync(TableReference tableReference, TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0, Object[] arguments) { }
+	public virtual AsyncOperationHandle<string> GetLocalizedStringAsync(TableReference tableReference, TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0, object[] arguments) { }
 
-	public override AsyncOperationHandle<String> GetLocalizedStringAsync(TableReference tableReference, TableEntryReference tableEntryReference, IList<Object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0, IVariableGroup localVariables = null) { }
+	public virtual AsyncOperationHandle<string> GetLocalizedStringAsync(TableReference tableReference, TableEntryReference tableEntryReference, IList<object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0, IVariableGroup localVariables = null) { }
 
-	public AsyncOperationHandle<String> GetLocalizedStringAsync(TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0, Object[] arguments) { }
+	public AsyncOperationHandle<string> GetLocalizedStringAsync(TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0, object[] arguments) { }
 
-	public AsyncOperationHandle<String> GetLocalizedStringAsync(TableEntryReference tableEntryReference, IList<Object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
+	public AsyncOperationHandle<string> GetLocalizedStringAsync(TableEntryReference tableEntryReference, IList<object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
 
-	internal override AsyncOperationHandle<String> GetLocalizedStringAsyncInternal(TableReference tableReference, TableEntryReference tableEntryReference, IList<Object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0, IVariableGroup localVariables = null, bool autoRelease = true) { }
+	internal virtual AsyncOperationHandle<string> GetLocalizedStringAsyncInternal(TableReference tableReference, TableEntryReference tableEntryReference, IList<object> arguments, Locale locale = null, FallbackBehavior fallbackBehavior = 0, IVariableGroup localVariables = null, bool autoRelease = true) { }
 
 	private StringTable GetUntranslatedTextTempTable(TableReference tableReference) { }
 

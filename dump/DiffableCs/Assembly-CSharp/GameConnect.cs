@@ -6,45 +6,77 @@ internal class GameConnect : VTableHolder
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<三丙丐万丁丅且丌丄, Int32> <>9__200_0; //Field offset: 0x8
-		public static Func<SceneInfo, Int32> <>9__276_0; //Field offset: 0x10
-		public static Func<SceneInfo, Int32> <>9__276_1; //Field offset: 0x18
+		public static Func<且丆与七丂丑专丅万, int> <>9__200_0; //Field offset: 0x8
+		public static Func<SceneInfo, int> <>9__282_0; //Field offset: 0x10
+		public static Func<SceneInfo, int> <>9__282_1; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 下下与世三丛丆丕丗(SceneInfo si) { }
+		internal void 丆丘三七与世丙世业(三丌业丏专七丘三丕 _) { }
 
-		internal int 下世一丟丏上丕丗且(三丙丐万丁丅且丌丄 m) { }
+		internal int 三丆丈丙且不丆丒丝(且丆与七丂丑专丅万 m) { }
 
-		internal int 丌丕万丟丄上一三丑(SceneInfo si) { }
+		internal int 业业下业丟丒不世七(SceneInfo si) { }
 
-		internal void 丟丟丘丑丄丏不下东(丅丐不丈丐下丒丝丈 _) { }
+		internal int 丛丂丂万丗丐丟世不(SceneInfo si) { }
 
 	}
 
-	public struct 七丂丐丁丑七丕万下
+	internal enum 丂不丂丒三丟丆下丁
 	{
-		private static readonly 七丂丐丁丑七丕万下 丗丆丈丛业与不专世; //Field offset: 0x0
-		internal bool 丂丑丌不七丛专丈丛; //Field offset: 0x0
-		internal string 丕丟丛丆丈丁丞三东; //Field offset: 0x8
-		internal string 丛丅三且三一丟不专; //Field offset: 0x10
+		other = 0,
+		user_choice = 1,
+		random = 2,
+		random_forced = 3,
+	}
 
-		internal static 七丂丐丁丑七丕万下 七丘丆丈且一丄丄丒
+	internal struct 丈上七上丙丙丂丂世
+	{
+		private static readonly 丈上七上丙丙丂丂世 丞丕丝丅丄下丕丕丌; //Field offset: 0x0
+		internal bool 且丏丌一丕一世专业; //Field offset: 0x0
+		internal string 万丄万丐三丌丈丒丟; //Field offset: 0x8
+		internal string 丘专一丁丆丑三且专; //Field offset: 0x10
+
+		internal static 丈上七上丙丙丂丂世 丛丄丞丁丏丁丏东丂
 		{
-			internal get { } //Length: 100
+			 get { } //Length: 100
 		}
 
-		private static 七丂丐丁丑七丕万下() { }
+		private static 丈上七上丙丙丂丂世() { }
 
-		internal 七丂丐丁丑七丕万下(string 丟丂丌东且业业丒业) { }
+		internal 丈上七上丙丙丂丂世(string 丁业三丗与丏与业丘) { }
 
-		internal static 七丂丐丁丑七丕万下 丅丒丐上丗丕丗不七() { }
+		internal static 丈上七上丙丙丂丂世 丂丏丘丌丒丒三丟且() { }
 
 	}
 
-	private enum 丅不丛丅三专万丅丂 : int
+	internal enum 不万丟丗不丞三不下
+	{
+		connect_scene = 0,
+		quick_match = 1,
+	}
+
+	[CompilerGenerated]
+	private sealed class 与丌丗一丑丞下丂世
+	{
+		public 三丌业丏专七丘三丕 mode; //Field offset: 0x10
+
+		public 与丌丗一丑丞下丂世() { }
+
+		internal bool 三丛丆三下丄与一丆(SceneInfo map) { }
+
+	}
+
+	public enum 丒世丏丅丝丞上丅丁
+	{
+		Old = 1,
+		Rating = 2,
+		Buff = 3,
+	}
+
+	private enum 丒丛丅上七东丆丞丁
 	{
 		appVersion = 0,
 		protocol = 1,
@@ -59,618 +91,601 @@ internal class GameConnect : VTableHolder
 		rawPassword = 10,
 	}
 
-	internal enum 丌丙三丌三三下丑万 : int
+	[CompilerGenerated]
+	private sealed class 丕世丗业七丛丛丙丒 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public SceneInfo scInfo; //Field offset: 0x20
+		public GameConnect <>4__this; //Field offset: 0x28
+		private 七丂丕下三丈业丑丌 <monitor>5__2; //Field offset: 0x30
+		private long <lastBytes>5__3; //Field offset: 0x38
+		private float <lastProgressAt>5__4; //Field offset: 0x40
+		private float <nextSampleAt>5__5; //Field offset: 0x44
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丕世丗业七丛丛丙丒(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	public enum 丘三丈丅不丕专丄丌
 	{
 		ios = 1,
 		realios = 2,
 		custom = 3,
 	}
 
-	public enum 不丄万世丌万丞下世 : int
+	public delegate 丟且万与丞上东丌丞
 	{
-		other = 0,
-		user_choice = 1,
-		random = 2,
-		random_forced = 3,
+
+		public 丟且万与丞上东丌丞(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
+
+		public virtual IAsyncResult BeginInvoke(int 丞丅丞丞且丛东七丝, AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
+
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
+
+		public virtual void Invoke(int 丞丅丞丞且丛东七丝) { }
+
 	}
 
-	public enum 与不丕东丕丑丑丒世 : int
-	{
-		connect_scene = 0,
-		quick_match = 1,
-	}
-
+	internal static 三丌业丏专七丘三丕[] 丟业丞与且丑一丆一; //Field offset: 0x0
+	internal const string 业丂世丅丕且丈专且; //Field offset: 0x0
+	internal const string 丁丗丂一丂丗丙丟丙; //Field offset: 0x0
+	internal const string 丝不丏丞东丄丘七丅; //Field offset: 0x0
+	internal const string 丈丗丛丏世丟丙七不; //Field offset: 0x0
+	internal const string 丘三七丏丏丆丘一专; //Field offset: 0x0
+	internal const string 东丅世丐丗上丌丁丅; //Field offset: 0x0
+	internal const string 丄东与丌丁东且三专; //Field offset: 0x0
+	private const float 丙丘一丛七世丛且丆; //Field offset: 0x0
+	private const float 三丑丒不丂不丝丞不; //Field offset: 0x0
+	internal const string 丂七丏丄丘与丅不丌; //Field offset: 0x0
+	internal const string 丌丅丝丌丟丘丑不三; //Field offset: 0x0
+	internal const string 丟丑不丒丄丂万丆上; //Field offset: 0x0
+	internal const int 不丛丒万下与丒丙一; //Field offset: 0x0
+	internal static 三丌业丏专七丘三丕[] 丅专丅丄丌丅上丕丌; //Field offset: 0x8
 	[CompilerGenerated]
-	private sealed class 丒万丏与丂丂不丝万 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public SceneInfo scInfo; //Field offset: 0x20
-		public GameConnect <>4__this; //Field offset: 0x28
-		private 丗丑丆东丑世不丆丛 <monitor>5__2; //Field offset: 0x30
-		private long <lastBytes>5__3; //Field offset: 0x38
-		private float <lastProgressAt>5__4; //Field offset: 0x40
-		private float <nextSampleAt>5__5; //Field offset: 0x44
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丒万丏与丂丂不丝万(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal enum 世丆专丐丅丕不丄丕 : int
-	{
-		Old = 1,
-		Rating = 2,
-		Buff = 3,
-	}
-
+	private static EventHandler 丛丐丕丆与下一丞业; //Field offset: 0x10
+	internal static readonly string[] 七且专丄专不丌下丄; //Field offset: 0x18
+	internal static 丂不丂丒三丟丆下丁 丆丙丙丝且不丘丙七; //Field offset: 0x20
+	internal static 不万丟丗不丞三不下 三丅与丟东与业丅丑; //Field offset: 0x24
+	private static readonly IDictionary<int, string> 丆不丂东丞世三万丘; //Field offset: 0x28
+	private static readonly IDictionary<int, string> 上与丆丂丏万专不丏; //Field offset: 0x30
+	internal static readonly IDictionary<int, string> 丈上业一丛世丌丈且; //Field offset: 0x38
+	internal static readonly IDictionary<int, string> 丝丝上丗三丏专万不; //Field offset: 0x40
+	private static 三丌业丏专七丘三丕 东且丘丗丑丆丕东东; //Field offset: 0x48
+	public static Action<三丌业丏专七丘三丕> OnGameModeChanged; //Field offset: 0x50
+	internal static bool 丂丈丒世丐丟丟且丗; //Field offset: 0x58
+	internal static List<一丟下丝丑世万丂万> 丈一丅上丐丈丑丄丈; //Field offset: 0x60
+	internal static bool 丆丒丕七丝丐丈丅丛; //Field offset: 0x68
+	internal static bool 丕世丐上丅丕上丘丅; //Field offset: 0x69
+	internal static bool 七丞丘丁业与丗不万; //Field offset: 0x6A
+	internal static 下丌下丟一丘丗业丐 丟丕丙丘丏丈丈丒业; //Field offset: 0x6C
+	internal static bool 七业丗丂专三丗丛丑; //Field offset: 0x70
+	internal static 上丐东丑三上丞一丐 与丞丐丘业丁丌丟与; //Field offset: 0x78
+	internal static readonly string 丌丄业丕丈丂丟七丕; //Field offset: 0x80
+	internal static 丘三丈丅不丕专丄丌 东丅业丐三东东丅三; //Field offset: 0x88
+	internal static int 七丁丛且专丑丈丁丝; //Field offset: 0x8C
+	internal static string 丒丞丙七丅下丄万丝; //Field offset: 0x90
+	internal static readonly string 一丌丁丅丘上三七丁; //Field offset: 0x98
+	internal static readonly string 丗丅丏下且下丒丞丟; //Field offset: 0xA0
+	internal static readonly string 丗且下三丛三丄下下; //Field offset: 0xA8
+	internal static readonly string 丄三丝丂丆下丗与东; //Field offset: 0xB0
+	internal static readonly string 不三一丆下丐且丐丂; //Field offset: 0xB8
+	internal static readonly string 上丕世丅丞丙丛且东; //Field offset: 0xC0
+	internal static readonly string 丈丝丛一上上三丕丗; //Field offset: 0xC8
+	internal static readonly string 业上七丂业丒丕专丗; //Field offset: 0xD0
+	internal static readonly string 丆上万丄专丛丛万东; //Field offset: 0xD8
+	internal static readonly string 丗专丆丆专且丞丗东; //Field offset: 0xE0
+	internal static readonly string 万丐丒丁丑丁三丈东; //Field offset: 0xE8
+	internal static readonly string 上东丑丁丝丈七丒丄; //Field offset: 0xF0
+	internal static readonly string 一丙丑丒东丙丄丞丘; //Field offset: 0xF8
+	internal static readonly string 丙丆七七一业丏且丏; //Field offset: 0x100
+	internal static readonly string 三下三万丌且丐世丑; //Field offset: 0x108
+	internal static readonly string 丅丞丑丅丟上丈丒不; //Field offset: 0x110
+	internal static readonly string 丞东不专丟东丌丒丐; //Field offset: 0x118
+	internal static string 一丌丛一丆下丄丞万; //Field offset: 0x120
+	internal static readonly string 丆丈丟且丑三丒三上; //Field offset: 0x128
+	internal static readonly string 上丆丒世三业且丒丁; //Field offset: 0x130
+	internal static readonly string 且丞世丑丞业丄丏丆; //Field offset: 0x138
+	internal static double 上丗丁丆丕丆丛丙上; //Field offset: 0x140
+	internal static readonly string 丝丑丁丘七丄三丂丟; //Field offset: 0x148
+	internal static readonly string 丞世三东丈一丁丒万; //Field offset: 0x150
+	internal static readonly string 世丙丈丒丗丄万万丒; //Field offset: 0x158
+	internal static readonly string 专三业三丝丛丆丁丝; //Field offset: 0x160
+	internal static readonly string 丑丆丈东上丙丘东东; //Field offset: 0x168
+	internal static readonly string 丕丐丆丗业丞上丌丈; //Field offset: 0x170
+	internal static readonly string 专上丐丏丒丞世丏上; //Field offset: 0x178
+	internal static readonly string 且丞业丙一丛丘七丒; //Field offset: 0x180
+	internal static readonly string 丁丆丒丑丐丝七丅丁; //Field offset: 0x188
+	internal static readonly string 专专丄不丛丙三东丒; //Field offset: 0x190
+	internal static readonly string 丕丘丈丏丟业丟丁丅; //Field offset: 0x198
+	internal static readonly string 七七丈三丄三丞丝下; //Field offset: 0x1A0
+	internal static readonly string 丈丏丈丌世不丄丝丑; //Field offset: 0x1A8
+	internal static readonly string 丟下丘丑丒丌丞丂丘; //Field offset: 0x1B0
+	internal static readonly string 丒下丁专不丛世丂丌; //Field offset: 0x1B8
+	internal static readonly string 丛丝丙七万东丁丄万; //Field offset: 0x1C0
+	internal static readonly string 下万万世丁丙丁世业; //Field offset: 0x1C8
+	internal static readonly string 专业一丅下丑丏丗专; //Field offset: 0x1D0
+	internal static readonly string 丄丞与丌丌丝丘丁专; //Field offset: 0x1D8
+	internal static readonly string 且丁丗丟一且丏且丁; //Field offset: 0x1E0
+	internal static readonly string 丒不丙丟世万上丘丕; //Field offset: 0x1E8
+	internal static readonly string 丘丕丑丂丒丏丄丅丏; //Field offset: 0x1F0
+	internal static readonly string 上丄丆丌丗上与三丂; //Field offset: 0x1F8
+	internal static readonly string 丒世丘丐丕丂丈万丗; //Field offset: 0x200
+	internal static readonly string 丄丒丁丛丂且丞万不; //Field offset: 0x208
+	internal static readonly string 丝下丆丐丌不丙丟不; //Field offset: 0x210
+	internal static readonly string 丙万丂不世丈丈丑东; //Field offset: 0x218
+	internal static readonly string 七丝东七丕丐下丅丈; //Field offset: 0x220
+	internal static readonly string 东丏丗丅三世丝丂东; //Field offset: 0x228
+	internal static readonly string 丞下丛丕丂丙丁业三; //Field offset: 0x230
+	internal static readonly string 丒七且丈不东下丄丕; //Field offset: 0x238
+	internal static readonly string 三丄下丞丙丘一东丄; //Field offset: 0x240
+	internal static readonly string 丕丏丆丐丑专业丑丘; //Field offset: 0x248
+	internal static readonly string 丗专丑丑丌丌丘丐东; //Field offset: 0x250
+	internal static readonly string 三丞三上丅丐不专丟; //Field offset: 0x258
+	internal static readonly string 丘丘丄丛丗业丟下丟; //Field offset: 0x260
+	internal static readonly string 丒丛专不丛世丌丏七; //Field offset: 0x268
+	internal static readonly string 东丛丂丑世且丙世上; //Field offset: 0x270
+	internal static readonly string 下丄丝丕且丄丟丟丘; //Field offset: 0x278
+	internal static readonly string 七七丞丁丅丄丛万一; //Field offset: 0x280
+	private static readonly string 丏下业且丐丒丆丆丟; //Field offset: 0x288
+	internal static readonly string 丏丕丌丝七丅丂万丘; //Field offset: 0x290
+	internal static readonly string 丈世丅丂丌丌且世丅; //Field offset: 0x298
+	internal static readonly string 丙丏上丒丕丝丂丞丒; //Field offset: 0x2A0
+	internal static readonly string 丛丁丅丛丆丂丘丒丏; //Field offset: 0x2A8
+	internal static readonly string 丛世一丝且丁专世丛; //Field offset: 0x2B0
+	internal static readonly string 丙东世丝丅丒丁丕丏; //Field offset: 0x2B8
+	internal static readonly string 丙业下丒上丑丂丁与; //Field offset: 0x2C0
+	internal static readonly string 丐丗一丌丙丁丌三丈; //Field offset: 0x2C8
+	internal static readonly string 与丞丂上万且不丑东; //Field offset: 0x2D0
+	internal static readonly string 七丅丏下丒东丅丛一; //Field offset: 0x2D8
+	internal static readonly string 丘丞丆丏丟丂专世丙; //Field offset: 0x2E0
+	internal static readonly string 丟丅世丙丘上丅专万; //Field offset: 0x2E8
+	internal static readonly string 不下丈业上东丟丁七; //Field offset: 0x2F0
+	internal static readonly string 丝世专与丁丅上丄不; //Field offset: 0x2F8
+	internal static readonly string 上丄丑专丆丐丈丛丗; //Field offset: 0x300
+	internal static readonly string 丆且上与丑三丁不丐; //Field offset: 0x308
+	internal static readonly string 丛下丄丝丛且丛丟丁; //Field offset: 0x310
+	internal static readonly string 丒丙丒丙业丏七东且; //Field offset: 0x318
+	internal static readonly string 丕丕丛专世且丈丘丆; //Field offset: 0x320
+	internal static readonly string 丆丏与丗上丕丌业丙; //Field offset: 0x328
+	internal static readonly string 丗万不与丅丆专业丂; //Field offset: 0x330
+	internal static readonly string 丘丛丌丟丁丙丏七世; //Field offset: 0x338
+	internal static readonly string 丆下一丗丄丘丌世东; //Field offset: 0x340
+	internal static readonly string 丛专丂万丕丌七丒丐; //Field offset: 0x348
+	internal static readonly string 七三三丐专丄业三一; //Field offset: 0x350
+	internal static readonly string 上七专丒丐丘业丈丁; //Field offset: 0x358
+	internal static readonly string 丆丆丁丆丁丘丅上丑; //Field offset: 0x360
+	internal static readonly string 丈丟丗丏万与丞丝丂; //Field offset: 0x368
+	internal static readonly string 丅万万丁一丗一丆且; //Field offset: 0x370
+	internal static readonly string 丗丑丛下丌万丈一丝; //Field offset: 0x378
+	internal static readonly string 不丆专上上世丄上丟; //Field offset: 0x380
+	internal static string 丑丞七丕一丐世不且; //Field offset: 0x388
+	internal static readonly string 世丆丘丛丈与上七丈; //Field offset: 0x390
+	internal static readonly string 丞丞丈下专世丕东世; //Field offset: 0x398
+	internal static readonly string 且丐不丑不下与与丂; //Field offset: 0x3A0
+	internal static string 丑丅丆丟丟丑丑专丘; //Field offset: 0x3A8
+	internal static bool 一丌丛丅丁丟业万丌; //Field offset: 0x3B0
+	internal static string 三丈丈丙丙丕丈丝丁; //Field offset: 0x3B8
+	internal static string 下丝业丘丕丏世丟丝; //Field offset: 0x3C0
+	internal static 丟且万与丞上东丌丞 万东丈上丅丁丛业丟; //Field offset: 0x3C8
+	internal static 丟且万与丞上东丌丞 专万丐业业下东丄且; //Field offset: 0x3D0
+	internal static Action 丏丄丕且上丐丂丛丒; //Field offset: 0x3D8
+	internal static Action 一丈三丅三与世丏丕; //Field offset: 0x3E0
+	internal static Action<string> 丘上东丑丁上业且一; //Field offset: 0x3E8
+	internal static Action 丆丈丗且丕一丗丙丅; //Field offset: 0x3F0
+	internal static Action 丝丈东专丟丌丗丝万; //Field offset: 0x3F8
+	internal static Action<bool> 丙万上一一上世世丄; //Field offset: 0x400
+	internal static Action 丈三世丕丁丕丈丒丏; //Field offset: 0x408
+	internal static Action 丝下丛丐丑丅专丕与; //Field offset: 0x410
+	internal static Action<东丌不丁万万万丒七> 丕丆一不丟丟丙且丝; //Field offset: 0x418
+	internal static Action<东丌不丁万万万丒七> 丁丆不三丟丌丒丙丛; //Field offset: 0x420
+	internal static Action<string> 专与不丗万丕不丌一; //Field offset: 0x428
+	internal static Action<东丌不丁万万万丒七> 丌丛一丂丆一丕丗东; //Field offset: 0x430
+	internal static Action<object[]> 丛专丈丄丄万丝丏丟; //Field offset: 0x438
+	internal static Action<Hashtable> 丙七丁丏七业与丕丞; //Field offset: 0x440
+	internal static Action 万丁下丌丁丂万七世; //Field offset: 0x448
+	internal static Action 丈世丞万上东丟丂丗; //Field offset: 0x450
+	private static GameConnect 丙丞三东丐丈下丛丝; //Field offset: 0x458
 	[CompilerGenerated]
-	private sealed class 世丛丞丐丐丝丁业丅
-	{
-		public 丅丐不丈丐下丒丝丈 mode; //Field offset: 0x10
+	private static bool <七丘丄丛不丌丆丌丞>k__BackingField; //Field offset: 0x460
+	internal static int 丟丏丕且丟丌丗丐与; //Field offset: 0x464
+	internal static string 与丄丏一上丏丗丞丑; //Field offset: 0x468
+	private static readonly Version 一丘丌与业下丐下丁; //Field offset: 0x470
+	internal static int 三万与丂丑与丘丐丈; //Field offset: 0x478
+	private static bool 世丑一丈万不丗与丆; //Field offset: 0x47C
+	private static 丝且世丝丐业丏丂丟 三丝七丈丅丑丙丆丕; //Field offset: 0x480
+	internal static bool 丒丗三世东七上世丛; //Field offset: 0x488
+	internal static bool 七丝丑丆丕专丑三七; //Field offset: 0x489
+	private bool 下丘丁丝丞东丐万丝; //Field offset: 0x30
+	private bool 下丅东三丁丂专七丕; //Field offset: 0x31
+	private int 丘下与不丗七丆不丗; //Field offset: 0x34
+	private SceneInfo 丅七业丄丅丂东下世; //Field offset: 0x38
+	private 上丐东丑三上丞一丐 丒丒丙丕丙丟丝丐上; //Field offset: 0x40
+	private bool 丑丄丙丒丝丏丆丅世; //Field offset: 0x48
+	private string[] 不丏丁丆不丁七丆丙; //Field offset: 0x50
+	private bool 丝东丝丅不丁丏万丐; //Field offset: 0x58
+	private bool 丝世丆上丘丘丒七且; //Field offset: 0x59
+	private bool 丙丌三丘万上七丆七; //Field offset: 0x5A
+	private string 东丁与丙且丕且丑不; //Field offset: 0x60
+	private int[] 丁丝丌丞丆一丌丏下; //Field offset: 0x68
+	private Coroutine 专下专丗丈丂丁丁东; //Field offset: 0x70
 
-		public 世丛丞丐丐丝丁业丅() { }
-
-		internal bool 丘且万且丁丞丆丘万(SceneInfo map) { }
-
-	}
-
-	internal sealed class 东丆七下上丙丒丂七 : MulticastDelegate
-	{
-
-		public 东丆七下上丙丒丂七(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
-
-		public override IAsyncResult BeginInvoke(int 世三专丘万下丕丝世, AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
-
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
-
-		public override void Invoke(int 世三专丘万下丕丝世) { }
-
-	}
-
-	internal static 丅丐不丈丐下丒丝丈[] 丐丏丐丞上七丅三丘; //Field offset: 0x0
-	internal const string 丒世丗世丝世下丗三; //Field offset: 0x0
-	internal const string 七丌万业万丑丌七丘; //Field offset: 0x0
-	internal const string 丝七七不万丂且东且; //Field offset: 0x0
-	internal const string 上丛世丟丆丂丁丕世; //Field offset: 0x0
-	internal const string 丐丕且业且不丁丈丝; //Field offset: 0x0
-	internal const string 七丕丆且下七丒丈丕; //Field offset: 0x0
-	internal const string 一丅下一丂下丂七丂; //Field offset: 0x0
-	private const float 业下专丐与与丛丛业; //Field offset: 0x0
-	private const float 七不丘丗丐丅丈丂业; //Field offset: 0x0
-	internal const string 一且丒丄丅丗丛业与; //Field offset: 0x0
-	internal const string 一丂一丑丛丁丆丘丏; //Field offset: 0x0
-	internal const string 与丅丁丈丅丆下下万; //Field offset: 0x0
-	internal const int 丙且丁丌一丑丕一七; //Field offset: 0x0
-	internal static 丅丐不丈丐下丒丝丈[] 丞七世丘世与丈丂三; //Field offset: 0x8
-	[CompilerGenerated]
-	private static EventHandler 丕丌万丟丟丅与丛东; //Field offset: 0x10
-	internal static readonly String[] 一一丘丆业丄丗一丒; //Field offset: 0x18
-	internal static 不丄万世丌万丞下世 且丐丕万一丞上丑丙; //Field offset: 0x20
-	internal static 与不丕东丕丑丑丒世 丗丆七丏丛三万七上; //Field offset: 0x24
-	private static readonly IDictionary<Int32, String> 世业丞丟丈丝丏丘丑; //Field offset: 0x28
-	private static readonly IDictionary<Int32, String> 丟丟丂丝万丅专丙丘; //Field offset: 0x30
-	internal static readonly IDictionary<Int32, String> 一下且万丆业丁且与; //Field offset: 0x38
-	internal static readonly IDictionary<Int32, String> 丞丌丄丆万下丞且丄; //Field offset: 0x40
-	private static 丅丐不丈丐下丒丝丈 丗一丆丕丂丂丁丏丄; //Field offset: 0x48
-	public static Action<丅丐不丈丐下丒丝丈> OnGameModeChanged; //Field offset: 0x50
-	internal static bool 丅业丞丟丗万丏丁丞; //Field offset: 0x58
-	internal static List<丘专丌丈丁专东丝一> 上丛万丐丒丑丈丄与; //Field offset: 0x60
-	internal static bool 世丄丌丕东丕丌与东; //Field offset: 0x68
-	internal static bool 丄世不丕丕丑丞东东; //Field offset: 0x69
-	internal static bool 丌丘丒丝丂万业不业; //Field offset: 0x6A
-	internal static 与丅丌丒东丆丂丏丂 丝丘丑丒且丗世世东; //Field offset: 0x6C
-	internal static bool 丌丐不世丅丏丌丗七; //Field offset: 0x70
-	internal static 一且下丅丙丂一丒丕 丌丛东丑丅丏专丅世; //Field offset: 0x78
-	internal static readonly string 一丕丏丁上丑丄丒下; //Field offset: 0x80
-	internal static 丌丙三丌三三下丑万 丒丈丘东不且专丟丈; //Field offset: 0x88
-	internal static int 丑丒下丙丑且丒丟业; //Field offset: 0x8C
-	internal static string 丈三万上丂丁不世丞; //Field offset: 0x90
-	internal static readonly string 不丙丐丞丂世七丏东; //Field offset: 0x98
-	internal static readonly string 丄丐丑丛丟专三丗丁; //Field offset: 0xA0
-	internal static readonly string 东丂上丂万丛丘下丘; //Field offset: 0xA8
-	internal static readonly string 丐下丌丟七专丅丛丐; //Field offset: 0xB0
-	internal static readonly string 丗世一不丅丁专丏三; //Field offset: 0xB8
-	internal static readonly string 东丅丄上上业与丏专; //Field offset: 0xC0
-	internal static readonly string 上丂丑丐与七丙丁丕; //Field offset: 0xC8
-	internal static readonly string 丟丝丄三丞下丌丛不; //Field offset: 0xD0
-	internal static readonly string 丝丛一专上丌丅东丁; //Field offset: 0xD8
-	internal static readonly string 上丆东丙三且丌丅丟; //Field offset: 0xE0
-	internal static readonly string 下丐丌丌世丅丒丐万; //Field offset: 0xE8
-	internal static readonly string 丏丅且丕丝且丁丘丞; //Field offset: 0xF0
-	internal static readonly string 不丏丄丈下不丒不业; //Field offset: 0xF8
-	internal static readonly string 专丝上专世不世丒丝; //Field offset: 0x100
-	internal static readonly string 丂丑丁与三丂专世与; //Field offset: 0x108
-	internal static readonly string 与丙三不丘丐上丒一; //Field offset: 0x110
-	internal static readonly string 丐丕丟丘业丒三丞业; //Field offset: 0x118
-	internal static string 丗丙丞不东丒世丅与; //Field offset: 0x120
-	internal static readonly string 丘丛丂丌丟丞丆丆丐; //Field offset: 0x128
-	internal static readonly string 丕丑丌世专丈丈上丗; //Field offset: 0x130
-	internal static readonly string 丗专丁丕丗丝丏丝上; //Field offset: 0x138
-	internal static double 丈丒丕专专七万丘丙; //Field offset: 0x140
-	internal static readonly string 不专丝上丌与万业不; //Field offset: 0x148
-	internal static readonly string 七丏丌丆丄丆丏丛东; //Field offset: 0x150
-	internal static readonly string 不业且世丅丈丈丆三; //Field offset: 0x158
-	internal static readonly string 专世专上丌丘东丌丑; //Field offset: 0x160
-	internal static readonly string 丒丘丗丗丒万丐丌丝; //Field offset: 0x168
-	internal static readonly string 丕东丘丞丕丈丙丅丏; //Field offset: 0x170
-	internal static readonly string 不丆与丞专与丘丅丞; //Field offset: 0x178
-	internal static readonly string 与丌丆丏下丁丛丙且; //Field offset: 0x180
-	internal static readonly string 丈上丟不丕丛丑丏丝; //Field offset: 0x188
-	internal static readonly string 丕业不且丆世业丝丈; //Field offset: 0x190
-	internal static readonly string 七丄下与东与丟丝丟; //Field offset: 0x198
-	internal static readonly string 且丐丞丗专丄丂丝与; //Field offset: 0x1A0
-	internal static readonly string 丞东丄丛丒丌丘三丙; //Field offset: 0x1A8
-	internal static readonly string 不丁丒丄丙丛一业丑; //Field offset: 0x1B0
-	internal static readonly string 与丛丌丙专上丒业丒; //Field offset: 0x1B8
-	internal static readonly string 下业丄七三七丟丁且; //Field offset: 0x1C0
-	internal static readonly string 丏万丙不三上丟上丁; //Field offset: 0x1C8
-	internal static readonly string 丏且丂丝丌丅丆丂丙; //Field offset: 0x1D0
-	internal static readonly string 丟与世专丅丅七不且; //Field offset: 0x1D8
-	internal static readonly string 上东丙下上业丈丑世; //Field offset: 0x1E0
-	internal static readonly string 万丅丝丆七丆与专丕; //Field offset: 0x1E8
-	internal static readonly string 丟丞丒丁丈丌丗业与; //Field offset: 0x1F0
-	internal static readonly string 丅丙世丒丄丁丄七丗; //Field offset: 0x1F8
-	internal static readonly string 丂与丛世东丝下丘业; //Field offset: 0x200
-	internal static readonly string 丁丆与丁世丛丌丘万; //Field offset: 0x208
-	internal static readonly string 丟专丗三丌七丛万丆; //Field offset: 0x210
-	internal static readonly string 丐丘丏丛三专下与丏; //Field offset: 0x218
-	internal static readonly string 丁丄三丄丆丏东与丅; //Field offset: 0x220
-	internal static readonly string 丌业上下业丌三不丈; //Field offset: 0x228
-	internal static readonly string 业与丝丒丏丗丒丌丙; //Field offset: 0x230
-	internal static readonly string 丌不丑一丄与三丌丘; //Field offset: 0x238
-	internal static readonly string 下丅丕三丐专与丅丁; //Field offset: 0x240
-	internal static readonly string 专一下下丐丅丘万专; //Field offset: 0x248
-	internal static readonly string 丙世丕丂丏丐且下七; //Field offset: 0x250
-	internal static readonly string 业专丆丅丅三丂一丐; //Field offset: 0x258
-	internal static readonly string 不丗且丞丆丘专丏丗; //Field offset: 0x260
-	internal static readonly string 上丏丞丞三丑丐东丒; //Field offset: 0x268
-	internal static readonly string 丏世上东丙专世丏丑; //Field offset: 0x270
-	internal static readonly string 丙七丏丛世丆丏丛丄; //Field offset: 0x278
-	internal static readonly string 丕不一丈丟丅丙下丟; //Field offset: 0x280
-	private static readonly string 丑业丗丈上丘世丛上; //Field offset: 0x288
-	internal static readonly string 与丝与丛丆丙丏七七; //Field offset: 0x290
-	internal static readonly string 且下一七丛丗丗世不; //Field offset: 0x298
-	internal static readonly string 下三丈三三丝世与丛; //Field offset: 0x2A0
-	internal static readonly string 七东丅丅与丅业不丌; //Field offset: 0x2A8
-	internal static readonly string 丛丑丙一专丈下丑业; //Field offset: 0x2B0
-	internal static readonly string 丛世丅丐丒东丙丂丄; //Field offset: 0x2B8
-	internal static readonly string 丒七丕丟丞丗丗丘下; //Field offset: 0x2C0
-	internal static readonly string 丘丁丛下丆上与丄丑; //Field offset: 0x2C8
-	internal static readonly string 丙丅丗下一丂丂丆丒; //Field offset: 0x2D0
-	internal static readonly string 丌三东万丒七七不丏; //Field offset: 0x2D8
-	internal static readonly string 丄丐丘与下丙丆专万; //Field offset: 0x2E0
-	internal static readonly string 丕业丐丐一丄丂丁一; //Field offset: 0x2E8
-	internal static readonly string 且丆丞七丄世且丄丒; //Field offset: 0x2F0
-	internal static readonly string 下世丞丒三丅万丛丝; //Field offset: 0x2F8
-	internal static readonly string 东一丅世业丝丕丙丞; //Field offset: 0x300
-	internal static readonly string 丟丑丐丐三下三世七; //Field offset: 0x308
-	internal static readonly string 下丞丟丛丏丌丝丅丅; //Field offset: 0x310
-	internal static readonly string 丕且丕丅业丆丆业专; //Field offset: 0x318
-	internal static readonly string 丙丗下专丛丘且三且; //Field offset: 0x320
-	internal static readonly string 上丙一业丗丘与丁万; //Field offset: 0x328
-	internal static readonly string 专丛丆与丌世上丂东; //Field offset: 0x330
-	internal static readonly string 丟丅业丘丕专三丅一; //Field offset: 0x338
-	internal static readonly string 丕不专业与丘丞丈丗; //Field offset: 0x340
-	internal static readonly string 不东业丗丛七丆丅丌; //Field offset: 0x348
-	internal static readonly string 不丆丁丁丘不万万丐; //Field offset: 0x350
-	internal static readonly string 丄一业世丝世世丙专; //Field offset: 0x358
-	internal static readonly string 万七下丁七丌丐万丂; //Field offset: 0x360
-	internal static readonly string 丘丄丗上下东丞上三; //Field offset: 0x368
-	internal static readonly string 丌丕丕东丟丑丑丁且; //Field offset: 0x370
-	internal static readonly string 万丂丅业丁丁丆下丈; //Field offset: 0x378
-	internal static readonly string 丐丁丆上世丘丄不丄; //Field offset: 0x380
-	internal static string 丆丐丌七丄丄丂七丞; //Field offset: 0x388
-	internal static readonly string 丌一丙丟万丑丘下丄; //Field offset: 0x390
-	internal static readonly string 三丄且丌丁丝丂上世; //Field offset: 0x398
-	internal static readonly string 丒东丏丟丅丟万世丝; //Field offset: 0x3A0
-	internal static string 丈丌丘且丙丙丁与丁; //Field offset: 0x3A8
-	internal static bool 东不丆丑万万东丘万; //Field offset: 0x3B0
-	internal static string 丈丐与丒丒不丛丆丌; //Field offset: 0x3B8
-	internal static string 丑丌世丞一丞丑丝丛; //Field offset: 0x3C0
-	internal static 东丆七下上丙丒丂七 丄东丟丘丈丆与且世; //Field offset: 0x3C8
-	internal static 东丆七下上丙丒丂七 丆丆三一下不三不丟; //Field offset: 0x3D0
-	internal static Action 丘不不专业丘与专不; //Field offset: 0x3D8
-	internal static Action 且一丌丏世上丐与丙; //Field offset: 0x3E0
-	internal static Action<String> 上丗丄一与丘三丏丏; //Field offset: 0x3E8
-	internal static Action 丏丞丄七下不一丞丙; //Field offset: 0x3F0
-	internal static Action 丌丈且丌不丕丄丏丟; //Field offset: 0x3F8
-	internal static Action<Boolean> 丈专丆丈丏丂世不丑; //Field offset: 0x400
-	internal static Action 丆丅业丐丙丘丈专丄; //Field offset: 0x408
-	internal static Action 丄丅丙丅专丛丅丆丂; //Field offset: 0x410
-	internal static Action<万不丝丐丝丘丈且丌> 七七丂丄丁丕七与世; //Field offset: 0x418
-	internal static Action<万不丝丐丝丘丈且丌> 七丐上丈丒与丈丈丕; //Field offset: 0x420
-	internal static Action<String> 丝丁下丆丌丐丙业丂; //Field offset: 0x428
-	internal static Action<万不丝丐丝丘丈且丌> 上丆三一丛丘专丁三; //Field offset: 0x430
-	internal static Action<Object[]> 且丅丝不三丁上丂丈; //Field offset: 0x438
-	internal static Action<Hashtable> 丛丂丑万丁七丅丐丗; //Field offset: 0x440
-	internal static Action 不不一丕三专七丒丐; //Field offset: 0x448
-	internal static Action 丝与丏世七丂且世丝; //Field offset: 0x450
-	private static GameConnect 丏世丑丌且丂业丒世; //Field offset: 0x458
-	internal static int 丈丝丙丂且丟万丌丕; //Field offset: 0x460
-	internal static string 专丘丞且丑丕丒三丑; //Field offset: 0x468
-	private static readonly Version 丌下丟丙且丂世不七; //Field offset: 0x470
-	internal static int 丗丄丆丁丛上不万丛; //Field offset: 0x478
-	private static bool 东不不东丄一丈丏丄; //Field offset: 0x47C
-	private static 丅丂丈丄丆丟专丟万 专丘三且丌丘且一下; //Field offset: 0x480
-	internal static bool 万不丁丏丛丈丒且丟; //Field offset: 0x488
-	internal static bool 丛不丄丛七丈东丛丅; //Field offset: 0x489
-	private bool 丝专丆丗丄业丆丝丘; //Field offset: 0x30
-	private bool 丘三且丞业世七业丁; //Field offset: 0x31
-	private int 丅业丄且丞且丝丌三; //Field offset: 0x34
-	private SceneInfo 丒丂丞丙丑丛专丐丛; //Field offset: 0x38
-	private 一且下丅丙丂一丒丕 丕丟丒东丟丕丗丅上; //Field offset: 0x40
-	private bool 业丁世丐丗三丛世丂; //Field offset: 0x48
-	private String[] 七丈丕丝东专丒丈丟; //Field offset: 0x50
-	private bool 丞与丘丙丌下丄丕不; //Field offset: 0x58
-	private bool 丁丌丘丑东丅七丘万; //Field offset: 0x59
-	private bool 丒万丒丒丐丌与与丛; //Field offset: 0x5A
-	private string 丝东丛上丞三与业与; //Field offset: 0x60
-	private Int32[] 不丝与丈丛与丅上丞; //Field offset: 0x68
-	private Coroutine 丁丄上东丆丂下丐不; //Field offset: 0x70
-
-	internal static event EventHandler 丕丌万丟丟丅与丛东
+	internal static event EventHandler 丛丐丕丆与下一丞业
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	internal static bool 一一东丂丄业丝三丟
+	internal static bool 一丁世丄丟专丙丗丗
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 一三丕丂丕业丏丐丕
+	internal static bool 一丄丝七丗丆丗丄专
 	{
-		internal get { } //Length: 1257
+		 get { } //Length: 128
 	}
 
-	internal static bool 一丙丄世丒丆丘丞专
+	internal static bool 一三丅七丗下丆一东
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 丁下丒万丆与丙丏丘
+	internal static bool 一世丘丂丗丛丌丏丌
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 128
 	}
 
-	internal static bool 丁不万丅丝万上丏丄
+	internal static bool 一丙丒上丈一丒丒丒
 	{
-		internal get { } //Length: 176
-		internal set { } //Length: 128
+		 get { } //Length: 111
 	}
 
-	internal static bool 丁且丘世专丏一丌专
+	internal static bool 一丝丄丏七下丅世丁
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 171
 	}
 
-	internal static bool 丂七下丄不丑上丝东
+	internal static IDictionary<int, string> 丁丈世万丘丗丒丂丙
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 151
 	}
 
-	internal static bool 丂丐丄丘丝业丕丙业
+	internal static bool 丁不丂东丑丌丕下丄
 	{
-		internal get { } //Length: 225
+		 get { } //Length: 230
 	}
 
-	internal static bool 丂丑不三丒丌专丂丛
+	internal static bool 丁丒七丘业七丟不丕
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 七七万业一丄丗丅一
+	internal static bool 丂与丆丄与业与三三
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 七丈丗丘专专与丑丁
+	internal static bool 七下万专丈丅丗丛下
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 176
 	}
 
-	internal static 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万
+	internal static bool 七业丟丙不三丏丘丛
 	{
-		internal get { } //Length: 78
-		internal set { } //Length: 71
+		 get { } //Length: 128
 	}
 
-	internal static bool 七业丕世丗丝丈业丈
+	internal static bool 丄丑七且丗丙下丝丑
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 225
 	}
 
-	internal static bool 丅下丙丅万世丐丆丙
+	internal static 三丌业丏专七丘三丕 丄东专丂下丁三丕三
 	{
-		internal get { } //Length: 305
+		 get { } //Length: 78
+		 set { } //Length: 71
 	}
 
-	internal static bool 丅下业世丗与上丙下
+	internal static bool 丅业丑丄丟与不万东
 	{
-		internal get { } //Length: 230
+		 get { } //Length: 176
 	}
 
-	internal static bool 丆三七丒且丙丒业丏
+	internal static bool 丆一下丟三丆丑下丙
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 丆丐上丌一丌东三丕
+	internal static bool 丆丌丐一不东业一丄
 	{
-		internal get { } //Length: 223
+		 get { } //Length: 305
 	}
 
-	internal static bool 丆专不一专丅丗专专
+	internal static bool 丆丐下丏丛一丙专一
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 128
 	}
 
-	internal static bool 丈丕丕丑与万与七丑
+	internal static GameConnect 丆丐丗丘与丒丟丛万
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 533
 	}
 
-	internal static bool 丈丝一一下丑丙专且
+	internal static bool 万丟丄丆与万丘丟丂
 	{
-		internal get { } //Length: 250
+		 get { } //Length: 496
 	}
 
-	internal static GameConnect 三丄丌丛丏丅与丗丏
+	internal static 丂不丂丒三丟丆下丁 丈七下万不丅下丆一
 	{
-		internal get { } //Length: 533
+		 get { } //Length: 78
+		 set { } //Length: 83
 	}
 
-	internal static bool 上丌丏丆三丝丅与丛
+	internal static bool 丈世丅与不东与专业
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 398
 	}
 
-	internal static bool 上丏一丟下不丏丛三
+	internal static bool 丈丘丞丞不丏丘丄丟
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 上丏丆丑丙丘丂三不
+	internal static bool 三丅丐丆上东丁丏东
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 上业七一丟丟万丌丟
+	internal static bool 三三丈丁丟下东世七
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 128
 	}
 
-	internal static bool 下丂丌丐丛一丑丁丛
+	internal static bool 上丁丄丕与丘丅丈丕
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 176
 	}
 
-	internal static bool 下丈丙世丘丒丕丌丝
+	internal static bool 上丌丟万丛丕一丑丐
 	{
-		internal get { } //Length: 225
+		 get { } //Length: 48
 	}
 
-	internal static bool 丌丄万丘不东三三东
+	internal static bool 丌与丒丆丌丞不丏丄
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 不丟丈世与丏丏东与
+	internal static bool 丌丛丝丟东丑且七丁
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 176
 	}
 
-	internal static bool 丏丌一丌七万一丛丙
+	internal static bool 不丁丝丅世东丅丌丄
 	{
-		internal get { } //Length: 48
+		 get { } //Length: 176
 	}
 
-	internal static bool 丏丏丗丘专与不丆丘
+	internal static bool 不丅上丈不丟丄世三
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 丏丝丂丈丄专丐东丑
+	internal static bool 不丆丆丈丙丁上丌丙
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 128
 	}
 
-	internal static bool 丐与丘三丙丝一丝丗
+	internal static bool 不丈丘丑三丁万丙丛
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 1802
 	}
 
-	internal static bool 丑丆丟三东丝丘丑丛
+	internal static bool 不丟万专三丙丙丙东
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 丑丒三丐丙丑专丝丄
+	internal static bool 与丙丞万丗丏丏世三
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 471
 	}
 
-	internal static bool 丒丒丒上丝专丞丈丏
+	internal static bool 与丛且丅丁丟与丌一
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 128
 	}
 
-	internal static bool 专万丑业三专丂一丅
+	internal static bool 丏一不三丗丂丅东丒
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static IDictionary<Int32, String> 专丐七上东丝丐业丟
+	internal static bool 丏丕丌丝丟与不丈与
 	{
-		internal get { } //Length: 151
+		 get { } //Length: 128
 	}
 
-	internal static 不丄万世丌万丞下世 专且不丌与丑丑丌上
+	internal static bool 丐丁丘世丑世丛丝七
 	{
-		internal get { } //Length: 78
-		internal set { } //Length: 83
+		 get { } //Length: 131
 	}
 
-	internal static bool 丗丅世不丅不丝丞丑
+	private static bool 丐丈丟丂丏丑上东业
 	{
-		internal get { } //Length: 471
+		 get { } //Length: 325
 	}
 
-	internal static bool 丗三专专丛丟专丏丈
+	internal static bool 丐丑七丈下丏丟一丞
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 丗丟丕丘丗丞丞三丒
+	internal static bool 丐专丆三丟不业丒丘
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 250
 	}
 
-	internal static bool 且丁丙丘三丌丑丈东
+	internal static bool 丒七不丌丐丙丈与与
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 且专丒丘一丏世丒丏
+	internal static bool 丒三丝不丟与与且丕
 	{
-		internal get { } //Length: 1802
+		 get { } //Length: 176
 	}
 
-	internal static bool 世丆丑下丂一丟一与
+	internal static bool 丒与丙一且七上丏万
 	{
-		internal get { } //Length: 131
+		 get { } //Length: 128
 	}
 
-	internal static bool 世上丞上丄丄丌业不
+	internal static bool 丒丑丌专丏丘不丕丄
 	{
-		internal get { } //Length: 109
+		 get { } //Length: 176
 	}
 
-	internal static 与不丕东丕丑丑丒世 丘一丒一一丝且业丛
+	internal static bool 专世丅丞丒丞丗七丈
 	{
-		internal get { } //Length: 78
-		internal set { } //Length: 83
+		 get { } //Length: 176
 	}
 
-	internal static bool 丘丒业丂丆丏丘世丞
+	internal static bool 丗不丌专上丒下丘丒
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 176
 	}
 
-	internal static bool 丘丗丟丅丙七丅丑丂
+	internal static bool 丕丁丄与丗丏上丌丅
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 1257
 	}
 
-	internal static bool 丘丘且万丛世下丙七
+	internal static bool 丕丞丏上丞丙万丅丟
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 176
 	}
 
-	internal static bool 丘丛丄丝丅与丗丘丟
+	internal static bool 世丑丗三万丂丂丒丒
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 225
 	}
 
-	internal static bool 丙丄三丘丅丟一七丞
+	internal static bool 世丞丛上业丛不世丞
 	{
-		internal get { } //Length: 128
+		[CompilerGenerated]
+		 get { } //Length: 82
+		[CompilerGenerated]
+		private set { } //Length: 87
 	}
 
-	internal static bool 丙世三东不不丆一丞
+	internal static bool 丘丒丐丗不丄上丁丐
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 176
+		 set { } //Length: 128
 	}
 
-	internal static bool 丙丟丕万世丘一东万
+	internal static bool 丘丕丑丅丂上世三业
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 118
 	}
 
-	internal static bool 丛丆丟丗丏丛业丘丞
+	internal static bool 丙一丙丑丝丌丅丅专
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 丛丝丂丌七丏一丁丂
+	internal static bool 丙丁下丛丗七不专丆
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 109
 	}
 
-	private static bool 东丅丁丆且专东丄专
+	internal static bool 丙丐专丅丘丂丌一丈
 	{
-		private get { } //Length: 325
+		 get { } //Length: 128
 	}
 
-	internal static bool 东万且丙丈丘与不与
+	internal static bool 业一丈世丄丏丌丒丑
 	{
-		internal get { } //Length: 398
+		 get { } //Length: 176
 	}
 
-	internal static bool 东丝丌丞丛丝三丌三
+	internal static bool 业丘丛一丂丞上丌丂
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
-	internal static bool 丝丂丁一三丒一业丄
+	internal static bool 丛下与世一丛一上东
 	{
-		internal get { } //Length: 564
+		 get { } //Length: 118
 	}
 
-	private static bool 丝丄丆丞万丂三专丟
+	internal static bool 丛丛东丅丈丒丞一丑
 	{
-		private get { } //Length: 3
+		 get { } //Length: 128
 	}
 
-	internal static int 丝丗不丒上丘丗世丄
+	internal static bool 丝丈上丞东万丆丛丐
 	{
-		internal get { } //Length: 85
-		internal set { } //Length: 148
+		 get { } //Length: 564
 	}
 
-	internal static bool 丞世丁东丅丝丆且上
+	internal static bool 丝世专丑上专丁丛丕
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 223
 	}
 
-	internal static bool 丟丆丄世三丄丒丛丒
+	internal static 不万丟丗不丞三不下 丝丟丂丛丛丂丅七丏
 	{
-		internal get { } //Length: 171
+		 get { } //Length: 78
+		 set { } //Length: 83
 	}
 
-	internal static bool 丟丑东丘下且丏丗丒
+	internal static bool 丞丝丆丒丕丈丅丒丝
 	{
-		internal get { } //Length: 496
+		 get { } //Length: 128
+	}
+
+	private static bool 丟丏东丗丂丏丞丝丟
+	{
+		 get { } //Length: 3
+	}
+
+	internal static int 丟丛三丙丁下丙丙丏
+	{
+		 get { } //Length: 85
+		 set { } //Length: 148
 	}
 
 	private static GameConnect() { }
@@ -679,27 +694,27 @@ internal class GameConnect : VTableHolder
 
 	private void Awake() { }
 
-	public void JoinToRandomRoom(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, SceneInfo 一世且丅丏丆丒丐丂, String[] 丈丒丆丝七丂丘丌丆 = null, bool 业丝七丏丙丙东丛丑 = false, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null, bool 丕丅丏丅上丙丑与专 = false) { }
+	public void JoinToRandomRoom(三丌业丏专七丘三丕 万上专东丝上下丐丆, SceneInfo 丘业万丙丞与丐丂丏, string[] 一丐下三东丒丑世丕 = null, bool 下专丅丙三丄丂丅丝 = false, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞 = null, bool 一且丄丆三不万且丆 = false) { }
 
-	public void JoinToRandomSiegeRoom(string 丕丕专万专丘丗丕业, String[] 丈丒丆丝七丂丘丌丆 = null, bool 业丝七丏丙丙东丛丑 = false) { }
+	public void JoinToRandomSiegeRoom(string 业丗丅一丌且一丌丆, string[] 一丐下三东丒丑世丕 = null, bool 下专丅丙三丄丂丅丝 = false) { }
 
 	private void OnConnectedToMaster() { }
 
 	private void OnConnectedToPhoton() { }
 
-	private void OnConnectionFail(DisconnectCause 世三专丘万下丕丝世) { }
+	private void OnConnectionFail(DisconnectCause 丞丅丞丞且丛东七丝) { }
 
 	private void OnCreatedRoom() { }
 
-	private void OnCustomAuthenticationFailed(string 丂业丁丄丁丛上丅丈) { }
+	private void OnCustomAuthenticationFailed(string 七丈丏丝一丅丕丑上) { }
 
-	private void OnCustomAuthenticationResponse(Dictionary<String, Object> 专丂业七三万东三且) { }
+	private void OnCustomAuthenticationResponse(Dictionary<string, object> 丁丂丈万且丂不丟丌) { }
 
 	private void OnDestroy() { }
 
 	private void OnDisconnectedFromPhoton() { }
 
-	private void OnFailedToConnectToPhoton(DisconnectCause 世三专丘万下丕丝世) { }
+	private void OnFailedToConnectToPhoton(DisconnectCause 丞丅丞丞且丛东七丝) { }
 
 	private void OnJoinedLobby() { }
 
@@ -707,281 +722,289 @@ internal class GameConnect : VTableHolder
 
 	private void OnLeftRoom() { }
 
-	public void OnMasterClientSwitched(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	public void OnMasterClientSwitched(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
-	private void OnPhotonCreateRoomFailed(Object[] 丝丌丌丆专丄丝业丈) { }
+	private void OnPhotonCreateRoomFailed(object[] 三丅丞丐丗丑丞丙丈) { }
 
-	private void OnPhotonCustomRoomPropertiesChanged(Hashtable 丄丛丅万三三丌丐不) { }
+	private void OnPhotonCustomRoomPropertiesChanged(Hashtable 丛与丂丒丐丝专丅业) { }
 
-	private void OnPhotonJoinRoomFailed(Object[] 丝丌丌丆专丄丝业丈) { }
+	private void OnPhotonJoinRoomFailed(object[] 三丅丞丐丗丑丞丙丈) { }
 
-	public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	public void OnPhotonPlayerConnected(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
-	public void OnPhotonPlayerDisconnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	public void OnPhotonPlayerDisconnected(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
-	public void OnPhotonPlayerPropertiesChanged(Object[] 丗丁一丞丞丒丐上且) { }
+	public void OnPhotonPlayerPropertiesChanged(object[] 丛世不丅丂丗与丁专) { }
 
-	private void OnPhotonRandomJoinFailed(Object[] 丝丌丌丆专丄丝业丈) { }
+	private void OnPhotonRandomJoinFailed(object[] 三丅丞丐丗丑丞丙丈) { }
 
 	private void OnReceivedRoomListUpdate() { }
 
-	public void SetGameConnectProperty(string 丝丂七一丈丏三丅丙) { }
+	public void SetGameConnectProperty(string 丞丘万专丏丏丐世上) { }
 
-	internal static GameConnect 一世丝东丒与丗且丘() { }
+	internal static bool 一一丑丟七丐不且上() { }
 
-	internal static bool 丁丁丌七不三丏东且() { }
+	internal static void 一丂三丞丛丝万丂下(int 一丈丝丗与丌七丛丈, string 下上下东业三且与丗 = "", bool 丙不丝丘万丌丞丟上 = false) { }
 
-	internal static bool 丁丄丄丅丄丒丒世业(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
+	internal static bool 一丄丆丒丐不丗七不() { }
 
-	internal static bool 丁丕丌与丕丅丐且上() { }
+	internal static bool 一万丂丑丏且专丙丗() { }
 
-	private static string 丁丕丗丟丏世东丄上() { }
+	internal static 一丟下丝丑世万丂万 一下丅丕世业丆丞丟(ModificatorType 丝下专丂下与丛东丏) { }
 
-	internal static void 丁丘丂下不丒丅丞丘(string 丈下世与丞丆丛丐丈, int 且丝与丛丄丄三丆丈, int 丏丟丅丝丙东三不丌, int 与与丞万七不且丏一, 七丂丐丁丑七丕万下 丟丂丌东且业业丒业, 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, bool 万上东上丌专专丈丗 = false, bool 丝丅丂丟与且丆丗丐 = true, String[] 丈丒丆丝七丂丘丌丆 = null, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null, int 丅专且丘丕丘三三丁 = 0, int 丛世丌丞丏丂丑且丟 = 1, string 丟世万丅丟丛七丂丕 = "", string 丟东上丁且丄丒丟与 = "") { }
+	internal static bool 一丝上一不丛丛一丕(三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	internal static void 丁丘丂下不丒丅丞丘(string 丈下世与丞丆丛丐丈, int 丏丟丅丝丙东三不丌, 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, bool 万上东上丌专专丈丗 = false, bool 丝丅丂丟与且丆丗丐 = true, int 丅专且丘丕丘三三丁 = 0, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null, String[] 丈丒丆丝七丂丘丌丆 = null, int 丛世丌丞丏丂丑且丟 = 1, string 丟世万丅丟丛七丂丕 = "", string 丟东上丁且丄丒丟与 = "") { }
+	private static bool 一丞丝丕丗与丝与丛() { }
 
-	internal static bool 丁丘丟不且丅世万丅() { }
+	internal static bool 丁丏一七上万丂丅世() { }
 
-	[IteratorStateMachine(typeof(丒万丏与丂丂不丝万))]
-	private IEnumerator 丂丈一丛业丄不不万(SceneInfo 丕丁丕丏丒丏下业丒) { }
+	internal static bool 丁业上专丈业丝丂丈(三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	private static int 丂丈丘丈丛丕万上一(int 业上业一丝不丞万且) { }
+	internal static bool 丂一一丆世丅上丒丗() { }
 
-	private static string 丂丌丁丞丘一丅丝丞(丗丑丆东丑世不丆丛 丛下一丗一丆丕七丗) { }
+	internal static bool 丂丐丛与不且丝丂下() { }
 
-	internal static int 七丂一丟上东下丗丙(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
+	internal static bool 丂丑世丙专业丑丗丂() { }
 
-	internal static bool 七七万且丐下丛丙丅() { }
+	internal static SceneInfo 丂专丒业丒东丘丄一(三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	internal static bool 七丌东丂丄丅一下三() { }
+	internal static bool 丂丕丐且与丐丑专丒() { }
 
-	internal static bool 七丌丟丝丒东丁一丑() { }
+	internal static bool 丂东丐丙上丝丕丅上() { }
 
-	internal static bool 七丏丞丒世丈丈丅丛() { }
+	internal static void 丂丝丘上丆丏丟丅丂(三丌业丏专七丘三丕 丁丗世下七丒丑丏丒) { }
 
-	internal static bool 七丛丏且与丗且丘丗() { }
+	private static void 七丆丞丌不下七一东(int[] 丗丏丈丗与丄丆丂上, 三丌业丏专七丘三丕 丄东专丂下丁三丕三, int 一丑世丄东丝丛丒一, bool 丏丆丞丕丂丄丙丐万 = true, string[] 一丐下三东丒丑世丕 = null, bool 下专丅丙三丄丂丅丝 = false, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞 = null, bool 一且丄丆三不万且丆 = false) { }
 
-	internal static bool 丄世丒一丂丄专三一() { }
+	internal static bool 七万不丛一丐专业丟(三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	internal static bool 丅一丂丞丛丏丟丒丙() { }
+	internal static bool 七下丘丝丘丒丒专丛() { }
 
-	private static string 丅丁丅业丅七且丞丆(Int32[] 一丏与丂丐上下丟三) { }
+	internal static bool 七且丌与世三万丘丅() { }
 
-	internal static bool 丅万丆业万一下与世() { }
+	internal static bool 丄七丝丈丛上丗丙与() { }
 
-	internal void 丅三东下东丕与七专() { }
+	internal static int 丄万丅世与丏一丙丒(三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	internal static void 丅丑丏丄丗下上丕丌(string 丈下世与丞丆丛丐丈, bool 与丘丙世丛丛丞丂上, bool 丆七丂丑丟世万丄丈, int 丒丈丟且专业丈三且, Hashtable 三上丕丘丁东丂七东, String[] 不东丅丟上丑一丏丟, bool 万上东上丌专专丈丗, 七丂丐丁丑七丕万下 丟丂丌东且业业丒业, bool 丕不丑丂三丏丛丝业 = true, String[] 丈丒丆丝七丂丘丌丆 = null, bool 业丂业专东丐丅丂丗 = false) { }
+	internal static bool 丄丌且丈丛世丛丟业() { }
 
-	internal static bool 丅东丒丂丌丄丅丘不() { }
+	internal static bool 丄丗丟丟且三丑不且() { }
 
-	internal static int 丆七丂丂七丙丝丗与() { }
+	internal static 丂不丂丒三丟丆下丁 丄世丏东丂下丐丟上() { }
 
-	internal static int 丆七丘一丁丐专丑丞() { }
+	internal static bool 丅丅专与丙丘一丌丂() { }
 
-	internal static bool 丆上与丕丗丗丅业丏() { }
+	internal static bool 丅上下万东丝丘丒下() { }
 
-	internal static SceneInfo[] 丆与一丕丅上七丗丝(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }
+	internal static void 丅专万且丌丘且七丞(bool 丁丗世下七丒丑丏丒) { }
 
-	internal static bool 丆丏丒丅丆丞丟丙丆() { }
+	private static int 丆丌丟与丒丄丆丌丑(int 丟丅丞丅业万丞万一) { }
 
-	internal static bool 丆业丂丁丁丕一丝七() { }
+	internal static void 丆且丏丅业万丁七丒(不万丟丗不丞三不下 丁丗世下七丒丑丏丒) { }
 
-	internal static void 丆丝且丆丞丒丕一专(Dictionary<丅丐不丈丐下丒丝丈, 三丙丐万丁丅且丌丄[]> 丗丒丞上丘丄三丁业) { }
+	internal static int 万丆丐业丁丕丕三丈(三丌业丏专七丘三丕 万上专东丝上下丐丆, int 丟丅丞丅业万丞万一 = -1) { }
 
-	internal static bool 丆丟不下丈东丅丈丐() { }
+	internal static bool 丈一七丝丞丘丝丟丈() { }
 
-	internal static bool 万一丟且丈东三丕专() { }
+	internal static bool 丈上三世丙不丗世丏() { }
 
-	internal static bool 万丆万万丁一三不丘(int 丑且丑丛丗丐丛丘丂) { }
+	internal static IDictionary<int, string> 丈丌丝丕世七丟丕丞() { }
 
-	private static bool 万丈专丅丛一丛丛丆() { }
+	internal static int 丈丘东丞东丘丙丑万() { }
 
-	internal static bool 万上七丐丛与丘上丅() { }
+	internal static bool 丈丙丟下丟丝业上丐() { }
 
-	internal static bool 万丌三丞丐丕丝万丟() { }
+	internal static bool 三三东业丄万丒丙一(三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	internal static bool 万专下且业下丐三与() { }
+	private static int 三上丛三丙丂丂七万(int 丟丅丞丅业万丞万一) { }
 
-	internal static 丅丐不丈丐下丒丝丈 万丗与东下丟丘丑专() { }
+	internal static bool 三业且万丛丑世不丌() { }
 
-	internal static bool 万丝丏不丒丟丁业丅() { }
+	internal static bool 三丞丏三丙一丙丄丕() { }
 
-	internal static bool 丈丐七东丏下业下下() { }
+	internal static bool 上丅丅丕东与丟丂丕() { }
 
-	internal static int 丈丙丒与专丅与丏三(int 业上业一丝不丞万且 = -1, bool 丟丆丄世三丄丒丛丒 = false) { }
-
-	private static SceneInfo 三丅丂不丗丈丞万三(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞) { }
-
-	internal static bool 三丈丟一业丄丑丅丘() { }
-
-	internal static bool 三丐丐丐七下丕七丈(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
-
-	internal static bool 三丒丆业丈世丂丌丈() { }
-
-	internal static 与不丕东丕丑丑丒世 三且丗丂万丈一丌丙() { }
-
-	private static string 上丐不丅丁且丐丒丑(bool 丆且丟丅三丞丕一丄) { }
-
-	internal static int 上世丆七东丁丙万不(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, int 业上业一丝不丞万且 = -1) { }
-
-	internal static bool 上业丁丄丗丈三丌与() { }
-
-	internal static bool 上东丕丝丂丆丞丞东() { }
-
-	private static int 下丌丝丆丅丆七万业(int 业上业一丝不丞万且) { }
-
-	internal static bool 下东且丕丒丛丘丛丘() { }
+	internal static bool 上丅东丂下丝丆上七() { }
 
 	[CompilerGenerated]
-	internal static void 丌丂丌丛且丆丏三丟(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	private static void 上丆丞与业丞世下丐(bool 丁丗世下七丒丑丏丒) { }
 
-	internal static SceneInfo 丌七丗万丄与丏丞丟(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
+	internal static bool 上且丒丟上不丌专且() { }
 
-	internal static Int32[] 丌丙丏丞丑丙业七丑(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }
+	internal static int[] 下丆丅且丄且丙三专(三丌业丏专七丘三丕 丄东专丂下丁三丕三) { }
 
-	internal static bool 丌丟且丞丆专下丄丂() { }
+	internal static bool 下丆丟丄且东专丏丆() { }
 
-	internal static bool 不一丘丘丞丝丗丆七() { }
+	internal static bool 下丏七世丙业业业丘(bool 东丘丞丕上丒丈丐东, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞, bool 一且丄丆三不万且丆) { }
 
-	internal static bool 不丂丗丝丆万丏丛七() { }
+	internal static bool 下丏七世丙业业业丘(int 专东丘丙丂东一丄丘, bool 东丘丞丕上丒丈丐东, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞, bool 一且丄丆三不万且丆, bool 丈丘丒不世丒且丞丝 = false) { }
 
-	private static int 不丈丆丞下丑且与丂(丗丑丆东丑世不丆丛 丛下一丗一丆丕七丗) { }
+	internal static bool 下且丙且丟专万丐专() { }
 
-	internal static void 不不丌丛丂丐世七七(bool 丒丂丐丘丂三丅丐丕) { }
-
-	internal static void 不丙丑世专下丒丈丞(int 且丝与丛丄丄三丆丈, string 丈下世与丞丆丛丐丈 = "", bool 万上东上丌专专丈丗 = false) { }
-
-	internal static bool 与丆丛万丈七丆丆丟(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, ref List<SceneInfo>& 丟丛上丗三丒丗丘丁, bool 业世丁丏丅丈丝世业 = false) { }
-
-	internal static void 与丙丈丝丞世丝且丟(SceneInfo 一世且丅丏丆丒丐丂 = null, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null) { }
-
-	internal static bool 与丝丛专下七丈世丟() { }
-
-	internal static bool 与丞丐丐丝丆上丐三() { }
-
-	internal static bool 丏万三下丞丏丌丝三() { }
-
-	internal static bool 丏丈丄丈丙专丌丆丙() { }
-
-	internal static SceneInfo 丏不丘丏丛丆且丐丏(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
-
-	internal static bool 丐下丒丕丕丟七丌且() { }
-
-	internal static void 丐丕上丁七且丟丒丌(不丄万世丌万丞下世 丒丂丐丘丂三丅丐丕) { }
-
-	internal static bool 丑下丁丄且丐东世三() { }
-
-	internal static int 丑不丏世丂下七与三() { }
-
-	internal static bool 丑丟丈东丅丐不丙丑(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, int 丕丗丁丑一丄丕丏丁 = -1) { }
-
-	internal static bool 丑丟丈东丅丐不丙丑(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, SceneInfo 一世且丅丏丆丒丐丂 = null) { }
-
-	internal static void 丒丈丌与业七丒丙三() { }
-
-	internal static void 丒上丗丕丙与丈丒业() { }
-
-	internal static bool 丒丐丆丅丆丈丌丆七() { }
-
-	private static void 丒丙丝上世丟丙丏丑() { }
-
-	internal static bool 丒丞丘东丒上丞丏东() { }
-
-	internal static int 专丄丅丈丟丈世不丒(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, bool 丞丒丕万丝上世丑上 = false) { }
-
-	internal static bool 专丏丙丛丂丞丏丁且() { }
-
-	internal bool 专丐丘丘上丟丛丆不() { }
-
-	internal static bool 专丒丆丙丄丙与且与() { }
-
-	internal static bool 专且丌三丄下世东丂() { }
-
-	internal static bool 专业丙丆一且丌丛下() { }
-
-	private static string 丗丅万且丞丟丒丒世(Int32[] 一丘不专丆丄与丐丌, 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, int 丕丅丏丅上世万不丈, bool 业丝七丏丙丙东丛丑 = false, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null, int 丁丅丂丌丄下且专丆 = 0) { }
-
-	internal static bool 丗上丑世下业丟丟丏(bool 丆且丟丅三丞丕一丄, bool 丆丕丈丌丞丄与丆业) { }
-
-	internal static void 丗丕丒丞上下丂三丝(丅丐不丈丐下丒丝丈 丄丈丟东一丞丈下丞) { }
-
-	internal static void 丗世三丒下丑丄丄世(int 丒丂丐丘丂三丅丐丕) { }
-
-	internal static bool 且丛一丏万丏一且世() { }
-
-	internal static bool 且丝一丒且七业丘七(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
-
-	internal static bool 且丝一丒且七业丘七() { }
-
-	internal static bool 丕七万丁丙下业三丅() { }
-
-	internal static 不丄万世丌万丞下世 丕丈东丗丐丞丛丗不() { }
-
-	internal static bool 丕不丟专东专丛丛专() { }
-
-	internal static bool 丕丗万东丌世丅世丝() { }
-
-	internal static IDictionary<Int32, String> 丕丕上丂丒丆丕三业() { }
-
-	internal static bool 丕丟丑丐丁与丏丙三() { }
-
-	internal static bool 世丒专丏丗世丑丁丞() { }
-
-	internal static bool 丘丈丌丟下业丅丙七() { }
-
-	internal static bool 丘三业丌不一上丕三(bool 丆丕丈丌丞丄与丆业, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞, bool 丕丅丏丅上丙丑与专) { }
-
-	internal static bool 丘三业丌不一上丕三(int 丑且丑丛丗丐丛丘丂, bool 丆丕丈丌丞丄与丆业, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞, bool 丕丅丏丅上丙丑与专, bool 丆丑丅万丌且丂丗一 = false) { }
+	internal static bool 下丙丐丆丑业且与丞() { }
 
 	[CompilerGenerated]
-	internal static void 丘丙丙丈丙丅丕丞丆(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 下东丞与与世丘丘丟() { }
 
-	private static void 丘丛丈上丑且丅与且(string 丕丕专万专丘丗丕业, bool 丑下丈东不丘三丈万, bool 丆上丕丆世七东丟三, String[] 丈丒丆丝七丂丘丌丆 = null, bool 业丝七丏丙丙东丛丑 = false) { }
+	internal static bool 下丞丙三丗上下东丅() { }
 
-	internal static bool 丘东丅万不与三丟丈() { }
+	internal static bool 丌丈丑丐三丆三丁丛() { }
 
-	internal static bool 丙丆丘丈与下丘丝丙() { }
+	internal static bool 丌上丘七丘丁丘一万() { }
 
-	private void 丙丑丛丌丘丈丕丛丞() { }
+	internal static bool 丌丌丘与丐丗七三丁() { }
 
-	internal static void 丙丗丈丛丙丕上七丁(与不丕东丕丑丑丒世 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 丌丐丆丐丐丏丒丟丁() { }
 
-	internal static bool 丙丟丝丂不丝丆三丟() { }
+	private static string 丌世丄丑上与丈丛丝(bool 一丟丄丑丘丙丞上上) { }
 
-	internal static bool 业一丞丈丘丗七万业() { }
+	internal static bool 丌东下丒丐丐丘丞丞() { }
 
-	internal static int 业丆与东万丑丁丛万() { }
+	internal static bool 不丁丄丛万丌东三不() { }
 
-	private static bool 业丛丝丁丑丕丂下东() { }
+	internal static void 不万专丕丅丄丟一东(SceneInfo 丘业万丙丞与丐丂丏 = null, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞 = null) { }
 
-	internal static bool 丛丅丁业丑且世世三(float 专丈丛丝世丂丐丈丐, bool 丝丕丈下丐丌三丙丅) { }
+	internal static bool 不丑丟丐丕丅且专丙(bool 一丟丄丑丘丙丞上上, bool 东丘丞丕上丒丈丐东) { }
 
-	internal static bool 丛丅丑丄东业丞与丙(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
+	internal static SceneInfo 不丛不上东丅丗丁丘(三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	internal static bool 丛丕且一丐丄业丅专() { }
+	internal static bool 与丆丏业不且丄世丘() { }
 
-	internal static bool 丛丙丗上三丑丙丑丑() { }
+	internal static bool 与丈丈万世世丙专丒() { }
 
-	internal static bool 丛丞下三世丐丛丂上() { }
+	internal static bool 与下丘专丒丈且专三() { }
 
-	internal static void 东一丏丅丟丌丌丆丛(丅丐不丈丐下丒丝丈 丒丂丐丘丂三丅丐丕) { }
+	internal static void 与丑丞上丘丅丁东专(Dictionary<三丌业丏专七丘三丕, 且丆与七丂丑专丅万[]> 丌丞东东丅东丄丏与) { }
 
-	private static void 东丁业丛三且丌丈丝(Int32[] 一丘不专丆丄与丐丌, 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, int 丕丅丏丅上世万不丈, bool 丟丛与丟丝丏丙丕与 = true, String[] 丈丒丆丝七丂丘丌丆 = null, bool 业丝七丏丙丙东丛丑 = false, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null, bool 丕丅丏丅上丙丑与专 = false) { }
+	internal static void 丏丆丕世丁不上世丙(丂不丂丒三丟丆下丁 丁丗世下七丒丑丏丒) { }
 
-	internal static bool 东丒丂丌丏不专上世() { }
+	internal static bool 丏上世丟且丛丂丗丆() { }
 
-	internal static bool 丝三丛丘专丏万与丄() { }
+	[IteratorStateMachine(typeof(丕世丗业七丛丛丙丒))]
+	private IEnumerator 丏丌且丁且丗不丄七(SceneInfo 丑一业丅丝丏七丄丈) { }
 
-	internal static bool 丝与下丅丄与丟丒丝(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
+	internal static void 丏丛上专上丗丌丗丆(string 下上下东业三且与丗, bool 与下一丟丌下丂丆业, bool 丑丙丅专丒丆丅上丘, int 丂丈专上丞与丐丒丞, Hashtable 世丁丆东东七丛三丗, string[] 丛丒丆丑丗七丒丙且, bool 丙不丝丘万丌丞丟上, 丈上七上丙丙丂丂世 丁业三丗与丏与业丘, bool 丒与丂丈不三专业丙 = true, string[] 一丐下三东丒丑世丕 = null, bool 丄与丕七丑丄东不不 = false) { }
 
-	internal static bool 丞丄下丐丘丘丘丄丑() { }
+	internal static bool 丏东一丛丂七丐丑万() { }
 
-	internal static 丘专丌丈丁专东丝一 丞丈七丘丈丗丛上丆(ModificatorType 丟丆丆丐丝丙万丑且) { }
+	private static SceneInfo 丐丆一丏下丘丝业丄(三丌业丏专七丘三丕 万上专东丝上下丐丆, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞) { }
 
-	internal static int 丞丏丅丟丑丝万不七(int 三丈东丈一丙万东丅) { }
+	internal static bool 丐专三丐一万业不丟() { }
 
-	internal static bool 丟三丛业丆丛且业丘() { }
+	internal static int 丐专三丘丁一不上东() { }
+
+	private static string 丑丄丒上丒丅丒丌专() { }
+
+	internal static SceneInfo[] 丒丁东丄三丟丕专丘(三丌业丏专七丘三丕 丄东专丂下丁三丕三) { }
+
+	internal static bool 专业三丁丂且上东丐() { }
+
+	internal bool 专丞一丌上丝丆丕丅() { }
+
+	private static string 丗下丐专丐下丕丕丙(七丂丕下三丈业丑丌 上专丅丆丈专丆丂丈) { }
+
+	internal static int 丗丒丂丆丗丛一丝丘() { }
+
+	private static int 丗丞不且与丏丘七丑(七丂丕下三丈业丑丌 上专丅丆丈专丆丂丈) { }
+
+	internal static bool 且丁一丛丆丞丕丟丟(三丌业丏专七丘三丕 万上专东丝上下丐丆, SceneInfo 丘业万丙丞与丐丂丏 = null) { }
+
+	internal static bool 且丁一丛丆丞丕丟丟(三丌业丏专七丘三丕 万上专东丝上下丐丆, int 三万丕一丗上下业世 = -1) { }
+
+	internal static void 且丈专丝与东丂下专(int 丁丗世下七丒丑丏丒) { }
+
+	internal static GameConnect 且三上东一与上丝丂() { }
+
+	private static string 且下专丒丝丛丁丅与(int[] 丆与丘七万与丘业丒) { }
+
+	internal static bool 且下丞七下丞丄东丝() { }
+
+	internal static void 且丌丌丒丅业不丑丛(三丌业丏专七丘三丕 万丌世丘上上专专丛) { }
+
+	internal static bool 且丑丁丂不业业丝丝() { }
+
+	internal static void 丕丁不万丒一丁丗丈() { }
+
+	internal static bool 丕上丄丕丟丌丛丒丌() { }
+
+	private static void 世上丝丗丑丅丂七丒(string 业丗丅一丌且一丌丆, bool 世丄万丈丄丒七丙丒, bool 丅丞丏专丄丗世不丁, string[] 一丐下三东丒丑世丕 = null, bool 下专丅丙三丄丂丅丝 = false) { }
+
+	internal static bool 世上丞且业丛上丂七() { }
+
+	internal static int 世丕不丟丂丆丏与丝(三丌业丏专七丘三丕 万上专东丝上下丐丆, bool 丘丗丝上丈且与丘东 = false) { }
+
+	internal static bool 丘丄专三丄世丛丗丂(float 丁七丂丈世丂丝丕丕, bool 丑丝三丙丒丘上丟上) { }
+
+	internal static bool 丙丆丒丑丆丂三丑世() { }
+
+	internal static bool 丙丈七丑丑丐丙不三() { }
+
+	internal static bool 丙不世丅丞东丏丂丑() { }
+
+	internal void 丙丏与丄丙且且丄丛() { }
+
+	[CompilerGenerated]
+	internal static void 丙丒三丒丟下丆东丗(EventHandler 丁丗世下七丒丑丏丒) { }
+
+	internal static bool 丙丞丐丑与上与与丄() { }
+
+	internal static bool 业一下丝丕丐丆下丞(三丌业丏专七丘三丕 丄东专丂下丁三丕三, ref List<SceneInfo> 下丛丏且丒丕丄丒丕, bool 三丁丌七丞丅丙丗丈 = false) { }
+
+	private void 业丄丁业七丂丈丝业() { }
+
+	internal static 不万丟丗不丞三不下 业丆丄专与丌丛丆丅() { }
+
+	internal static bool 业丆万东一下与丅丅() { }
+
+	internal static bool 业下丁一世万丘丞万() { }
+
+	internal static 三丌业丏专七丘三丕 业下且丗丂上丐丂三() { }
+
+	internal static bool 业丑丟丝不丑丆世业() { }
+
+	[CompilerGenerated]
+	internal static void 业丒丕专丌丒丆丁丝(EventHandler 丁丗世下七丒丑丏丒) { }
+
+	internal static bool 丛丒丗丒丟丝丒丌丑() { }
+
+	internal static void 丛丒丘与丙丙且丙丘() { }
+
+	private static bool 丛专丗且专丆丛丑下() { }
+
+	internal static int 丛丗丙丟丏丏七丗丘() { }
+
+	internal static int 东三专东且三七丑丁(int 丟丅丞丅业万丞万一 = -1, bool 一丝丄丏七下丅世丁 = false) { }
+
+	internal static bool 东丝丐不丁且丑一丛() { }
+
+	internal static bool 丝丂东丐丞万丁丛丈() { }
+
+	internal static bool 丝万万丐专丁丒丆丈() { }
+
+	internal static bool 丝万万丐专丁丒丆丈(三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
+
+	private static string 丝与丐丂七世三上丂(int[] 丗丏丈丗与丄丆丂上, 三丌业丏专七丘三丕 丄东专丂下丁三丕三, int 一丑世丄东丝丛丒一, bool 下专丅丙三丄丂丅丝 = false, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞 = null, int 丞世专丅丟丒丛丁丞 = 0) { }
+
+	private static void 丝丐丙丆丁业丗丟世() { }
+
+	internal static bool 丝丛丝丄丕丘丒丁丌() { }
+
+	internal static bool 丞丁丄专丝世丈下七() { }
+
+	internal static bool 丞七丏上丂丑丏下丈(int 专东丘丙丂东一丄丘) { }
+
+	internal static bool 丞丈丞丗丅不上专丙() { }
+
+	internal static int 丞东丄丌丂丝丟业丁(int 丝专丗上丁丟丅丏丅) { }
+
+	internal static bool 丟上丄丒丌丐丘丝东() { }
+
+	internal static bool 丟丌丂丛丒一丙丄东() { }
+
+	internal static bool 丟丌丞东丝丄不丑丒() { }
+
+	internal static void 丟丒下三丑丂丁丘丙(string 下上下东业三且与丗, int 三丙丘不丁丑三丞丛, 三丌业丏专七丘三丕 丄东专丂下丁三丕三, bool 丙不丝丘万丌丞丟上 = false, bool 不丑丘丒丘丈丗丗丐 = true, int 丙丟丆丒东丁东丟一 = 0, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞 = null, string[] 一丐下三东丒丑世丕 = null, int 丘与业丗万世东丙三 = 1, string 与丑丟丙三丕丛丒且 = "", string 下万丅丙且且一业专 = "") { }
+
+	internal static void 丟丒下三丑丂丁丘丙(string 下上下东业三且与丗, int 一丈丝丗与丌七丛丈, int 三丙丘不丁丑三丞丛, int 丂丝不丙丙丅丏专三, 丈上七上丙丙丂丂世 丁业三丗与丏与业丘, 三丌业丏专七丘三丕 丄东专丂下丁三丕三, bool 丙不丝丘万丌丞丟上 = false, bool 不丑丘丒丘丈丗丗丐 = true, string[] 一丐下三东丒丑世丕 = null, 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞 = null, int 丙丟丆丒东丁东丟一 = 0, int 丘与业丗万世东丙三 = 1, string 与丑丟丙三丕丛丒且 = "", string 下万丅丙且且一业专 = "") { }
 
 }

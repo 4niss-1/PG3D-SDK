@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements.StyleSheets;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal static class StyleSheetColor
 {
-	private static Dictionary<String, Color32> s_NameToColor; //Field offset: 0x0
+	private static Dictionary<string, Color32> s_NameToColor; //Field offset: 0x0
 
 	private static StyleSheetColor() { }
 

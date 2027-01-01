@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters.Y"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters"sv, "method"sv, "DHPublicKeyParameters"sv, "public DHPublicKeyParameters(BigInteger y, DHParameters parameters) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters"sv, "method"sv, "DHPublicKeyParameters"sv, "public DHPublicKeyParameters(BigInteger y, DHParameters parameters, DerObjectIdentifier algorithmOid) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters"sv, "method"sv, "Equals"sv, "protected bool Equals(DHPublicKeyParameters other) { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters"sv, "method"sv, "get_Y"sv, "public BigInteger get_Y() { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DHPublicKeyParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 22, -1},
 }};
 }

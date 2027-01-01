@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Tls/TlsDeflateCompression.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "TlsDeflateCompression"sv, "public class TlsDeflateCompression : TlsCompression"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "class"sv, "DeflateOutputStream"sv, "internal class DeflateOutputStream : ZOutputStream"sv, ""sv, 5, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "class"sv, "DeflateOutputStream"sv, "protected class DeflateOutputStream : ZOutputStream"sv, ""sv, 5, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression.DeflateOutputStream"sv, "method"sv, "DeflateOutputStream"sv, "public DeflateOutputStream(Stream output, ZStream z, bool compress) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression.DeflateOutputStream"sv, "method"sv, "Flush"sv, "public virtual void Flush() { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression.DeflateOutputStream"sv, "method"sv, "Flush"sv, "public override void Flush() { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "field"sv, "LEVEL_NONE"sv, "public const int LEVEL_NONE; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "field"sv, "LEVEL_FASTEST"sv, "public const int LEVEL_FASTEST; //Field offset: 0x0"sv, ""sv, 15, 0},
     {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "field"sv, "LEVEL_SMALLEST"sv, "public const int LEVEL_SMALLEST; //Field offset: 0x0"sv, ""sv, 16, 0},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "field"sv, "zOut"sv, "protected readonly ZStream zOut; //Field offset: 0x18"sv, ""sv, 19, 24},
     {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "method"sv, "TlsDeflateCompression"sv, "public TlsDeflateCompression() { }"sv, ""sv, 21, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "method"sv, "TlsDeflateCompression"sv, "public TlsDeflateCompression(int level) { }"sv, ""sv, 23, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "method"sv, "Compress"sv, "public override Stream Compress(Stream output) { }"sv, ""sv, 25, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "method"sv, "Decompress"sv, "public override Stream Decompress(Stream output) { }"sv, ""sv, 27, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "method"sv, "Compress"sv, "public virtual Stream Compress(Stream output) { }"sv, ""sv, 25, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDeflateCompression"sv, "method"sv, "Decompress"sv, "public virtual Stream Decompress(Stream output) { }"sv, ""sv, 27, -1},
 }};
 }

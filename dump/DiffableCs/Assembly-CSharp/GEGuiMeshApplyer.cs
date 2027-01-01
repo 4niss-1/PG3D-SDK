@@ -8,25 +8,25 @@ public class GEGuiMeshApplyer : GEGuiApplyer
 	[HideInInspector]
 	[SerializeField]
 	private MeshFilter meshFilter; //Field offset: 0x70
-	private Mesh 业丈一丛丏丏丞丐丂; //Field offset: 0x78
-	private bool 东三丕丁万且丝丙与; //Field offset: 0x80
+	private Mesh 丐万丁丄丝丝东丁丆; //Field offset: 0x78
+	private bool 丈与七丕丈丌丒三丆; //Field offset: 0x80
 
-	private Mesh 丈丕丄丟世丞丄七丟
+	private Mesh 丟丆丄丘丏东七丐且
 	{
-		private get { } //Length: 195
-		private set { } //Length: 209
+		 get { } //Length: 195
+		 set { } //Length: 209
 	}
 
 	public GEGuiMeshApplyer() { }
 
-	private Mesh 一丗丙东丅业万丈丄() { }
+	internal override void 七万丒丈与丗丅不上() { }
 
-	internal virtual void 丄丁一丒一丅业丝丒() { }
+	private void 丈丛丟丆下丁业一下(Mesh 丁丗世下七丒丑丏丒) { }
 
-	internal virtual bool 丆丗丛上丝丆丞下丅() { }
+	internal override bool 丌三世专下一东丈东() { }
 
-	private void 丒丐丛与丌上丈丒三(Mesh 丒丂丐丘丂三丅丐丕) { }
+	internal override bool 丏不丛丅丈下专丄丕() { }
 
-	internal virtual bool 丞丐业丒万且丐上丄() { }
+	private Mesh 丘丆丙不丆丛丏丞丌() { }
 
 }

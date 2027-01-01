@@ -1,31 +1,31 @@
 namespace System.Linq.Expressions;
 
-public class Expression : LambdaExpression
+public class Expression`1 : LambdaExpression
 {
 
-	internal virtual Type PublicType
+	internal override Type PublicType
 	{
-		internal get { } //Length: 57
+		 get { } //Length: 57
 	}
 
-	internal virtual Type TypeCore
+	internal sealed override Type TypeCore
 	{
-		internal get { } //Length: 56
+		 get { } //Length: 56
 	}
 
 	internal Expression`1(Expression body) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
 	public TDelegate Compile() { }
 
 	public TDelegate Compile(bool preferInterpretation) { }
 
-	internal virtual Type get_PublicType() { }
+	internal override Type get_PublicType() { }
 
-	internal virtual Type get_TypeCore() { }
+	internal sealed override Type get_TypeCore() { }
 
 	[ExcludeFromCodeCoverage]
-	internal override Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }
+	internal virtual Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }
 
 }

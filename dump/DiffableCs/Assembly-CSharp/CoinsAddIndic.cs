@@ -3,43 +3,43 @@
 public class CoinsAddIndic : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丙丒万下上三丅丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丏不丏上丝丂下丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CoinsAddIndic <>4__this; //Field offset: 0x20
 		private int <i>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丕丙丒万下上三丅丆(int <>1__state) { }
+		public 丁丏不丏上丝丂下丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
@@ -51,19 +51,19 @@ public class CoinsAddIndic : MonoBehaviour
 	public bool isGems; //Field offset: 0x61
 	public bool isPixelBucks; //Field offset: 0x62
 	public bool isX3; //Field offset: 0x63
-	private UISprite 丏丏下一丝丈一三业; //Field offset: 0x68
-	private bool 丈丞丏丛东丌东丑下; //Field offset: 0x70
+	private UISprite 业丗专丌丟一丄丘丁; //Field offset: 0x68
+	private bool 丂东丄丏丑万且丄丙; //Field offset: 0x70
 	public bool remembeState; //Field offset: 0x71
-	private int 丂丑三且丝七与世丞; //Field offset: 0x74
+	private int 下丘丆与万七七丏丏; //Field offset: 0x74
 
-	private Color 且丞丄业丏世丌七东
+	private Color 三丅丞丆东万丝丑不
 	{
-		private get { } //Length: 25
+		 get { } //Length: 25
 	}
 
-	private UISprite 业丐丘丂丘丞东丘下
+	private UISprite 东且下丆丌专七上丒
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public CoinsAddIndic() { }
@@ -76,21 +76,21 @@ public class CoinsAddIndic : MonoBehaviour
 
 	private void Start() { }
 
-	private Color 丁专专丂丛丟与丈万() { }
+	private Color 七丄万丙不丛丙一丁() { }
 
-	[IteratorStateMachine(typeof(丕丙丒万下上三丅丆))]
-	private IEnumerator 下丘丁业丟业专丘丟() { }
+	private void 丏丅不不丛丙上丘丝(List<OfferItem> 丏三一业丅七丒丏万) { }
 
-	private void 与丏与专丏丝丕丕丝(List<OfferItem> 丘丞东丐丛丂下不丕) { }
+	private void 丏丅不不丛丙上丘丝(string 丟七且丞丛东丗三丘, int 丘丙丝与专丆东丞丘) { }
 
-	private void 与丏与专丏丝丕丕丝(string 丘万丗丙丆丟丒丂万, int 世丟下丝万丆丂且与) { }
+	private void 丏丅不不丛丙上丘丝() { }
 
-	private void 与丏与专丏丝丕丕丝() { }
+	[IteratorStateMachine(typeof(丁丏不丏上丝丂下丛))]
+	private IEnumerator 丙丅世万与丑丙丒丄() { }
 
-	private void 丕丆万丂丅丄专世三(string 丘万丗丙丆丟丒丂万, int 世丟下丝万丆丂且与) { }
+	private Color 业丛丏上且丕万且万() { }
 
-	private Color 丛世丑丝丒丌丆七专() { }
+	private UISprite 丝丂丈丛上丂与丗丒() { }
 
-	private UISprite 丝丟丅一丞业丆丒丆() { }
+	private void 丟下丒丞丝丌与丂丐(string 丟七且丞丛东丗三丘, int 丘丙丝与专丆东丞丘) { }
 
 }

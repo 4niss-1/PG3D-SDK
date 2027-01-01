@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PixelPassSeasonEndWarningPanel"sv, "field"sv, "needPrem"sv, "private List<GameObject> needPrem; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
     {"PixelPassSeasonEndWarningPanel"sv, "field"sv, "needLevels"sv, "private List<GameObject> needLevels; //Field offset: 0x70"sv, "[SerializeField]"sv, 10, 112},
     {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "PixelPassSeasonEndWarningPanel"sv, "public PixelPassSeasonEndWarningPanel() { }"sv, ""sv, 12, -1},
-    {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
+    {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 14, -1},
     {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "U_CloseSeason"sv, "public void U_CloseSeason() { }"sv, ""sv, 16, -1},
     {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "U_GetLevels"sv, "public void U_GetLevels() { }"sv, ""sv, 18, -1},
     {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "U_GetPremium"sv, "public void U_GetPremium() { }"sv, ""sv, 20, -1},
-    {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 22, -1},
+    {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 22, -1},
 }};
 }

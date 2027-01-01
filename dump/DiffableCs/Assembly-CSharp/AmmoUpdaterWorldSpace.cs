@@ -6,24 +6,18 @@ internal sealed class AmmoUpdaterWorldSpace : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<GameObject, Boolean> <>9__31_0; //Field offset: 0x8
+		public static Action<GameObject, bool> <>9__31_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 丌丟世七三丛下丝丈(GameObject obj, bool active) { }
+		internal void 丈丞世专丞丐丛万丄(GameObject obj, bool active) { }
 
-	}
-
-	private enum 世与丞上专丝东丁万 : int
-	{
-		N_LAST_BULLETS = 0,
-		PERCENTAGE = 1,
 	}
 
 	[CompilerGenerated]
-	private sealed class 业三丌丙三丛上丑丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑与丁丝丄东且不丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -33,38 +27,44 @@ internal sealed class AmmoUpdaterWorldSpace : PGBehaviour
 		public int curAmmoInBack; //Field offset: 0x34
 		public int maxAmmoInClip; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业三丌丙三丛上丑丞(int <>1__state) { }
+		public 丑与丁丝丄东且不丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly int 一丑丗东丕与丐丗丘; //Field offset: 0x0
+	private enum 丛丈丆下七丒东下丝
+	{
+		N_LAST_BULLETS = 0,
+		PERCENTAGE = 1,
+	}
+
+	private static readonly int 丆且万且业下丒丒丒; //Field offset: 0x0
 	[SerializeField]
 	[Tooltip("используется ли текст")]
 	private bool isUseText; //Field offset: 0x50
@@ -107,18 +107,18 @@ internal sealed class AmmoUpdaterWorldSpace : PGBehaviour
 	[Tooltip("то же самое, что предыдущее, но работает если есть отдельная анимация для пустой ленты")]
 	private float EmptyClipUpdateDelay; //Field offset: 0x9C
 	[SerializeField]
-	private 世与丞上专丝东丁万 bulletCalculationMethod; //Field offset: 0xA0
+	private 丛丈丆下七丒东下丝 bulletCalculationMethod; //Field offset: 0xA0
 	[SerializeField]
 	private bool isActivateOnlyCurrentObjects; //Field offset: 0xA4
-	private bool 丝丌丁丗东丄丞丙与; //Field offset: 0xA5
-	private WeaponSounds 东丗东丘丝丙丟丆丆; //Field offset: 0xA8
-	private readonly Dictionary<Renderer, KeyValuePair`2<Renderer, Boolean>[]> 丆丛丂丅一下丐丗上; //Field offset: 0xB0
-	private bool 业东业丄与丑一丒丂; //Field offset: 0xB8
-	private bool 丑丆丝丕三丘丒丒丈; //Field offset: 0xB9
+	private bool 丐万丟丘丑丒丐丞世; //Field offset: 0xA5
+	private WeaponSounds 丂丏丛丝且丞不业三; //Field offset: 0xA8
+	private readonly Dictionary<Renderer, KeyValuePair<Renderer, bool>[]> 丟丈下丙七丆丌丝丝; //Field offset: 0xB0
+	private bool 且一丞丆一丂上业丁; //Field offset: 0xB8
+	private bool 丏丂丕丒丘专专丈与; //Field offset: 0xB9
 
-	private bool 丈七万丛丐丝丏丗不
+	private bool 丂丒丟丝三且丆七丕
 	{
-		private get { } //Length: 223
+		 get { } //Length: 223
 	}
 
 	private static AmmoUpdaterWorldSpace() { }
@@ -129,25 +129,25 @@ internal sealed class AmmoUpdaterWorldSpace : PGBehaviour
 
 	private void Update() { }
 
-	private string 一丂丟丌万丛不三丞(int 丝七三丐不丁丗七世, int 世丗丅下不丈一且丄) { }
+	[IteratorStateMachine(typeof(丑与丁丝丄东且不丏))]
+	private IEnumerator 丁丄丐东丙丈丐丑专(float 东丄三丑丁丁丌丏丙, int 丗丛下且丆丘丟丄东, int 与丒七丞丗丄丕东丒, int 丞丙下丌与与七丛丘) { }
 
-	private string 一丂丟丌万丛不三丞(int 丝七三丐不丁丗七世) { }
+	private void 丄丅丑丒丝世下丏丌(T[] 丗丄与丛丙丏丂不丆, int 丗丛下且丆丘丟丄东, int 丞丙下丌与与七丛丘, Action<T, bool> 丅专丌东丑丕丐丒丑) { }
 
-	private string 丄丄丘丒丝三七丁丝(int 丝七三丐不丁丗七世, int 世丗丅下不丈一且丄) { }
+	private void 丄世丛下丂丏丑专与(int 下丁丗丗丆丘上丟丏, int 与丒七丞丗丄丕东丒, int 丞丙下丌与与七丛丘) { }
 
-	private void 万丈丘丛丕丞与专丘(T[] 世丟丞丝三丝丗丁丆, int 丙丒丈丂三丗丙丄丑, int 专丕丗丛丏丅丛上且, Action<T, Boolean> 不丝丐丄与三丈丆丏) { }
+	private void 丈世丛丛丘丆世丐丟(int 丗丛下且丆丘丟丄东, int 丞丙下丌与与七丛丘) { }
 
-	private void 丌丆丏且下丅丙丒一(int 丙丒丈丂三丗丙丄丑, int 专丕丗丛丏丅丛上且) { }
+	private string 丑丁专丗三专丆万丁(int 丁丂丝业丑且丄且丘, int 丒丆丘丝丂丌一一七) { }
 
-	private void 且丙丝一丂丒丌专丛(int 丙丒丈丂三丗丙丄丑, int 专丕丗丛丏丅丛上且) { }
+	private void 丒丈丏业丝丈东丗东(Renderer 丅丑不丛业七一丄丘, bool 丕丏东丈丘丏东丏一) { }
 
-	private void 丘丛丘丌丂下与丅丏(Renderer 不丆丘丝丞上丄上世, bool 三且丘丆七东一丞一) { }
+	private bool 且丑丂丐丒丅东丄丟() { }
 
-	[IteratorStateMachine(typeof(业三丌丙三丛上丑丞))]
-	private IEnumerator 业东万世丟万业世丁(float 世专丏丘丌下业与丄, int 丙丒丈丂三丗丙丄丑, int 丆万丈丆世专丞丙丑, int 专丕丗丛丏丅丛上且) { }
+	private void 丝丅万七丞下丌丗下(int 丗丛下且丆丘丟丄东, int 丞丙下丌与与七丛丘) { }
 
-	private bool 丞丝万世丙下与丏七() { }
+	private string 丞一万业丄丒丕与与(int 丁丂丝业丑且丄且丘, int 丒丆丘丝丂丌一一七) { }
 
-	private void 丟三丌专丗丛丛七丕(int 丈丂丙丄丘丁与丝三, int 丆万丈丆世专丞丙丑, int 专丕丗丛丏丅丛上且) { }
+	private string 丞一万业丄丒丕与与(int 丁丂丝业丑且丄且丘) { }
 
 }

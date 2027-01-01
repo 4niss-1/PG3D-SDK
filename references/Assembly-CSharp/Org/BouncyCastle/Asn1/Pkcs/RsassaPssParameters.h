@@ -34,6 +34,6 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"Org.BouncyCastle.Asn1.Pkcs.RsassaPssParameters"sv, "method"sv, "get_SaltLength"sv, "public DerInteger get_SaltLength() { }"sv, ""sv, 46, -1},
     {"Org.BouncyCastle.Asn1.Pkcs.RsassaPssParameters"sv, "method"sv, "get_TrailerField"sv, "public DerInteger get_TrailerField() { }"sv, ""sv, 48, -1},
     {"Org.BouncyCastle.Asn1.Pkcs.RsassaPssParameters"sv, "method"sv, "GetInstance"sv, "public static RsassaPssParameters GetInstance(object obj) { }"sv, ""sv, 50, -1},
-    {"Org.BouncyCastle.Asn1.Pkcs.RsassaPssParameters"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 52, -1},
+    {"Org.BouncyCastle.Asn1.Pkcs.RsassaPssParameters"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 52, -1},
 }};
 }

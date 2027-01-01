@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum SessionEndStatus : int
+public enum SessionEndStatus
 {
 	Exited = 0,
 	Unhandled = 1,

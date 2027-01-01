@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bede70a0d3780ef2acb0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/MaterialGlobalIlluminationFlags.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "MaterialGlobalIlluminationFlags"sv, "public enum MaterialGlobalIlluminationFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "MaterialGlobalIlluminationFlags"sv, "public enum MaterialGlobalIlluminationFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.MaterialGlobalIlluminationFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.MaterialGlobalIlluminationFlags"sv, "enum_value"sv, "RealtimeEmissive"sv, "RealtimeEmissive = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.MaterialGlobalIlluminationFlags"sv, "enum_value"sv, "BakedEmissive"sv, "BakedEmissive = 2,"sv, ""sv, 8, -1},

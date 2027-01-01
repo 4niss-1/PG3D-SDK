@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Sentry.Internal.Http.RateLimitCategory"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 15, -1},
     {"Sentry.Internal.Http.RateLimitCategory.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 18, -1},
     {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "RateLimitCategory"sv, "public RateLimitCategory(string name) { }"sv, ""sv, 21, -1},
-    {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "Equals"sv, "public override bool Equals(RateLimitCategory other) { }"sv, "[NullableContext(2)]"sv, 24, -1},
-    {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 27, -1},
+    {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "Equals"sv, "public bool Equals(RateLimitCategory other) { }"sv, "[NullableContext(2)]"sv, 24, -1},
+    {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 27, -1},
     {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "get_IsMatchAll"sv, "public bool get_IsMatchAll() { }"sv, ""sv, 29, -1},
     {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 32, -1},
-    {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 34, -1},
+    {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 34, -1},
     {"Sentry.Internal.Http.RateLimitCategory"sv, "method"sv, "Matches"sv, "public bool Matches(EnvelopeItem item) { }"sv, ""sv, 36, -1},
 }};
 }

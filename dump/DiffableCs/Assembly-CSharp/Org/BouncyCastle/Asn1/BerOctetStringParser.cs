@@ -6,8 +6,8 @@ public class BerOctetStringParser : Asn1OctetStringParser, IAsn1Convertible
 
 	internal BerOctetStringParser(Asn1StreamParser parser) { }
 
-	public override Stream GetOctetStream() { }
+	public Stream GetOctetStream() { }
 
-	public override Asn1Object ToAsn1Object() { }
+	public Asn1Object ToAsn1Object() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SpriteSortPoint : int
+public enum SpriteSortPoint
 {
 	Center = 0,
 	Pivot = 1,

@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum GooglePlayReplacementMode : int
+public enum GooglePlayReplacementMode
 {
 	UnknownReplacementMode = 0,
 	WithTimeProration = 1,

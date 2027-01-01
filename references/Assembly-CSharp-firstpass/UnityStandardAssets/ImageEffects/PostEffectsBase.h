@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityStandardAssets.ImageEffects.PostEffectsBase"sv, "field"sv, "supportDX11"sv, "protected bool supportDX11; //Field offset: 0x21"sv, ""sv, 8, 33},
     {"UnityStandardAssets.ImageEffects.PostEffectsBase"sv, "field"sv, "isSupported"sv, "protected bool isSupported; //Field offset: 0x22"sv, ""sv, 9, 34},
     {"UnityStandardAssets.ImageEffects.PostEffectsBase"sv, "method"sv, "PostEffectsBase"sv, "public PostEffectsBase() { }"sv, ""sv, 11, -1},
-    {"UnityStandardAssets.ImageEffects.PostEffectsBase"sv, "method"sv, "CheckResources"sv, "public override bool CheckResources() { }"sv, ""sv, 13, -1},
+    {"UnityStandardAssets.ImageEffects.PostEffectsBase"sv, "method"sv, "CheckResources"sv, "public virtual bool CheckResources() { }"sv, ""sv, 13, -1},
     {"UnityStandardAssets.ImageEffects.PostEffectsBase"sv, "method"sv, "CheckShader"sv, "private bool CheckShader(Shader s) { }"sv, ""sv, 15, -1},
     {"UnityStandardAssets.ImageEffects.PostEffectsBase"sv, "method"sv, "CheckShaderAndCreateMaterial"sv, "protected Material CheckShaderAndCreateMaterial(Shader s, Material m2Create) { }"sv, ""sv, 17, -1},
     {"UnityStandardAssets.ImageEffects.PostEffectsBase"sv, "method"sv, "CheckSupport"sv, "protected bool CheckSupport() { }"sv, ""sv, 19, -1},

@@ -46,7 +46,7 @@ internal class ColumnLayout
 	private List<Column> m_DragStretchableColumns; //Field offset: 0x68
 	private List<Column> m_DragRelativeColumns; //Field offset: 0x70
 	private List<Column> m_DragFixedColumns; //Field offset: 0x78
-	private Dictionary<Column, Single> m_PreviewDesiredWidths; //Field offset: 0x80
+	private Dictionary<Column, float> m_PreviewDesiredWidths; //Field offset: 0x80
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action layoutRequested; //Field offset: 0x88

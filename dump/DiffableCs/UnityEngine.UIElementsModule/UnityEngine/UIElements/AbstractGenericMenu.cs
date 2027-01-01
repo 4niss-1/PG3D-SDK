@@ -7,7 +7,7 @@ public abstract class AbstractGenericMenu
 
 	public abstract void AddItem(string itemName, bool isChecked, Action action) { }
 
-	public abstract void AddItem(string itemName, bool isChecked, Action<Object> action, object data) { }
+	public abstract void AddItem(string itemName, bool isChecked, Action<object> action, object data) { }
 
 	public abstract void AddSeparator(string path) { }
 

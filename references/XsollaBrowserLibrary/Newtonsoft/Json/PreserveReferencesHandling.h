@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cc46258806568a7073d0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/PreserveReferencesHandling.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "PreserveReferencesHandling"sv, "internal enum PreserveReferencesHandling : int"sv, "[Flags]"sv, 4, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "PreserveReferencesHandling"sv, "internal enum PreserveReferencesHandling"sv, "[Flags]"sv, 4, -1},
     {"Newtonsoft.Json.PreserveReferencesHandling"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.PreserveReferencesHandling"sv, "enum_value"sv, "Objects"sv, "Objects = 1,"sv, ""sv, 7, -1},
     {"Newtonsoft.Json.PreserveReferencesHandling"sv, "enum_value"sv, "Arrays"sv, "Arrays = 2,"sv, ""sv, 8, -1},

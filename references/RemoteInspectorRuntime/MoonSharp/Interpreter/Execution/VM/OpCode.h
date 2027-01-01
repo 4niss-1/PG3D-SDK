@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_77a7de9245968eb1b8e4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Execution/VM/OpCode.cs"sv;
 inline constexpr std::array<Declaration, 57> declarations{{
-    {"MoonSharp.Interpreter.Execution.VM"sv, "enum"sv, "OpCode"sv, "internal enum OpCode : int"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.Execution.VM"sv, "enum"sv, "OpCode"sv, "internal enum OpCode"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Execution.VM.OpCode"sv, "enum_value"sv, "Nop"sv, "Nop = 0,"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.Execution.VM.OpCode"sv, "enum_value"sv, "Debug"sv, "Debug = 1,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.Execution.VM.OpCode"sv, "enum_value"sv, "Pop"sv, "Pop = 2,"sv, ""sv, 7, -1},

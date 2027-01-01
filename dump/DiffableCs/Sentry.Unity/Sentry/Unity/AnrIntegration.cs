@@ -26,6 +26,6 @@ internal class AnrIntegration : ISdkIntegration
 
 	public AnrIntegration(SentryMonoBehaviour monoBehaviour) { }
 
-	public override void Register(IHub hub, SentryOptions sentryOptions) { }
+	public void Register(IHub hub, SentryOptions sentryOptions) { }
 
 }

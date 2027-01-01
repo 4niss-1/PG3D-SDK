@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CameraMoverForDirectory.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "CameraMoverForDirectory"sv, "internal sealed class CameraMoverForDirectory"sv, ""sv, 3, -1},
-    {"CameraMoverForDirectory"sv, "field"sv, "subdirectoryNames"sv, "internal List<String> subdirectoryNames; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
+    {"CameraMoverForDirectory"sv, "field"sv, "subdirectoryNames"sv, "internal List<string> subdirectoryNames; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
     {"CameraMoverForDirectory"sv, "field"sv, "positionToMove"sv, "internal Vector3 positionToMove; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
     {"CameraMoverForDirectory"sv, "field"sv, "moveSpeed"sv, "internal float moveSpeed; //Field offset: 0x24"sv, "[SerializeField]"sv, 10, 36},
     {"CameraMoverForDirectory"sv, "field"sv, "cameraZoomValue"sv, "internal float cameraZoomValue; //Field offset: 0x28"sv, "[SerializeField]"sv, 12, 40},
@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"CameraMoverForDirectory"sv, "field"sv, "useTopDownViewLogic"sv, "internal bool useTopDownViewLogic; //Field offset: 0x44"sv, "[SerializeField]"sv, 24, 68},
     {"CameraMoverForDirectory"sv, "field"sv, "playerCanControlCamera"sv, "internal bool playerCanControlCamera; //Field offset: 0x45"sv, "[SerializeField]"sv, 26, 69},
     {"CameraMoverForDirectory"sv, "method"sv, "CameraMoverForDirectory"sv, "public CameraMoverForDirectory() { }"sv, ""sv, 28, -1},
-    {"CameraMoverForDirectory"sv, "method"sv, "与丅丗丛丞丐丑丌世"sv, "internal void 与丅丗丛丞丐丑丌世() { }"sv, ""sv, 30, -1},
+    {"CameraMoverForDirectory"sv, "method"sv, "丌丐一丙东丛业三专"sv, "internal void 丌丐一丙东丛业三专() { }"sv, ""sv, 30, -1},
 }};
 }

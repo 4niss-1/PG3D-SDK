@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ELobbyComparison : int
+public enum ELobbyComparison
 {
 	k_ELobbyComparisonEqualToOrLessThan = -2,
 	k_ELobbyComparisonLessThan = -1,

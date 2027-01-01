@@ -9,6 +9,6 @@ internal sealed class BinaryCrossAppDomainAssembly
 
 	public void Dump() { }
 
-	public override void Read(__BinaryParser input) { }
+	public void Read(__BinaryParser input) { }
 
 }

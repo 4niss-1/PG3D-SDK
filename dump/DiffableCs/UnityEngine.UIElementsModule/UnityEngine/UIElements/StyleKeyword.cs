@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum StyleKeyword : int
+public enum StyleKeyword
 {
 	Undefined = 0,
 	Null = 1,

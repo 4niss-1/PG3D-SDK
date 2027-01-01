@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements;
 
-internal sealed class LoadResourceFunction : MulticastDelegate
+internal delegate LoadResourceFunction
 {
 
-	public LoadResourceFunction(object object, IntPtr method) { }
+	public LoadResourceFunction(object object, nint method) { }
 
-	public override object Invoke(string pathName, Type type, float dpiScaling) { }
+	public virtual Object Invoke(string pathName, Type type, float dpiScaling) { }
 
 }

@@ -1,6 +1,6 @@
 namespace AppsFlyerSDK;
 
-public enum DeepLinkError : int
+public enum DeepLinkError
 {
 	TIMEOUT = 0,
 	NETWORK = 1,

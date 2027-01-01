@@ -15,8 +15,8 @@ internal class JsonSerializerSettings
 	internal Nullable<FloatParseHandling> _floatParseHandling; //Field offset: 0x38
 	internal Nullable<StringEscapeHandling> _stringEscapeHandling; //Field offset: 0x40
 	internal CultureInfo _culture; //Field offset: 0x48
-	internal Nullable<Boolean> _checkAdditionalContent; //Field offset: 0x50
-	internal Nullable<Int32> _maxDepth; //Field offset: 0x54
+	internal Nullable<bool> _checkAdditionalContent; //Field offset: 0x50
+	internal Nullable<int> _maxDepth; //Field offset: 0x54
 	internal bool _maxDepthSet; //Field offset: 0x5C
 	internal string _dateFormatString; //Field offset: 0x60
 	internal bool _dateFormatStringSet; //Field offset: 0x68

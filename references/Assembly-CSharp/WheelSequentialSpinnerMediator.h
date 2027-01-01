@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"WheelSequentialSpinnerMediator"sv, "field"sv, "simpleProgressCell"sv, "private SimpleProgressCellView simpleProgressCell; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"WheelSequentialSpinnerMediator"sv, "method"sv, "WheelSequentialSpinnerMediator"sv, "public WheelSequentialSpinnerMediator() { }"sv, ""sv, 10, -1},
     {"WheelSequentialSpinnerMediator"sv, "method"sv, "U_Spin"sv, "public void U_Spin() { }"sv, ""sv, 12, -1},
-    {"WheelSequentialSpinnerMediator"sv, "method"sv, "丕三丕丏丐丌业丞不"sv, "private void 丕三丕丏丐丌业丞不(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }"sv, ""sv, 14, -1},
+    {"WheelSequentialSpinnerMediator"sv, "method"sv, "丅丗丁丄丘上与丐下"sv, "private void 丅丗丁丄丘上与丐下(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 与东丆丄不七丈丙丝) { }"sv, ""sv, 14, -1},
 }};
 }

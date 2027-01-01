@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.BaseDebugWindow.<>c"sv, "field"sv, "<>9__0_1"sv, "public static Func<SocketManager, States> <>9__0_1; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"PGCompany.BaseDebugWindow.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"PGCompany.BaseDebugWindow.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"PGCompany.BaseDebugWindow.<>c"sv, "method"sv, "三丁世七三丝丕三丅"sv, "internal SocketManager 三丁世七三丝丕三丅(WebSocketManager x) { }"sv, ""sv, 16, -1},
-    {"PGCompany.BaseDebugWindow.<>c"sv, "method"sv, "业丟丄丈丁丂丅丟业"sv, "internal States 业丟丄丈丁丂丅丟业(SocketManager x) { }"sv, ""sv, 18, -1},
+    {"PGCompany.BaseDebugWindow.<>c"sv, "method"sv, "与不与丞与专三下三"sv, "internal SocketManager 与不与丞与专三下三(WebSocketManager x) { }"sv, ""sv, 16, -1},
+    {"PGCompany.BaseDebugWindow.<>c"sv, "method"sv, "丕丗丆东东丞业丄七"sv, "internal States 丕丗丆东东丞业丄七(SocketManager x) { }"sv, ""sv, 18, -1},
     {"PGCompany.BaseDebugWindow"sv, "method"sv, "BaseDebugWindow"sv, "public BaseDebugWindow() { }"sv, ""sv, 23, -1},
-    {"PGCompany.BaseDebugWindow"sv, "method"sv, "三丈上丟下与七丟上"sv, "internal void 三丈上丟下与七丟上(Action<States> 丗丝丘丝三丁丈丐不) { }"sv, ""sv, 25, -1},
+    {"PGCompany.BaseDebugWindow"sv, "method"sv, "丙丝不丂三且与丛丝"sv, "internal void 丙丝不丂三且与丛丝(Action<States> 东丞丄且与且东丝丂) { }"sv, ""sv, 25, -1},
 }};
 }

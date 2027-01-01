@@ -9,6 +9,6 @@ internal sealed class MatchMakingMember : MonoBehaviour
 
 	public MatchMakingMember() { }
 
-	internal void 三丏丕丈丙一丄上丁(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 与上万丐与业丗丗不(bool 丁丗世下七丒丑丏丒) { }
 
 }

@@ -3,7 +3,7 @@
 public class WeaponInfoInRespawnWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅丑丕丒丑与万丗丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈下业丙一且一丕不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,34 +13,34 @@ public class WeaponInfoInRespawnWindow : MonoBehaviour
 		private float <initValue>5__2; //Field offset: 0x30
 		private float <timeElapsed>5__3; //Field offset: 0x34
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅丑丕丒丑与万丗丄(int <>1__state) { }
+		public 丈下业丙一且一丕不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -92,36 +92,36 @@ public class WeaponInfoInRespawnWindow : MonoBehaviour
 	[SerializeField]
 	private GameObject dotBackground; //Field offset: 0xF0
 
-	private UIBasicSprite 丘三丞万三一丛丆丝
+	private UIBasicSprite 世丗丄丙丙万不丝丝
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public WeaponInfoInRespawnWindow() { }
 
-	private Color 丁丕丟业与丙丛万下(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
+	internal void 丁万三丝上与丛丂七(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑, float 东丒丌丞丂业东丌丈, bool 丛丛七下世世丈且丂, bool 业三丒世万丙上下七, bool 上三丟丘丒丅丟业丒) { }
 
-	private UIBasicSprite 上世丏丑丛下丆丄丑() { }
+	internal void 丁丈不不丂七不专不(东丟一丝丝三丛万丈 七业东专丑丆不上丗, float 丏七丄丏东丏下业丞, float 东丒丌丞丂业东丌丈, float 丌丅丕丝丂业丛不丌) { }
 
-	internal void 下丁万万一丂丐丙专(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘, float 丐万丌丅东七业且七, float 丟东丕万上丕丈与业, float 三下丝丆丌丄丈丞丗) { }
+	[IteratorStateMachine(typeof(丈下业丙一且一丕不))]
+	private IEnumerator 七丅专丒不且世丌丒(float 丁丕丛丘丒丑丄东三, float 不丅七丞与丕丘丙丐) { }
 
-	internal void 丌丑东丄丝万丟世丗(bool 丙丆万一丁且丕丆丌) { }
+	private string 丅丞丌万丒丂丏丗东(东丟一丝丝三丛万丈 七业东专丑丆不上丗) { }
 
-	internal void 不业丗世丗业七一一(一丟丙与丝丛不丈且 丂丛且丒且丈上不东, float 丟东丕万上丕丈与业, bool 三三一丞丂丌丐丈丒, bool 丝丅不丘丅丝丂丗丑, bool 上丁专丅世丝东专七) { }
+	internal void 万丄专丝东业业丞丛(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑, bool 丛丛七下世世丈且丂, bool 且丘下丆三丟丁丂丝) { }
 
-	private string 丏且丁丂丕丙丒丑丟(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
+	private void 丈上丕丒且丂丗丝丅(float 万业丅上上与丈世东, float 业不丗丘丒丞丙丆丂, bool 丟丟丌丕上与丌业丅) { }
 
-	internal void 丑业丈丁丄丛丛丗丕(一丟丙与丝丛不丈且 丂丛且丒且丈上不东, bool 三三一丞丂丌丐丈丒, bool 丘丑下丕丑丗丗上丝) { }
+	private UIBasicSprite 下一丕与丝与丑丅丂() { }
 
-	private OfferItemType 且丈下且丒丄业丆东(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
+	internal void 丌与专且丁丅专与不(bool 丁丒与丏七七丛下丝) { }
 
-	private void 世丙丑丘专丂下万且(float 丗业丑上丏上七上丛, float 丆丌东丘与专丈丒丘, bool 世丅丙丏丞下一丑一) { }
+	private string 丌丒三业丑不三上丈(东丟一丝丝三丛万丈 七业东专丑丆不上丗) { }
 
-	private string 丘丌丆丝且丐丌丟一(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
+	private void 世七丁丅丘丄不丑上(float 丟世丁丘丒且丄七三, float 业不丗丘丒丞丙丆丂, bool 丛丛七下世世丈且丂) { }
 
-	[IteratorStateMachine(typeof(丅丑丕丒丑与万丗丄))]
-	private IEnumerator 丘不业东且丝下丌丛(float 万丅丘丅丑一专丙丐, float 上丆丈丗且丝丙丞七) { }
+	private Color 丛丝丅丙与丙且丄东(东丟一丝丝三丛万丈 七业东专丑丆不上丗) { }
 
-	private void 丟专丈丁丝丅丝丈丈(float 丕一上与丈下世专丅, float 丆丌东丘与专丈丒丘, bool 三三一丞丂丌丐丈丒) { }
+	private OfferItemType 丝丕丆万丞一丛丕三(东丟一丝丝三丛万丈 七业东专丑丆不上丗) { }
 
 }

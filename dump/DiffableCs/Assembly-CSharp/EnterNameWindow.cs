@@ -2,28 +2,28 @@
 
 public class EnterNameWindow : MonoBehaviour
 {
-	private const string 与专丌丆丒丏不丂丝; //Field offset: 0x0
+	private const string 丟丞丈丘下丂丂丈丒; //Field offset: 0x0
 	[SerializeField]
 	private UIInput _nameInput; //Field offset: 0x20
 	public GameObject characterError; //Field offset: 0x28
 	public GameObject tapToEditNickLabel; //Field offset: 0x30
 	public UIInput inputField; //Field offset: 0x38
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x40
-	private string 丅三丏专丌东丘世东; //Field offset: 0x48
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x40
+	private string 丅丄丕丞丛专丄七丁; //Field offset: 0x48
 	[CompilerGenerated]
-	private TaskCompletionSource<String> <七专七丌丁一丐一丘>k__BackingField; //Field offset: 0x50
+	private TaskCompletionSource<string> <不下丞丞丈丒一丙丑>k__BackingField; //Field offset: 0x50
 
-	internal Task<String> 世东丄丌丂不且上丕
+	private TaskCompletionSource<string> 且一丏丙东丐七丄与
 	{
-		internal get { } //Length: 155
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 13
 	}
 
-	private TaskCompletionSource<String> 东丒丒丆丟丐丁丏三
+	internal Task<string> 世丒丆丘丗丈丛丘丁
 	{
-		[CompilerGenerated]
-		private get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
+		 get { } //Length: 155
 	}
 
 	public EnterNameWindow() { }
@@ -38,20 +38,20 @@ public class EnterNameWindow : MonoBehaviour
 
 	public void U_Hide() { }
 
-	private void 丈与且丅丏丘丆丟丙() { }
-
-	internal Task<String> 三七丁丆丂丐丆上丌() { }
-
-	internal static EnterNameWindow 下丘丕万丕丒丁丏三(Transform 上丈丛丕丙三丆下丙) { }
-
-	internal void 丌不丄丛丄下专业丟() { }
+	internal void 丁丁丗三丗丕上丆丑() { }
 
 	[CompilerGenerated]
-	private TaskCompletionSource<String> 丑上丅丏专世下东丙() { }
+	private void 丄丛丑与上专上三丛(TaskCompletionSource<string> 丁丗世下七丒丑丏丒) { }
 
-	internal void 世丐丝丏业丙丏丛上() { }
+	internal void 万且丄一丕丑万丗丅() { }
+
+	private void 丐丘丞三丟且业丂且() { }
+
+	internal Task<string> 丕七且丑丛七丁不丆() { }
 
 	[CompilerGenerated]
-	private void 丛丟上三三丕丟丒丟(TaskCompletionSource<String> 丒丂丐丘丂三丅丐丕) { }
+	private TaskCompletionSource<string> 丙丁丌东丈丙一丌丞() { }
+
+	internal static EnterNameWindow 丛丅丅下丆丐丆业丆(Transform 丄丝丑东丞丆丈不丞) { }
 
 }

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Vip20MigrationBanner"sv, "field"sv, "_oldCountLabel"sv, "private UILabel _oldCountLabel; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"Vip20MigrationBanner"sv, "field"sv, "_newCountLabel"sv, "private UILabel _newCountLabel; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 8, 432},
     {"Vip20MigrationBanner"sv, "method"sv, "Vip20MigrationBanner"sv, "public Vip20MigrationBanner() { }"sv, ""sv, 10, -1},
-    {"Vip20MigrationBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 12, -1},
-    {"Vip20MigrationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 14, -1},
+    {"Vip20MigrationBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 12, -1},
+    {"Vip20MigrationBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 14, -1},
 }};
 }

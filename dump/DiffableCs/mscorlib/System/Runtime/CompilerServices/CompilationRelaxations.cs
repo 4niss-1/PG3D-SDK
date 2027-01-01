@@ -2,7 +2,7 @@ namespace System.Runtime.CompilerServices;
 
 [ComVisible(True)]
 [Flags]
-public enum CompilationRelaxations : int
+public enum CompilationRelaxations
 {
 	NoStringInterning = 8,
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/EventSystems/PointerEventData.cs"sv;
 inline constexpr std::array<Declaration, 219> declarations{{
     {"UnityEngine.EventSystems"sv, "class"sv, "PointerEventData"sv, "public class PointerEventData : BaseEventData"sv, ""sv, 3, -1},
-    {"UnityEngine.EventSystems.PointerEventData"sv, "enum"sv, "FramePressState"sv, "internal enum FramePressState : int"sv, ""sv, 5, -1},
+    {"UnityEngine.EventSystems.PointerEventData"sv, "enum"sv, "FramePressState"sv, "public enum FramePressState"sv, ""sv, 5, -1},
     {"UnityEngine.EventSystems.PointerEventData.FramePressState"sv, "enum_value"sv, "Pressed"sv, "Pressed = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.EventSystems.PointerEventData.FramePressState"sv, "enum_value"sv, "Released"sv, "Released = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.EventSystems.PointerEventData.FramePressState"sv, "enum_value"sv, "PressedAndReleased"sv, "PressedAndReleased = 2,"sv, ""sv, 9, -1},
     {"UnityEngine.EventSystems.PointerEventData.FramePressState"sv, "enum_value"sv, "NotChanged"sv, "NotChanged = 3,"sv, ""sv, 10, -1},
-    {"UnityEngine.EventSystems.PointerEventData"sv, "enum"sv, "InputButton"sv, "internal enum InputButton : int"sv, ""sv, 13, -1},
+    {"UnityEngine.EventSystems.PointerEventData"sv, "enum"sv, "InputButton"sv, "public enum InputButton"sv, ""sv, 13, -1},
     {"UnityEngine.EventSystems.PointerEventData.InputButton"sv, "enum_value"sv, "Left"sv, "Left = 0,"sv, ""sv, 15, -1},
     {"UnityEngine.EventSystems.PointerEventData.InputButton"sv, "enum_value"sv, "Right"sv, "Right = 1,"sv, ""sv, 16, -1},
     {"UnityEngine.EventSystems.PointerEventData.InputButton"sv, "enum_value"sv, "Middle"sv, "Middle = 2,"sv, ""sv, 17, -1},
@@ -84,7 +84,7 @@ inline constexpr std::array<Declaration, 219> declarations{{
     {"UnityEngine.EventSystems.PointerEventData"sv, "property"sv, "fullyExited"sv, "public bool fullyExited"sv, ""sv, 164, -1},
     {"UnityEngine.EventSystems.PointerEventData.fullyExited"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 167, -1},
     {"UnityEngine.EventSystems.PointerEventData.fullyExited"sv, "accessor"sv, "set"sv, "set { } //Length: 7"sv, "[CompilerGenerated]"sv, 169, -1},
-    {"UnityEngine.EventSystems.PointerEventData"sv, "property"sv, "lastPress"sv, "public private GameObject lastPress"sv, ""sv, 172, -1},
+    {"UnityEngine.EventSystems.PointerEventData"sv, "property"sv, "lastPress"sv, "public GameObject lastPress"sv, ""sv, 172, -1},
     {"UnityEngine.EventSystems.PointerEventData.lastPress"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 175, -1},
     {"UnityEngine.EventSystems.PointerEventData.lastPress"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 177, -1},
     {"UnityEngine.EventSystems.PointerEventData"sv, "property"sv, "penStatus"sv, "public PenStatus penStatus"sv, ""sv, 180, -1},
@@ -226,6 +226,6 @@ inline constexpr std::array<Declaration, 219> declarations{{
     {"UnityEngine.EventSystems.PointerEventData"sv, "method"sv, "set_useDragThreshold"sv, "public void set_useDragThreshold(bool value) { }"sv, "[CompilerGenerated]"sv, 559, -1},
     {"UnityEngine.EventSystems.PointerEventData"sv, "method"sv, "set_worldNormal"sv, "public void set_worldNormal(Vector3 value) { }"sv, "[CompilerGenerated]"sv, 562, -1},
     {"UnityEngine.EventSystems.PointerEventData"sv, "method"sv, "set_worldPosition"sv, "public void set_worldPosition(Vector3 value) { }"sv, "[CompilerGenerated]"sv, 565, -1},
-    {"UnityEngine.EventSystems.PointerEventData"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 567, -1},
+    {"UnityEngine.EventSystems.PointerEventData"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 567, -1},
 }};
 }

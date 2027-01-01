@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Uniject"sv, "class"sv, "UnityThreadUtils"sv, "internal class UnityThreadUtils : IThreadUtils"sv, "[Preserve]"sv, 4, -1},
     {"Uniject.UnityThreadUtils"sv, "field"sv, "s_UnityThreadId"sv, "private static int s_UnityThreadId; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Uniject.UnityThreadUtils"sv, "field"sv, "UnityThreadScheduler"sv, "private static TaskScheduler UnityThreadScheduler; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"Uniject.UnityThreadUtils"sv, "property"sv, "IsRunningOnMainThread"sv, "public override bool IsRunningOnMainThread"sv, ""sv, 9, -1},
+    {"Uniject.UnityThreadUtils"sv, "property"sv, "IsRunningOnMainThread"sv, "public bool IsRunningOnMainThread"sv, ""sv, 9, -1},
     {"Uniject.UnityThreadUtils.IsRunningOnMainThread"sv, "accessor"sv, "get"sv, "get { } //Length: 83"sv, ""sv, 11, -1},
     {"Uniject.UnityThreadUtils"sv, "method"sv, "UnityThreadUtils"sv, "public UnityThreadUtils() { }"sv, ""sv, 14, -1},
     {"Uniject.UnityThreadUtils"sv, "method"sv, "CaptureUnityThreadInfo"sv, "private static void CaptureUnityThreadInfo() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]"sv, 17, -1},
-    {"Uniject.UnityThreadUtils"sv, "method"sv, "get_IsRunningOnMainThread"sv, "public override bool get_IsRunningOnMainThread() { }"sv, ""sv, 19, -1},
-    {"Uniject.UnityThreadUtils"sv, "method"sv, "PostAsync"sv, "public override Task PostAsync(Action action) { }"sv, ""sv, 21, -1},
+    {"Uniject.UnityThreadUtils"sv, "method"sv, "get_IsRunningOnMainThread"sv, "public bool get_IsRunningOnMainThread() { }"sv, ""sv, 19, -1},
+    {"Uniject.UnityThreadUtils"sv, "method"sv, "PostAsync"sv, "public Task PostAsync(Action action) { }"sv, ""sv, 21, -1},
 }};
 }

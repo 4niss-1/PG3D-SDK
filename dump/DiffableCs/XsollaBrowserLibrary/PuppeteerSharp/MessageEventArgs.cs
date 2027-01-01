@@ -7,7 +7,7 @@ internal class MessageEventArgs
 	[CompilerGenerated]
 	private JToken <MessageData>k__BackingField; //Field offset: 0x18
 
-	public internal JToken MessageData
+	public JToken MessageData
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ internal class MessageEventArgs
 		internal set { } //Length: 13
 	}
 
-	public internal string MessageID
+	public string MessageID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

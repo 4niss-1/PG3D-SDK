@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Catalo
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Facebook.Unity"sv, "class"sv, "CatalogResult"sv, "internal class CatalogResult : ResultBase, ICatalogResult, IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.CatalogResult"sv, "field"sv, "<Products>k__BackingField"sv, "private IList<Product> <Products>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"Facebook.Unity.CatalogResult"sv, "property"sv, "Products"sv, "public private override IList<Product> Products"sv, ""sv, 8, -1},
+    {"Facebook.Unity.CatalogResult"sv, "property"sv, "Products"sv, "public IList<Product> Products"sv, ""sv, 8, -1},
     {"Facebook.Unity.CatalogResult.Products"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.CatalogResult.Products"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.CatalogResult"sv, "method"sv, "CatalogResult"sv, "public CatalogResult(ResultContainer resultContainer) { }"sv, ""sv, 16, -1},
-    {"Facebook.Unity.CatalogResult"sv, "method"sv, "get_Products"sv, "public override IList<Product> get_Products() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Facebook.Unity.CatalogResult"sv, "method"sv, "get_Products"sv, "public IList<Product> get_Products() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Facebook.Unity.CatalogResult"sv, "method"sv, "set_Products"sv, "private void set_Products(IList<Product> value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Facebook.Unity.CatalogResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"Facebook.Unity.CatalogResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

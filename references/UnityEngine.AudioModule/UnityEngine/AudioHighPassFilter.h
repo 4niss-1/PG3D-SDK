@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.AudioHighPassFilter.highpassResonanceQ"sv, "accessor"sv, "set"sv, "set { } //Length: 134"sv, ""sv, 16, -1},
     {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "AudioHighPassFilter"sv, "public AudioHighPassFilter() { }"sv, ""sv, 19, -1},
     {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "get_cutoffFrequency"sv, "public float get_cutoffFrequency() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "get_cutoffFrequency_Injected"sv, "private static float get_cutoffFrequency_Injected(IntPtr _unity_self) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "get_cutoffFrequency_Injected"sv, "private static float get_cutoffFrequency_Injected(nint _unity_self) { }"sv, ""sv, 23, -1},
     {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "get_highpassResonanceQ"sv, "public float get_highpassResonanceQ() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "get_highpassResonanceQ_Injected"sv, "private static float get_highpassResonanceQ_Injected(IntPtr _unity_self) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "get_highpassResonanceQ_Injected"sv, "private static float get_highpassResonanceQ_Injected(nint _unity_self) { }"sv, ""sv, 27, -1},
     {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "set_cutoffFrequency"sv, "public void set_cutoffFrequency(float value) { }"sv, ""sv, 29, -1},
-    {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "set_cutoffFrequency_Injected"sv, "private static void set_cutoffFrequency_Injected(IntPtr _unity_self, float value) { }"sv, ""sv, 31, -1},
+    {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "set_cutoffFrequency_Injected"sv, "private static void set_cutoffFrequency_Injected(nint _unity_self, float value) { }"sv, ""sv, 31, -1},
     {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "set_highpassResonanceQ"sv, "public void set_highpassResonanceQ(float value) { }"sv, ""sv, 33, -1},
-    {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "set_highpassResonanceQ_Injected"sv, "private static void set_highpassResonanceQ_Injected(IntPtr _unity_self, float value) { }"sv, ""sv, 35, -1},
+    {"UnityEngine.AudioHighPassFilter"sv, "method"sv, "set_highpassResonanceQ_Injected"sv, "private static void set_highpassResonanceQ_Injected(nint _unity_self, float value) { }"sv, ""sv, 35, -1},
 }};
 }

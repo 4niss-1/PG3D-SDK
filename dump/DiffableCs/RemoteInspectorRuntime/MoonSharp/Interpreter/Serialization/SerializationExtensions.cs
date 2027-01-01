@@ -3,7 +3,7 @@ namespace MoonSharp.Interpreter.Serialization;
 [Extension]
 internal static class SerializationExtensions
 {
-	private static HashSet<String> LUAKEYWORDS; //Field offset: 0x0
+	private static HashSet<string> LUAKEYWORDS; //Field offset: 0x0
 
 	private static SerializationExtensions() { }
 

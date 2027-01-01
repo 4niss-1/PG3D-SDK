@@ -19,7 +19,7 @@ public class IPAddress
 	public static readonly IPAddress IPv6Loopback; //Field offset: 0x28
 	public static readonly IPAddress IPv6None; //Field offset: 0x30
 	private uint _addressOrScopeId; //Field offset: 0x10
-	private readonly UInt16[] _numbers; //Field offset: 0x18
+	private readonly ushort[] _numbers; //Field offset: 0x18
 	private string _toString; //Field offset: 0x20
 	private int _hashCode; //Field offset: 0x28
 
@@ -30,24 +30,24 @@ public class IPAddress
 
 	private bool IsIPv4
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	private bool IsIPv6
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	private uint PrivateAddress
 	{
-		private get { } //Length: 4
-		private set { } //Length: 55
+		 get { } //Length: 4
+		 set { } //Length: 55
 	}
 
 	private uint PrivateScopeId
 	{
-		private get { } //Length: 4
-		private set { } //Length: 55
+		 get { } //Length: 4
+		 set { } //Length: 55
 	}
 
 	public long ScopeId
@@ -57,21 +57,21 @@ public class IPAddress
 
 	private static IPAddress() { }
 
-	public IPAddress(ReadOnlySpan<Byte> address) { }
+	public IPAddress(ReadOnlySpan<byte> address) { }
 
-	public IPAddress(Byte[] address) { }
+	public IPAddress(byte[] address) { }
 
 	public IPAddress(long newAddress) { }
 
-	public IPAddress(Byte[] address, long scopeid) { }
+	public IPAddress(byte[] address, long scopeid) { }
 
-	public IPAddress(ReadOnlySpan<Byte> address, long scopeid) { }
+	public IPAddress(ReadOnlySpan<byte> address, long scopeid) { }
 
-	internal IPAddress(UInt16* numbers, int numbersLength, uint scopeid) { }
+	internal IPAddress(ushort* numbers, int numbersLength, uint scopeid) { }
 
-	private IPAddress(UInt16[] numbers, uint scopeid) { }
+	private IPAddress(ushort[] numbers, uint scopeid) { }
 
-	public virtual bool Equals(object comparand) { }
+	public override bool Equals(object comparand) { }
 
 	internal bool Equals(object comparandObj, bool compareScopeId) { }
 
@@ -87,9 +87,9 @@ public class IPAddress
 
 	public long get_ScopeId() { }
 
-	public Byte[] GetAddressBytes() { }
+	public byte[] GetAddressBytes() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool IsLoopback(IPAddress address) { }
 
@@ -101,16 +101,16 @@ public class IPAddress
 
 	private void set_PrivateScopeId(uint value) { }
 
-	private static Byte[] ThrowAddressNullException() { }
+	private static byte[] ThrowAddressNullException() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string ipString, out IPAddress address) { }
 
-	public bool TryWriteBytes(Span<Byte> destination, out int bytesWritten) { }
+	public bool TryWriteBytes(Span<byte> destination, out int bytesWritten) { }
 
-	private void WriteIPv4Bytes(Span<Byte> destination) { }
+	private void WriteIPv4Bytes(Span<byte> destination) { }
 
-	private void WriteIPv6Bytes(Span<Byte> destination) { }
+	private void WriteIPv6Bytes(Span<byte> destination) { }
 
 }

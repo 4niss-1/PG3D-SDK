@@ -5,13 +5,13 @@ public sealed class HandshakeData
 	[CompilerGenerated]
 	private string <Sid>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private List<String> <Upgrades>k__BackingField; //Field offset: 0x18
+	private List<string> <Upgrades>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private TimeSpan <PingInterval>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private TimeSpan <PingTimeout>k__BackingField; //Field offset: 0x28
 
-	public private TimeSpan PingInterval
+	public TimeSpan PingInterval
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ public sealed class HandshakeData
 		private set { } //Length: 5
 	}
 
-	public private TimeSpan PingTimeout
+	public TimeSpan PingTimeout
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ public sealed class HandshakeData
 		private set { } //Length: 5
 	}
 
-	public private string Sid
+	public string Sid
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public sealed class HandshakeData
 		private set { } //Length: 13
 	}
 
-	public private List<String> Upgrades
+	public List<string> Upgrades
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ public sealed class HandshakeData
 
 	public HandshakeData() { }
 
-	private static object Get(Dictionary<String, Object> from, string key) { }
+	private static object Get(Dictionary<string, object> from, string key) { }
 
 	[CompilerGenerated]
 	public TimeSpan get_PingInterval() { }
@@ -57,13 +57,13 @@ public sealed class HandshakeData
 	public string get_Sid() { }
 
 	[CompilerGenerated]
-	public List<String> get_Upgrades() { }
+	public List<string> get_Upgrades() { }
 
-	private static int GetInt(Dictionary<String, Object> from, string key) { }
+	private static int GetInt(Dictionary<string, object> from, string key) { }
 
-	private static string GetString(Dictionary<String, Object> from, string key) { }
+	private static string GetString(Dictionary<string, object> from, string key) { }
 
-	private static List<String> GetStringList(Dictionary<String, Object> from, string key) { }
+	private static List<string> GetStringList(Dictionary<string, object> from, string key) { }
 
 	public bool Parse(string str) { }
 
@@ -77,8 +77,8 @@ public sealed class HandshakeData
 	private void set_Sid(string value) { }
 
 	[CompilerGenerated]
-	private void set_Upgrades(List<String> value) { }
+	private void set_Upgrades(List<string> value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

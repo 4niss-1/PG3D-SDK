@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Profiling/DebugScreenCapture.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {"Unity.Profiling"sv, "struct"sv, "DebugScreenCapture"sv, "public struct DebugScreenCapture"sv, ""sv, 3, -1},
-    {"Unity.Profiling.DebugScreenCapture"sv, "field"sv, "<RawImageDataReference>k__BackingField"sv, "private NativeArray<Byte> <RawImageDataReference>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
+    {"Unity.Profiling.DebugScreenCapture"sv, "field"sv, "<RawImageDataReference>k__BackingField"sv, "private NativeArray<byte> <RawImageDataReference>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
     {"Unity.Profiling.DebugScreenCapture"sv, "field"sv, "<ImageFormat>k__BackingField"sv, "private TextureFormat <ImageFormat>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 10, 16},
     {"Unity.Profiling.DebugScreenCapture"sv, "field"sv, "<Width>k__BackingField"sv, "private int <Width>k__BackingField; //Field offset: 0x14"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 13, 20},
     {"Unity.Profiling.DebugScreenCapture"sv, "field"sv, "<Height>k__BackingField"sv, "private int <Height>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 16, 24},
@@ -17,13 +17,13 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Unity.Profiling.DebugScreenCapture.Height"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 21, -1},
     {"Unity.Profiling.DebugScreenCapture"sv, "property"sv, "ImageFormat"sv, "public TextureFormat ImageFormat"sv, ""sv, 24, -1},
     {"Unity.Profiling.DebugScreenCapture.ImageFormat"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"Unity.Profiling.DebugScreenCapture"sv, "property"sv, "RawImageDataReference"sv, "public NativeArray<Byte> RawImageDataReference"sv, ""sv, 30, -1},
+    {"Unity.Profiling.DebugScreenCapture"sv, "property"sv, "RawImageDataReference"sv, "public NativeArray<byte> RawImageDataReference"sv, ""sv, 30, -1},
     {"Unity.Profiling.DebugScreenCapture.RawImageDataReference"sv, "accessor"sv, "set"sv, "set { } //Length: 7"sv, "[CompilerGenerated]"sv, 33, -1},
     {"Unity.Profiling.DebugScreenCapture"sv, "property"sv, "Width"sv, "public int Width"sv, ""sv, 36, -1},
     {"Unity.Profiling.DebugScreenCapture.Width"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 39, -1},
     {"Unity.Profiling.DebugScreenCapture"sv, "method"sv, "set_Height"sv, "public void set_Height(int value) { }"sv, "[CompilerGenerated]"sv, 43, -1},
     {"Unity.Profiling.DebugScreenCapture"sv, "method"sv, "set_ImageFormat"sv, "public void set_ImageFormat(TextureFormat value) { }"sv, "[CompilerGenerated]"sv, 46, -1},
-    {"Unity.Profiling.DebugScreenCapture"sv, "method"sv, "set_RawImageDataReference"sv, "public void set_RawImageDataReference(NativeArray<Byte> value) { }"sv, "[CompilerGenerated]"sv, 49, -1},
+    {"Unity.Profiling.DebugScreenCapture"sv, "method"sv, "set_RawImageDataReference"sv, "public void set_RawImageDataReference(NativeArray<byte> value) { }"sv, "[CompilerGenerated]"sv, 49, -1},
     {"Unity.Profiling.DebugScreenCapture"sv, "method"sv, "set_Width"sv, "public void set_Width(int value) { }"sv, "[CompilerGenerated]"sv, 52, -1},
 }};
 }

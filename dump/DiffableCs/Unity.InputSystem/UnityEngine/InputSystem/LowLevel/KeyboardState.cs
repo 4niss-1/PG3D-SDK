@@ -4,7 +4,7 @@ public struct KeyboardState : IInputStateTypeInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <keys>e__FixedBuffer
+	public struct <keys>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -146,7 +146,7 @@ public struct KeyboardState : IInputStateTypeInfo
 	[InputControl(name = "IMESelectedObsoleteKey", layout = "Key", bit = 127, synthetic = True)]
 	public <keys>e__FixedBuffer keys; //Field offset: 0x0
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
@@ -162,7 +162,7 @@ public struct KeyboardState : IInputStateTypeInfo
 
 	internal bool Get(Key key) { }
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_Format() { }
 

@@ -10,8 +10,8 @@ public sealed class ConsumablesTogglesPanel : PGBehaviour
 
 	public ConsumablesTogglesPanel() { }
 
-	internal void 一丗下丕丙且且三丌() { }
+	private void 丛万丈丙且丒世丞丙(bool 丄丞丑丟丌丏丆丛下) { }
 
-	private void 与丄七丁世业丑与丏(bool 世丐丏丛东丈丒与万) { }
+	internal void 丝专丘丗不丝与丙丁() { }
 
 }

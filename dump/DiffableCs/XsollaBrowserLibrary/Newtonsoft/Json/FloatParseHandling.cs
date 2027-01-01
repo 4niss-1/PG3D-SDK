@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum FloatParseHandling : int
+internal enum FloatParseHandling
 {
 	Double = 0,
 	Decimal = 1,

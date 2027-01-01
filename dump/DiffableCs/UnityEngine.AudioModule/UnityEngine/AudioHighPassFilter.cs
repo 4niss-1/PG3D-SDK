@@ -20,18 +20,18 @@ public sealed class AudioHighPassFilter : Behaviour
 
 	public float get_cutoffFrequency() { }
 
-	private static float get_cutoffFrequency_Injected(IntPtr _unity_self) { }
+	private static float get_cutoffFrequency_Injected(nint _unity_self) { }
 
 	public float get_highpassResonanceQ() { }
 
-	private static float get_highpassResonanceQ_Injected(IntPtr _unity_self) { }
+	private static float get_highpassResonanceQ_Injected(nint _unity_self) { }
 
 	public void set_cutoffFrequency(float value) { }
 
-	private static void set_cutoffFrequency_Injected(IntPtr _unity_self, float value) { }
+	private static void set_cutoffFrequency_Injected(nint _unity_self, float value) { }
 
 	public void set_highpassResonanceQ(float value) { }
 
-	private static void set_highpassResonanceQ_Injected(IntPtr _unity_self, float value) { }
+	private static void set_highpassResonanceQ_Injected(nint _unity_self, float value) { }
 
 }

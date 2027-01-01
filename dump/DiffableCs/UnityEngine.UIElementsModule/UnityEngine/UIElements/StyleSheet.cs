@@ -4,14 +4,14 @@ namespace UnityEngine.UIElements;
 public class StyleSheet : ScriptableObject
 {
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	public struct ImportStruct
+	internal struct ImportStruct
 	{
 		public StyleSheet styleSheet; //Field offset: 0x0
-		public String[] mediaQueries; //Field offset: 0x8
+		public string[] mediaQueries; //Field offset: 0x8
 
 	}
 
-	public enum OrderedSelectorType : int
+	internal enum OrderedSelectorType
 	{
 		None = -1,
 		Name = 0,
@@ -22,7 +22,7 @@ public class StyleSheet : ScriptableObject
 
 	[Flags]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	public enum RebuildOptions : int
+	internal enum RebuildOptions
 	{
 		None = 0,
 		Synchronous = 1,
@@ -36,13 +36,13 @@ public class StyleSheet : ScriptableObject
 	[SerializeField]
 	private StyleRule[] m_Rules; //Field offset: 0x20
 	[SerializeField]
-	internal Single[] floats; //Field offset: 0x28
+	internal float[] floats; //Field offset: 0x28
 	[SerializeField]
 	internal Dimension[] dimensions; //Field offset: 0x30
 	[SerializeField]
 	internal Color[] colors; //Field offset: 0x38
 	[SerializeField]
-	internal String[] strings; //Field offset: 0x40
+	internal string[] strings; //Field offset: 0x40
 	[SerializeField]
 	internal Object[] assets; //Field offset: 0x48
 	[SerializeField]
@@ -54,7 +54,7 @@ public class StyleSheet : ScriptableObject
 	private int m_ContentHash; //Field offset: 0x60
 	[SerializeField]
 	internal ScalableImage[] scalableImages; //Field offset: 0x68
-	internal Dictionary<String, StyleComplexSelector>[] m_Tables; //Field offset: 0x70
+	internal Dictionary<string, StyleComplexSelector>[] m_Tables; //Field offset: 0x70
 	internal int nonEmptyTablesMask; //Field offset: 0x78
 	internal StyleComplexSelector firstRootSelector; //Field offset: 0x80
 	internal StyleComplexSelector firstWildCardSelector; //Field offset: 0x88
@@ -69,16 +69,16 @@ public class StyleSheet : ScriptableObject
 	internal List<StyleSheet> flattenedRecursiveImports
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public internal bool importedWithErrors
+	public bool importedWithErrors
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 4
 	}
 
-	public internal bool importedWithWarnings
+	public bool importedWithWarnings
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 4
@@ -87,19 +87,19 @@ public class StyleSheet : ScriptableObject
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool isDefaultStyleSheet
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 287
+		 get { } //Length: 10
+		 set { } //Length: 287
 	}
 
 	internal StyleRule[] rules
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal Dictionary<String, StyleComplexSelector>[] tables
+	internal Dictionary<string, StyleComplexSelector>[] tables
 	{
-		internal get { } //Length: 712
+		 get { } //Length: 712
 	}
 
 	public StyleSheet() { }
@@ -126,7 +126,7 @@ public class StyleSheet : ScriptableObject
 
 	internal int AddValue(StyleValueKeyword keyword) { }
 
-	internal int AddValue(object value) { }
+	internal int AddValue(Object value) { }
 
 	internal int AddValue(Enum value) { }
 
@@ -156,18 +156,18 @@ public class StyleSheet : ScriptableObject
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal StyleRule[] get_rules() { }
 
-	internal Dictionary<String, StyleComplexSelector>[] get_tables() { }
+	internal Dictionary<string, StyleComplexSelector>[] get_tables() { }
 
 	private int InsertValueInArray(ref T[] array, int index, T value) { }
 
 	private void MarkAsChanged() { }
 
-	internal override void OnEnable() { }
+	internal virtual void OnEnable() { }
 
 	internal Angle ReadAngle(StyleValueHandle handle) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal object ReadAssetReference(StyleValueHandle handle) { }
+	internal Object ReadAssetReference(StyleValueHandle handle) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Color ReadColor(StyleValueHandle handle) { }
@@ -244,7 +244,7 @@ public class StyleSheet : ScriptableObject
 
 	internal bool TryReadAngle(StyleValueHandle handle, out Angle value) { }
 
-	internal bool TryReadAssetReference(StyleValueHandle handle, out object value) { }
+	internal bool TryReadAssetReference(StyleValueHandle handle, out Object value) { }
 
 	internal bool TryReadColor(StyleValueHandle handle, out Color value) { }
 
@@ -283,7 +283,7 @@ public class StyleSheet : ScriptableObject
 	internal void WriteAngle(ref StyleValueHandle handle, Angle value) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal void WriteAssetReference(ref StyleValueHandle handle, object value) { }
+	internal void WriteAssetReference(ref StyleValueHandle handle, Object value) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void WriteColor(ref StyleValueHandle handle, Color color) { }

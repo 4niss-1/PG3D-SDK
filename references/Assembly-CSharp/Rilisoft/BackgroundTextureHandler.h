@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft.BackgroundTextureHandler"sv, "field"sv, "SetupCleanTexture"sv, "public bool SetupCleanTexture; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.BackgroundTextureHandler"sv, "method"sv, "BackgroundTextureHandler"sv, "public BackgroundTextureHandler() { }"sv, ""sv, 7, -1},
     {"Rilisoft.BackgroundTextureHandler"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 9, -1},
-    {"Rilisoft.BackgroundTextureHandler"sv, "method"sv, "下丄丙丗丈业丗丅丝"sv, "private Texture2D 下丄丙丗丈业丗丅丝() { }"sv, ""sv, 11, -1},
-    {"Rilisoft.BackgroundTextureHandler"sv, "method"sv, "丑丕丑且丘丞丑丘丞"sv, "private void 丑丕丑且丘丞丑丘丞() { }"sv, ""sv, 13, -1},
+    {"Rilisoft.BackgroundTextureHandler"sv, "method"sv, "上丏丁丞丅丅丐一丒"sv, "private void 上丏丁丞丅丅丐一丒() { }"sv, ""sv, 11, -1},
+    {"Rilisoft.BackgroundTextureHandler"sv, "method"sv, "下丒且丗丄丞专丁且"sv, "private Texture2D 下丒且丗丄丞专丁且() { }"sv, ""sv, 13, -1},
 }};
 }

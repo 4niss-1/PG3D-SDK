@@ -9,10 +9,10 @@ internal sealed class CapturePoints_TimerUI : MonoBehaviour
 
 	public CapturePoints_TimerUI() { }
 
-	internal void 丁丌丗丞丗丗丈丌与(string 丁业丞万丌丄丘丕上) { }
+	internal void 丄万与丅且丅丅一世(string 丄七丏丝万万丈三且) { }
 
-	internal void 丅丏丑丅一七丆业丆(bool 丄且且丈与七三丏丙, bool 业不丄业三丅丂一丈, bool 世丂丏丏丈丁且丙丏, bool 专丝七丈且丞丈丞下, bool 且三下东丅丆与且丞, bool 丒东上且万不一东世, float 丞丄下万七丕丝丙世) { }
+	internal void 丄丐丕万三丄且丞丟(bool 七丗丑东业丕丝专下, bool 与上世丕下丁万丝丏, bool 丞丟与丟世三三业丌, bool 一下业丙丙三丒业丈, bool 丟万一丁丒丁丑丁且, bool 一与上且上业丝专世, float 业丟专丈丐丑且丄不) { }
 
-	internal void 业丞丈丝与三专丞丛(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 万丁业丛东丛一丁世(bool 丁丗世下七丒丑丏丒) { }
 
 }

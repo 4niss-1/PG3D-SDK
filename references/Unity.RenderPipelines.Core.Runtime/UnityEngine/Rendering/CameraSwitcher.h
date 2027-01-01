@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.Rendering.CameraSwitcher"sv, "field"sv, "m_OriginalCameraRotation"sv, "private Quaternion m_OriginalCameraRotation; //Field offset: 0x44"sv, ""sv, 9, 68},
     {"UnityEngine.Rendering.CameraSwitcher"sv, "field"sv, "m_CurrentCamera"sv, "private Camera m_CurrentCamera; //Field offset: 0x58"sv, ""sv, 10, 88},
     {"UnityEngine.Rendering.CameraSwitcher"sv, "field"sv, "m_CameraNames"sv, "private GUIContent[] m_CameraNames; //Field offset: 0x60"sv, ""sv, 11, 96},
-    {"UnityEngine.Rendering.CameraSwitcher"sv, "field"sv, "m_CameraIndices"sv, "private Int32[] m_CameraIndices; //Field offset: 0x68"sv, ""sv, 12, 104},
+    {"UnityEngine.Rendering.CameraSwitcher"sv, "field"sv, "m_CameraIndices"sv, "private int[] m_CameraIndices; //Field offset: 0x68"sv, ""sv, 12, 104},
     {"UnityEngine.Rendering.CameraSwitcher"sv, "field"sv, "m_DebugEntry"sv, "private EnumField m_DebugEntry; //Field offset: 0x70"sv, ""sv, 13, 112},
     {"UnityEngine.Rendering.CameraSwitcher"sv, "field"sv, "m_DebugEntryEnumIndex"sv, "private int m_DebugEntryEnumIndex; //Field offset: 0x78"sv, ""sv, 14, 120},
     {"UnityEngine.Rendering.CameraSwitcher"sv, "method"sv, "CameraSwitcher"sv, "public CameraSwitcher() { }"sv, ""sv, 16, -1},

@@ -2,7 +2,7 @@ namespace System.Text.Json.Serialization.Metadata;
 
 internal sealed class FSharpCoreReflectionProxy
 {
-	internal enum FSharpKind : int
+	public enum FSharpKind
 	{
 		Unrecognized = 0,
 		Option = 1,
@@ -14,7 +14,7 @@ internal sealed class FSharpCoreReflectionProxy
 		Union = 7,
 	}
 
-	private enum SourceConstructFlags : int
+	private enum SourceConstructFlags
 	{
 		None = 0,
 		SumType = 1,
@@ -30,12 +30,12 @@ internal sealed class FSharpCoreReflectionProxy
 		NonPublicRepresentation = 32,
 	}
 
-	internal sealed class StructGetter : MulticastDelegate
+	public delegate StructGetter`2
 	{
 
-		public StructGetter`2(object object, IntPtr method) { }
+		public StructGetter`2(object object, nint method) { }
 
-		public override TResult Invoke(ref TStruct this) { }
+		public virtual TResult Invoke(ref TStruct this) { }
 
 	}
 
@@ -64,11 +64,11 @@ internal sealed class FSharpCoreReflectionProxy
 
 	[RequiresDynamicCode("Uses Reflection to access FSharp.Core components at runtime.")]
 	[RequiresUnreferencedCode("Uses Reflection to access FSharp.Core components at runtime.")]
-	public Func<IEnumerable`1<TElement>, TFSharpList> CreateFSharpListConstructor() { }
+	public Func<IEnumerable<TElement>, TFSharpList> CreateFSharpListConstructor() { }
 
 	[RequiresDynamicCode("Uses Reflection to access FSharp.Core components at runtime.")]
 	[RequiresUnreferencedCode("Uses Reflection to access FSharp.Core components at runtime.")]
-	public Func<IEnumerable`1<Tuple`2<TKey, TValue>>, TFSharpMap> CreateFSharpMapConstructor() { }
+	public Func<IEnumerable<Tuple<TKey, TValue>>, TFSharpMap> CreateFSharpMapConstructor() { }
 
 	[RequiresDynamicCode("Uses Reflection to access FSharp.Core components at runtime.")]
 	[RequiresUnreferencedCode("Uses Reflection to access FSharp.Core components at runtime.")]
@@ -80,7 +80,7 @@ internal sealed class FSharpCoreReflectionProxy
 
 	[RequiresDynamicCode("Uses Reflection to access FSharp.Core components at runtime.")]
 	[RequiresUnreferencedCode("Uses Reflection to access FSharp.Core components at runtime.")]
-	public Func<IEnumerable`1<TElement>, TFSharpSet> CreateFSharpSetConstructor() { }
+	public Func<IEnumerable<TElement>, TFSharpSet> CreateFSharpSetConstructor() { }
 
 	[RequiresDynamicCode("Uses Reflection to access FSharp.Core components at runtime.")]
 	[RequiresUnreferencedCode("Uses Reflection to access FSharp.Core components at runtime.")]

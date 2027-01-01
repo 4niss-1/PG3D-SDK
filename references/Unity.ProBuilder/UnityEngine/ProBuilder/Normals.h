@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuil
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.ProBuilder"sv, "class"sv, "Normals"sv, "public static class Normals"sv, ""sv, 3, -1},
     {"UnityEngine.ProBuilder.Normals"sv, "field"sv, "s_SmoothAvg"sv, "private static Vector3[] s_SmoothAvg; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.ProBuilder.Normals"sv, "field"sv, "s_SmoothAvgCount"sv, "private static Single[] s_SmoothAvgCount; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"UnityEngine.ProBuilder.Normals"sv, "field"sv, "s_CachedIntArray"sv, "private static Int32[] s_CachedIntArray; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"UnityEngine.ProBuilder.Normals"sv, "field"sv, "s_SmoothAvgCount"sv, "private static float[] s_SmoothAvgCount; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"UnityEngine.ProBuilder.Normals"sv, "field"sv, "s_CachedIntArray"sv, "private static int[] s_CachedIntArray; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.ProBuilder.Normals"sv, "method"sv, "Normals"sv, "private static Normals() { }"sv, ""sv, 9, -1},
     {"UnityEngine.ProBuilder.Normals"sv, "method"sv, "CalculateHardNormals"sv, "private static void CalculateHardNormals(ProBuilderMesh mesh) { }"sv, ""sv, 11, -1},
     {"UnityEngine.ProBuilder.Normals"sv, "method"sv, "CalculateNormals"sv, "public static void CalculateNormals(ProBuilderMesh mesh) { }"sv, ""sv, 13, -1},

@@ -5,13 +5,13 @@ namespace UnityEngine.UI;
 [RequireComponent(typeof(RectTransform))]
 public class Slider : Selectable, IDragHandler, IEventSystemHandler, IInitializePotentialDragHandler, ICanvasElement
 {
-	private enum Axis : int
+	private enum Axis
 	{
 		Horizontal = 0,
 		Vertical = 1,
 	}
 
-	internal enum Direction : int
+	public enum Direction
 	{
 		LeftToRight = 0,
 		RightToLeft = 1,
@@ -19,7 +19,7 @@ public class Slider : Selectable, IDragHandler, IEventSystemHandler, IInitialize
 		TopToBottom = 3,
 	}
 
-	internal class SliderEvent : UnityEvent<Single>
+	public class SliderEvent
 	{
 
 		public SliderEvent() { }
@@ -55,7 +55,7 @@ public class Slider : Selectable, IDragHandler, IEventSystemHandler, IInitialize
 
 	private Axis axis
 	{
-		private get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	public Direction direction
@@ -102,15 +102,15 @@ public class Slider : Selectable, IDragHandler, IEventSystemHandler, IInitialize
 
 	private bool reverseValue
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	private float stepSize
 	{
-		private get { } //Length: 43
+		 get { } //Length: 43
 	}
 
-	public override float value
+	public virtual float value
 	{
 		 get { } //Length: 22
 		 set { } //Length: 23
@@ -126,13 +126,13 @@ public class Slider : Selectable, IDragHandler, IEventSystemHandler, IInitialize
 
 	private float ClampValue(float input) { }
 
-	public virtual Selectable FindSelectableOnDown() { }
+	public override Selectable FindSelectableOnDown() { }
 
-	public virtual Selectable FindSelectableOnLeft() { }
+	public override Selectable FindSelectableOnLeft() { }
 
-	public virtual Selectable FindSelectableOnRight() { }
+	public override Selectable FindSelectableOnRight() { }
 
-	public virtual Selectable FindSelectableOnUp() { }
+	public override Selectable FindSelectableOnUp() { }
 
 	private Axis get_axis() { }
 
@@ -154,35 +154,35 @@ public class Slider : Selectable, IDragHandler, IEventSystemHandler, IInitialize
 
 	private float get_stepSize() { }
 
-	public override float get_value() { }
+	public virtual float get_value() { }
 
 	public bool get_wholeNumbers() { }
 
-	public override void GraphicUpdateComplete() { }
+	public virtual void GraphicUpdateComplete() { }
 
-	public override void LayoutComplete() { }
+	public virtual void LayoutComplete() { }
 
 	private bool MayDrag(PointerEventData eventData) { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	public override void OnDrag(PointerEventData eventData) { }
+	public virtual void OnDrag(PointerEventData eventData) { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public override void OnInitializePotentialDrag(PointerEventData eventData) { }
+	public virtual void OnInitializePotentialDrag(PointerEventData eventData) { }
 
-	public virtual void OnMove(AxisEventData eventData) { }
+	public override void OnMove(AxisEventData eventData) { }
 
-	public virtual void OnPointerDown(PointerEventData eventData) { }
+	public override void OnPointerDown(PointerEventData eventData) { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
-	public override void Rebuild(CanvasUpdate executing) { }
+	public virtual void Rebuild(CanvasUpdate executing) { }
 
-	protected override void Set(float input, bool sendCallback = true) { }
+	protected virtual void Set(float input, bool sendCallback = true) { }
 
 	public void set_direction(Direction value) { }
 
@@ -198,17 +198,17 @@ public class Slider : Selectable, IDragHandler, IEventSystemHandler, IInitialize
 
 	public void set_onValueChanged(SliderEvent value) { }
 
-	public override void set_value(float value) { }
+	public virtual void set_value(float value) { }
 
 	public void set_wholeNumbers(bool value) { }
 
 	public void SetDirection(Direction direction, bool includeRectLayouts) { }
 
-	public override void SetValueWithoutNotify(float input) { }
+	public virtual void SetValueWithoutNotify(float input) { }
 
-	private override Transform UnityEngine.UI.ICanvasElement.get_transform() { }
+	private Transform UnityEngine.UI.ICanvasElement.get_transform() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
 	private void UpdateCachedReferences() { }
 

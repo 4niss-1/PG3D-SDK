@@ -18,7 +18,7 @@ internal sealed class XmlTreeGen
 	private string _fileExt; //Field offset: 0x70
 	private XmlElement _dsElement; //Field offset: 0x78
 	private XmlElement _constraintSeparator; //Field offset: 0x80
-	private Converter<Type, String> _targetConverter; //Field offset: 0x88
+	private Converter<Type, string> _targetConverter; //Field offset: 0x88
 
 	private static bool _PropsNotEmpty(PropertyCollection props) { }
 
@@ -92,7 +92,7 @@ internal sealed class XmlTreeGen
 
 	internal void Save(DataSet ds, XmlWriter xw) { }
 
-	internal void Save(DataSet ds, DataTable dt, XmlWriter xw, bool writeHierarchy, Converter<Type, String> multipleTargetConverter) { }
+	internal void Save(DataSet ds, DataTable dt, XmlWriter xw, bool writeHierarchy, Converter<Type, string> multipleTargetConverter) { }
 
 	internal XmlElement SchemaTree(XmlDocument xd, DataTable dt) { }
 

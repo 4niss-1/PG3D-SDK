@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/RuntimeFieldHandle.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"System"sv, "struct"sv, "RuntimeFieldHandle"sv, "public struct RuntimeFieldHandle : ISerializable"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.RuntimeFieldHandle"sv, "field"sv, "value"sv, "private IntPtr value; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"System.RuntimeFieldHandle"sv, "property"sv, "Value"sv, "public IntPtr Value"sv, ""sv, 8, -1},
+    {"System.RuntimeFieldHandle"sv, "field"sv, "value"sv, "private nint value; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.RuntimeFieldHandle"sv, "property"sv, "Value"sv, "public nint Value"sv, ""sv, 8, -1},
     {"System.RuntimeFieldHandle.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
-    {"System.RuntimeFieldHandle"sv, "method"sv, "RuntimeFieldHandle"sv, "internal RuntimeFieldHandle(IntPtr v) { }"sv, ""sv, 13, -1},
+    {"System.RuntimeFieldHandle"sv, "method"sv, "RuntimeFieldHandle"sv, "internal RuntimeFieldHandle(nint v) { }"sv, ""sv, 13, -1},
     {"System.RuntimeFieldHandle"sv, "method"sv, "RuntimeFieldHandle"sv, "private RuntimeFieldHandle(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 15, -1},
-    {"System.RuntimeFieldHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]"sv, 18, -1},
-    {"System.RuntimeFieldHandle"sv, "method"sv, "get_Value"sv, "public IntPtr get_Value() { }"sv, ""sv, 20, -1},
-    {"System.RuntimeFieldHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 22, -1},
-    {"System.RuntimeFieldHandle"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 24, -1},
+    {"System.RuntimeFieldHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]"sv, 18, -1},
+    {"System.RuntimeFieldHandle"sv, "method"sv, "get_Value"sv, "public nint get_Value() { }"sv, ""sv, 20, -1},
+    {"System.RuntimeFieldHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 22, -1},
+    {"System.RuntimeFieldHandle"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 24, -1},
     {"System.RuntimeFieldHandle"sv, "method"sv, "SetValue"sv, "internal static void SetValue(RuntimeFieldInfo field, object obj, object value, RuntimeType fieldType, FieldAttributes fieldAttr, RuntimeType declaringType, ref bool domainInitialized) { }"sv, ""sv, 26, -1},
-    {"System.RuntimeFieldHandle"sv, "method"sv, "SetValueDirect"sv, "internal static void SetValueDirect(RuntimeFieldInfo field, RuntimeType fieldType, Void* pTypedRef, object value, RuntimeType contextType) { }"sv, ""sv, 28, -1},
+    {"System.RuntimeFieldHandle"sv, "method"sv, "SetValueDirect"sv, "internal static void SetValueDirect(RuntimeFieldInfo field, RuntimeType fieldType, void* pTypedRef, object value, RuntimeType contextType) { }"sv, ""sv, 28, -1},
     {"System.RuntimeFieldHandle"sv, "method"sv, "SetValueInternal"sv, "private static void SetValueInternal(FieldInfo fi, object obj, object value) { }"sv, ""sv, 30, -1},
 }};
 }

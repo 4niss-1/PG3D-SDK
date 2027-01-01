@@ -4,7 +4,7 @@ namespace UnityEngine.Purchasing.Extension;
 internal interface IProductCache : IReadOnlyProductCache
 {
 
-	public Dictionary<String, Product> productsByUSku
+	public Dictionary<string, Product> productsByUSku
 	{
 		 get { } //Length: 0
 	}
@@ -19,7 +19,7 @@ internal interface IProductCache : IReadOnlyProductCache
 
 	public Task<Product> FindOrResolveAsync(string storeSpecificId) { }
 
-	public Dictionary<String, Product> get_productsByUSku() { }
+	public Dictionary<string, Product> get_productsByUSku() { }
 
 	[NullableContext(2)]
 	public Task<ResolvedUSku> ResolveByStoreSpecificIdAsync(string storeSpecificId) { }

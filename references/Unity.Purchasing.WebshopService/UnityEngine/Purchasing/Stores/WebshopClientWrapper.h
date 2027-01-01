@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/Unit
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "class"sv, "WebshopClientWrapper"sv, "internal class WebshopClientWrapper : IWebshopClientWrapper"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "field"sv, "m_WebshopService"sv, "private IWebshopService m_WebshopService; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "property"sv, "WebshopClientIsAvailable"sv, "public override bool WebshopClientIsAvailable"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "property"sv, "WebshopClientIsAvailable"sv, "public bool WebshopClientIsAvailable"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.Stores.WebshopClientWrapper.WebshopClientIsAvailable"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 9, -1},
     {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "method"sv, "WebshopClientWrapper"sv, "public WebshopClientWrapper() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "method"sv, "CreateWebshopService"sv, "public override void CreateWebshopService(IAccessToken accessToken, IEnvironmentId environmentId, ICloudProjectId cloudProjectId, string baseUrl = null) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "method"sv, "get_WebshopClientIsAvailable"sv, "public override bool get_WebshopClientIsAvailable() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "method"sv, "GetWebshopService"sv, "public override IWebshopService GetWebshopService() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "method"sv, "CreateWebshopService"sv, "public void CreateWebshopService(IAccessToken accessToken, IEnvironmentId environmentId, ICloudProjectId cloudProjectId, string baseUrl = null) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "method"sv, "get_WebshopClientIsAvailable"sv, "public bool get_WebshopClientIsAvailable() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.Stores.WebshopClientWrapper"sv, "method"sv, "GetWebshopService"sv, "public IWebshopService GetWebshopService() { }"sv, ""sv, 18, -1},
 }};
 }

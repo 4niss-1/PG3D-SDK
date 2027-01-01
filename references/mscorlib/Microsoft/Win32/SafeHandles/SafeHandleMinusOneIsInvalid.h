@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Microsoft/Win32/SafeHandles/SafeHandleMinusOneIsInvalid.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeHandleMinusOneIsInvalid"sv, "public abstract class SafeHandleMinusOneIsInvalid : SafeHandle"sv, ""sv, 3, -1},
-    {"Microsoft.Win32.SafeHandles.SafeHandleMinusOneIsInvalid"sv, "property"sv, "IsInvalid"sv, "public virtual bool IsInvalid"sv, ""sv, 6, -1},
+    {"Microsoft.Win32.SafeHandles.SafeHandleMinusOneIsInvalid"sv, "property"sv, "IsInvalid"sv, "public override bool IsInvalid"sv, ""sv, 6, -1},
     {"Microsoft.Win32.SafeHandles.SafeHandleMinusOneIsInvalid.IsInvalid"sv, "accessor"sv, "get"sv, "get { } //Length: 51"sv, ""sv, 8, -1},
     {"Microsoft.Win32.SafeHandles.SafeHandleMinusOneIsInvalid"sv, "method"sv, "SafeHandleMinusOneIsInvalid"sv, "protected SafeHandleMinusOneIsInvalid(bool ownsHandle) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]"sv, 12, -1},
-    {"Microsoft.Win32.SafeHandles.SafeHandleMinusOneIsInvalid"sv, "method"sv, "get_IsInvalid"sv, "public virtual bool get_IsInvalid() { }"sv, ""sv, 14, -1},
+    {"Microsoft.Win32.SafeHandles.SafeHandleMinusOneIsInvalid"sv, "method"sv, "get_IsInvalid"sv, "public override bool get_IsInvalid() { }"sv, ""sv, 14, -1},
 }};
 }

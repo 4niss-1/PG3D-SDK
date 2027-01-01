@@ -14,10 +14,10 @@ public struct BlendState : IEquatable<BlendState>
 	private byte m_AlphaToMask; //Field offset: 0x41
 	private short m_Padding; //Field offset: 0x42
 
-	public override bool Equals(BlendState other) { }
+	public bool Equals(BlendState other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

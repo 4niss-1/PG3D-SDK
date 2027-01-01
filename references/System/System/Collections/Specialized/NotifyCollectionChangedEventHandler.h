@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_bf4d4059d4dc6b283fec {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Collections/Specialized/NotifyCollectionChangedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Collections.Specialized"sv, "class"sv, "NotifyCollectionChangedEventHandler"sv, "public sealed class NotifyCollectionChangedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Collections.Specialized.NotifyCollectionChangedEventHandler"sv, "method"sv, "NotifyCollectionChangedEventHandler"sv, "public NotifyCollectionChangedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Collections.Specialized.NotifyCollectionChangedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, NotifyCollectionChangedEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Specialized"sv, "property"sv, "NotifyCollectionChangedEventHandler"sv, "public delegate NotifyCollectionChangedEventHandler"sv, ""sv, 3, -1},
+    {"System.Collections.Specialized.NotifyCollectionChangedEventHandler"sv, "method"sv, "NotifyCollectionChangedEventHandler"sv, "public NotifyCollectionChangedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Collections.Specialized.NotifyCollectionChangedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, NotifyCollectionChangedEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

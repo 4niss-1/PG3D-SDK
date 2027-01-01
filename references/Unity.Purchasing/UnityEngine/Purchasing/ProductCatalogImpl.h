@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "ProductCatalogImpl"sv, "internal class ProductCatalogImpl : IProductCatalogImpl"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.ProductCatalogImpl"sv, "method"sv, "ProductCatalogImpl"sv, "public ProductCatalogImpl() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.ProductCatalogImpl"sv, "method"sv, "LoadDefaultCatalog"sv, "public override ProductCatalog LoadDefaultCatalog() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.ProductCatalogImpl"sv, "method"sv, "LoadDefaultCatalog"sv, "public ProductCatalog LoadDefaultCatalog() { }"sv, ""sv, 8, -1},
 }};
 }

@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Phot
 inline constexpr std::array<Declaration, 9> declarations{{
     {"ExitGames.Client.Photon"sv, "class"sv, "EventData"sv, "public class EventData"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
     {"ExitGames.Client.Photon.EventData"sv, "field"sv, "Code"sv, "public byte Code; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"ExitGames.Client.Photon.EventData"sv, "field"sv, "Parameters"sv, "public Dictionary<Byte, Object> Parameters; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"ExitGames.Client.Photon.EventData"sv, "field"sv, "Parameters"sv, "public Dictionary<byte, object> Parameters; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"ExitGames.Client.Photon.EventData"sv, "property"sv, "Item"sv, "public object Item"sv, ""sv, 9, -1},
     {"ExitGames.Client.Photon.EventData.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 104"sv, ""sv, 11, -1},
     {"ExitGames.Client.Photon.EventData"sv, "method"sv, "EventData"sv, "public EventData() { }"sv, ""sv, 14, -1},
     {"ExitGames.Client.Photon.EventData"sv, "method"sv, "get_Item"sv, "public object get_Item(byte key) { }"sv, ""sv, 16, -1},
-    {"ExitGames.Client.Photon.EventData"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 18, -1},
+    {"ExitGames.Client.Photon.EventData"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 18, -1},
     {"ExitGames.Client.Photon.EventData"sv, "method"sv, "ToStringFull"sv, "public string ToStringFull() { }"sv, ""sv, 20, -1},
 }};
 }

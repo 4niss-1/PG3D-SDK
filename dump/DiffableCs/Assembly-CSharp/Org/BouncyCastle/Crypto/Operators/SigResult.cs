@@ -6,8 +6,8 @@ internal class SigResult : IBlockResult
 
 	internal SigResult(ISigner sig) { }
 
-	public override Byte[] Collect() { }
+	public byte[] Collect() { }
 
-	public override int Collect(Byte[] destination, int offset) { }
+	public int Collect(byte[] destination, int offset) { }
 
 }

@@ -3,7 +3,7 @@
 internal sealed class NewVersionBanner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丂专世万与丘丅丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世七下丒丘丒丆丘丆 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,45 +11,45 @@ internal sealed class NewVersionBanner : MonoBehaviour
 		public NewVersionBanner <>4__this; //Field offset: 0x28
 		private WaitForSeconds <wait>5__2; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丒丂专世万与丘丅丐(int <>1__state) { }
+		public 世七下丒丘丒丆丘丆(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static bool 丒丑丏七丑丅上丆一; //Field offset: 0x0
-	private const string 丛丙丂业下丗丁丗丐; //Field offset: 0x0
-	internal static bool 三万丙且丁业三丐七; //Field offset: 0x1
+	internal static bool 丒丗丏七下丌丕七丘; //Field offset: 0x0
+	private const string 丗丅三丙丆专丅丙与; //Field offset: 0x0
+	internal static bool 专丑东丏丝丈丑业丆; //Field offset: 0x1
 	[CompilerGenerated]
-	private static bool <丕丌丝上且不万上丏>k__BackingField; //Field offset: 0x2
+	private static bool <七丟丄与丏丆下下专>k__BackingField; //Field offset: 0x2
 	[CompilerGenerated]
-	private static bool <丅丐与丘丁丟世丑专>k__BackingField; //Field offset: 0x3
-	private static Action 丘丈七丒世丞丌下丄; //Field offset: 0x8
+	private static bool <且丞丕上丈东三万丅>k__BackingField; //Field offset: 0x3
+	private static Action 丑丟七丅丏下七上丕; //Field offset: 0x8
 	[SerializeField]
 	private GameObject buttonUpdateNow; //Field offset: 0x20
 	[SerializeField]
@@ -68,27 +68,27 @@ internal sealed class NewVersionBanner : MonoBehaviour
 	private UITexture _texture; //Field offset: 0x58
 	[SerializeField]
 	private GameObject _steamUpdateHint; //Field offset: 0x60
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x68
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x68
 
-	internal static bool 丙丐丐业丗丟且不东
+	internal static bool 丁一丛丅万万丏丙丛
 	{
-		internal get { } //Length: 776
+		[CompilerGenerated]
+		 get { } //Length: 79
+		[CompilerGenerated]
+		 set { } //Length: 84
 	}
 
-	internal static bool 东与丄下不丒丆丈丙
+	internal static bool 丂上世丈下丌下丕丆
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
-		[CompilerGenerated]
-		internal set { } //Length: 84
-	}
-
-	internal static bool 丟丞且丆丐丕丝丄丄
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 84
+	}
+
+	internal static bool 丗丌丟丌东丙丈丑丒
+	{
+		 get { } //Length: 776
 	}
 
 	private static NewVersionBanner() { }
@@ -124,32 +124,32 @@ internal sealed class NewVersionBanner : MonoBehaviour
 	public void U_Youtube() { }
 
 	[CompilerGenerated]
-	internal static bool 一一专七与丒丙丕丅() { }
+	internal static bool 万下东丝丁与丂丒下() { }
 
 	[CompilerGenerated]
-	internal static bool 丁世丏七丂丗丒不丁() { }
+	internal static void 丈丄三丁丝丗丌三丕(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丅丘丝丛丟七一丗七(bool 丒丂丐丘丂三丅丐丕) { }
+	private static void 丐与丂丌七丛七丝七(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丆丘丕专丙与专丂下(bool 丐万丒丏丐上三东丛) { }
+	private void 丑丆业丛丄三丌丆丐(bool 三丐丂不丄上丞丒丞) { }
 
-	private static void 上丅丄专丘世丘丒不() { }
-
-	internal static void 下丘丕万丕丒丁丏三(Transform 丟上下不一业东万上, Action 丈丝丛上业丅丂丛丗 = null) { }
-
-	[IteratorStateMachine(typeof(丒丂专世万与丘丅丐))]
-	private IEnumerator 不下且业下万丙丟丈(VersionChange 专丂丛丑上丒丄丏丑) { }
+	private void 丑不丐丑丐丝上一丈(Dictionary<string, object> 丁丂丈万且丂不丟丌, Dictionary<object, object> 丐丌丕丟丘专丒丐万, List<byte[]> 七丘丟专丙丗丒丛丕) { }
 
 	[CompilerGenerated]
-	private static void 丑丑三丗丝丟丘丅下(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 丕丁丞丅丐与万丗丏() { }
 
-	private void 专三丌东丑业丄下三(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
+	internal static bool 丕丝下丆丟丑丙丘丄() { }
 
-	private static void 丘下丟丏丐丐万下七() { }
+	private static void 丘丗丞丁丐丈丟三丏() { }
 
-	private void 业与丙万丝上东世丌() { }
+	internal static void 丛丅丅下丆丐丆业丆(Transform 业上丘丏丕不下上丆, Action 丈不与丟万且下丝丐 = null) { }
 
-	internal static bool 丞一丌专丄业丏丄丘() { }
+	private static void 东万与万与丞一与一() { }
+
+	private void 丞丝三专专丐丁丗丁() { }
+
+	[IteratorStateMachine(typeof(世七下丒丘丒丆丘丆))]
+	private IEnumerator 丞丞丄丅丈丘万万丕(VersionChange 一丙丙丛丅丙丒丑不) { }
 
 }

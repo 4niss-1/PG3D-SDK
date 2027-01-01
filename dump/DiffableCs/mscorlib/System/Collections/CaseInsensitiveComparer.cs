@@ -13,7 +13,7 @@ public class CaseInsensitiveComparer : IComparer
 
 	public CaseInsensitiveComparer(CultureInfo culture) { }
 
-	public override int Compare(object a, object b) { }
+	public int Compare(object a, object b) { }
 
 	public static CaseInsensitiveComparer get_Default() { }
 

@@ -1,6 +1,6 @@
 namespace Unity.Profiling.LowLevel;
 
-public enum ProfilerMarkerDataType : byte
+public enum ProfilerMarkerDataType
 {
 	InstanceId = 1,
 	Int32 = 2,

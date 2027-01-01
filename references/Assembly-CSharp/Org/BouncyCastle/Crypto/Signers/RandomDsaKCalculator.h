@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Crypto.Signers"sv, "class"sv, "RandomDsaKCalculator"sv, "public class RandomDsaKCalculator : IDsaKCalculator"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "field"sv, "q"sv, "private BigInteger q; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "field"sv, "random"sv, "private SecureRandom random; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "property"sv, "IsDeterministic"sv, "public override bool IsDeterministic"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "property"sv, "IsDeterministic"sv, "public virtual bool IsDeterministic"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator.IsDeterministic"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "RandomDsaKCalculator"sv, "public RandomDsaKCalculator() { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "get_IsDeterministic"sv, "public override bool get_IsDeterministic() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "Init"sv, "public override void Init(BigInteger n, SecureRandom random) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "Init"sv, "public override void Init(BigInteger n, BigInteger d, Byte[] message) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "NextK"sv, "public override BigInteger NextK() { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "get_IsDeterministic"sv, "public virtual bool get_IsDeterministic() { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "Init"sv, "public virtual void Init(BigInteger n, SecureRandom random) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "Init"sv, "public virtual void Init(BigInteger n, BigInteger d, byte[] message) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Signers.RandomDsaKCalculator"sv, "method"sv, "NextK"sv, "public virtual BigInteger NextK() { }"sv, ""sv, 21, -1},
 }};
 }

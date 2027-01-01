@@ -32,8 +32,8 @@ public interface ICryptoTransform : IDisposable
 
 	public int get_OutputBlockSize() { }
 
-	public int TransformBlock(Byte[] inputBuffer, int inputOffset, int inputCount, Byte[] outputBuffer, int outputOffset) { }
+	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
 
-	public Byte[] TransformFinalBlock(Byte[] inputBuffer, int inputOffset, int inputCount) { }
+	public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
 
 }

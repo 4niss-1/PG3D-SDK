@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlaceableItemUpgradableUI.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "PlaceableItemUpgradableUI"sv, "public class PlaceableItemUpgradableUI : PGBehaviour"sv, ""sv, 3, -1},
-    {"PlaceableItemUpgradableUI"sv, "field"sv, "丒一三上丈丕丗上丏"sv, "private PlaceableItemButton 丒一三上丈丕丗上丏; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PlaceableItemUpgradableUI"sv, "field"sv, "下东一丛丐世丗丁丞"sv, "private PlaceableItemButton 下东一丛丐世丗丁丞; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"PlaceableItemUpgradableUI"sv, "field"sv, "partsIcon"sv, "private List<UISprite> partsIcon; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"PlaceableItemUpgradableUI"sv, "field"sv, "partsLabel"sv, "private List<UILabel> partsLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"PlaceableItemUpgradableUI"sv, "field"sv, "partsBar"sv, "private List<UISprite> partsBar; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"PlaceableItemUpgradableUI"sv, "field"sv, "addItemButtonDEV"sv, "private GameObject addItemButtonDEV; //Field offset: 0xC8"sv, "[SerializeField]"sv, 35, 200},
     {"PlaceableItemUpgradableUI"sv, "method"sv, "PlaceableItemUpgradableUI"sv, "public PlaceableItemUpgradableUI() { }"sv, ""sv, 37, -1},
     {"PlaceableItemUpgradableUI"sv, "method"sv, "AddItemDEV"sv, "public void AddItemDEV() { }"sv, ""sv, 39, -1},
-    {"PlaceableItemUpgradableUI"sv, "method"sv, "Setup"sv, "public void Setup(PlaceableItemButton 丆丏丅丕一丁且一一) { }"sv, ""sv, 41, -1},
+    {"PlaceableItemUpgradableUI"sv, "method"sv, "Setup"sv, "public void Setup(PlaceableItemButton 不且丛丄丏三下万丏) { }"sv, ""sv, 41, -1},
     {"PlaceableItemUpgradableUI"sv, "method"sv, "UpdateUI"sv, "public void UpdateUI() { }"sv, ""sv, 43, -1},
 }};
 }

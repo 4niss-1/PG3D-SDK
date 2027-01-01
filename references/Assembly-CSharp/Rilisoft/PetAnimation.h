@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/PetAnimatio
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft"sv, "class"sv, "PetAnimation"sv, "public class PetAnimation"sv, ""sv, 3, -1},
     {"Rilisoft.PetAnimation"sv, "field"sv, "AnimationName"sv, "public string AnimationName; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
-    {"Rilisoft.PetAnimation"sv, "field"sv, "CurrentPlaySpeed"sv, "public float CurrentPlaySpeed; //Field offset: 0x18"sv, "[SerializeField] [丟世世三下一七丆丄]"sv, 9, 24},
+    {"Rilisoft.PetAnimation"sv, "field"sv, "CurrentPlaySpeed"sv, "public float CurrentPlaySpeed; //Field offset: 0x18"sv, "[SerializeField] [三且丅丄专丈且丂丂]"sv, 9, 24},
     {"Rilisoft.PetAnimation"sv, "field"sv, "SpeedModificator"sv, "public float SpeedModificator; //Field offset: 0x1C"sv, "[SerializeField]"sv, 11, 28},
-    {"Rilisoft.PetAnimation"sv, "field"sv, "Type"sv, "public 丐上万丄业丑东且丟 Type; //Field offset: 0x20"sv, "[SerializeField]"sv, 13, 32},
+    {"Rilisoft.PetAnimation"sv, "field"sv, "Type"sv, "public 丅丗三丝丑丕三丄丄 Type; //Field offset: 0x20"sv, "[SerializeField]"sv, 13, 32},
     {"Rilisoft.PetAnimation"sv, "method"sv, "PetAnimation"sv, "public PetAnimation() { }"sv, ""sv, 15, -1},
 }};
 }

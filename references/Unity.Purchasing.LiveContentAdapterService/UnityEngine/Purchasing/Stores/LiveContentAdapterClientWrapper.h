@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "class"sv, "LiveContentAdapterClientWrapper"sv, "internal class LiveContentAdapterClientWrapper : ILiveContentAdapterClientWrapper"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Stores.LiveContentAdapterClientWrapper"sv, "field"sv, "m_LiveContentAdapterService"sv, "private ILiveContentAdapterService m_LiveContentAdapterService; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Purchasing.Stores.LiveContentAdapterClientWrapper"sv, "method"sv, "LiveContentAdapterClientWrapper"sv, "public LiveContentAdapterClientWrapper() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.Stores.LiveContentAdapterClientWrapper"sv, "method"sv, "CreateLiveContentAdapterService"sv, "public override void CreateLiveContentAdapterService(IAccessToken accessToken, IEnvironmentId environmentId, string baseUrl) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.Stores.LiveContentAdapterClientWrapper"sv, "method"sv, "GetLiveContentAdapterService"sv, "public override ILiveContentAdapterService GetLiveContentAdapterService() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.Stores.LiveContentAdapterClientWrapper"sv, "method"sv, "CreateLiveContentAdapterService"sv, "public void CreateLiveContentAdapterService(IAccessToken accessToken, IEnvironmentId environmentId, string baseUrl) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.Stores.LiveContentAdapterClientWrapper"sv, "method"sv, "GetLiveContentAdapterService"sv, "public ILiveContentAdapterService GetLiveContentAdapterService() { }"sv, ""sv, 11, -1},
 }};
 }

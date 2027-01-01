@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"SPViewComponentNoviceDoublePromotion"sv, "field"sv, "_blockCollider"sv, "private GameObject _blockCollider; //Field offset: 0x88"sv, "[SerializeField]"sv, 18, 136},
     {"SPViewComponentNoviceDoublePromotion"sv, "field"sv, "_tagNew"sv, "private GameObject _tagNew; //Field offset: 0x90"sv, "[SerializeField]"sv, 20, 144},
     {"SPViewComponentNoviceDoublePromotion"sv, "method"sv, "SPViewComponentNoviceDoublePromotion"sv, "public SPViewComponentNoviceDoublePromotion() { }"sv, ""sv, 22, -1},
-    {"SPViewComponentNoviceDoublePromotion"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 24, -1},
+    {"SPViewComponentNoviceDoublePromotion"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 24, -1},
 }};
 }

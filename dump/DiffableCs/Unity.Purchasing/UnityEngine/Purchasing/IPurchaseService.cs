@@ -119,6 +119,6 @@ public interface IPurchaseService
 	[CompilerGenerated]
 	public void remove_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
 
-	public void RestoreTransactions(Action<Boolean, String> callback) { }
+	public void RestoreTransactions(Action<bool, string> callback) { }
 
 }

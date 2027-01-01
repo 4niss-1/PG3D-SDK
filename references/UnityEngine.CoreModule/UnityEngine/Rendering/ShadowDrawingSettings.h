@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "field"sv, "m_SplitData"sv, "private ShadowSplitData m_SplitData; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "field"sv, "m_ObjectsFilter"sv, "private ShadowObjectsFilter m_ObjectsFilter; //Field offset: 0x11C"sv, ""sv, 12, 284},
     {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "field"sv, "m_ProjectionType"sv, "private BatchCullingProjectionType m_ProjectionType; //Field offset: 0x120"sv, ""sv, 13, 288},
-    {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(ShadowDrawingSettings other) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "method"sv, "Equals"sv, "public bool Equals(ShadowDrawingSettings other) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.ShadowDrawingSettings"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 19, -1},
 }};
 }

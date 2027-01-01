@@ -1,6 +1,6 @@
 namespace Facebook.Unity;
 
-public enum HttpMethod : int
+public enum HttpMethod
 {
 	GET = 0,
 	POST = 1,

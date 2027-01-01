@@ -30,27 +30,27 @@ public sealed class AudioListener : AudioBehaviour
 
 	public AudioVelocityUpdateMode get_velocityUpdateMode() { }
 
-	private static AudioVelocityUpdateMode get_velocityUpdateMode_Injected(IntPtr _unity_self) { }
+	private static AudioVelocityUpdateMode get_velocityUpdateMode_Injected(nint _unity_self) { }
 
 	public static float get_volume() { }
 
 	[Obsolete("GetOutputData returning a float[] is deprecated, use GetOutputData and pass a pre allocated array instead.")]
-	public static Single[] GetOutputData(int numSamples, int channel) { }
+	public static float[] GetOutputData(int numSamples, int channel) { }
 
-	public static void GetOutputData(Single[] samples, int channel) { }
+	public static void GetOutputData(float[] samples, int channel) { }
 
 	[NativeThrows]
-	private static void GetOutputDataHelper(out Single[] samples, int channel) { }
+	private static void GetOutputDataHelper(out float[] samples, int channel) { }
 
 	private static void GetOutputDataHelper_Injected(out BlittableArrayWrapper samples, int channel) { }
 
 	[Obsolete("GetSpectrumData returning a float[] is deprecated, use GetSpectrumData and pass a pre allocated array instead.")]
-	public static Single[] GetSpectrumData(int numSamples, int channel, FFTWindow window) { }
+	public static float[] GetSpectrumData(int numSamples, int channel, FFTWindow window) { }
 
-	public static void GetSpectrumData(Single[] samples, int channel, FFTWindow window) { }
+	public static void GetSpectrumData(float[] samples, int channel, FFTWindow window) { }
 
 	[NativeThrows]
-	private static void GetSpectrumDataHelper(out Single[] samples, int channel, FFTWindow window) { }
+	private static void GetSpectrumDataHelper(out float[] samples, int channel, FFTWindow window) { }
 
 	private static void GetSpectrumDataHelper_Injected(out BlittableArrayWrapper samples, int channel, FFTWindow window) { }
 
@@ -58,7 +58,7 @@ public sealed class AudioListener : AudioBehaviour
 
 	public void set_velocityUpdateMode(AudioVelocityUpdateMode value) { }
 
-	private static void set_velocityUpdateMode_Injected(IntPtr _unity_self, AudioVelocityUpdateMode value) { }
+	private static void set_velocityUpdateMode_Injected(nint _unity_self, AudioVelocityUpdateMode value) { }
 
 	public static void set_volume(float value) { }
 

@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum TypeAttributes : int
+public enum TypeAttributes
 {
 	VisibilityMask = 7,
 	NotPublic = 0,

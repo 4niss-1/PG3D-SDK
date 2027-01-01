@@ -51,7 +51,7 @@ internal sealed class SPViewComponentPurchaseButton : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
 	public void U_DeleteNotification() { }
 
@@ -59,23 +59,23 @@ internal sealed class SPViewComponentPurchaseButton : SPViewComponentBase
 
 	public void U_SeteupNotification() { }
 
-	private void 上世且丝不丅且丑三(丕上丂丑丗丈且丝丘 丅丐丝与一丌丛丑丒) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 下丑丁万且三世丑丗() { }
+	private void 丆丆丝一丝丗丂一东() { }
 
 	[CompilerGenerated]
-	private void 与七与丙下丒丝东东(InventoryItemView 且三业与丅一丐丒丝) { }
+	private void 与上丛且丝上东丙不(InventoryItemView 丈丘专丁丒万丄丒丝) { }
 
 	[CompilerGenerated]
-	private void 与不丗七一丟丐东丁() { }
-
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丑丌丈下丆丘丁丙丗(ItemListUI 丈丘专丁丒万丄丒丝) { }
 
 	[CompilerGenerated]
-	private void 丗丆丆世丗丙丗万丏(InventoryItemView 且三业与丅一丐丒丝) { }
+	private void 丑世丟万与东丏七与(InventoryItemView 丈丘专丁丒万丄丒丝) { }
+
+	private void 专丝丄丙丈丑下丐专(丄且丆专丆丏与丂丆 不丟丏丑丆丄丝丛丑) { }
 
 	[CompilerGenerated]
-	private void 丞三丙丘下丟万丛万(ItemListUI 且三业与丅一丐丒丝) { }
+	private void 丟七丕丛丗丏业上下() { }
 
 }

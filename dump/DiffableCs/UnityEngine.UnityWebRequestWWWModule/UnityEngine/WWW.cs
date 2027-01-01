@@ -5,7 +5,7 @@ public class WWW : CustomYieldInstruction, IDisposable
 {
 	private UnityWebRequest _uwr; //Field offset: 0x10
 
-	public Byte[] bytes
+	public byte[] bytes
 	{
 		 get { } //Length: 327
 	}
@@ -20,7 +20,7 @@ public class WWW : CustomYieldInstruction, IDisposable
 		 get { } //Length: 29
 	}
 
-	public virtual bool keepWaiting
+	public override bool keepWaiting
 	{
 		 get { } //Length: 36
 	}
@@ -32,15 +32,15 @@ public class WWW : CustomYieldInstruction, IDisposable
 
 	public WWW(string url) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public Byte[] get_bytes() { }
+	public byte[] get_bytes() { }
 
 	public string get_error() { }
 
 	public bool get_isDone() { }
 
-	public virtual bool get_keepWaiting() { }
+	public override bool get_keepWaiting() { }
 
 	public string get_url() { }
 

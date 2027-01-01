@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4a52b0e2ae439967b508 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Stores/Data/Insights/Models/ProductType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Purchasing.Stores.Data.Insights.Models"sv, "enum"sv, "ProductType"sv, "internal enum ProductType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.Stores.Data.Insights.Models"sv, "enum"sv, "ProductType"sv, "internal enum ProductType"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.Models.ProductType"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.Models.ProductType"sv, "enum_value"sv, "Consumable"sv, "Consumable = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.Models.ProductType"sv, "enum_value"sv, "NonConsumable"sv, "NonConsumable = 2,"sv, ""sv, 7, -1},

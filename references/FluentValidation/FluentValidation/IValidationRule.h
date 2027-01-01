@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/IValidationRule.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"FluentValidation"sv, "interface"sv, "IValidationRule"sv, "public interface IValidationRule"sv, ""sv, 3, -1},
-    {"FluentValidation.IValidationRule"sv, "property"sv, "RuleSets"sv, "public String[] RuleSets"sv, ""sv, 6, -1},
+    {"FluentValidation.IValidationRule"sv, "property"sv, "RuleSets"sv, "public string[] RuleSets"sv, ""sv, 6, -1},
     {"FluentValidation.IValidationRule.RuleSets"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"FluentValidation.IValidationRule"sv, "method"sv, "ApplyCondition"sv, "public void ApplyCondition(Func<PropertyValidatorContext, Boolean> predicate, ApplyConditionTo applyConditionTo = 0) { }"sv, ""sv, 11, -1},
-    {"FluentValidation.IValidationRule"sv, "method"sv, "ApplySharedCondition"sv, "public void ApplySharedCondition(Func<IValidationContext, Boolean> condition) { }"sv, ""sv, 13, -1},
-    {"FluentValidation.IValidationRule"sv, "method"sv, "get_RuleSets"sv, "public String[] get_RuleSets() { }"sv, ""sv, 15, -1},
+    {"FluentValidation.IValidationRule"sv, "method"sv, "ApplyCondition"sv, "public void ApplyCondition(Func<PropertyValidatorContext, bool> predicate, ApplyConditionTo applyConditionTo = 0) { }"sv, ""sv, 11, -1},
+    {"FluentValidation.IValidationRule"sv, "method"sv, "ApplySharedCondition"sv, "public void ApplySharedCondition(Func<IValidationContext, bool> condition) { }"sv, ""sv, 13, -1},
+    {"FluentValidation.IValidationRule"sv, "method"sv, "get_RuleSets"sv, "public string[] get_RuleSets() { }"sv, ""sv, 15, -1},
     {"FluentValidation.IValidationRule"sv, "method"sv, "Validate"sv, "public IEnumerable<ValidationFailure> Validate(IValidationContext context) { }"sv, ""sv, 17, -1},
-    {"FluentValidation.IValidationRule"sv, "method"sv, "ValidateAsync"sv, "public Task<IEnumerable`1<ValidationFailure>> ValidateAsync(IValidationContext context, CancellationToken cancellation) { }"sv, ""sv, 19, -1},
+    {"FluentValidation.IValidationRule"sv, "method"sv, "ValidateAsync"sv, "public Task<IEnumerable<ValidationFailure>> ValidateAsync(IValidationContext context, CancellationToken cancellation) { }"sv, ""sv, 19, -1},
 }};
 }

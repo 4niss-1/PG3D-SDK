@@ -5,7 +5,7 @@ public class MessageEventArgs : EventArgs
 	private string _data; //Field offset: 0x10
 	private bool _dataSet; //Field offset: 0x18
 	private Opcode _opcode; //Field offset: 0x19
-	private Byte[] _rawData; //Field offset: 0x20
+	private byte[] _rawData; //Field offset: 0x20
 
 	public string Data
 	{
@@ -24,7 +24,7 @@ public class MessageEventArgs : EventArgs
 
 	internal MessageEventArgs(WebSocketFrame frame) { }
 
-	internal MessageEventArgs(Opcode opcode, Byte[] rawData) { }
+	internal MessageEventArgs(Opcode opcode, byte[] rawData) { }
 
 	public string get_Data() { }
 

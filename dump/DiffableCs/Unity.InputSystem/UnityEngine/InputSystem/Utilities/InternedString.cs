@@ -12,15 +12,15 @@ public struct InternedString : IEquatable<InternedString>, IComparable<InternedS
 
 	public InternedString(string text) { }
 
-	public override int CompareTo(InternedString other) { }
+	public int CompareTo(InternedString other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(InternedString other) { }
+	public bool Equals(InternedString other) { }
 
 	public int get_length() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsEmpty() { }
 
@@ -44,6 +44,6 @@ public struct InternedString : IEquatable<InternedString>, IComparable<InternedS
 
 	public string ToLower() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

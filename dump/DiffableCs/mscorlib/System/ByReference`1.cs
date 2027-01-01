@@ -2,9 +2,9 @@ namespace System;
 
 [IsByRefLike]
 [Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-internal struct ByReference
+internal struct ByReference`1
 {
-	private IntPtr _value; //Field offset: 0x0
+	private nint _value; //Field offset: 0x0
 
 	public T Value
 	{

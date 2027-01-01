@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-public enum RSASignaturePaddingMode : int
+public enum RSASignaturePaddingMode
 {
 	Pkcs1 = 0,
 	Pss = 1,

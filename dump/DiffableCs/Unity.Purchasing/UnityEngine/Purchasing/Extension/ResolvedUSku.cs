@@ -10,7 +10,7 @@ internal class ResolvedUSku : IEquatable<ResolvedUSku>
 	private readonly ProductType <Type>k__BackingField; //Field offset: 0x18
 
 	[CompilerGenerated]
-	protected override Type EqualityContract
+	protected virtual Type EqualityContract
 	{
 		[CompilerGenerated]
 		 get { } //Length: 77
@@ -19,27 +19,27 @@ internal class ResolvedUSku : IEquatable<ResolvedUSku>
 	internal ProductType Type
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal string USku
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ResolvedUSku(string uSku, ProductType type) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override bool Equals(ResolvedUSku other) { }
+	public virtual bool Equals(ResolvedUSku other) { }
 
 	[CompilerGenerated]
-	protected override Type get_EqualityContract() { }
+	protected virtual Type get_EqualityContract() { }
 
 	[CompilerGenerated]
 	internal ProductType get_Type() { }
@@ -48,7 +48,7 @@ internal class ResolvedUSku : IEquatable<ResolvedUSku>
 	internal string get_USku() { }
 
 	[CompilerGenerated]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -59,9 +59,9 @@ internal class ResolvedUSku : IEquatable<ResolvedUSku>
 	public static bool op_Inequality(ResolvedUSku left, ResolvedUSku right) { }
 
 	[CompilerGenerated]
-	protected override bool PrintMembers(StringBuilder builder) { }
+	protected virtual bool PrintMembers(StringBuilder builder) { }
 
 	[CompilerGenerated]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

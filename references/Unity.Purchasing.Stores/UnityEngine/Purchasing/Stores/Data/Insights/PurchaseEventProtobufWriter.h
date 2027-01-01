@@ -50,7 +50,7 @@ inline constexpr std::array<Declaration, 62> declarations{{
     {"UnityEngine.Purchasing.Stores.Data.Insights.PurchaseEventProtobufWriter.<>c__DisplayClass7_0"sv, "method"sv, "<WriteStorePayload>b__0"sv, "internal void <WriteStorePayload>b__0(Stream sub) { }"sv, ""sv, 103, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.PurchaseEventProtobufWriter.<>c__DisplayClass7_0"sv, "method"sv, "<WriteStorePayload>b__1"sv, "internal void <WriteStorePayload>b__1(Stream sub) { }"sv, ""sv, 105, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.PurchaseEventProtobufWriter"sv, "method"sv, "SerializeIaps"sv, "private static void SerializeIaps(Stream s, IAPSDKEvent e) { }"sv, ""sv, 110, -1},
-    {"UnityEngine.Purchasing.Stores.Data.Insights.PurchaseEventProtobufWriter"sv, "method"sv, "Write"sv, "public static Byte[] Write(IAPSDKEvent e) { }"sv, ""sv, 112, -1},
+    {"UnityEngine.Purchasing.Stores.Data.Insights.PurchaseEventProtobufWriter"sv, "method"sv, "Write"sv, "public static byte[] Write(IAPSDKEvent e) { }"sv, ""sv, 112, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.PurchaseEventProtobufWriter"sv, "method"sv, "WriteAppStorePayload"sv, "private static void WriteAppStorePayload(Stream s, AppStorePayload p) { }"sv, ""sv, 114, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.PurchaseEventProtobufWriter"sv, "method"sv, "WriteDeviceInfo"sv, "private static void WriteDeviceInfo(Stream s, DeviceInfo d) { }"sv, ""sv, 116, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.PurchaseEventProtobufWriter"sv, "method"sv, "WriteEventVariant"sv, "private static void WriteEventVariant(Stream s, IEventVariant variant) { }"sv, ""sv, 118, -1},

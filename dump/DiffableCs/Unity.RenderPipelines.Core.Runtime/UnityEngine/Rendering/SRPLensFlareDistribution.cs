@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum SRPLensFlareDistribution : int
+public enum SRPLensFlareDistribution
 {
 	Uniform = 0,
 	Curve = 1,

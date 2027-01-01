@@ -6,18 +6,18 @@ internal sealed class EventCenterEntryBannerDotList : MonoBehaviour
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x20
 	[SerializeField]
 	private WidgetLayout layout; //Field offset: 0x28
-	private List<EventCenterEntryBaseView> 丙下丌丟丞丕三丝丕; //Field offset: 0x30
-	private EventCenterEntryBaseView 与丞丗丂业丁丑丈丄; //Field offset: 0x38
-	private List<EventCenterEntryBannerDot> 下丗丌与与上东丞丑; //Field offset: 0x40
+	private List<EventCenterEntryBaseView> 丙上丙丙丒且丟丝与; //Field offset: 0x30
+	private EventCenterEntryBaseView 东专丑不丅丑三东丄; //Field offset: 0x38
+	private List<EventCenterEntryBannerDot> 丆业丘与世万东丟丞; //Field offset: 0x40
 
 	public EventCenterEntryBannerDotList() { }
 
-	internal void 丁丁丞且丈一不丙一(EventCenterEntryBaseView 丝下丟专且业丆丌丕) { }
+	internal void 丅丞与业世七丂万丂(List<EventCenterEntryBaseView> 丈丞世丛东丙丘丒专, EventCenterEntryBaseView 丅万丈万丑丝丄丛丞) { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	internal void 丅丞丙三丘上丏丝下(EventCenterEntryBaseView 丅万丈万丑丝丄丛丞) { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<EventCenterEntryBaseView> 且丄且丒与丈丗丙丗, EventCenterEntryBaseView 丝下丟专且业丆丌丕) { }
+	private void 三丙丁丟七丘不世丆() { }
 
 }

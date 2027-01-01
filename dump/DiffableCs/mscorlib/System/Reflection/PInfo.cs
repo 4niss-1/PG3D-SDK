@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-internal enum PInfo : int
+internal enum PInfo
 {
 	Attributes = 1,
 	GetMethod = 2,

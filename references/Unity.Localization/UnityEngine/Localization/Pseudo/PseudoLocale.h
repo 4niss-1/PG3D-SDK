@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Localization.Pseudo.PseudoLocale"sv, "method"sv, "PseudoLocale"sv, "private PseudoLocale() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.Pseudo.PseudoLocale"sv, "method"sv, "CreatePseudoLocale"sv, "public static PseudoLocale CreatePseudoLocale() { }"sv, ""sv, 16, -1},
     {"UnityEngine.Localization.Pseudo.PseudoLocale"sv, "method"sv, "get_Methods"sv, "public List<IPseudoLocalizationMethod> get_Methods() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Localization.Pseudo.PseudoLocale"sv, "method"sv, "GetPseudoString"sv, "public override string GetPseudoString(string input) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Localization.Pseudo.PseudoLocale"sv, "method"sv, "GetPseudoString"sv, "public virtual string GetPseudoString(string input) { }"sv, ""sv, 20, -1},
     {"UnityEngine.Localization.Pseudo.PseudoLocale"sv, "method"sv, "Reset"sv, "internal void Reset() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Localization.Pseudo.PseudoLocale"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Localization.Pseudo.PseudoLocale"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

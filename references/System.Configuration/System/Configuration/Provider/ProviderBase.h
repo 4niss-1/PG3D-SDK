@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Configuration/System/Configuration/Provider/ProviderBase.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System.Configuration.Provider"sv, "class"sv, "ProviderBase"sv, "public abstract class ProviderBase"sv, ""sv, 3, -1},
-    {"System.Configuration.Provider.ProviderBase"sv, "method"sv, "Initialize"sv, "public override void Initialize(string name, NameValueCollection config) { }"sv, ""sv, 6, -1},
+    {"System.Configuration.Provider.ProviderBase"sv, "method"sv, "Initialize"sv, "public virtual void Initialize(string name, NameValueCollection config) { }"sv, ""sv, 6, -1},
 }};
 }

@@ -3,7 +3,7 @@ namespace UnityEngine.InputSystem.XInput;
 [InputControlLayout(displayName = "Xbox Controller")]
 public class XInputController : Gamepad
 {
-	public struct Capabilities
+	internal struct Capabilities
 	{
 		public DeviceType type; //Field offset: 0x0
 		public DeviceSubType subType; //Field offset: 0x4
@@ -12,7 +12,7 @@ public class XInputController : Gamepad
 	}
 
 	[Flags]
-	internal enum DeviceFlags : int
+	public enum DeviceFlags
 	{
 		ForceFeedbackSupported = 1,
 		Wireless = 2,
@@ -21,7 +21,7 @@ public class XInputController : Gamepad
 		NoNavigation = 16,
 	}
 
-	internal enum DeviceSubType : int
+	public enum DeviceSubType
 	{
 		Unknown = 0,
 		Gamepad = 1,
@@ -36,7 +36,7 @@ public class XInputController : Gamepad
 		ArcadePad = 19,
 	}
 
-	public enum DeviceType : int
+	internal enum DeviceType
 	{
 		Gamepad = 0,
 	}
@@ -69,7 +69,7 @@ public class XInputController : Gamepad
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public DeviceSubType subType
@@ -82,12 +82,12 @@ public class XInputController : Gamepad
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public XInputController() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	public DeviceFlags get_flags() { }
 

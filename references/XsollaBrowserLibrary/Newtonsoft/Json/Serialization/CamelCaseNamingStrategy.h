@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Newtonsoft.Json.Serialization"sv, "class"sv, "CamelCaseNamingStrategy"sv, "internal class CamelCaseNamingStrategy : NamingStrategy"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Serialization.CamelCaseNamingStrategy"sv, "method"sv, "CamelCaseNamingStrategy"sv, "public CamelCaseNamingStrategy() { }"sv, ""sv, 6, -1},
-    {"Newtonsoft.Json.Serialization.CamelCaseNamingStrategy"sv, "method"sv, "ResolvePropertyName"sv, "protected virtual string ResolvePropertyName(string name) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Newtonsoft.Json.Serialization.CamelCaseNamingStrategy"sv, "method"sv, "ResolvePropertyName"sv, "protected override string ResolvePropertyName(string name) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

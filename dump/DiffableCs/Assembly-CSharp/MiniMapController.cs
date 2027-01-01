@@ -3,7 +3,18 @@
 public class MiniMapController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗丂丄丑丘上世丕丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丅一丏丟一三丛三
+	{
+		public int[] types; //Field offset: 0x10
+
+		public 丆丅一丏丟一三丛三() { }
+
+		internal bool 丞丙丏丌丟丂丌不丟(NJGMapItem mapItem) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 且丝丐丂业丟七下世 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,55 +24,44 @@ public class MiniMapController : MonoBehaviour
 		public float maxScale; //Field offset: 0x34
 		private float <scale>5__2; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗丂丄丑丘上世丕丗(int <>1__state) { }
+		public 且丝丐丂业丟七下世(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丗万专丕丕与三丟七
-	{
-		public Int32[] types; //Field offset: 0x10
-
-		public 丗万专丕丕与三丟七() { }
-
-		internal bool 丘丕世丏丁下丘丏丄(NJGMapItem mapItem) { }
-
-	}
-
-	private const float 七丟丗专丐丁丈丛与; //Field offset: 0x0
-	private const float 丁丛丆丘业下丝丞丞; //Field offset: 0x0
-	private const float 三丌丛下丏丂与下世; //Field offset: 0x0
-	private static readonly int 三丏丅七丅且丝丐丑; //Field offset: 0x0
-	private const float 万上丏丗丂且丙三专; //Field offset: 0x0
-	private static readonly int 丕丒专丙丈东东丑丙; //Field offset: 0x4
-	private static readonly int 三丗东丒万丂丄丐七; //Field offset: 0x8
+	private const float 且丝丆东且丐万一丒; //Field offset: 0x0
+	private const float 上丞东三且丐万下东; //Field offset: 0x0
+	private const float 丘业丄专丆七七丕丕; //Field offset: 0x0
+	private static readonly int 丗丙丏东一与丌丂丅; //Field offset: 0x0
+	private const float 丝丁丁且丆丕丝丕丕; //Field offset: 0x0
+	private static readonly int 不且万丒丁丌丅专丝; //Field offset: 0x4
+	private static readonly int 下七世丙丞丙丁专专; //Field offset: 0x8
 	[SerializeField]
 	private NJGMap mapInstance; //Field offset: 0x20
 	[Header("MiniMap Base")]
@@ -122,47 +122,47 @@ public class MiniMapController : MonoBehaviour
 	private AnimationCurve safeZoneBorderWidth; //Field offset: 0xE0
 	[SerializeField]
 	private AudioClip setMarkerSound; //Field offset: 0xE8
-	private IDisposable 七丝丐东丞与与世万; //Field offset: 0xF0
-	private UIPanel 丕丅丞万丛三丆一丏; //Field offset: 0xF8
-	private Vector4 丆丁下丘丏三丟世丟; //Field offset: 0x100
-	private Vector4 丈专丐丗与与丑丁丈; //Field offset: 0x110
-	private Vector3 丌丙三丛丝一三三丕; //Field offset: 0x120
-	private Vector3 东丝丘丄不丅丝丄下; //Field offset: 0x12C
-	private int 丗丌丝丑上丄丏丏不; //Field offset: 0x138
-	private bool 丕丆下丁丕丅不丅丟; //Field offset: 0x13C
-	private Coroutine 丑专丌世丅一下丑丞; //Field offset: 0x140
+	private IDisposable 丆丒丆丝丌丙与丈且; //Field offset: 0xF0
+	private UIPanel 丌丗丕丈下丙丆丝丛; //Field offset: 0xF8
+	private Vector4 七一业丏丅业丐丑丄; //Field offset: 0x100
+	private Vector4 七丄丏丄与且丁丌三; //Field offset: 0x110
+	private Vector3 七丗世丁丕丑东世一; //Field offset: 0x120
+	private Vector3 世世丈上东世丌且丒; //Field offset: 0x12C
+	private int 丏丞业不丁丂丆丏丛; //Field offset: 0x138
+	private bool 丞下丄业下不万丞丂; //Field offset: 0x13C
+	private Coroutine 万丟且上一业丝丐丟; //Field offset: 0x140
 
-	public bool 丅一丞业丆丂业丁世
+	private float 丘丒三丕丁丑与且丌
 	{
-		 get { } //Length: 8
+		 get { } //Length: 189
 	}
 
-	private float 与世东丛丌丕丐丌上
+	public bool 丝丐丘丅专丟丏不一
 	{
-		private get { } //Length: 189
+		 get { } //Length: 8
 	}
 
 	private static MiniMapController() { }
 
 	public MiniMapController() { }
 
-	public NJGMapItem AddMiniMapIcon(GameObject 丂丂一丐一丒丞丁丂, int 一万丌丟一丐下丈万) { }
+	public NJGMapItem AddMiniMapIcon(GameObject 丁丈丝东东下下与丗, int 丄丝丁下七上丆且丌) { }
 
 	private void Awake() { }
 
 	public bool get_isWorldMapOpened() { }
 
-	public void OnWorldMapTap(Vector2 丌丄丐丆丑丟丟丆不) { }
+	public void OnWorldMapTap(Vector2 且丕丈丐丐丒世业丐) { }
 
 	public void PlayMapMarkerTapSound() { }
 
-	public void RemoveMiniMapIcon(GameObject 丂丂一丐一丒丞丁丂) { }
+	public void RemoveMiniMapIcon(GameObject 丁丈丝东东下下与丗) { }
 
-	public void ScrollWorldMap(Vector2 且上丁丄不专丞丘丅) { }
+	public void ScrollWorldMap(Vector2 丙丁一东东丛一丄且) { }
 
-	public void SetMiniMapTarget(GameObject 丂丂一丐一丒丞丁丂) { }
+	public void SetMiniMapTarget(GameObject 丁丈丝东东下下与丗) { }
 
-	public void ShowWorldMap(bool 丟丕丝丏丏丞一世七, bool 三丄世丁七且丂丑一 = false, bool 丗丞丈丆丆专一丗丞 = false) { }
+	public void ShowWorldMap(bool 丐丏下下万世与丕世, bool 下丌丐丙世万丅丝且 = false, bool 七丝丏丞丙丕丗上一 = false) { }
 
 	private void Start() { }
 
@@ -172,39 +172,39 @@ public class MiniMapController : MonoBehaviour
 
 	private void Update() { }
 
-	public void ZoomWorldMap(float 丌丏不与丑丁丗丐东) { }
+	public void ZoomWorldMap(float 专丗专丐丅丈丐丕丁) { }
 
-	private void 一丐丘下上丝七下丙(LineRenderer 万丆丄业丑三业丗丞, UIMapBase 业上业一丝不丞万且) { }
+	[IteratorStateMachine(typeof(且丝丐丂业丟七下世))]
+	private IEnumerator 丅万丙丆且三丞丈一(Transform 丐且不丌与不丂不一, float 丐上业丄不专丘丁七, float 万丘丘上丗世丝丟丏) { }
 
-	internal UIMapIconBase[] 丂丞丕万丟七丄丙丁(Int32[] 上丄丂不一一丟与丐) { }
+	private UIMapIconBase 丆丗东丐丟且与专丂(int 丁丗世下七丒丑丏丒) { }
 
-	private void 丄下丁丈上东世丘丌() { }
+	private void 丈丁丏丄丙丘丑专丟() { }
 
-	private bool 下与下世丆下上丂丟(Vector2 丌丄丐丆丑丟丟丆不, Vector2 丟丕丝三三上丝丅丆) { }
+	private void 上且七丕丂七丙丘丙(LineRenderer 丌丞万丑丂丏丌丘丗, UIMapBase 丟丅丞丅业万丞万一) { }
 
-	private void 丌丆丟下丄丘世下丆() { }
+	private void 丌丅丙下丐与丆一丏(Vector3 下丂丌上与丁丆丐丝, float 三丆丛丒丘与世丑专, Vector3 丅世丐丁下万丙丁东, float 丟丒万丟丗丄业丝丁) { }
 
-	[IteratorStateMachine(typeof(丗丂丄丑丘上世丕丗))]
-	private IEnumerator 丌丕世丁丌丞丆丘丑(Transform 丛丑下丛丁与丐丘万, float 丟不丙丂丐上丏万丞, float 万丁专丆东丞丂丞不) { }
+	private bool 丌丌丂东丕三丗丛丁(Vector2 且丕丈丐丐丒世业丐, Vector2 万下丆七丗丘丟与与) { }
 
-	private UIMapIconBase 丒丛丟丘丌三世丈东(int 丒丂丐丘丂三丅丐丕) { }
+	private void 丌世丟丛丂世一丝丑() { }
 
-	private void 专万丝三东丑下不丛() { }
+	internal void 不丒七丛丛东丌丞丄(GameObject 世丝丐丌丄三不丌丁, int 丝下专丂下与丛东丏) { }
 
-	private void 专丐丞不东丕丝且与(LineRenderer 万丆丄业丑三业丗丞, UIMapBase 业上业一丝不丞万且) { }
+	private void 不丕丙丂丞丙丈丄业() { }
 
-	internal void 丘丈世下下丑世与且(GameObject 丗三丞丑丐业与丄丐, int 丟丆丆丐丝丙万丑且) { }
+	internal UIMapIconBase[] 不丘万丐业上丆丕业(int[] 丛丑七丂丒丅万丐七) { }
 
-	private void 丛丄丕丑丄丄且丌一() { }
+	private void 丐业丝丅丁丕专丘丌(LineRenderer 丌丞万丑丂丏丌丘丗, UIMapBase 丟丅丞丅业万丞万一) { }
 
-	private void 丛与且丕丒业不丞一() { }
+	private void 丐丛丛丗不丛下丗东(Transform 丆丄丒下丆专丄下丆, float 一丑丛丒丁丗丛丝丏) { }
 
-	private void 东世专丁三专世万上(LineRenderer 万丆丄业丑三业丗丞, UIMapBase 业上业一丝不丞万且) { }
+	private void 丑丏世丟丙丞丝丗三(LineRenderer 丌丞万丑丂丏丌丘丗, UIMapBase 丟丅丞丅业万丞万一) { }
 
-	private float 丝丏丏丆不丑业且丆() { }
+	private float 且三且且丕专且丟丛() { }
 
-	private void 丝丏丝七世业丘下丁(Transform 丐七三丅丆七不丒丘, float 丆丆丄世不丆丘三丂) { }
+	private void 且丗万丕丂三业丛丑() { }
 
-	private void 丟丟丁且丙七不丄丌(Vector3 三上丘丒丁丆三丌丏, float 不丄丆三丅丞三上丈, Vector3 丑与万丄上与不丝专, float 七丆东丟丝东七下与) { }
+	private void 丘丙丈七上丄丏丌与() { }
 
 }

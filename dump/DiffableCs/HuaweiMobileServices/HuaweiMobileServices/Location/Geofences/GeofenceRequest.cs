@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Location.Geofences;
 
 public class GeofenceRequest : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

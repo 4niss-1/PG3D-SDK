@@ -3,7 +3,7 @@ namespace UnityEngine.Audio;
 [IsReadOnly]
 public struct ProcessorInstance : IEquatable<ProcessorInstance>
 {
-	internal struct CreationParameters
+	public struct CreationParameters
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -16,15 +16,15 @@ public struct ProcessorInstance : IEquatable<ProcessorInstance>
 
 	[IsByRefLike]
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	internal struct Message
+	public struct Message
 	{
 		internal long TypeHash; //Field offset: 0x0
-		internal Void* Data; //Field offset: 0x8
-		internal IntPtr ManagedHandle; //Field offset: 0x10
+		internal void* Data; //Field offset: 0x8
+		internal nint ManagedHandle; //Field offset: 0x10
 
 	}
 
-	internal enum UpdateSetting : int
+	public enum UpdateSetting
 	{
 		Default = 0,
 		NeverUpdate = 1,
@@ -37,10 +37,10 @@ public struct ProcessorInstance : IEquatable<ProcessorInstance>
 
 	internal ProcessorInstance(Handle handle, ProcessorHeader* header) { }
 
-	public override bool Equals(ProcessorInstance other) { }
+	public bool Equals(ProcessorInstance other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

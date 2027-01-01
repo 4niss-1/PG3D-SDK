@@ -9,6 +9,6 @@ internal class ClanBunnerSceneController : PGBehaviour
 
 	private void Start() { }
 
-	private void 万下丏上丌丌丝丕且(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丑丛丛业上业丂丁专(bool 丁丗世下七丒丑丏丒) { }
 
 }

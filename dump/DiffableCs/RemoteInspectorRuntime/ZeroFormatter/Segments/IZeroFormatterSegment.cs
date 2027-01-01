@@ -5,8 +5,8 @@ internal interface IZeroFormatterSegment
 
 	public bool CanDirectCopy() { }
 
-	public ArraySegment<Byte> GetBufferReference() { }
+	public ArraySegment<byte> GetBufferReference() { }
 
-	public int Serialize(ref Byte[] targetBytes, int offset) { }
+	public int Serialize(ref byte[] targetBytes, int offset) { }
 
 }

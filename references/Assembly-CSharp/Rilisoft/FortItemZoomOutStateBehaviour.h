@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FortItemZoo
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Rilisoft"sv, "class"sv, "FortItemZoomOutStateBehaviour"sv, "internal class FortItemZoomOutStateBehaviour : StateMachineBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.FortItemZoomOutStateBehaviour"sv, "method"sv, "FortItemZoomOutStateBehaviour"sv, "public FortItemZoomOutStateBehaviour() { }"sv, ""sv, 6, -1},
-    {"Rilisoft.FortItemZoomOutStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }"sv, ""sv, 8, -1},
+    {"Rilisoft.FortItemZoomOutStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public override void OnStateExit(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }"sv, ""sv, 8, -1},
 }};
 }

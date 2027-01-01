@@ -7,12 +7,12 @@ internal sealed class CheckAlphaTexture : PGBehaviour
 
 	private void LateUpdate() { }
 
-	private void 万上专丞下不且丘丘() { }
+	private Texture2D 一七丌丗万专下业丁(Texture2D 下丛一世丛不七世丙) { }
 
-	private bool 世丝一丒丒丌上七丑(Texture2D 丞丘丗世丛下丒不丕) { }
+	private bool 世丟丂一丙不且不与(Texture2D 下丏丛丄丐万丘东丅) { }
 
-	private bool 世丝一丒丒丌上七丑(Color[] 丌万且丄丕上上七丛) { }
+	private bool 世丟丂一丙不且不与(Color[] 业七丆丝丘丙三丁下) { }
 
-	private Texture2D 东丄三东东下三业丒(Texture2D 丛丞七不上丘丒丆上) { }
+	private void 丞丂丆专丅丒丙上丐() { }
 
 }

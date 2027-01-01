@@ -10,9 +10,9 @@ internal class AccessibilityManager
 
 		public ExclusiveLock() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		protected virtual void Finalize() { }
+		protected override void Finalize() { }
 
 		private void InternalDispose() { }
 
@@ -26,7 +26,7 @@ internal class AccessibilityManager
 
 	}
 
-	internal enum Notification : byte
+	public enum Notification
 	{
 		None = 0,
 		ScreenReaderStatusChanged = 1,
@@ -37,7 +37,7 @@ internal class AccessibilityManager
 		ClosedCaptioningStatusChanged = 6,
 	}
 
-	internal struct NotificationContext
+	public struct NotificationContext
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -158,7 +158,7 @@ internal class AccessibilityManager
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Boolean> screenReaderStatusChanged; //Field offset: 0x0
+	private static Action<bool> screenReaderStatusChanged; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static Action<AccessibilityNode> nodeFocusChanged; //Field offset: 0x8
@@ -173,7 +173,7 @@ internal class AccessibilityManager
 		 remove { } //Length: 261
 	}
 
-	public static event Action<Boolean> screenReaderStatusChanged
+	public static event Action<bool> screenReaderStatusChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 257
@@ -202,7 +202,7 @@ internal class AccessibilityManager
 	public static void add_nodeFocusChanged(Action<AccessibilityNode> value) { }
 
 	[CompilerGenerated]
-	public static void add_screenReaderStatusChanged(Action<Boolean> value) { }
+	public static void add_screenReaderStatusChanged(Action<bool> value) { }
 
 	public static AccessibilityManager get_instance() { }
 
@@ -226,7 +226,7 @@ internal class AccessibilityManager
 	internal static int Internal_GetNodeIdAt(float x, float y) { }
 
 	[RequiredByNativeCode]
-	internal static Int32[] Internal_GetRootNodeIds() { }
+	internal static int[] Internal_GetRootNodeIds() { }
 
 	[ExcludeFromCodeCoverage]
 	[RequiredByNativeCode]
@@ -260,7 +260,7 @@ internal class AccessibilityManager
 	public static void remove_nodeFocusChanged(Action<AccessibilityNode> value) { }
 
 	[CompilerGenerated]
-	public static void remove_screenReaderStatusChanged(Action<Boolean> value) { }
+	public static void remove_screenReaderStatusChanged(Action<bool> value) { }
 
 	internal static void SendLayoutChangedNotification(int nodeId = -1) { }
 

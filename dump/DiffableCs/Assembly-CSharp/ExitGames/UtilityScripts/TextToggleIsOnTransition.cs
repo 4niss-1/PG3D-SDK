@@ -17,9 +17,9 @@ public class TextToggleIsOnTransition : MonoBehaviour, IPointerEnterHandler, IEv
 
 	public void OnEnable() { }
 
-	public override void OnPointerEnter(PointerEventData eventData) { }
+	public void OnPointerEnter(PointerEventData eventData) { }
 
-	public override void OnPointerExit(PointerEventData eventData) { }
+	public void OnPointerExit(PointerEventData eventData) { }
 
 	public void OnValueChanged(bool isOn) { }
 

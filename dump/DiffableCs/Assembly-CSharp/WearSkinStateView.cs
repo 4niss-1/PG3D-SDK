@@ -9,6 +9,6 @@ internal sealed class WearSkinStateView : ItemViewComponent
 
 	public WearSkinStateView() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal override void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
 }

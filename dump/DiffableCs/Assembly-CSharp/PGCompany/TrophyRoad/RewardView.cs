@@ -3,7 +3,7 @@ namespace PGCompany.TrophyRoad;
 internal class RewardView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<RewardView> 丟下丛且丅万东丌丆; //Field offset: 0x50
+	private Action<RewardView> 不丌一一且一丛世丆; //Field offset: 0x50
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x58
 	[SerializeField]
@@ -14,26 +14,26 @@ internal class RewardView : PGBehaviour
 	private GameObject _activeContainer; //Field offset: 0x70
 	[SerializeField]
 	private InventoryItemView _itemView; //Field offset: 0x78
-	internal 业丗不且丐丛丁丛万 业丗不且丐丛丁丛万; //Field offset: 0x80
+	internal 上丝万万专丆七丛丘 上丝万万专丆七丛丘; //Field offset: 0x80
 
-	internal event Action<RewardView> 丟下丛且丅万东丌丆
+	internal event Action<RewardView> 不丌一一且一丛世丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	public RewardView() { }
 
-	public void Setup(业丗不且丐丛丁丛万 且三专不丗不丄下丙) { }
+	public void Setup(上丝万万专丆七丛丘 丒丑丐丐丙三丙丐丅) { }
 
 	public void U_Click() { }
 
 	[CompilerGenerated]
-	internal void 三丛丞东丂世丙丁丟(Action<RewardView> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丒三万七业丞丈下丏(Action<RewardView> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 业丝不丆下丒丌七万(Action<RewardView> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丙丝业七丝且与丛一(Action<RewardView> 丁丗世下七丒丑丏丒) { }
 
 }

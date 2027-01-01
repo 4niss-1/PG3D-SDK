@@ -38,12 +38,12 @@ internal class UIRVEShaderInfoAllocator
 
 	private static int pageHeight
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static int pageWidth
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static UIRVEShaderInfoAllocator() { }

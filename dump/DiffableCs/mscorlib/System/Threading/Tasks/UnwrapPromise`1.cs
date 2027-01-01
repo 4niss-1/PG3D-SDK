@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-internal sealed class UnwrapPromise : Task<TResult>, ITaskCompletionAction
+internal sealed class UnwrapPromise`1 : ITaskCompletionAction
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -19,16 +19,16 @@ internal sealed class UnwrapPromise : Task<TResult>, ITaskCompletionAction
 	private byte _state; //Field offset: 0x0
 	private readonly bool _lookForOce; //Field offset: 0x0
 
-	public override bool InvokeMayRunArbitraryCode
+	public bool InvokeMayRunArbitraryCode
 	{
 		 get { } //Length: 3
 	}
 
 	public UnwrapPromise`1(Task outerTask, bool lookForOce) { }
 
-	public override bool get_InvokeMayRunArbitraryCode() { }
+	public bool get_InvokeMayRunArbitraryCode() { }
 
-	public override void Invoke(Task completingTask) { }
+	public void Invoke(Task completingTask) { }
 
 	private void InvokeCore(Task completingTask) { }
 

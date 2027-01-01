@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_28fc61c0a97afd2ba1ba {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TextWrappingModes.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"TMPro"sv, "enum"sv, "TextWrappingModes"sv, "public enum TextWrappingModes : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "TextWrappingModes"sv, "public enum TextWrappingModes"sv, ""sv, 3, -1},
     {"TMPro.TextWrappingModes"sv, "enum_value"sv, "NoWrap"sv, "NoWrap = 0,"sv, ""sv, 5, -1},
     {"TMPro.TextWrappingModes"sv, "enum_value"sv, "Normal"sv, "Normal = 1,"sv, ""sv, 6, -1},
     {"TMPro.TextWrappingModes"sv, "enum_value"sv, "PreserveWhitespace"sv, "PreserveWhitespace = 2,"sv, ""sv, 7, -1},

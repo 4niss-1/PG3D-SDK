@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Typ
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Runtime.Remoting"sv, "class"sv, "TypeInfo"sv, "internal class TypeInfo : IRemotingTypeInfo"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.TypeInfo"sv, "field"sv, "serverType"sv, "private string serverType; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Runtime.Remoting.TypeInfo"sv, "field"sv, "serverHierarchy"sv, "private String[] serverHierarchy; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Runtime.Remoting.TypeInfo"sv, "field"sv, "interfacesImplemented"sv, "private String[] interfacesImplemented; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"System.Runtime.Remoting.TypeInfo"sv, "property"sv, "TypeName"sv, "public override string TypeName"sv, ""sv, 9, -1},
+    {"System.Runtime.Remoting.TypeInfo"sv, "field"sv, "serverHierarchy"sv, "private string[] serverHierarchy; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Runtime.Remoting.TypeInfo"sv, "field"sv, "interfacesImplemented"sv, "private string[] interfacesImplemented; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"System.Runtime.Remoting.TypeInfo"sv, "property"sv, "TypeName"sv, "public string TypeName"sv, ""sv, 9, -1},
     {"System.Runtime.Remoting.TypeInfo.TypeName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"System.Runtime.Remoting.TypeInfo"sv, "method"sv, "TypeInfo"sv, "public TypeInfo(Type type) { }"sv, ""sv, 14, -1},
-    {"System.Runtime.Remoting.TypeInfo"sv, "method"sv, "CanCastTo"sv, "public override bool CanCastTo(Type fromType, object o) { }"sv, ""sv, 16, -1},
-    {"System.Runtime.Remoting.TypeInfo"sv, "method"sv, "get_TypeName"sv, "public override string get_TypeName() { }"sv, ""sv, 18, -1},
+    {"System.Runtime.Remoting.TypeInfo"sv, "method"sv, "CanCastTo"sv, "public bool CanCastTo(Type fromType, object o) { }"sv, ""sv, 16, -1},
+    {"System.Runtime.Remoting.TypeInfo"sv, "method"sv, "get_TypeName"sv, "public string get_TypeName() { }"sv, ""sv, 18, -1},
 }};
 }

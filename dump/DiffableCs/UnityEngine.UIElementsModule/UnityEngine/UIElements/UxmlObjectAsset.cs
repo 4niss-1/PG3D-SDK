@@ -21,16 +21,16 @@ internal class UxmlObjectAsset : UxmlAsset
 
 	public UxmlObjectAsset(string fullTypeNameOrFieldName, bool isField, UxmlNamespaceDefinition xmlNamespace = null) { }
 
-	internal virtual bool Accepts(UxmlAsset asset, out string errorMessage) { }
+	internal override bool Accepts(UxmlAsset asset, out string errorMessage) { }
 
 	public bool get_isField() { }
 
 	public int get_parentId() { }
 
-	public virtual bool HasParent() { }
+	public override bool HasParent() { }
 
 	public void set_parentId(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

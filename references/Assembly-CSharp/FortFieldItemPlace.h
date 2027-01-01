@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"FortFieldItemPlace"sv, "field"sv, "places"sv, "internal List<Transform> places; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"FortFieldItemPlace"sv, "field"sv, "objects"sv, "internal List<GameObject> objects; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"FortFieldItemPlace"sv, "method"sv, "FortFieldItemPlace"sv, "public FortFieldItemPlace() { }"sv, ""sv, 12, -1},
-    {"FortFieldItemPlace"sv, "method"sv, "丁七七下丄丄丌丑丅"sv, "internal void 丁七七下丄丄丌丑丅(GameObject 丞丞丞丌东与丕不上, int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 14, -1},
-    {"FortFieldItemPlace"sv, "method"sv, "丕七专丁世丅不丌业"sv, "internal void 丕七专丁世丅不丌业(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 16, -1},
+    {"FortFieldItemPlace"sv, "method"sv, "丈丙丈丁丆丝上丝与"sv, "internal void 丈丙丈丁丆丝上丝与(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 14, -1},
+    {"FortFieldItemPlace"sv, "method"sv, "丙丛丟丕世丄上丞丅"sv, "internal void 丙丛丟丕世丄上丞丅(GameObject 不丐专丙丒丌丄七万, int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 16, -1},
 }};
 }

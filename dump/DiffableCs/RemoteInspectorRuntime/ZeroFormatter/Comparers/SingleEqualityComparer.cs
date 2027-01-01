@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Comparers;
 
-internal class SingleEqualityComparer : IEqualityComparer<Single>
+internal class SingleEqualityComparer : IEqualityComparer<float>
 {
 
 	public SingleEqualityComparer() { }
 
-	public override bool Equals(float x, float y) { }
+	public bool Equals(float x, float y) { }
 
-	public override int GetHashCode(float obj) { }
+	public int GetHashCode(float obj) { }
 
 }

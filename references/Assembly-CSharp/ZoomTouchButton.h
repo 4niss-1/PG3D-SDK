@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ZoomTouchButton"sv, "field"sv, "zoomIcon"sv, "public GameObject zoomIcon; //Field offset: 0xB0"sv, ""sv, 5, 176},
     {"ZoomTouchButton"sv, "field"sv, "hornIcon"sv, "public GameObject hornIcon; //Field offset: 0xB8"sv, ""sv, 6, 184},
     {"ZoomTouchButton"sv, "method"sv, "ZoomTouchButton"sv, "public ZoomTouchButton() { }"sv, ""sv, 8, -1},
-    {"ZoomTouchButton"sv, "method"sv, "ButtonUpdate"sv, "public virtual void ButtonUpdate() { }"sv, ""sv, 10, -1},
-    {"ZoomTouchButton"sv, "method"sv, "CanPress"sv, "public virtual bool CanPress() { }"sv, ""sv, 12, -1},
-    {"ZoomTouchButton"sv, "method"sv, "IsActive"sv, "public virtual bool IsActive() { }"sv, ""sv, 14, -1},
+    {"ZoomTouchButton"sv, "method"sv, "ButtonUpdate"sv, "public override void ButtonUpdate() { }"sv, ""sv, 10, -1},
+    {"ZoomTouchButton"sv, "method"sv, "CanPress"sv, "public override bool CanPress() { }"sv, ""sv, 12, -1},
+    {"ZoomTouchButton"sv, "method"sv, "IsActive"sv, "public override bool IsActive() { }"sv, ""sv, 14, -1},
 }};
 }

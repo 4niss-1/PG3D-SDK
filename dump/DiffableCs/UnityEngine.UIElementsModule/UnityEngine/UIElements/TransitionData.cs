@@ -8,15 +8,15 @@ internal struct TransitionData : IStyleDataGroup<TransitionData>, IEquatable<Tra
 	public List<StylePropertyName> transitionProperty; //Field offset: 0x10
 	public List<EasingFunction> transitionTimingFunction; //Field offset: 0x18
 
-	public override TransitionData Copy() { }
+	public TransitionData Copy() { }
 
-	public override void CopyFrom(ref TransitionData other) { }
+	public void CopyFrom(ref TransitionData other) { }
 
-	public override bool Equals(TransitionData other) { }
+	public bool Equals(TransitionData other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(TransitionData lhs, TransitionData rhs) { }
 

@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_50e5e7ec42466e148cd9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ScoreTopRoundInfo.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {""sv, "class"sv, "ScoreTopRoundInfo"sv, "internal sealed class ScoreTopRoundInfo : PGBehaviour, 一丕丗丈世丆丘万丒"sv, ""sv, 3, -1},
-    {"ScoreTopRoundInfo"sv, "field"sv, "三东业丅业丕丒一世"sv, "private string 三东业丅业丕丒一世; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {""sv, "class"sv, "ScoreTopRoundInfo"sv, "internal sealed class ScoreTopRoundInfo : PGBehaviour, 业世丝丄丈七丈万丄"sv, ""sv, 3, -1},
+    {"ScoreTopRoundInfo"sv, "field"sv, "丑丕丄丌丄三三七七"sv, "private string 丑丕丄丌丄三三七七; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"ScoreTopRoundInfo"sv, "field"sv, "_iconName"sv, "private string _iconName; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
-    {"ScoreTopRoundInfo"sv, "field"sv, "丗上丌世丗丛丅丈东"sv, "private int 丗上丌世丗丛丅丈东; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"ScoreTopRoundInfo"sv, "field"sv, "七丐专不世上丌丝且"sv, "private int 七丐专不世上丌丝且; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"ScoreTopRoundInfo"sv, "method"sv, "ScoreTopRoundInfo"sv, "public ScoreTopRoundInfo() { }"sv, ""sv, 10, -1},
-    {"ScoreTopRoundInfo"sv, "method"sv, "GetIndexMiniPool"sv, "public override int GetIndexMiniPool() { }"sv, ""sv, 12, -1},
-    {"ScoreTopRoundInfo"sv, "method"sv, "GetInfo"sv, "public override string GetInfo() { }"sv, ""sv, 14, -1},
-    {"ScoreTopRoundInfo"sv, "method"sv, "GetNameSprite"sv, "public override string GetNameSprite() { }"sv, ""sv, 16, -1},
-    {"ScoreTopRoundInfo"sv, "method"sv, "SetIndexMiniPool"sv, "public override void SetIndexMiniPool(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 18, -1},
+    {"ScoreTopRoundInfo"sv, "method"sv, "GetIndexMiniPool"sv, "public int GetIndexMiniPool() { }"sv, ""sv, 12, -1},
+    {"ScoreTopRoundInfo"sv, "method"sv, "GetInfo"sv, "public string GetInfo() { }"sv, ""sv, 14, -1},
+    {"ScoreTopRoundInfo"sv, "method"sv, "GetNameSprite"sv, "public string GetNameSprite() { }"sv, ""sv, 16, -1},
+    {"ScoreTopRoundInfo"sv, "method"sv, "SetIndexMiniPool"sv, "public void SetIndexMiniPool(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 18, -1},
     {"ScoreTopRoundInfo"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
 }};
 }

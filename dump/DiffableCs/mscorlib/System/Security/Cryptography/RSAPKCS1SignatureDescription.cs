@@ -6,8 +6,8 @@ internal abstract class RSAPKCS1SignatureDescription : SignatureDescription
 
 	protected RSAPKCS1SignatureDescription(string hashAlgorithm, string digestAlgorithm) { }
 
-	public virtual AsymmetricSignatureDeformatter CreateDeformatter(AsymmetricAlgorithm key) { }
+	public sealed override AsymmetricSignatureDeformatter CreateDeformatter(AsymmetricAlgorithm key) { }
 
-	public virtual AsymmetricSignatureFormatter CreateFormatter(AsymmetricAlgorithm key) { }
+	public sealed override AsymmetricSignatureFormatter CreateFormatter(AsymmetricAlgorithm key) { }
 
 }

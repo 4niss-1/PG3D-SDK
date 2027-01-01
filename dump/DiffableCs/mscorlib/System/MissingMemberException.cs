@@ -4,9 +4,9 @@ public class MissingMemberException : MemberAccessException
 {
 	protected string ClassName; //Field offset: 0x90
 	protected string MemberName; //Field offset: 0x98
-	protected Byte[] Signature; //Field offset: 0xA0
+	protected byte[] Signature; //Field offset: 0xA0
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 240
 	}
@@ -17,10 +17,10 @@ public class MissingMemberException : MemberAccessException
 
 	protected MissingMemberException(SerializationInfo info, StreamingContext context) { }
 
-	internal static string FormatSignature(Byte[] signature) { }
+	internal static string FormatSignature(byte[] signature) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

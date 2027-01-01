@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Mono/ISystemCertificateProvider.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Mono"sv, "interface"sv, "ISystemCertificateProvider"sv, "internal interface ISystemCertificateProvider"sv, ""sv, 3, -1},
-    {"Mono.ISystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509CertificateImpl Import(Byte[] data, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 6, -1},
-    {"Mono.ISystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509CertificateImpl Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 8, -1},
+    {"Mono.ISystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509CertificateImpl Import(byte[] data, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 6, -1},
+    {"Mono.ISystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509CertificateImpl Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 8, -1},
     {"Mono.ISystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509CertificateImpl Import(X509Certificate cert, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 10, -1},
 }};
 }

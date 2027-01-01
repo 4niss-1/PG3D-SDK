@@ -3,8 +3,8 @@ namespace System.Xml;
 internal struct XmlCharType
 {
 	private static object s_Lock; //Field offset: 0x0
-	private static Byte[] s_CharProperties; //Field offset: 0x8
-	internal Byte[] charProperties; //Field offset: 0x0
+	private static byte[] s_CharProperties; //Field offset: 0x8
+	internal byte[] charProperties; //Field offset: 0x0
 
 	public static XmlCharType Instance
 	{
@@ -13,10 +13,10 @@ internal struct XmlCharType
 
 	private static object StaticLock
 	{
-		private get { } //Length: 146
+		 get { } //Length: 146
 	}
 
-	private XmlCharType(Byte[] charProperties) { }
+	private XmlCharType(byte[] charProperties) { }
 
 	internal static int CombineSurrogateChar(int lowChar, int highChar) { }
 
@@ -68,7 +68,7 @@ internal struct XmlCharType
 
 	public bool IsWhiteSpace(char ch) { }
 
-	private static void SetProperties(Byte[] chProps, string ranges, byte value) { }
+	private static void SetProperties(byte[] chProps, string ranges, byte value) { }
 
 	internal static void SplitSurrogateChar(int combinedChar, out char lowChar, out char highChar) { }
 

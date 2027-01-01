@@ -4,7 +4,7 @@ internal class SymmetryToggleButton : MonoBehaviour
 {
 	public EditorTextures textureEditor; //Field offset: 0x20
 	public UIToggle toggle; //Field offset: 0x28
-	private bool 且与且与与七丏不丈; //Field offset: 0x30
+	private bool 万丘丌丞丑丑丏三不; //Field offset: 0x30
 
 	public SymmetryToggleButton() { }
 
@@ -12,6 +12,6 @@ internal class SymmetryToggleButton : MonoBehaviour
 
 	public void OnClick() { }
 
-	internal void 丐丝丐万下丈丐与一() { }
+	internal void 丒丌丘丅丙上丞一丒() { }
 
 }

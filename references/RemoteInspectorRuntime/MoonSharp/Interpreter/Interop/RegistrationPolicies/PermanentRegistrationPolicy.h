@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 4> declarations{{
     {"MoonSharp.Interpreter.Interop.RegistrationPolicies"sv, "class"sv, "PermanentRegistrationPolicy"sv, "internal class PermanentRegistrationPolicy : IRegistrationPolicy"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Interop.RegistrationPolicies.PermanentRegistrationPolicy"sv, "method"sv, "PermanentRegistrationPolicy"sv, "public PermanentRegistrationPolicy() { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.Interop.RegistrationPolicies.PermanentRegistrationPolicy"sv, "method"sv, "AllowTypeAutoRegistration"sv, "public override bool AllowTypeAutoRegistration(Type type) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.Interop.RegistrationPolicies.PermanentRegistrationPolicy"sv, "method"sv, "HandleRegistration"sv, "public override IUserDataDescriptor HandleRegistration(IUserDataDescriptor newDescriptor, IUserDataDescriptor oldDescriptor) { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.Interop.RegistrationPolicies.PermanentRegistrationPolicy"sv, "method"sv, "AllowTypeAutoRegistration"sv, "public bool AllowTypeAutoRegistration(Type type) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.Interop.RegistrationPolicies.PermanentRegistrationPolicy"sv, "method"sv, "HandleRegistration"sv, "public IUserDataDescriptor HandleRegistration(IUserDataDescriptor newDescriptor, IUserDataDescriptor oldDescriptor) { }"sv, ""sv, 10, -1},
 }};
 }

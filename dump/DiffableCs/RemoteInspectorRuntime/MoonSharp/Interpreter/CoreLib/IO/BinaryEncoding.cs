@@ -5,16 +5,16 @@ internal class BinaryEncoding : Encoding
 
 	public BinaryEncoding() { }
 
-	public virtual int GetByteCount(Char[] chars, int index, int count) { }
+	public override int GetByteCount(char[] chars, int index, int count) { }
 
-	public virtual int GetBytes(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }
+	public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	public virtual int GetCharCount(Byte[] bytes, int index, int count) { }
+	public override int GetCharCount(byte[] bytes, int index, int count) { }
 
-	public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }
+	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
 
-	public virtual int GetMaxByteCount(int charCount) { }
+	public override int GetMaxByteCount(int charCount) { }
 
-	public virtual int GetMaxCharCount(int byteCount) { }
+	public override int GetMaxCharCount(int byteCount) { }
 
 }

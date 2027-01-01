@@ -1,6 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-public struct AsyncTaskMethodBuilder
+public struct AsyncTaskMethodBuilder`1
 {
 	internal static readonly Task<TResult> s_defaultResultTask; //Field offset: 0x0
 	private AsyncMethodBuilderCore m_coreState; //Field offset: 0x0

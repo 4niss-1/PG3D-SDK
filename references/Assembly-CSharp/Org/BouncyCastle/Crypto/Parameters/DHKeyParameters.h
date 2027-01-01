@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "DHKeyParameters"sv, "protected DHKeyParameters(bool isPrivate, DHParameters parameters) { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "DHKeyParameters"sv, "protected DHKeyParameters(bool isPrivate, DHParameters parameters, DerObjectIdentifier algorithmOid) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "Equals"sv, "protected bool Equals(DHKeyParameters other) { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "get_AlgorithmOid"sv, "public DerObjectIdentifier get_AlgorithmOid() { }"sv, ""sv, 26, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "get_Parameters"sv, "public DHParameters get_Parameters() { }"sv, ""sv, 28, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 30, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DHKeyParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 30, -1},
 }};
 }

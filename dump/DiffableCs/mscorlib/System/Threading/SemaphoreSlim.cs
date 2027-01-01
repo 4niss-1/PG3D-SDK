@@ -8,7 +8,7 @@ public class SemaphoreSlim : IDisposable
 	private struct <WaitUntilCountOrTimeoutAsync>d__32 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		public CancellationToken cancellationToken; //Field offset: 0x20
 		public TaskNode asyncWaiter; //Field offset: 0x28
 		public int millisecondsTimeout; //Field offset: 0x30
@@ -16,31 +16,31 @@ public class SemaphoreSlim : IDisposable
 		private CancellationTokenSource <cts>5__2; //Field offset: 0x40
 		private object <>7__wrap2; //Field offset: 0x48
 		private ConfiguredTaskAwaiter<Task> <>u__1; //Field offset: 0x50
-		private ConfiguredTaskAwaiter<Boolean> <>u__2; //Field offset: 0x60
+		private ConfiguredTaskAwaiter<bool> <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private sealed class TaskNode : Task<Boolean>, IThreadPoolWorkItem
+	private sealed class TaskNode : IThreadPoolWorkItem
 	{
 		internal TaskNode Prev; //Field offset: 0x58
 		internal TaskNode Next; //Field offset: 0x60
 
 		internal TaskNode() { }
 
-		private override void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
+		private void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
 
-		private override void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }
+		private void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }
 
 	}
 
-	private static readonly Task<Boolean> s_trueTask; //Field offset: 0x0
-	private static readonly Task<Boolean> s_falseTask; //Field offset: 0x8
-	private static Action<Object> s_cancellationTokenCanceledEventHandler; //Field offset: 0x10
+	private static readonly Task<bool> s_trueTask; //Field offset: 0x0
+	private static readonly Task<bool> s_falseTask; //Field offset: 0x8
+	private static Action<object> s_cancellationTokenCanceledEventHandler; //Field offset: 0x10
 	private int m_currentCount; //Field offset: 0x10
 	private readonly int m_maxCount; //Field offset: 0x14
 	private int m_waitCount; //Field offset: 0x18
@@ -66,9 +66,9 @@ public class SemaphoreSlim : IDisposable
 
 	private TaskNode CreateAndAddAsyncWaiter() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public int get_CurrentCount() { }
 
@@ -92,11 +92,11 @@ public class SemaphoreSlim : IDisposable
 
 	public Task WaitAsync(CancellationToken cancellationToken) { }
 
-	public Task<Boolean> WaitAsync(int millisecondsTimeout, CancellationToken cancellationToken) { }
+	public Task<bool> WaitAsync(int millisecondsTimeout, CancellationToken cancellationToken) { }
 
 	private bool WaitUntilCountOrTimeout(int millisecondsTimeout, uint startTime, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<WaitUntilCountOrTimeoutAsync>d__32))]
-	private Task<Boolean> WaitUntilCountOrTimeoutAsync(TaskNode asyncWaiter, int millisecondsTimeout, CancellationToken cancellationToken) { }
+	private Task<bool> WaitUntilCountOrTimeoutAsync(TaskNode asyncWaiter, int millisecondsTimeout, CancellationToken cancellationToken) { }
 
 }

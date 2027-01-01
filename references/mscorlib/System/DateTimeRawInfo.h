@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/DateTimeRawInfo.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"System"sv, "struct"sv, "DateTimeRawInfo"sv, "internal struct DateTimeRawInfo"sv, ""sv, 3, -1},
-    {"System.DateTimeRawInfo"sv, "field"sv, "num"sv, "private Int32* num; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.DateTimeRawInfo"sv, "field"sv, "num"sv, "private int* num; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.DateTimeRawInfo"sv, "field"sv, "numCount"sv, "internal int numCount; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.DateTimeRawInfo"sv, "field"sv, "month"sv, "internal int month; //Field offset: 0xC"sv, ""sv, 7, 12},
     {"System.DateTimeRawInfo"sv, "field"sv, "year"sv, "internal int year; //Field offset: 0x10"sv, ""sv, 8, 16},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.DateTimeRawInfo"sv, "field"sv, "hasSameDateAndTimeSeparators"sv, "internal bool hasSameDateAndTimeSeparators; //Field offset: 0x28"sv, ""sv, 13, 40},
     {"System.DateTimeRawInfo"sv, "method"sv, "AddNumber"sv, "internal void AddNumber(int value) { }"sv, ""sv, 15, -1},
     {"System.DateTimeRawInfo"sv, "method"sv, "GetNumber"sv, "internal int GetNumber(int index) { }"sv, ""sv, 17, -1},
-    {"System.DateTimeRawInfo"sv, "method"sv, "Init"sv, "internal void Init(Int32* numberBuffer) { }"sv, ""sv, 19, -1},
+    {"System.DateTimeRawInfo"sv, "method"sv, "Init"sv, "internal void Init(int* numberBuffer) { }"sv, ""sv, 19, -1},
 }};
 }

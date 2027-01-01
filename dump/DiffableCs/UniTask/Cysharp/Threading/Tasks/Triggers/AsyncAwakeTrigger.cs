@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncAwakeTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncAwakeTrigger
 {
 
 	public AsyncAwakeTrigger() { }

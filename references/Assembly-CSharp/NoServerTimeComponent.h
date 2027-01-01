@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"NoServerTimeComponent"sv, "method"sv, "NoServerTimeComponent"sv, "public NoServerTimeComponent() { }"sv, ""sv, 10, -1},
     {"NoServerTimeComponent"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"NoServerTimeComponent"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"NoServerTimeComponent"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 16, -1},
+    {"NoServerTimeComponent"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal void 丆一专丝丒丗丄世一() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -37,7 +37,7 @@ public class XmlSchemaSet
 
 	internal SchemaInfo CompiledInfo
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public int Count
@@ -62,7 +62,7 @@ public class XmlSchemaSet
 
 	internal object InternalSyncObject
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	public bool IsCompiled
@@ -72,27 +72,27 @@ public class XmlSchemaSet
 
 	internal XmlReaderSettings ReaderSettings
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Hashtable SchemaLocations
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal SortedList SortedSchemas
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal XmlSchemaObjectTable SubstitutionGroups
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal XmlSchemaObjectTable TypeExtensions
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	public XmlResolver XmlResolver

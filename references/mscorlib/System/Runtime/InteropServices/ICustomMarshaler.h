@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServi
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.InteropServices"sv, "interface"sv, "ICustomMarshaler"sv, "public interface ICustomMarshaler"sv, ""sv, 3, -1},
     {"System.Runtime.InteropServices.ICustomMarshaler"sv, "method"sv, "CleanUpManagedData"sv, "public void CleanUpManagedData(object ManagedObj) { }"sv, ""sv, 6, -1},
-    {"System.Runtime.InteropServices.ICustomMarshaler"sv, "method"sv, "CleanUpNativeData"sv, "public void CleanUpNativeData(IntPtr pNativeData) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.InteropServices.ICustomMarshaler"sv, "method"sv, "CleanUpNativeData"sv, "public void CleanUpNativeData(nint pNativeData) { }"sv, ""sv, 8, -1},
     {"System.Runtime.InteropServices.ICustomMarshaler"sv, "method"sv, "GetNativeDataSize"sv, "public int GetNativeDataSize() { }"sv, ""sv, 10, -1},
-    {"System.Runtime.InteropServices.ICustomMarshaler"sv, "method"sv, "MarshalManagedToNative"sv, "public IntPtr MarshalManagedToNative(object ManagedObj) { }"sv, ""sv, 12, -1},
-    {"System.Runtime.InteropServices.ICustomMarshaler"sv, "method"sv, "MarshalNativeToManaged"sv, "public object MarshalNativeToManaged(IntPtr pNativeData) { }"sv, ""sv, 14, -1},
+    {"System.Runtime.InteropServices.ICustomMarshaler"sv, "method"sv, "MarshalManagedToNative"sv, "public nint MarshalManagedToNative(object ManagedObj) { }"sv, ""sv, 12, -1},
+    {"System.Runtime.InteropServices.ICustomMarshaler"sv, "method"sv, "MarshalNativeToManaged"sv, "public object MarshalNativeToManaged(nint pNativeData) { }"sv, ""sv, 14, -1},
 }};
 }

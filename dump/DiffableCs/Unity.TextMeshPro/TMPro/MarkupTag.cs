@@ -1,6 +1,6 @@
 namespace TMPro;
 
-internal enum MarkupTag : int
+internal enum MarkupTag
 {
 	BOLD = 66,
 	SLASH_BOLD = 1613,

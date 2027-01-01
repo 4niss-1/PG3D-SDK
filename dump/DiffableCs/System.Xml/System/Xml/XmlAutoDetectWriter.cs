@@ -9,14 +9,14 @@ internal class XmlAutoDetectWriter : XmlRawWriter
 	private TextWriter textWriter; //Field offset: 0x48
 	private Stream strm; //Field offset: 0x50
 
-	internal virtual IXmlNamespaceResolver NamespaceResolver
+	internal override IXmlNamespaceResolver NamespaceResolver
 	{
-		internal set { } //Length: 87
+		 set { } //Length: 87
 	}
 
-	internal virtual bool SupportsNamespaceDeclarationInChunks
+	internal override bool SupportsNamespaceDeclarationInChunks
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	private XmlAutoDetectWriter(XmlWriterSettings writerSettings) { }
@@ -25,72 +25,72 @@ internal class XmlAutoDetectWriter : XmlRawWriter
 
 	public XmlAutoDetectWriter(Stream strm, XmlWriterSettings writerSettings) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	private void CreateWrappedWriter(XmlOutputMethod outMethod) { }
 
 	private void EnsureWrappedWriter(XmlOutputMethod outMethod) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	internal virtual bool get_SupportsNamespaceDeclarationInChunks() { }
+	internal override bool get_SupportsNamespaceDeclarationInChunks() { }
 
 	private static bool IsHtmlTag(string tagName) { }
 
-	internal virtual void set_NamespaceResolver(IXmlNamespaceResolver value) { }
+	internal override void set_NamespaceResolver(IXmlNamespaceResolver value) { }
 
-	internal virtual void StartElementContent() { }
+	internal override void StartElementContent() { }
 
 	private bool TextBlockCreatesWriter(string textBlock) { }
 
-	public virtual void WriteBase64(Byte[] buffer, int index, int count) { }
+	public override void WriteBase64(byte[] buffer, int index, int count) { }
 
-	public virtual void WriteBinHex(Byte[] buffer, int index, int count) { }
+	public override void WriteBinHex(byte[] buffer, int index, int count) { }
 
-	public virtual void WriteCData(string text) { }
+	public override void WriteCData(string text) { }
 
-	public virtual void WriteCharEntity(char ch) { }
+	public override void WriteCharEntity(char ch) { }
 
-	public virtual void WriteChars(Char[] buffer, int index, int count) { }
+	public override void WriteChars(char[] buffer, int index, int count) { }
 
-	public virtual void WriteComment(string text) { }
+	public override void WriteComment(string text) { }
 
-	public virtual void WriteDocType(string name, string pubid, string sysid, string subset) { }
+	public override void WriteDocType(string name, string pubid, string sysid, string subset) { }
 
-	public virtual void WriteEndAttribute() { }
+	public override void WriteEndAttribute() { }
 
-	internal virtual void WriteEndElement(string prefix, string localName, string ns) { }
+	internal override void WriteEndElement(string prefix, string localName, string ns) { }
 
-	internal virtual void WriteEndNamespaceDeclaration() { }
+	internal override void WriteEndNamespaceDeclaration() { }
 
-	public virtual void WriteEntityRef(string name) { }
+	public override void WriteEntityRef(string name) { }
 
-	internal virtual void WriteFullEndElement(string prefix, string localName, string ns) { }
+	internal override void WriteFullEndElement(string prefix, string localName, string ns) { }
 
-	internal virtual void WriteNamespaceDeclaration(string prefix, string ns) { }
+	internal override void WriteNamespaceDeclaration(string prefix, string ns) { }
 
-	public virtual void WriteProcessingInstruction(string name, string text) { }
+	public override void WriteProcessingInstruction(string name, string text) { }
 
-	public virtual void WriteRaw(Char[] buffer, int index, int count) { }
+	public override void WriteRaw(char[] buffer, int index, int count) { }
 
-	public virtual void WriteRaw(string data) { }
+	public override void WriteRaw(string data) { }
 
-	public virtual void WriteStartAttribute(string prefix, string localName, string ns) { }
+	public override void WriteStartAttribute(string prefix, string localName, string ns) { }
 
-	public virtual void WriteStartElement(string prefix, string localName, string ns) { }
+	public override void WriteStartElement(string prefix, string localName, string ns) { }
 
-	internal virtual void WriteStartNamespaceDeclaration(string prefix) { }
+	internal override void WriteStartNamespaceDeclaration(string prefix) { }
 
-	public virtual void WriteString(string text) { }
+	public override void WriteString(string text) { }
 
-	public virtual void WriteSurrogateCharEntity(char lowChar, char highChar) { }
+	public override void WriteSurrogateCharEntity(char lowChar, char highChar) { }
 
-	public virtual void WriteValue(string value) { }
+	public override void WriteValue(string value) { }
 
-	public virtual void WriteWhitespace(string ws) { }
+	public override void WriteWhitespace(string ws) { }
 
-	internal virtual void WriteXmlDeclaration(XmlStandalone standalone) { }
+	internal override void WriteXmlDeclaration(XmlStandalone standalone) { }
 
-	internal virtual void WriteXmlDeclaration(string xmldecl) { }
+	internal override void WriteXmlDeclaration(string xmldecl) { }
 
 }

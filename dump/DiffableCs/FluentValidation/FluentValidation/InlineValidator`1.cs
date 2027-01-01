@@ -1,6 +1,6 @@
 namespace FluentValidation;
 
-public class InlineValidator : AbstractValidator<T>
+public class InlineValidator`1
 {
 
 	public InlineValidator`1() { }

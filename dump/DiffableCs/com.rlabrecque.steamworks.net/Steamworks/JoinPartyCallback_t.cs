@@ -7,7 +7,7 @@ public struct JoinPartyCallback_t
 	public EResult m_eResult; //Field offset: 0x0
 	public PartyBeaconID_t m_ulBeaconID; //Field offset: 0x8
 	public CSteamID m_SteamIDBeaconOwner; //Field offset: 0x10
-	private Byte[] m_rgchConnectString_; //Field offset: 0x18
+	private byte[] m_rgchConnectString_; //Field offset: 0x18
 
 	public string m_rgchConnectString
 	{

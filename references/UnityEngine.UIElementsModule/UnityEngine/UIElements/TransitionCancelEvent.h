@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_87ab3ee729f3e5c60178 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/TransitionCancelEvent.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "TransitionCancelEvent"sv, "public sealed class TransitionCancelEvent : TransitionEventBase<TransitionCancelEvent>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "TransitionCancelEvent"sv, "public sealed class TransitionCancelEvent"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.TransitionCancelEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.UIElements.TransitionCancelEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.UIElements.TransitionCancelEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},

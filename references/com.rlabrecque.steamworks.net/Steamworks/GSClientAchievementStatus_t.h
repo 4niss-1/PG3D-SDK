@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Steamworks"sv, "struct"sv, "GSClientAchievementStatus_t"sv, "public struct GSClientAchievementStatus_t"sv, "[CallbackIdentity(206)]"sv, 4, -1},
     {"Steamworks.GSClientAchievementStatus_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.GSClientAchievementStatus_t"sv, "field"sv, "m_SteamID"sv, "public ulong m_SteamID; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Steamworks.GSClientAchievementStatus_t"sv, "field"sv, "m_pchAchievement_"sv, "private Byte[] m_pchAchievement_; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"Steamworks.GSClientAchievementStatus_t"sv, "field"sv, "m_pchAchievement_"sv, "private byte[] m_pchAchievement_; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Steamworks.GSClientAchievementStatus_t"sv, "field"sv, "m_bUnlocked"sv, "public bool m_bUnlocked; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Steamworks.GSClientAchievementStatus_t"sv, "property"sv, "m_pchAchievement"sv, "public string m_pchAchievement"sv, ""sv, 11, -1},
     {"Steamworks.GSClientAchievementStatus_t.m_pchAchievement"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 13, -1},

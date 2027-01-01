@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c07e521d8c611ac2d81c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Addressables/UnityEngine/AddressableAssets/AddressablesPlatform.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.AddressableAssets"sv, "enum"sv, "AddressablesPlatform"sv, "public enum AddressablesPlatform : int"sv, ""sv, 3, -1},
+    {"UnityEngine.AddressableAssets"sv, "enum"sv, "AddressablesPlatform"sv, "public enum AddressablesPlatform"sv, ""sv, 3, -1},
     {"UnityEngine.AddressableAssets.AddressablesPlatform"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AddressableAssets.AddressablesPlatform"sv, "enum_value"sv, "Windows"sv, "Windows = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AddressableAssets.AddressablesPlatform"sv, "enum_value"sv, "OSX"sv, "OSX = 2,"sv, ""sv, 7, -1},

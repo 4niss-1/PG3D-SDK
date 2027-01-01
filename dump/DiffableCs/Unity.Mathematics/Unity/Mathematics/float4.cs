@@ -5,7 +5,7 @@ namespace Unity.Mathematics;
 [Il2CppEagerStaticClassConstruction]
 public struct float4 : IEquatable<float4>, IFormattable
 {
-	public sealed class DebuggerProxy
+	internal sealed class DebuggerProxy
 	{
 
 	}
@@ -17,16 +17,16 @@ public struct float4 : IEquatable<float4>, IFormattable
 
 	public float4(float3 xyz, float w) { }
 
-	public override bool Equals(float4 rhs) { }
+	public bool Equals(float4 rhs) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Vector4 op_Implicit(float4 v) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

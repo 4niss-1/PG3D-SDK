@@ -3,13 +3,13 @@
 [RequireComponent(typeof(Animation))]
 public class AnimationEventsHolder : MonoBehaviour
 {
-	internal class AnimEventsContainer
+	public class AnimEventsContainer
 	{
 		public string AnimName; //Field offset: 0x10
 		public UnityEvent OnAnimStart; //Field offset: 0x18
 		public UnityEvent OnAnimExit; //Field offset: 0x20
 
-		public AnimEventsContainer(string 丆万丘丑七专丆七且) { }
+		public AnimEventsContainer(string 丐丆不丞丕东丂不一) { }
 
 	}
 
@@ -17,9 +17,9 @@ public class AnimationEventsHolder : MonoBehaviour
 	private AnimEventsContainer[] events; //Field offset: 0x20
 	[SerializeField]
 	private Animation animation; //Field offset: 0x28
-	private string 丙丁丕丗专万不丑业; //Field offset: 0x30
-	private string 业万丁且下丂丅丆业; //Field offset: 0x38
-	private Dictionary<String, AnimEventsContainer> 三丏丑丐丄丒丙丅丟; //Field offset: 0x40
+	private string 专业丒一丂丁丄丟丛; //Field offset: 0x30
+	private string 东万丞一三丏丌丒丒; //Field offset: 0x38
+	private Dictionary<string, AnimEventsContainer> 万丏丐丈丌三专丅七; //Field offset: 0x40
 
 	public AnimationEventsHolder() { }
 
@@ -27,6 +27,6 @@ public class AnimationEventsHolder : MonoBehaviour
 
 	private void Update() { }
 
-	private bool 丒丕业丝丒丙丘丗丝(out AnimEventsContainer 丁丆丑丝丟丑丄丞丒) { }
+	private bool 东上丒丌丟丒且与业(out AnimEventsContainer 万丁丘三丅三丛丙世) { }
 
 }

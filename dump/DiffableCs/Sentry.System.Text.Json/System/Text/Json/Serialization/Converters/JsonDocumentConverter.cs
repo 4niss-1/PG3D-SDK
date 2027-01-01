@@ -1,10 +1,10 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class JsonDocumentConverter : JsonConverter<JsonDocument>
+internal sealed class JsonDocumentConverter
 {
 
 	public JsonDocumentConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, JsonDocument value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, JsonDocument value, JsonSerializerOptions options) { }
 
 }

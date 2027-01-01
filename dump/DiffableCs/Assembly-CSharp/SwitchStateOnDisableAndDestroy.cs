@@ -26,8 +26,8 @@ internal class SwitchStateOnDisableAndDestroy : PGBehaviour
 
 	private void OnDisable() { }
 
-	private void 丒丌丞不丙丙丟丈世(List<Behaviour> 丆丄业丗三丐上丈丏, bool 且专丆丑与丂丟不与) { }
+	private void 业万东不下丂丘三专(List<GameObject> 丘丂丐丕丄三下不一, bool 下上丞丐专三丁三丕) { }
 
-	private void 且丅丒丑丛丆丈丑丘(List<GameObject> 丐丐丒丈丌丄三丂丅, bool 且专丆丑与丂丟不与) { }
+	private void 丝一丄丝丗丏专丟丑(List<Behaviour> 丑丐丘丅丞丗下七丄, bool 下上丞丐专三丁三丕) { }
 
 }

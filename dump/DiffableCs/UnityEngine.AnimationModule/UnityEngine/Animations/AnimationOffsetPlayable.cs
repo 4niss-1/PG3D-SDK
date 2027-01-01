@@ -23,9 +23,9 @@ internal struct AnimationOffsetPlayable : IPlayable, IEquatable<AnimationOffsetP
 
 	private static bool CreateHandleInternal_Injected(in PlayableGraph graph, in Vector3 position, in Quaternion rotation, ref PlayableHandle handle) { }
 
-	public override bool Equals(AnimationOffsetPlayable other) { }
+	public bool Equals(AnimationOffsetPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public static Playable op_Implicit(AnimationOffsetPlayable playable) { }
 

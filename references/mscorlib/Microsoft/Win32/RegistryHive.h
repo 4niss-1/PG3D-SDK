@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_01258b65a0ae4b9f0f2d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Microsoft/Win32/RegistryHive.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Microsoft.Win32"sv, "enum"sv, "RegistryHive"sv, "public enum RegistryHive : int"sv, ""sv, 3, -1},
+    {"Microsoft.Win32"sv, "enum"sv, "RegistryHive"sv, "public enum RegistryHive"sv, ""sv, 3, -1},
     {"Microsoft.Win32.RegistryHive"sv, "enum_value"sv, "ClassesRoot"sv, "ClassesRoot = -2147483648,"sv, ""sv, 5, -1},
     {"Microsoft.Win32.RegistryHive"sv, "enum_value"sv, "CurrentUser"sv, "CurrentUser = -2147483647,"sv, ""sv, 6, -1},
     {"Microsoft.Win32.RegistryHive"sv, "enum_value"sv, "LocalMachine"sv, "LocalMachine = -2147483646,"sv, ""sv, 7, -1},

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LobbySeasonBanner.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "LobbySeasonBanner"sv, "internal sealed class LobbySeasonBanner : BannerWindow"sv, ""sv, 3, -1},
-    {"LobbySeasonBanner"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0"sv, ""sv, 5, 416},
-    {"LobbySeasonBanner"sv, "property"sv, "丝万且东三丆丕下丙"sv, "internal static bool 丝万且东三丆丕下丙"sv, ""sv, 7, -1},
-    {"LobbySeasonBanner.丝万且东三丆丕下丙"sv, "accessor"sv, "get"sv, "internal get { } //Length: 626"sv, ""sv, 9, -1},
+    {"LobbySeasonBanner"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1A0"sv, ""sv, 5, 416},
+    {"LobbySeasonBanner"sv, "property"sv, "东下东且世专东不丂"sv, "internal static bool 东下东且世专东不丂"sv, ""sv, 7, -1},
+    {"LobbySeasonBanner.东下东且世专东不丂"sv, "accessor"sv, "get"sv, "get { } //Length: 626"sv, ""sv, 9, -1},
     {"LobbySeasonBanner"sv, "method"sv, "LobbySeasonBanner"sv, "public LobbySeasonBanner() { }"sv, ""sv, 12, -1},
     {"LobbySeasonBanner"sv, "method"sv, "HideWindow"sv, "public void HideWindow() { }"sv, ""sv, 14, -1},
-    {"LobbySeasonBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"LobbySeasonBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
-    {"LobbySeasonBanner"sv, "method"sv, "丄万丘上丑丟东丗三"sv, "internal static bool 丄万丘上丑丟东丗三() { }"sv, ""sv, 20, -1},
-    {"LobbySeasonBanner"sv, "method"sv, "丘丆七丒上东丞丒丒"sv, "private void 丘丆七丒上东丞丒丒() { }"sv, ""sv, 22, -1},
+    {"LobbySeasonBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"LobbySeasonBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 18, -1},
+    {"LobbySeasonBanner"sv, "method"sv, "上丘七与丗东丂世丆"sv, "internal static bool 上丘七与丗东丂世丆() { }"sv, ""sv, 20, -1},
+    {"LobbySeasonBanner"sv, "method"sv, "世下与与丝丏丈丘且"sv, "private void 世下与与丝丏丈丘且() { }"sv, ""sv, 22, -1},
 }};
 }

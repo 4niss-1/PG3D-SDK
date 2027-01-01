@@ -14,7 +14,7 @@ public class Score : IScore
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private long <value>k__BackingField; //Field offset: 0x38
 
-	public override string leaderboardID
+	public string leaderboardID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,12 +22,12 @@ public class Score : IScore
 		 set { } //Length: 13
 	}
 
-	public override string userID
+	public string userID
 	{
 		 get { } //Length: 7
 	}
 
-	public override long value
+	public long value
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -40,21 +40,21 @@ public class Score : IScore
 	public Score(string leaderboardID, long value, string userID, DateTime date, string formattedValue, int rank) { }
 
 	[CompilerGenerated]
-	public override string get_leaderboardID() { }
+	public string get_leaderboardID() { }
 
-	public override string get_userID() { }
-
-	[CompilerGenerated]
-	public override long get_value() { }
+	public string get_userID() { }
 
 	[CompilerGenerated]
-	public override void set_leaderboardID(string value) { }
+	public long get_value() { }
 
 	[CompilerGenerated]
-	public override void set_value(long value) { }
+	public void set_leaderboardID(string value) { }
+
+	[CompilerGenerated]
+	public void set_value(long value) { }
 
 	public void SetRank(int rank) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

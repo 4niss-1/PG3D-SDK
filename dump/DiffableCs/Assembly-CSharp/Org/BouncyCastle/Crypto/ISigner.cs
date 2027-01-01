@@ -8,9 +8,9 @@ public interface ISigner
 		 get { } //Length: 0
 	}
 
-	public void BlockUpdate(Byte[] input, int inOff, int length) { }
+	public void BlockUpdate(byte[] input, int inOff, int length) { }
 
-	public Byte[] GenerateSignature() { }
+	public byte[] GenerateSignature() { }
 
 	public string get_AlgorithmName() { }
 
@@ -20,6 +20,6 @@ public interface ISigner
 
 	public void Update(byte input) { }
 
-	public bool VerifySignature(Byte[] signature) { }
+	public bool VerifySignature(byte[] signature) { }
 
 }

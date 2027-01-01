@@ -7,15 +7,15 @@ public class LocalVariableInfo
 	internal bool is_pinned; //Field offset: 0x18
 	internal ushort position; //Field offset: 0x1A
 
-	public override Type LocalType
+	public virtual Type LocalType
 	{
 		 get { } //Length: 5
 	}
 
 	protected LocalVariableInfo() { }
 
-	public override Type get_LocalType() { }
+	public virtual Type get_LocalType() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

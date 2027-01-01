@@ -5,12 +5,12 @@ public sealed class OidCollection : ICollection, IEnumerable
 {
 	private readonly List<Oid> _list; //Field offset: 0x10
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 60
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
@@ -20,7 +20,7 @@ public sealed class OidCollection : ICollection, IEnumerable
 		 get { } //Length: 81
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 4
 	}
@@ -29,18 +29,18 @@ public sealed class OidCollection : ICollection, IEnumerable
 
 	public int Add(Oid oid) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
 	public Oid get_Item(int index) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
 	public OidEnumerator GetEnumerator() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

@@ -5,10 +5,10 @@ internal abstract class HardwiredMethodMemberDescriptor : FunctionMemberDescript
 
 	protected HardwiredMethodMemberDescriptor() { }
 
-	private int CalcArgsCount(Object[] pars) { }
+	private int CalcArgsCount(object[] pars) { }
 
-	public virtual DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }
+	public override DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }
 
-	protected abstract object Invoke(Script script, object obj, Object[] pars, int argscount) { }
+	protected abstract object Invoke(Script script, object obj, object[] pars, int argscount) { }
 
 }

@@ -16,6 +16,6 @@ internal class AppDomainUnhandledExceptionIntegration : ISdkIntegration
 	[HandleProcessCorruptedStateExceptions]
 	internal void Handle(object sender, UnhandledExceptionEventArgs e) { }
 
-	public override void Register(IHub hub, SentryOptions options) { }
+	public void Register(IHub hub, SentryOptions options) { }
 
 }

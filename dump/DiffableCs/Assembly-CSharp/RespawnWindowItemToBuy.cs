@@ -2,14 +2,14 @@
 
 public sealed class RespawnWindowItemToBuy : MonoBehaviour
 {
-	private static Color 业丑世上丈专丟三上; //Field offset: 0x0
-	private static Color 丕世丑丒丞丒丌下丌; //Field offset: 0x10
+	private static Color 业丞丗丈一一上万一; //Field offset: 0x0
+	private static Color 世业丗上丝下丕三不; //Field offset: 0x10
 	public UIButton btnBuy; //Field offset: 0x20
 	public int itemCategory; //Field offset: 0x28
 	[SerializeField]
 	private UIBasicSprite itemImage; //Field offset: 0x30
 	public UILabel itemNameLabel; //Field offset: 0x38
-	internal 丘东丏不丟七丌一一 下丘丕丄丄一业丅丛; //Field offset: 0x40
+	internal 丕万丑丗丏丟万东丟 丟丝不一且万丗与丏; //Field offset: 0x40
 	public GameObject itemPriceBtnBuyContainer; //Field offset: 0x48
 	public UISprite itemPriceIcon; //Field offset: 0x50
 	public UILabel itemPriceLabel; //Field offset: 0x58
@@ -17,9 +17,9 @@ public sealed class RespawnWindowItemToBuy : MonoBehaviour
 	public UILabel needTierLabel; //Field offset: 0x68
 	public string nonLocalizedName; //Field offset: 0x70
 
-	private UIBasicSprite 丘三丞万三一丛丆丝
+	private UIBasicSprite 世丗丄丙丙万不丝丝
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	private static RespawnWindowItemToBuy() { }
@@ -28,14 +28,14 @@ public sealed class RespawnWindowItemToBuy : MonoBehaviour
 
 	public void Reset() { }
 
-	private static void 丁下丒丟丙不世丈丙(UISprite 丗丐丘丁丟东丒世丂, UILabel 丌丞丕下东与丐丏上, 丘东丏不丟七丌一一 丕业丕丄三丏丗七专) { }
+	internal static string 上丂丙与世丛专丅丂(string 丈丝与一丈丞丛丟丝, CategoryNames 专丗丑丄下丕世万丌, int 丌丞丝专丌丟丕丐丐 = 0) { }
 
-	internal static string 丂丘下丝丛万丝上世(string 七丛丁丏世丒丂下丑, CategoryNames 丂丅东且下一下东七, int 不丐业丈丒丞且丈丈 = 0) { }
+	private UIBasicSprite 下一丕与丝与丑丅丂() { }
 
-	private UIBasicSprite 上世丏丑丛下丆丄丑() { }
+	internal void 丗丌丈丈不世业三与(string 丈丝与一丈丞丛丟丝, Nullable<int> 丌丞丝专丌丟丕丐丐 = null, string 丘丗下丝丆丂七下专 = "") { }
 
-	internal void 丌丗丈业一丌丈专下(string 七丛丁丏世丒丂下丑, Nullable<Int32> 不丐业丈丒丞且丈丈 = null, string 丕丟丆丅丞上丞丅丏 = "") { }
+	internal static string 丕不丘业与丏丝不丑(string 丈丝与一丈丞丛丟丝, CategoryNames 专丗丑丄下丕世万丌, int 丌丞丝专丌丟丕丐丐 = 0) { }
 
-	internal static string 丛丛丛业世上丈丕丌(string 七丛丁丏世丒丂下丑, CategoryNames 丂丅东且下一下东七, int 不丐业丈丒丞且丈丈 = 0) { }
+	private static void 丟丏丑不丌丄上上七(UISprite 三一丟丒下万丒丁上, UILabel 丝东丕专丌丈丐丝三, 丕万丑丗丏丟万东丟 丘且丁丄丈丗丆丒与) { }
 
 }

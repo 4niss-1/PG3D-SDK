@@ -2,14 +2,14 @@ namespace PGCompany;
 
 public sealed class MatchHistoryPlayerView : PGBehaviour
 {
-	private const string 且下业且不专丑丘专; //Field offset: 0x0
-	private const string 不业丗丅丄三丝三丗; //Field offset: 0x0
-	private const string 丌丈丛七丄丝丑上不; //Field offset: 0x0
-	private const string 丐下丘丄丘专丈下丁; //Field offset: 0x0
-	private const string 丁丞丛业与世专丌丄; //Field offset: 0x0
-	private const string 丞丂且丘丅且丁丝丞; //Field offset: 0x0
-	private const string 丕丐世丛与丘上且上; //Field offset: 0x0
-	private const string 丘世世东东丁丞上丄; //Field offset: 0x0
+	private const string 丟与丁丈丁丐丄丌丄; //Field offset: 0x0
+	private const string 万丈丄丘七上与业下; //Field offset: 0x0
+	private const string 不不丒业世丟丙丆丅; //Field offset: 0x0
+	private const string 万丅丌丑丕业且丌三; //Field offset: 0x0
+	private const string 不丝丙丙七丂万丏丅; //Field offset: 0x0
+	private const string 不丅丝丝丒一与丁丛; //Field offset: 0x0
+	private const string 专上丒丄一下丏丏业; //Field offset: 0x0
+	private const string 不一七丞与丆上丌丙; //Field offset: 0x0
 	[SerializeField]
 	private Transform _portraitPrefabParent; //Field offset: 0x50
 	[SerializeField]
@@ -32,26 +32,26 @@ public sealed class MatchHistoryPlayerView : PGBehaviour
 	private UILabel killsLabel; //Field offset: 0x98
 	[SerializeField]
 	private UITexture killsBackground; //Field offset: 0xA0
-	internal 丒与三丄丞丅丂丘七 东一丑丄业丑与丅丂; //Field offset: 0xA8
+	internal 丐丐七丛丗不丘一业 丈上且下且与丄丏丈; //Field offset: 0xA8
 	public ContextMenuBase ContextMenu; //Field offset: 0xB0
 
 	public MatchHistoryPlayerView() { }
 
 	public void U_HandleClick() { }
 
-	private void 上东不不下下丆丘丄(丒与三丄丞丅丂丘七 丁不世丟丘一丐东且) { }
+	internal void 万且丁丝业且三丁世(丐丐七丛丗不丘一业 七上业丄丙七三丏下) { }
 
-	internal void 丐丈丝万且丝丌且上(bool 丕上下专下不丒万丗 = true) { }
-
-	internal void 且专丁万丕万与丐且(丒与三丄丞丅丂丘七 业丑丞世丝丟丞丂丕, bool 丕上下专下不丒万丗) { }
-
-	internal void 世丂一丑丞丂业丆丈() { }
+	private void 三丄下与丁丐专丏专(丐丐七丛丗不丘一业 丅万丄丏丅三且丕丝) { }
 
 	[CompilerGenerated]
-	internal static void 丘丁丕丕万万丛丄丒(bool 三丝丈一东丒丄丆世) { }
+	internal static void 丏丅丝专丌丈丞七丙(bool 丝一丗丂万丂下七丂) { }
 
-	internal void 丘丆丘与七世上七丁(丒与三丄丞丅丂丘七 业丑丞世丝丟丞丂丕) { }
+	internal void 世上丁世万丞与丛丕() { }
 
-	private void 业丛上丑丞丑上业丌(丒与三丄丞丅丂丘七 丁不世丟丘一丐东且) { }
+	private void 丘七丘丞丛与丗丐七(丐丐七丛丗不丘一业 丅万丄丏丅三且丕丝) { }
+
+	internal void 丙专丆丅丒丏丙一丘(丐丐七丛丗不丘一业 七上业丄丙七三丏下, bool 丝上丐丕丐丗丗与专) { }
+
+	internal void 丟东丝三上丆东与下(bool 丝上丐丕丐丗丗与专 = true) { }
 
 }

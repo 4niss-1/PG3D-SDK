@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Asn1.X509.CrlDistPoint"sv, "method"sv, "GetDistributionPoints"sv, "public DistributionPoint[] GetDistributionPoints() { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Asn1.X509.CrlDistPoint"sv, "method"sv, "GetInstance"sv, "public static CrlDistPoint GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Asn1.X509.CrlDistPoint"sv, "method"sv, "GetInstance"sv, "public static CrlDistPoint GetInstance(object obj) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Asn1.X509.CrlDistPoint"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Asn1.X509.CrlDistPoint"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Asn1.X509.CrlDistPoint"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Asn1.X509.CrlDistPoint"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 19, -1},
 }};
 }

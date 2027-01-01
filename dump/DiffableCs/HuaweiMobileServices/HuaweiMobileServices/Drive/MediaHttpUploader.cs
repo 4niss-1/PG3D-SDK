@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Drive;
 
 public class MediaHttpUploader : JavaObjectWrapper
 {
-	internal enum UploadState : int
+	public enum UploadState
 	{
 		NOT_STARTED = 0,
 		INITIATION_STARTED = 1,
@@ -37,6 +37,6 @@ public class MediaHttpUploader : JavaObjectWrapper
 
 	public MediaHttpUploader SetDirectUploadEnabled(bool directUploadEnabled) { }
 
-	public override MediaHttpUploader SetProgressListener(MediaHttpUploaderProgressListenerWrapper progressListener) { }
+	public virtual MediaHttpUploader SetProgressListener(MediaHttpUploaderProgressListenerWrapper progressListener) { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "BrowserRenderProxy"sv, "internal class BrowserRenderProxy : BaseQueueProxy, IBrowserRender"sv, ""sv, 3, -1},
     {"BrowserRenderProxy"sv, "field"sv, "driver"sv, "private readonly IBrowserRender driver; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"BrowserRenderProxy"sv, "method"sv, "BrowserRenderProxy"sv, "public BrowserRenderProxy(IBrowserRender driver, ConcurrentQueue<IBrowserCommand> commands) { }"sv, ""sv, 7, -1},
-    {"BrowserRenderProxy"sv, "method"sv, "IBrowserRender.GetScreenshot"sv, "private override IBrowserCommand IBrowserRender.GetScreenshot(Action<Byte[]> callback) { }"sv, ""sv, 9, -1},
-    {"BrowserRenderProxy"sv, "method"sv, "SetViewport"sv, "public override IBrowserCommand SetViewport(int width, int height, Action<Int32, Int32> callback) { }"sv, ""sv, 11, -1},
+    {"BrowserRenderProxy"sv, "method"sv, "IBrowserRender.GetScreenshot"sv, "private IBrowserCommand IBrowserRender.GetScreenshot(Action<byte[]> callback) { }"sv, ""sv, 9, -1},
+    {"BrowserRenderProxy"sv, "method"sv, "SetViewport"sv, "public IBrowserCommand SetViewport(int width, int height, Action<int, int> callback) { }"sv, ""sv, 11, -1},
 }};
 }

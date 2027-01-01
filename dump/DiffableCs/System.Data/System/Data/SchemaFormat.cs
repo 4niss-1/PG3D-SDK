@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal enum SchemaFormat : int
+internal enum SchemaFormat
 {
 	Public = 1,
 	Remoting = 2,

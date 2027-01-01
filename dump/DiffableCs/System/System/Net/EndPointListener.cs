@@ -14,7 +14,7 @@ internal sealed class EndPointListener
 
 	internal HttpListener Listener
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public EndPointListener(HttpListener listener, IPAddress addr, int port, bool secure) { }

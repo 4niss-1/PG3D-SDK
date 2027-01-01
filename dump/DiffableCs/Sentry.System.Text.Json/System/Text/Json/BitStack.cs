@@ -2,7 +2,7 @@ namespace System.Text.Json;
 
 internal struct BitStack
 {
-	private Int32[] _array; //Field offset: 0x0
+	private int[] _array; //Field offset: 0x0
 	private ulong _allocationFreeContainer; //Field offset: 0x8
 	private int _currentDepth; //Field offset: 0x10
 

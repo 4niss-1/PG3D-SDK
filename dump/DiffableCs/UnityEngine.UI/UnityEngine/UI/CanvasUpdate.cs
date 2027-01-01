@@ -1,6 +1,6 @@
 namespace UnityEngine.UI;
 
-public enum CanvasUpdate : int
+public enum CanvasUpdate
 {
 	Prelayout = 0,
 	Layout = 1,

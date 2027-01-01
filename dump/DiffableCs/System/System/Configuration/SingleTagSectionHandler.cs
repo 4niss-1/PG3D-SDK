@@ -5,6 +5,6 @@ public class SingleTagSectionHandler : IConfigurationSectionHandler
 
 	public SingleTagSectionHandler() { }
 
-	public override object Create(object parent, object context, XmlNode section) { }
+	public virtual object Create(object parent, object context, XmlNode section) { }
 
 }

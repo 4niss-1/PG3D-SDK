@@ -1,6 +1,6 @@
 namespace System.Reflection.Metadata;
 
-internal enum HandleKind : byte
+internal enum HandleKind
 {
 	ModuleDefinition = 0,
 	TypeReference = 1,

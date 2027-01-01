@@ -4,14 +4,14 @@ namespace UnityEngine;
 [UsedByNativeCode]
 public sealed class TextGenerator : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(TextGenerator textGenerator) { }
+		public static nint ConvertToNative(TextGenerator textGenerator) { }
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 	private string m_LastString; //Field offset: 0x18
 	private TextGenerationSettings m_LastSettings; //Field offset: 0x20
 	private bool m_HasGenerated; //Field offset: 0x80
@@ -62,11 +62,11 @@ public sealed class TextGenerator : IDisposable
 
 	public TextGenerator(int initialCapacity) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public int get_characterCount() { }
 
-	private static int get_characterCount_Injected(IntPtr _unity_self) { }
+	private static int get_characterCount_Injected(nint _unity_self) { }
 
 	public int get_characterCountVisible() { }
 
@@ -74,13 +74,13 @@ public sealed class TextGenerator : IDisposable
 
 	public int get_lineCount() { }
 
-	private static int get_lineCount_Injected(IntPtr _unity_self) { }
+	private static int get_lineCount_Injected(nint _unity_self) { }
 
 	public IList<UILineInfo> get_lines() { }
 
 	public Rect get_rectExtents() { }
 
-	private static void get_rectExtents_Injected(IntPtr _unity_self, out Rect ret) { }
+	private static void get_rectExtents_Injected(nint _unity_self, out Rect ret) { }
 
 	public IList<UIVertex> get_verts() { }
 
@@ -89,14 +89,14 @@ public sealed class TextGenerator : IDisposable
 	[NativeThrows]
 	private void GetCharactersInternal(object characters) { }
 
-	private static void GetCharactersInternal_Injected(IntPtr _unity_self, object characters) { }
+	private static void GetCharactersInternal_Injected(nint _unity_self, object characters) { }
 
 	public void GetLines(List<UILineInfo> lines) { }
 
 	[NativeThrows]
 	private void GetLinesInternal(object lines) { }
 
-	private static void GetLinesInternal_Injected(IntPtr _unity_self, object lines) { }
+	private static void GetLinesInternal_Injected(nint _unity_self, object lines) { }
 
 	public float GetPreferredHeight(string str, TextGenerationSettings settings) { }
 
@@ -107,13 +107,13 @@ public sealed class TextGenerator : IDisposable
 	[NativeThrows]
 	private void GetVerticesInternal(object vertices) { }
 
-	private static void GetVerticesInternal_Injected(IntPtr _unity_self, object vertices) { }
+	private static void GetVerticesInternal_Injected(nint _unity_self, object vertices) { }
 
 	[NativeMethod(IsThreadSafe = True)]
-	private static IntPtr Internal_Create() { }
+	private static nint Internal_Create() { }
 
 	[NativeMethod(IsThreadSafe = True)]
-	private static void Internal_Destroy(IntPtr ptr) { }
+	private static void Internal_Destroy(nint ptr) { }
 
 	public void Invalidate() { }
 
@@ -123,7 +123,7 @@ public sealed class TextGenerator : IDisposable
 
 	internal bool Populate_Internal(string str, Font font, Color color, int fontSize, float scaleFactor, float lineSpacing, FontStyle style, bool richText, bool resizeTextForBestFit, int resizeTextMinSize, int resizeTextMaxSize, VerticalWrapMode verticalOverFlow, HorizontalWrapMode horizontalOverflow, bool updateBounds, TextAnchor anchor, Vector2 extents, Vector2 pivot, bool generateOutOfBounds, bool alignByGeometry, out TextGenerationError error) { }
 
-	private static bool Populate_Internal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper str, IntPtr font, in Color color, int fontSize, float scaleFactor, float lineSpacing, FontStyle style, bool richText, bool resizeTextForBestFit, int resizeTextMinSize, int resizeTextMaxSize, int verticalOverFlow, int horizontalOverflow, bool updateBounds, TextAnchor anchor, float extentsX, float extentsY, float pivotX, float pivotY, bool generateOutOfBounds, bool alignByGeometry, out uint error) { }
+	private static bool Populate_Internal_Injected(nint _unity_self, ref ManagedSpanWrapper str, nint font, in Color color, int fontSize, float scaleFactor, float lineSpacing, FontStyle style, bool richText, bool resizeTextForBestFit, int resizeTextMinSize, int resizeTextMaxSize, int verticalOverFlow, int horizontalOverflow, bool updateBounds, TextAnchor anchor, float extentsX, float extentsY, float pivotX, float pivotY, bool generateOutOfBounds, bool alignByGeometry, out uint error) { }
 
 	private TextGenerationError PopulateAlways(string str, TextGenerationSettings settings) { }
 
@@ -131,7 +131,7 @@ public sealed class TextGenerator : IDisposable
 
 	public bool PopulateWithErrors(string str, TextGenerationSettings settings, GameObject context) { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 	private TextGenerationSettings ValidatedSettings(TextGenerationSettings settings) { }
 

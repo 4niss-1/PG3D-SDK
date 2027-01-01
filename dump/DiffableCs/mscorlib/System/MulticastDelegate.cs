@@ -5,22 +5,22 @@ public abstract class MulticastDelegate : Delegate
 {
 	private Delegate[] delegates; //Field offset: 0x78
 
-	protected virtual Delegate CombineImpl(Delegate follow) { }
+	protected sealed override Delegate CombineImpl(Delegate follow) { }
 
-	protected virtual object DynamicInvokeImpl(Object[] args) { }
+	protected sealed override object DynamicInvokeImpl(object[] args) { }
 
-	public virtual bool Equals(object obj) { }
+	public sealed override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public sealed override int GetHashCode() { }
 
-	public virtual Delegate[] GetInvocationList() { }
+	public sealed override Delegate[] GetInvocationList() { }
 
-	protected virtual MethodInfo GetMethodImpl() { }
+	protected override MethodInfo GetMethodImpl() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private int LastIndexOf(Delegate[] haystack, Delegate[] needle) { }
 
-	protected virtual Delegate RemoveImpl(Delegate value) { }
+	protected sealed override Delegate RemoveImpl(Delegate value) { }
 
 }

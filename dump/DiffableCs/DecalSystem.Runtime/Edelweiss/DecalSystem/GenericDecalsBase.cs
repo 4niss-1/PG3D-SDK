@@ -103,7 +103,7 @@ public abstract class GenericDecalsBase : MonoBehaviour
 		 set { } //Length: 0
 	}
 
-	public internal GenericDecalsMeshBase LinkedDecalsMesh
+	public GenericDecalsMeshBase LinkedDecalsMesh
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 13
@@ -169,7 +169,7 @@ public abstract class GenericDecalsBase : MonoBehaviour
 
 	public abstract void OnEnable() { }
 
-	public override void OptimizeDecalsMeshes() { }
+	public virtual void OptimizeDecalsMeshes() { }
 
 	public void set_AffectSameLODOnly(bool value) { }
 

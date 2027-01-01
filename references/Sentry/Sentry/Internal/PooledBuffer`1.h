@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_eef5cb8b1a171469a8c1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/PooledBuffer`1.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Sentry.Internal"sv, "struct"sv, "PooledBuffer"sv, "internal struct PooledBuffer : IDisposable"sv, "[IsReadOnly] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
-    {"Sentry.Internal.PooledBuffer"sv, "field"sv, "<Array>k__BackingField"sv, "private readonly T[] <Array>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 9, 0},
-    {"Sentry.Internal.PooledBuffer"sv, "property"sv, "Array"sv, "public T[] Array"sv, ""sv, 11, -1},
-    {"Sentry.Internal.PooledBuffer.Array"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"Sentry.Internal.PooledBuffer"sv, "method"sv, "PooledBuffer`1"sv, "public PooledBuffer`1(int minimumLength) { }"sv, ""sv, 17, -1},
-    {"Sentry.Internal.PooledBuffer"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 19, -1},
-    {"Sentry.Internal.PooledBuffer"sv, "method"sv, "get_Array"sv, "public T[] get_Array() { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"Sentry.Internal"sv, "struct"sv, "PooledBuffer`1"sv, "internal struct PooledBuffer`1 : IDisposable"sv, "[IsReadOnly] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
+    {"Sentry.Internal.PooledBuffer`1"sv, "field"sv, "<Array>k__BackingField"sv, "private readonly T[] <Array>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 9, 0},
+    {"Sentry.Internal.PooledBuffer`1"sv, "property"sv, "Array"sv, "public T[] Array"sv, ""sv, 11, -1},
+    {"Sentry.Internal.PooledBuffer`1.Array"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"Sentry.Internal.PooledBuffer`1"sv, "method"sv, "PooledBuffer`1"sv, "public PooledBuffer`1(int minimumLength) { }"sv, ""sv, 17, -1},
+    {"Sentry.Internal.PooledBuffer`1"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 19, -1},
+    {"Sentry.Internal.PooledBuffer`1"sv, "method"sv, "get_Array"sv, "public T[] get_Array() { }"sv, "[CompilerGenerated]"sv, 22, -1},
 }};
 }

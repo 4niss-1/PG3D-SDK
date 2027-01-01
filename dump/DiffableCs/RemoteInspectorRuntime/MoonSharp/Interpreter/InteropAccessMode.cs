@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter;
 
-internal enum InteropAccessMode : int
+internal enum InteropAccessMode
 {
 	Reflection = 0,
 	LazyOptimized = 1,

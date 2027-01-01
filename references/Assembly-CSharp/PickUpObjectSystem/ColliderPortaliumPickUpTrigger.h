@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PickUpObjectSystem/ColliderPortaliumPickUpTrigger.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PickUpObjectSystem"sv, "class"sv, "ColliderPortaliumPickUpTrigger"sv, "internal sealed class ColliderPortaliumPickUpTrigger : ColliderBRPickUpTrigger"sv, ""sv, 3, -1},
-    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "property"sv, "丂丏万丏丑丁万丂丑"sv, "protected virtual Vector3 丂丏万丏丑丁万丂丑"sv, ""sv, 6, -1},
-    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger.丂丏万丏丑丁万丂丑"sv, "accessor"sv, "get"sv, "get { } //Length: 193"sv, ""sv, 8, -1},
-    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "property"sv, "下七丅丈一丕丗不一"sv, "protected virtual float 下七丅丈一丕丗不一"sv, ""sv, 11, -1},
-    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger.下七丅丈一丕丗不一"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 13, -1},
+    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "property"sv, "三丄丘丒丂丒丅丑丄"sv, "protected override Vector3 三丄丘丒丂丒丅丑丄"sv, ""sv, 6, -1},
+    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger.三丄丘丒丂丒丅丑丄"sv, "accessor"sv, "get"sv, "get { } //Length: 193"sv, ""sv, 8, -1},
+    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "property"sv, "下东万丑万丌一丛丒"sv, "protected override float 下东万丑万丌一丛丒"sv, ""sv, 11, -1},
+    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger.下东万丑万丌一丛丒"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 13, -1},
     {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "method"sv, "ColliderPortaliumPickUpTrigger"sv, "public ColliderPortaliumPickUpTrigger() { }"sv, ""sv, 16, -1},
-    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "method"sv, "丄上丟专丆丟丈下专"sv, "protected virtual float 丄上丟专丆丟丈下专() { }"sv, ""sv, 18, -1},
-    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "method"sv, "丏丄丑业丈丄丝七丒"sv, "internal void 丏丄丑业丈丄丝七丒() { }"sv, ""sv, 20, -1},
-    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "method"sv, "丘丞丈丄且丕丙业丑"sv, "protected virtual Vector3 丘丞丈丄且丕丙业丑() { }"sv, ""sv, 22, -1},
+    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "method"sv, "丑下丆专丅丅丛丝不"sv, "internal void 丑下丆专丅丅丛丝不() { }"sv, ""sv, 18, -1},
+    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "method"sv, "丗且丝与丘丂丌三丞"sv, "protected override float 丗且丝与丘丂丌三丞() { }"sv, ""sv, 20, -1},
+    {"PickUpObjectSystem.ColliderPortaliumPickUpTrigger"sv, "method"sv, "丙下丒丟七丛专丄丟"sv, "protected override Vector3 丙下丒丟七丛专丄丟() { }"sv, ""sv, 22, -1},
 }};
 }

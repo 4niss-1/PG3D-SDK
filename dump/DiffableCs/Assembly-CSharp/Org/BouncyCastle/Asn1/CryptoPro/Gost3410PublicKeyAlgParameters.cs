@@ -37,6 +37,6 @@ public class Gost3410PublicKeyAlgParameters : Asn1Encodable
 
 	public static Gost3410PublicKeyAlgParameters GetInstance(object obj) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

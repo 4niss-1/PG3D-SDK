@@ -7,11 +7,11 @@ internal static class FacebookLogger
 
 		public DebugLogger() { }
 
-		public override void Info(string msg) { }
+		public void Info(string msg) { }
 
-		public override void Log(string msg) { }
+		public void Log(string msg) { }
 
-		public override void Warn(string msg) { }
+		public void Warn(string msg) { }
 
 	}
 
@@ -23,7 +23,7 @@ internal static class FacebookLogger
 		[CompilerGenerated]
 		private get { } //Length: 78
 		[CompilerGenerated]
-		internal set { } //Length: 105
+		 set { } //Length: 105
 	}
 
 	private static FacebookLogger() { }
@@ -40,6 +40,6 @@ internal static class FacebookLogger
 
 	public static void Warn(string msg) { }
 
-	public static void Warn(string format, String[] args) { }
+	public static void Warn(string format, string[] args) { }
 
 }

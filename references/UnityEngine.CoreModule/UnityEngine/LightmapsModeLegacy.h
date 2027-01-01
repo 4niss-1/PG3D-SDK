@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_47c3f26a5a3828e54370 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LightmapsModeLegacy.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "LightmapsModeLegacy"sv, "public enum LightmapsModeLegacy : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "LightmapsModeLegacy"sv, "public enum LightmapsModeLegacy"sv, ""sv, 3, -1},
     {"UnityEngine.LightmapsModeLegacy"sv, "enum_value"sv, "Single"sv, "Single = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.LightmapsModeLegacy"sv, "enum_value"sv, "Dual"sv, "Dual = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.LightmapsModeLegacy"sv, "enum_value"sv, "Directional"sv, "Directional = 2,"sv, ""sv, 7, -1},

@@ -30,7 +30,7 @@ internal class SettingLocator
 	public string GetEnvironment(bool useDefaultIfNotFound) { }
 
 	[NullableContext(1)]
-	public override string GetEnvironmentVariable(string variable) { }
+	public virtual string GetEnvironmentVariable(string variable) { }
 
 	public string GetRelease() { }
 

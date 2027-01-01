@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Text.Encodings.Web.SpanUtility"sv, "method"sv, "AreValidIndexAndLength"sv, "private static bool AreValidIndexAndLength(int spanRealLength, int requestedOffset, int requestedLength) { }"sv, ""sv, 6, -1},
     {"System.Text.Encodings.Web.SpanUtility"sv, "method"sv, "IsValidIndex"sv, "public static bool IsValidIndex(ReadOnlySpan<T> span, int index) { }"sv, ""sv, 8, -1},
     {"System.Text.Encodings.Web.SpanUtility"sv, "method"sv, "IsValidIndex"sv, "public static bool IsValidIndex(Span<T> span, int index) { }"sv, ""sv, 10, -1},
-    {"System.Text.Encodings.Web.SpanUtility"sv, "method"sv, "TryWriteUInt64LittleEndian"sv, "public static bool TryWriteUInt64LittleEndian(Span<Byte> span, int offset, ulong value) { }"sv, ""sv, 12, -1},
+    {"System.Text.Encodings.Web.SpanUtility"sv, "method"sv, "TryWriteUInt64LittleEndian"sv, "public static bool TryWriteUInt64LittleEndian(Span<byte> span, int offset, ulong value) { }"sv, ""sv, 12, -1},
 }};
 }

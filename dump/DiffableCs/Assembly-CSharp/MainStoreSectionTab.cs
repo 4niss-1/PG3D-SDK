@@ -5,35 +5,35 @@ internal sealed class MainStoreSectionTab : SelectableButtonController
 	public MainStoreView mainStoreView; //Field offset: 0x68
 	[SerializeField]
 	private MiniPoolMonoBehaviour sectionButtonPool; //Field offset: 0x70
-	private bool 丘丁与丞下专丗丒七; //Field offset: 0x78
+	private bool 丌不丂不下丐丙丕东; //Field offset: 0x78
 	public MainStoreSectionTabSelectButton _highlighted; //Field offset: 0x80
-	private 下丐东丄丝上丄丅丌 丈丒丄东世三丝丘丒; //Field offset: 0x88
+	private 丆不一一丁与丌丛丝 丕与专丛丛与丁下丄; //Field offset: 0x88
 
 	public MainStoreSectionTab() { }
 
 	public void OnScrollSmooothEnded() { }
 
-	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
+	public override bool SelectButton(SelectableButton 丁不丂丘丄丌丈丌丐) { }
 
-	internal 下丐东丄丝上丄丅丌 三丝一丌丏且业专且() { }
-
-	[CompilerGenerated]
-	private void 下三丏丟丟丆丏万丝() { }
-
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal 丆不一一丁与丌丛丝 一丌下上丙丘丁丝丑() { }
 
 	[CompilerGenerated]
-	private void 丌丙下丆丆丞丟与三() { }
+	private void 丂且丛业丟丞丗一下() { }
 
 	[CompilerGenerated]
-	private void 不与丝一东丌丆丙丁() { }
+	private void 丂丘丂丐丏下丄丞丟() { }
 
-	private void 丐三丆丅上世丆丑丛(List<丞与丌丁业丞丆丌业> 且丙丄丆丏三丟三丕) { }
+	internal void 七丛与一七丅丗丏丒(丆不一一丁与丌丛丝 丘下业三不丘上七下) { }
 
-	internal void 丗丆丗丘丄丌丙业丞(下丐东丄丝上丄丅丌 丆专丝丒丞丙丄下丌) { }
+	internal void 丅丞与业世七丂万丂(List<丏三丙三下丑丝丌丕> 一丂丁丟世专且丅且) { }
 
-	internal 下丐东丄丝上丄丅丌 且万丅丑下丅与不丌() { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<丞与丌丁业丞丆丌业> 且丙丄丆丏三丟三丕) { }
+	private void 三丙丁丟七丘不世丆(List<丏三丙三下丑丝丌丕> 一丂丁丟世专且丅且) { }
+
+	[CompilerGenerated]
+	private void 丘丏丌丁丁三一且丅() { }
+
+	internal 丆不一一丁与丌丛丝 丘丑与七丘丒丘丑丟() { }
 
 }

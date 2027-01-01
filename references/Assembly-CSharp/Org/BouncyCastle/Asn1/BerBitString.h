@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn1/BerBitString.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "BerBitString"sv, "public class BerBitString : DerBitString"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Asn1.BerBitString"sv, "method"sv, "BerBitString"sv, "public BerBitString(Byte[] data, int padBits) { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Asn1.BerBitString"sv, "method"sv, "BerBitString"sv, "public BerBitString(Byte[] data) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Asn1.BerBitString"sv, "method"sv, "BerBitString"sv, "public BerBitString(byte[] data, int padBits) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Asn1.BerBitString"sv, "method"sv, "BerBitString"sv, "public BerBitString(byte[] data) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Asn1.BerBitString"sv, "method"sv, "BerBitString"sv, "public BerBitString(int namedBits) { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Asn1.BerBitString"sv, "method"sv, "BerBitString"sv, "public BerBitString(Asn1Encodable obj) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Asn1.BerBitString"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Asn1.BerBitString"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 14, -1},
 }};
 }

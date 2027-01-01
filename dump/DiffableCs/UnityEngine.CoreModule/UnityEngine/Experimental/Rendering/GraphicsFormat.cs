@@ -1,6 +1,6 @@
 namespace UnityEngine.Experimental.Rendering;
 
-public enum GraphicsFormat : int
+public enum GraphicsFormat
 {
 	None = 0,
 	R8_SRGB = 1,

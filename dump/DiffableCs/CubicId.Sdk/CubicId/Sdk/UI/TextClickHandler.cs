@@ -8,6 +8,6 @@ public class TextClickHandler : MonoBehaviour, IPointerClickHandler, IEventSyste
 
 	private void Awake() { }
 
-	public override void OnPointerClick(PointerEventData eventData) { }
+	public void OnPointerClick(PointerEventData eventData) { }
 
 }

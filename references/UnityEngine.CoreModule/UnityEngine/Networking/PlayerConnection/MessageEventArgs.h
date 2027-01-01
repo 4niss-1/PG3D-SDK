@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/N
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Networking.PlayerConnection"sv, "class"sv, "MessageEventArgs"sv, "public class MessageEventArgs"sv, ""sv, 3, -1},
     {"UnityEngine.Networking.PlayerConnection.MessageEventArgs"sv, "field"sv, "playerId"sv, "public int playerId; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.Networking.PlayerConnection.MessageEventArgs"sv, "field"sv, "data"sv, "public Byte[] data; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"UnityEngine.Networking.PlayerConnection.MessageEventArgs"sv, "field"sv, "data"sv, "public byte[] data; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Networking.PlayerConnection.MessageEventArgs"sv, "method"sv, "MessageEventArgs"sv, "public MessageEventArgs() { }"sv, ""sv, 8, -1},
 }};
 }

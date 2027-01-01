@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_fd818356a5e13085348d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RayTracingAccelerationStructureResource.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RayTracingAccelerationStructureResource"sv, "internal class RayTracingAccelerationStructureResource : RenderGraphResource<RayTracingAccelerationStructureDesc, RayTracingAccelerationStructure>"sv, "[DebuggerDisplay(\"RayTracingAccelerationStructureResource ({desc.name})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RayTracingAccelerationStructureResource"sv, "internal class RayTracingAccelerationStructureResource"sv, "[DebuggerDisplay(\"RayTracingAccelerationStructureResource ({desc.name})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RayTracingAccelerationStructureResource"sv, "method"sv, "RayTracingAccelerationStructureResource"sv, "public RayTracingAccelerationStructureResource() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RayTracingAccelerationStructureResource"sv, "method"sv, "GetName"sv, "public virtual string GetName() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RayTracingAccelerationStructureResource"sv, "method"sv, "GetName"sv, "public override string GetName() { }"sv, ""sv, 9, -1},
 }};
 }

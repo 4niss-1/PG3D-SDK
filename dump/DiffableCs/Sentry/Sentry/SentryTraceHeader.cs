@@ -10,9 +10,9 @@ public class SentryTraceHeader
 	[CompilerGenerated]
 	private readonly SpanId <SpanId>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private readonly Nullable<Boolean> <IsSampled>k__BackingField; //Field offset: 0x28
+	private readonly Nullable<bool> <IsSampled>k__BackingField; //Field offset: 0x28
 
-	public Nullable<Boolean> IsSampled
+	public Nullable<bool> IsSampled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,10 +32,10 @@ public class SentryTraceHeader
 
 	private static SentryTraceHeader() { }
 
-	public SentryTraceHeader(SentryId traceId, SpanId spanSpanId, Nullable<Boolean> isSampled) { }
+	public SentryTraceHeader(SentryId traceId, SpanId spanSpanId, Nullable<bool> isSampled) { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_IsSampled() { }
+	public Nullable<bool> get_IsSampled() { }
 
 	[CompilerGenerated]
 	public SpanId get_SpanId() { }
@@ -45,6 +45,6 @@ public class SentryTraceHeader
 
 	public static SentryTraceHeader Parse(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

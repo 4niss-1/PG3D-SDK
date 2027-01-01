@@ -2,7 +2,7 @@ namespace System.Collections.ObjectModel;
 
 [DebuggerDisplay("Count = {Count}")]
 [DebuggerTypeProxy(typeof(CollectionDebugView`1))]
-public class ObservableCollection : Collection<T>, INotifyCollectionChanged, INotifyPropertyChanged
+public class ObservableCollection`1 : INotifyCollectionChanged, INotifyPropertyChanged
 {
 	private sealed class SimpleMonitor : IDisposable
 	{
@@ -11,7 +11,7 @@ public class ObservableCollection : Collection<T>, INotifyCollectionChanged, INo
 
 		public SimpleMonitor(ObservableCollection<T> collection) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -22,7 +22,7 @@ public class ObservableCollection : Collection<T>, INotifyCollectionChanged, INo
 	[CompilerGenerated]
 	private PropertyChangedEventHandler PropertyChanged; //Field offset: 0x0
 
-	public override event NotifyCollectionChangedEventHandler CollectionChanged
+	public virtual event NotifyCollectionChangedEventHandler CollectionChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -30,7 +30,7 @@ public class ObservableCollection : Collection<T>, INotifyCollectionChanged, INo
 		 remove { } //Length: 158
 	}
 
-	protected override event PropertyChangedEventHandler PropertyChanged
+	protected virtual event PropertyChangedEventHandler PropertyChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -38,29 +38,29 @@ public class ObservableCollection : Collection<T>, INotifyCollectionChanged, INo
 		 remove { } //Length: 158
 	}
 
-	private override event PropertyChangedEventHandler System.ComponentModel.INotifyPropertyChanged.PropertyChanged
+	private event PropertyChangedEventHandler System.ComponentModel.INotifyPropertyChanged.PropertyChanged
 	{
-		private add { } //Length: 20
-		private remove { } //Length: 20
+		 add { } //Length: 20
+		 remove { } //Length: 20
 	}
 
 	public ObservableCollection`1() { }
 
 	[CompilerGenerated]
-	public override void add_CollectionChanged(NotifyCollectionChangedEventHandler value) { }
+	public virtual void add_CollectionChanged(NotifyCollectionChangedEventHandler value) { }
 
 	[CompilerGenerated]
-	protected override void add_PropertyChanged(PropertyChangedEventHandler value) { }
+	protected virtual void add_PropertyChanged(PropertyChangedEventHandler value) { }
 
 	protected void CheckReentrancy() { }
 
-	protected virtual void ClearItems() { }
+	protected override void ClearItems() { }
 
 	private SimpleMonitor<T> EnsureMonitorInitialized() { }
 
-	protected virtual void InsertItem(int index, T item) { }
+	protected override void InsertItem(int index, T item) { }
 
-	protected override void OnCollectionChanged(NotifyCollectionChangedEventArgs e) { }
+	protected virtual void OnCollectionChanged(NotifyCollectionChangedEventArgs e) { }
 
 	private void OnCollectionChanged(NotifyCollectionChangedAction action, object oldItem, object newItem, int index) { }
 
@@ -75,23 +75,23 @@ public class ObservableCollection : Collection<T>, INotifyCollectionChanged, INo
 
 	private void OnIndexerPropertyChanged() { }
 
-	protected override void OnPropertyChanged(PropertyChangedEventArgs e) { }
+	protected virtual void OnPropertyChanged(PropertyChangedEventArgs e) { }
 
 	[OnSerializing]
 	private void OnSerializing(StreamingContext context) { }
 
 	[CompilerGenerated]
-	public override void remove_CollectionChanged(NotifyCollectionChangedEventHandler value) { }
+	public virtual void remove_CollectionChanged(NotifyCollectionChangedEventHandler value) { }
 
 	[CompilerGenerated]
-	protected override void remove_PropertyChanged(PropertyChangedEventHandler value) { }
+	protected virtual void remove_PropertyChanged(PropertyChangedEventHandler value) { }
 
-	protected virtual void RemoveItem(int index) { }
+	protected override void RemoveItem(int index) { }
 
-	protected virtual void SetItem(int index, T item) { }
+	protected override void SetItem(int index, T item) { }
 
-	private override void System.ComponentModel.INotifyPropertyChanged.add_PropertyChanged(PropertyChangedEventHandler value) { }
+	private void System.ComponentModel.INotifyPropertyChanged.add_PropertyChanged(PropertyChangedEventHandler value) { }
 
-	private override void System.ComponentModel.INotifyPropertyChanged.remove_PropertyChanged(PropertyChangedEventHandler value) { }
+	private void System.ComponentModel.INotifyPropertyChanged.remove_PropertyChanged(PropertyChangedEventHandler value) { }
 
 }

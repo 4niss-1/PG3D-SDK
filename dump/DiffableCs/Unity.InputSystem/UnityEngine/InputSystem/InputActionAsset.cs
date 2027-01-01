@@ -16,40 +16,40 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 		private int <numBindings>5__5; //Field offset: 0x90
 		private int <n>5__6; //Field offset: 0x94
 
-		private override InputBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBinding>.Current
+		private InputBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBinding>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 53
+			 get { } //Length: 53
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 122
+			 get { } //Length: 122
 		}
 
 		[DebuggerHidden]
 		public <get_bindings>d__9(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<InputBinding> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputBinding>.GetEnumerator() { }
+		private IEnumerator<InputBinding> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputBinding>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override InputBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBinding>.get_Current() { }
+		private InputBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBinding>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -64,34 +64,34 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 		private int <actionCount>5__4; //Field offset: 0x40
 		private int <n>5__5; //Field offset: 0x44
 
-		private override InputAction System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputAction>.Current
+		private InputAction System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputAction>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <GetEnumerator>d__33(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override InputAction System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputAction>.get_Current() { }
+		private InputAction System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputAction>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -103,7 +103,7 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 
 	}
 
-	public struct ReadFileJson
+	internal struct ReadFileJson
 	{
 		public int version; //Field offset: 0x0
 		public string name; //Field offset: 0x8
@@ -114,7 +114,7 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 
 	}
 
-	public struct WriteFileJson
+	internal struct WriteFileJson
 	{
 		public int version; //Field offset: 0x0
 		public string name; //Field offset: 0x8
@@ -123,7 +123,7 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 
 	}
 
-	public struct WriteFileJsonNoName
+	internal struct WriteFileJsonNoName
 	{
 		public WriteMapJson[] maps; //Field offset: 0x0
 		public SchemeJson[] controlSchemes; //Field offset: 0x8
@@ -149,24 +149,24 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 		 get { } //Length: 83
 	}
 
-	public override Nullable<InputBinding> bindingMask
+	public Nullable<InputBinding> bindingMask
 	{
 		 get { } //Length: 54
 		 set { } //Length: 461
 	}
 
-	public override IEnumerable<InputBinding> bindings
+	public IEnumerable<InputBinding> bindings
 	{
 		[IteratorStateMachine(typeof(<get_bindings>d__9))]
 		 get { } //Length: 113
 	}
 
-	public override ReadOnlyArray<InputControlScheme> controlSchemes
+	public ReadOnlyArray<InputControlScheme> controlSchemes
 	{
 		 get { } //Length: 83
 	}
 
-	public override Nullable<ReadOnlyArray`1<InputDevice>> devices
+	public Nullable<ReadOnlyArray<InputDevice>> devices
 	{
 		 get { } //Length: 54
 		 set { } //Length: 115
@@ -184,13 +184,13 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 
 	public InputActionAsset() { }
 
-	public override bool Contains(InputAction action) { }
+	public bool Contains(InputAction action) { }
 
-	public override void Disable() { }
+	public void Disable() { }
 
-	public override void Enable() { }
+	public void Enable() { }
 
-	public override InputAction FindAction(string actionNameOrId, bool throwIfNotFound = false) { }
+	public InputAction FindAction(string actionNameOrId, bool throwIfNotFound = false) { }
 
 	public InputAction FindAction(Guid guid) { }
 
@@ -198,7 +198,7 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 
 	public InputActionMap FindActionMap(Guid id) { }
 
-	public override int FindBinding(InputBinding mask, out InputAction action) { }
+	public int FindBinding(InputBinding mask, out InputAction action) { }
 
 	public Nullable<InputControlScheme> FindControlScheme(string name) { }
 
@@ -208,21 +208,21 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 
 	public ReadOnlyArray<InputActionMap> get_actionMaps() { }
 
-	public override Nullable<InputBinding> get_bindingMask() { }
+	public Nullable<InputBinding> get_bindingMask() { }
 
 	[IteratorStateMachine(typeof(<get_bindings>d__9))]
-	public override IEnumerable<InputBinding> get_bindings() { }
+	public IEnumerable<InputBinding> get_bindings() { }
 
-	public override ReadOnlyArray<InputControlScheme> get_controlSchemes() { }
+	public ReadOnlyArray<InputControlScheme> get_controlSchemes() { }
 
-	public override Nullable<ReadOnlyArray`1<InputDevice>> get_devices() { }
+	public Nullable<ReadOnlyArray<InputDevice>> get_devices() { }
 
 	public bool get_enabled() { }
 
 	public InputAction get_Item(string actionNameOrId) { }
 
 	[IteratorStateMachine(typeof(<GetEnumerator>d__33))]
-	public override IEnumerator<InputAction> GetEnumerator() { }
+	public IEnumerator<InputAction> GetEnumerator() { }
 
 	internal bool IsEmpty() { }
 
@@ -244,11 +244,11 @@ public class InputActionAsset : ScriptableObject, IInputActionCollection2, IInpu
 
 	internal void ResolveBindingsIfNecessary() { }
 
-	public override void set_bindingMask(Nullable<InputBinding> value) { }
+	public void set_bindingMask(Nullable<InputBinding> value) { }
 
-	public override void set_devices(Nullable<ReadOnlyArray`1<InputDevice>> value) { }
+	public void set_devices(Nullable<ReadOnlyArray<InputDevice>> value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	public string ToJson() { }
 

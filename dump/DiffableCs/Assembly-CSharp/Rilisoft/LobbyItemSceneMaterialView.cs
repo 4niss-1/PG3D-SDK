@@ -1,38 +1,38 @@
 namespace Rilisoft;
 
-public class LobbyItemSceneMaterialView : LobbyItemSceneViewBase, 丐丕万丘专世业丈丐
+public class LobbyItemSceneMaterialView : LobbyItemSceneViewBase, 丒一丐与丅丞丅丆丝
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Material> <>9__3_0; //Field offset: 0x8
+		public static Func<string, Material> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal Material 丛丛丏丅丙丙丑丛丈(string m) { }
+		internal Material 专丑丈丟丗丆东万下(string m) { }
 
 	}
 
-	private Material[] 与丁丕业一丁丛业三; //Field offset: 0x58
+	private Material[] 丏上丞丕丏不丅丆且; //Field offset: 0x58
 
-	protected virtual GameObject 丅丏丙世不丐丑丝东
+	protected override GameObject 一丅一丗且丈业三下
 	{
 		 get { } //Length: 83
 	}
 
 	public LobbyItemSceneMaterialView() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public virtual void Kill() { }
+	public override void Kill() { }
 
-	public virtual void Setup(Transform 丘与与丌丕一丙丂且, 丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }
+	public override void Setup(Transform 丐业业丝丈不丛丘丏, 业丘丕一丂万与丑下 丂一丈七丈丂且丂丑) { }
 
-	public virtual void UpdateView() { }
+	public override void UpdateView() { }
 
-	protected virtual GameObject 上丆丐业业丙丙丁丘() { }
+	protected override GameObject 丝丗业业且且丞下丐() { }
 
 }

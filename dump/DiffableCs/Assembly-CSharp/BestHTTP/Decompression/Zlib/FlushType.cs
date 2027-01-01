@@ -1,6 +1,6 @@
 namespace BestHTTP.Decompression.Zlib;
 
-public enum FlushType : int
+public enum FlushType
 {
 	None = 0,
 	Partial = 1,

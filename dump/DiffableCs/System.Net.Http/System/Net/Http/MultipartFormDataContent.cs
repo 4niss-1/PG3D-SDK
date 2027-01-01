@@ -5,7 +5,7 @@ public class MultipartFormDataContent : MultipartContent
 
 	public MultipartFormDataContent() { }
 
-	public virtual void Add(HttpContent content) { }
+	public override void Add(HttpContent content) { }
 
 	public void Add(HttpContent content, string name) { }
 

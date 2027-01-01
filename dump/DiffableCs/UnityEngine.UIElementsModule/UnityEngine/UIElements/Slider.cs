@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
-public class Slider : BaseSlider<Single>
+public class Slider
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Slider, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,7 +11,7 @@ public class Slider : BaseSlider<Single>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<Single, UxmlFloatAttributeDescription>
+	public class UxmlTraits
 	{
 		private UxmlFloatAttributeDescription m_LowValue; //Field offset: 0xA0
 		private UxmlFloatAttributeDescription m_HighValue; //Field offset: 0xA8
@@ -22,7 +22,7 @@ public class Slider : BaseSlider<Single>
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -38,16 +38,16 @@ public class Slider : BaseSlider<Single>
 
 	public Slider(string label, float start = 0, float end = 10, SliderDirection direction = 0, float pageSize = 0) { }
 
-	public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, float startValue) { }
+	public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, float startValue) { }
 
-	internal virtual void ComputeValueFromKey(SliderKey<Single> sliderKey, bool isShift) { }
+	internal override void ComputeValueFromKey(SliderKey<float> sliderKey, bool isShift) { }
 
-	internal virtual float ParseStringToValue(string previousValue, string newValue) { }
+	internal override float ParseStringToValue(string previousValue, string newValue) { }
 
-	internal virtual float SliderLerpUnclamped(float a, float b, float interpolant) { }
+	internal override float SliderLerpUnclamped(float a, float b, float interpolant) { }
 
-	internal virtual float SliderNormalizeValue(float currentValue, float lowerValue, float higherValue) { }
+	internal override float SliderNormalizeValue(float currentValue, float lowerValue, float higherValue) { }
 
-	internal virtual float SliderRange() { }
+	internal override float SliderRange() { }
 
 }

@@ -15,6 +15,6 @@ public class DateTime : JavaObjectWrapper
 
 	public bool IsDateOnly() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

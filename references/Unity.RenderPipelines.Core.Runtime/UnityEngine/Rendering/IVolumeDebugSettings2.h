@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering"sv, "interface"sv, "IVolumeDebugSettings2"sv, "public interface IVolumeDebugSettings2 : IVolumeDebugSettings"sv, "[Obsolete(\"This is not longer supported Please use DebugDisplaySettingsVolume. #from(6000.2)\")]"sv, 4, -1},
     {"UnityEngine.Rendering.IVolumeDebugSettings2"sv, "property"sv, "targetRenderPipeline"sv, "public Type targetRenderPipeline"sv, "[Obsolete(\"This property is obsolete and kept only for not breaking user code. VolumeDebugSettings will use current pipeline when it needs to gather volume component types and paths. #from(2023.2)\")]"sv, 8, -1},
     {"UnityEngine.Rendering.IVolumeDebugSettings2.targetRenderPipeline"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.IVolumeDebugSettings2"sv, "property"sv, "volumeComponentsPathAndType"sv, "public List<ValueTuple`2<String, Type>> volumeComponentsPathAndType"sv, "[Obsolete(\"This property is obsolete and kept only for not breaking user code. VolumeDebugSettings will use current pipeline when it needs to gather volume component types and paths. #from(2023.2)\")]"sv, 14, -1},
+    {"UnityEngine.Rendering.IVolumeDebugSettings2"sv, "property"sv, "volumeComponentsPathAndType"sv, "public List<ValueTuple<string, Type>> volumeComponentsPathAndType"sv, "[Obsolete(\"This property is obsolete and kept only for not breaking user code. VolumeDebugSettings will use current pipeline when it needs to gather volume component types and paths. #from(2023.2)\")]"sv, 14, -1},
     {"UnityEngine.Rendering.IVolumeDebugSettings2.volumeComponentsPathAndType"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.IVolumeDebugSettings2"sv, "method"sv, "get_targetRenderPipeline"sv, "public Type get_targetRenderPipeline() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.IVolumeDebugSettings2"sv, "method"sv, "get_volumeComponentsPathAndType"sv, "public List<ValueTuple`2<String, Type>> get_volumeComponentsPathAndType() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.IVolumeDebugSettings2"sv, "method"sv, "get_volumeComponentsPathAndType"sv, "public List<ValueTuple<string, Type>> get_volumeComponentsPathAndType() { }"sv, ""sv, 21, -1},
 }};
 }

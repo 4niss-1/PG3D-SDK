@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Text.Json.Serialization"sv, "class"sv, "ReferenceResolver"sv, "internal abstract class ReferenceResolver"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"System.Text.Json.Serialization.ReferenceResolver"sv, "method"sv, "ReferenceResolver"sv, "protected ReferenceResolver() { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.ReferenceResolver"sv, "method"sv, "ContainsReferenceForCycleDetection"sv, "internal override bool ContainsReferenceForCycleDetection(object value) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.ReferenceResolver"sv, "method"sv, "ContainsReferenceForCycleDetection"sv, "internal virtual bool ContainsReferenceForCycleDetection(object value) { }"sv, ""sv, 10, -1},
     {"System.Text.Json.Serialization.ReferenceResolver"sv, "method"sv, "GetReference"sv, "public abstract string GetReference(object value, out bool alreadyExists) { }"sv, ""sv, 12, -1},
-    {"System.Text.Json.Serialization.ReferenceResolver"sv, "method"sv, "PopReferenceForCycleDetection"sv, "internal override void PopReferenceForCycleDetection() { }"sv, ""sv, 14, -1},
-    {"System.Text.Json.Serialization.ReferenceResolver"sv, "method"sv, "PushReferenceForCycleDetection"sv, "internal override void PushReferenceForCycleDetection(object value) { }"sv, ""sv, 16, -1},
+    {"System.Text.Json.Serialization.ReferenceResolver"sv, "method"sv, "PopReferenceForCycleDetection"sv, "internal virtual void PopReferenceForCycleDetection() { }"sv, ""sv, 14, -1},
+    {"System.Text.Json.Serialization.ReferenceResolver"sv, "method"sv, "PushReferenceForCycleDetection"sv, "internal virtual void PushReferenceForCycleDetection(object value) { }"sv, ""sv, 16, -1},
 }};
 }

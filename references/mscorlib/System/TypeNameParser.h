@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TypeNameParser.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System"sv, "class"sv, "TypeNameParser"sv, "internal sealed class TypeNameParser"sv, ""sv, 3, -1},
-    {"System.TypeNameParser"sv, "method"sv, "GetType"sv, "internal static Type GetType(string typeName, Func<AssemblyName, Assembly> assemblyResolver, Func<Assembly, String, Boolean, Type> typeResolver, bool throwOnError, bool ignoreCase, ref StackCrawlMark stackMark) { }"sv, ""sv, 6, -1},
+    {"System.TypeNameParser"sv, "method"sv, "GetType"sv, "internal static Type GetType(string typeName, Func<AssemblyName, Assembly> assemblyResolver, Func<Assembly, string, bool, Type> typeResolver, bool throwOnError, bool ignoreCase, ref StackCrawlMark stackMark) { }"sv, ""sv, 6, -1},
 }};
 }

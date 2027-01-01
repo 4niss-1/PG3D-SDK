@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.TextCoreFontEngineModule
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.TextCore.LowLevel"sv, "struct"sv, "MultipleSubstitutionRecord"sv, "internal struct MultipleSubstitutionRecord"sv, "[UsedByNativeCode] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.TextCoreTextEngineModule\"})]"sv, 5, -1},
     {"UnityEngine.TextCore.LowLevel.MultipleSubstitutionRecord"sv, "field"sv, "m_TargetGlyphID"sv, "private uint m_TargetGlyphID; //Field offset: 0x0"sv, "[NativeName(\"targetGlyphID\")] [SerializeField]"sv, 9, 0},
-    {"UnityEngine.TextCore.LowLevel.MultipleSubstitutionRecord"sv, "field"sv, "m_SubstituteGlyphIDs"sv, "private UInt32[] m_SubstituteGlyphIDs; //Field offset: 0x8"sv, "[NativeName(\"substituteGlyphIDs\")] [SerializeField]"sv, 12, 8},
+    {"UnityEngine.TextCore.LowLevel.MultipleSubstitutionRecord"sv, "field"sv, "m_SubstituteGlyphIDs"sv, "private uint[] m_SubstituteGlyphIDs; //Field offset: 0x8"sv, "[NativeName(\"substituteGlyphIDs\")] [SerializeField]"sv, 12, 8},
 }};
 }

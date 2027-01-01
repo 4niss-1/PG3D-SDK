@@ -2,7 +2,7 @@ namespace CubicId.Sdk.API.Models;
 
 internal class StatusResponse
 {
-	public class Account
+	internal class Account
 	{
 		[JsonProperty("id")]
 		public int cubicId; //Field offset: 0x10

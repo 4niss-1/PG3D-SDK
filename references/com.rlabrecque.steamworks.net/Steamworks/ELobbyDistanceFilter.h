@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_96c6cfca48592363df8e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ELobbyDistanceFilter.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "ELobbyDistanceFilter"sv, "public enum ELobbyDistanceFilter : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ELobbyDistanceFilter"sv, "public enum ELobbyDistanceFilter"sv, ""sv, 3, -1},
     {"Steamworks.ELobbyDistanceFilter"sv, "enum_value"sv, "k_ELobbyDistanceFilterClose"sv, "k_ELobbyDistanceFilterClose = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ELobbyDistanceFilter"sv, "enum_value"sv, "k_ELobbyDistanceFilterDefault"sv, "k_ELobbyDistanceFilterDefault = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ELobbyDistanceFilter"sv, "enum_value"sv, "k_ELobbyDistanceFilterFar"sv, "k_ELobbyDistanceFilterFar = 2,"sv, ""sv, 7, -1},

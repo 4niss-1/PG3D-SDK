@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public sealed class ClickEvent : PointerEventBase<ClickEvent>
+public sealed class ClickEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -22,7 +22,7 @@ public sealed class ClickEvent : PointerEventBase<ClickEvent>
 
 	internal static ClickEvent GetPooled(IPointerEvent pointerEvent, int clickCount) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

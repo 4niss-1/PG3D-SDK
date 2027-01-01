@@ -13,8 +13,8 @@ internal class TransactionLog : ITransactionLog
 
 	private static string GetRecordPath(string dataPath, string transactionID) { }
 
-	public override bool HasRecordOf(string transactionID) { }
+	public bool HasRecordOf(string transactionID) { }
 
-	public override void Record(string transactionID) { }
+	public void Record(string transactionID) { }
 
 }

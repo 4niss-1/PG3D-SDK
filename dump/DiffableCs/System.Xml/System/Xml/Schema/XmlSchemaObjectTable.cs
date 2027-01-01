@@ -3,48 +3,48 @@ namespace System.Xml.Schema;
 [DefaultMember("Item")]
 public class XmlSchemaObjectTable
 {
-	public enum EnumeratorType : int
+	internal enum EnumeratorType
 	{
 		Keys = 0,
 		Values = 1,
 		DictionaryEntry = 2,
 	}
 
-	public class ValuesCollection : ICollection, IEnumerable
+	internal class ValuesCollection : ICollection, IEnumerable
 	{
 		private List<XmlSchemaObjectEntry> entries; //Field offset: 0x10
 		private int size; //Field offset: 0x18
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 4
 		}
 
-		public override bool IsSynchronized
+		public bool IsSynchronized
 		{
 			 get { } //Length: 73
 		}
 
-		public override object SyncRoot
+		public object SyncRoot
 		{
 			 get { } //Length: 73
 		}
 
 		internal ValuesCollection(List<XmlSchemaObjectEntry> entries, int size) { }
 
-		public override void CopyTo(Array array, int arrayIndex) { }
+		public void CopyTo(Array array, int arrayIndex) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override bool get_IsSynchronized() { }
+		public bool get_IsSynchronized() { }
 
-		public override object get_SyncRoot() { }
+		public object get_SyncRoot() { }
 
-		public override IEnumerator GetEnumerator() { }
+		public IEnumerator GetEnumerator() { }
 
 	}
 
-	public struct XmlSchemaObjectEntry
+	internal struct XmlSchemaObjectEntry
 	{
 		internal XmlQualifiedName qname; //Field offset: 0x0
 		internal XmlSchemaObject xso; //Field offset: 0x8
@@ -53,35 +53,35 @@ public class XmlSchemaObjectTable
 
 	}
 
-	public class XSODictionaryEnumerator : XSOEnumerator, IDictionaryEnumerator, IEnumerator
+	internal class XSODictionaryEnumerator : XSOEnumerator, IDictionaryEnumerator, IEnumerator
 	{
 
-		public override DictionaryEntry Entry
+		public DictionaryEntry Entry
 		{
 			 get { } //Length: 399
 		}
 
-		public override object Key
+		public object Key
 		{
 			 get { } //Length: 372
 		}
 
-		public override object Value
+		public object Value
 		{
 			 get { } //Length: 372
 		}
 
 		internal XSODictionaryEnumerator(List<XmlSchemaObjectEntry> entries, int size, EnumeratorType enumType) { }
 
-		public override DictionaryEntry get_Entry() { }
+		public DictionaryEntry get_Entry() { }
 
-		public override object get_Key() { }
+		public object get_Key() { }
 
-		public override object get_Value() { }
+		public object get_Value() { }
 
 	}
 
-	public class XSOEnumerator : IEnumerator
+	internal class XSOEnumerator : IEnumerator
 	{
 		private List<XmlSchemaObjectEntry> entries; //Field offset: 0x10
 		private EnumeratorType enumType; //Field offset: 0x18
@@ -90,18 +90,18 @@ public class XmlSchemaObjectTable
 		protected XmlQualifiedName currentKey; //Field offset: 0x28
 		protected XmlSchemaObject currentValue; //Field offset: 0x30
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 521
 		}
 
 		internal XSOEnumerator(List<XmlSchemaObjectEntry> entries, int size, EnumeratorType enumType) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 

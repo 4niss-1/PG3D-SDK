@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "ByRefParameterExpression"sv, "internal sealed class ByRefParameterExpression : TypedParameterExpression"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.ByRefParameterExpression"sv, "method"sv, "ByRefParameterExpression"sv, "internal ByRefParameterExpression(Type type, string name) { }"sv, ""sv, 6, -1},
-    {"System.Linq.Expressions.ByRefParameterExpression"sv, "method"sv, "GetIsByRef"sv, "internal virtual bool GetIsByRef() { }"sv, ""sv, 8, -1},
+    {"System.Linq.Expressions.ByRefParameterExpression"sv, "method"sv, "GetIsByRef"sv, "internal override bool GetIsByRef() { }"sv, ""sv, 8, -1},
 }};
 }

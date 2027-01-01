@@ -3,56 +3,56 @@ namespace System.Reflection.Emit;
 public sealed class FieldBuilder : FieldInfo
 {
 
-	public virtual FieldAttributes Attributes
+	public override FieldAttributes Attributes
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual RuntimeFieldHandle FieldHandle
+	public override RuntimeFieldHandle FieldHandle
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual Type FieldType
+	public override Type FieldType
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual FieldAttributes get_Attributes() { }
+	public override FieldAttributes get_Attributes() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
-	public virtual RuntimeFieldHandle get_FieldHandle() { }
+	public override RuntimeFieldHandle get_FieldHandle() { }
 
-	public virtual Type get_FieldType() { }
+	public override Type get_FieldType() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual object GetValue(object obj) { }
+	public override object GetValue(object obj) { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual void SetValue(object obj, object val, BindingFlags invokeAttr, Binder binder, CultureInfo culture) { }
+	public override void SetValue(object obj, object val, BindingFlags invokeAttr, Binder binder, CultureInfo culture) { }
 
 }

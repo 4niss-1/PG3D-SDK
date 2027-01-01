@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AnimationPlayMode : int
+public enum AnimationPlayMode
 {
 	Stop = 0,
 	Queue = 1,

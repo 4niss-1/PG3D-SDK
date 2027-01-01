@@ -35,6 +35,6 @@ internal struct HashFNV1A32
 
 	public int get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

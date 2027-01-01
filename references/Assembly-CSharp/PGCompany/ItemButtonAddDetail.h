@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "ItemButtonAddDetail"sv, "internal sealed class ItemButtonAddDetail : ItemButtonAbstract"sv, ""sv, 3, -1},
     {"PGCompany.ItemButtonAddDetail"sv, "field"sv, "detailsCount"sv, "private int detailsCount; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
     {"PGCompany.ItemButtonAddDetail"sv, "method"sv, "ItemButtonAddDetail"sv, "public ItemButtonAddDetail() { }"sv, ""sv, 8, -1},
-    {"PGCompany.ItemButtonAddDetail"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "protected virtual void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 10, -1},
+    {"PGCompany.ItemButtonAddDetail"sv, "method"sv, "丘万丌下专丁丟丙丂"sv, "protected override void 丘万丌下专丁丟丙丂() { }"sv, ""sv, 10, -1},
 }};
 }

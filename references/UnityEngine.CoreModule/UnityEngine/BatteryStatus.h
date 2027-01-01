@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_24cf8ee51ace80ee41d9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/BatteryStatus.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "BatteryStatus"sv, "public enum BatteryStatus : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "BatteryStatus"sv, "public enum BatteryStatus"sv, ""sv, 3, -1},
     {"UnityEngine.BatteryStatus"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.BatteryStatus"sv, "enum_value"sv, "Charging"sv, "Charging = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.BatteryStatus"sv, "enum_value"sv, "Discharging"sv, "Discharging = 2,"sv, ""sv, 7, -1},

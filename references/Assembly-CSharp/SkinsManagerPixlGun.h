@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SkinsManagerPixlGun.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "SkinsManagerPixlGun"sv, "internal sealed class SkinsManagerPixlGun : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SkinsManagerPixlGun"sv, "field"sv, "丂七丂专丆丅丅丝丆"sv, "internal static SkinsManagerPixlGun 丂七丂专丆丅丅丝丆; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"SkinsManagerPixlGun"sv, "field"sv, "丂与专一七丞丗丏丄"sv, "private readonly Hashtable 丂与专一七丞丗丏丄; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"SkinsManagerPixlGun"sv, "field"sv, "丁下丕专丈丗丂丂丟"sv, "internal static SkinsManagerPixlGun 丁下丕专丈丗丂丂丟; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"SkinsManagerPixlGun"sv, "field"sv, "丛与丛上丟七丘丒世"sv, "private readonly Hashtable 丛与丛上丟七丘丒世; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"SkinsManagerPixlGun"sv, "method"sv, "SkinsManagerPixlGun"sv, "private static SkinsManagerPixlGun() { }"sv, ""sv, 8, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "SkinsManagerPixlGun"sv, "public SkinsManagerPixlGun() { }"sv, ""sv, 10, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 12, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"SkinsManagerPixlGun"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
-    {"SkinsManagerPixlGun"sv, "method"sv, "一丗丏不丆丞丒丟下"sv, "internal object 一丗丏不丆丞丒丟下(string 丈丗丆七丛丐丝三上) { }"sv, ""sv, 20, -1},
-    {"SkinsManagerPixlGun"sv, "method"sv, "且且丆丒东上丁三丅"sv, "private void 且且丆丒东上丁三丅(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 上丙一一丛丏上东七) { }"sv, ""sv, 22, -1},
+    {"SkinsManagerPixlGun"sv, "method"sv, "丁丏三丅丏丘世专丗"sv, "internal object 丁丏三丅丏丘世专丗(string 三丙万丆丂丝丟专丂) { }"sv, ""sv, 20, -1},
+    {"SkinsManagerPixlGun"sv, "method"sv, "世且丆丛丗丈丆丟东"sv, "private void 世且丆丛丗丈丆丟东(Scene 丘业万丙丞与丐丂丏, LoadSceneMode 丏丛丁丅不与三丙万) { }"sv, ""sv, 22, -1},
 }};
 }

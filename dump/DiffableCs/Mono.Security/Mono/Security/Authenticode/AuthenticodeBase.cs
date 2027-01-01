@@ -2,7 +2,7 @@ namespace Mono.Security.Authenticode;
 
 public class AuthenticodeBase
 {
-	private Byte[] fileblock; //Field offset: 0x10
+	private byte[] fileblock; //Field offset: 0x10
 	private Stream fs; //Field offset: 0x18
 	private int blockNo; //Field offset: 0x20
 	private int blockLength; //Field offset: 0x24
@@ -14,7 +14,7 @@ public class AuthenticodeBase
 
 	internal int PEOffset
 	{
-		internal get { } //Length: 40
+		 get { } //Length: 40
 	}
 
 	public AuthenticodeBase() { }
@@ -23,13 +23,13 @@ public class AuthenticodeBase
 
 	internal int get_PEOffset() { }
 
-	internal Byte[] GetHash(HashAlgorithm hash) { }
+	internal byte[] GetHash(HashAlgorithm hash) { }
 
-	internal Byte[] GetSecurityEntry() { }
+	internal byte[] GetSecurityEntry() { }
 
 	internal void Open(string filename) { }
 
-	internal void Open(Byte[] rawdata) { }
+	internal void Open(byte[] rawdata) { }
 
 	internal int ProcessFirstBlock() { }
 

@@ -7,6 +7,6 @@ public class TrackedUGuiDropdown : JsonSerializerTrackedObject
 
 	public TrackedUGuiDropdown() { }
 
-	protected virtual void PostApplyTrackedProperties() { }
+	protected override void PostApplyTrackedProperties() { }
 
 }

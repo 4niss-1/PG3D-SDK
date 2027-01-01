@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Res.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Xml"sv, "class"sv, "Res"sv, "internal static class Res"sv, ""sv, 3, -1},
     {"System.Xml.Res"sv, "method"sv, "GetString"sv, "public static string GetString(string name) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Res"sv, "method"sv, "GetString"sv, "public static string GetString(string name, Object[] args) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Res"sv, "method"sv, "GetString"sv, "public static string GetString(string name, object[] args) { }"sv, ""sv, 8, -1},
 }};
 }

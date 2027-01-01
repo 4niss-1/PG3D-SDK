@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7fa981758fbfb7f07dd1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Collections/Generic/TreeRotation.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Collections.Generic"sv, "enum"sv, "TreeRotation"sv, "internal enum TreeRotation : byte"sv, ""sv, 3, -1},
+    {"System.Collections.Generic"sv, "enum"sv, "TreeRotation"sv, "internal enum TreeRotation"sv, ""sv, 3, -1},
     {"System.Collections.Generic.TreeRotation"sv, "enum_value"sv, "Left"sv, "Left = 0,"sv, ""sv, 5, -1},
     {"System.Collections.Generic.TreeRotation"sv, "enum_value"sv, "LeftRight"sv, "LeftRight = 1,"sv, ""sv, 6, -1},
     {"System.Collections.Generic.TreeRotation"sv, "enum_value"sv, "Right"sv, "Right = 2,"sv, ""sv, 7, -1},

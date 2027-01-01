@@ -2,8 +2,8 @@
 
 public class GliderShop : MonoBehaviour
 {
-	private const string 专丅丒七不专丐万与; //Field offset: 0x0
-	public 不丄丙丄世专丕下专 GliderType; //Field offset: 0x20
+	private const string 上丒丈业丏专下丘丌; //Field offset: 0x0
+	public 与丈不丅丝丙丌业丌 GliderType; //Field offset: 0x20
 	public string ShopAnimationClipName; //Field offset: 0x28
 	public SkinnedMeshRenderer Arms; //Field offset: 0x30
 	public GameObject StopObjectForSkinSetting; //Field offset: 0x38
@@ -18,13 +18,13 @@ public class GliderShop : MonoBehaviour
 	[SerializeField]
 	internal bool hidePlayer; //Field offset: 0x68
 	public Vector3 shopCharPivotOffset; //Field offset: 0x6C
-	private Animator 丄丙且丗一不丁丙三; //Field offset: 0x78
-	private int 丏下七上丈东丐一下; //Field offset: 0x80
+	private Animator 丕丄丟丒与丒丑不丕; //Field offset: 0x78
+	private int 丐一下丗丘七上丌丞; //Field offset: 0x80
 
 	public GliderShop() { }
 
 	private void Awake() { }
 
-	internal void 丐丐世丁东丆专丆世() { }
+	internal void 丌一东丅丗专丗丂丑() { }
 
 }

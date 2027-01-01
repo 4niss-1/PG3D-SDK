@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.SharedInternalsModule/Un
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Bindings"sv, "class"sv, "VisibleToOtherModulesAttribute"sv, "internal class VisibleToOtherModulesAttribute : Attribute"sv, "[AttributeUsage(6140, Inherited = False)] [VisibleToOtherModules]"sv, 5, -1},
     {"UnityEngine.Bindings.VisibleToOtherModulesAttribute"sv, "method"sv, "VisibleToOtherModulesAttribute"sv, "public VisibleToOtherModulesAttribute() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Bindings.VisibleToOtherModulesAttribute"sv, "method"sv, "VisibleToOtherModulesAttribute"sv, "public VisibleToOtherModulesAttribute(String[] modules) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Bindings.VisibleToOtherModulesAttribute"sv, "method"sv, "VisibleToOtherModulesAttribute"sv, "public VisibleToOtherModulesAttribute(string[] modules) { }"sv, ""sv, 10, -1},
 }};
 }

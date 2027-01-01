@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Crypto"sv, "interface"sv, "ISigner"sv, "public interface ISigner"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.ISigner"sv, "property"sv, "AlgorithmName"sv, "public string AlgorithmName"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.ISigner.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "BlockUpdate"sv, "public void BlockUpdate(Byte[] input, int inOff, int length) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "GenerateSignature"sv, "public Byte[] GenerateSignature() { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "BlockUpdate"sv, "public void BlockUpdate(byte[] input, int inOff, int length) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "GenerateSignature"sv, "public byte[] GenerateSignature() { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "get_AlgorithmName"sv, "public string get_AlgorithmName() { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "Init"sv, "public void Init(bool forSigning, ICipherParameters parameters) { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 19, -1},
     {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "Update"sv, "public void Update(byte input) { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "VerifySignature"sv, "public bool VerifySignature(Byte[] signature) { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Crypto.ISigner"sv, "method"sv, "VerifySignature"sv, "public bool VerifySignature(byte[] signature) { }"sv, ""sv, 23, -1},
 }};
 }

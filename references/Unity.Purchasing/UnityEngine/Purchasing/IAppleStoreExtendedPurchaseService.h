@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Purchasing.IAppleStoreExtendedPurchaseService"sv, "property"sv, "appReceipt"sv, "public string appReceipt"sv, "[Obsolete]"sv, 8, -1},
     {"UnityEngine.Purchasing.IAppleStoreExtendedPurchaseService.appReceipt"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.IAppleStoreExtendedPurchaseService"sv, "method"sv, "get_appReceipt"sv, "public string get_appReceipt() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Purchasing.IAppleStoreExtendedPurchaseService"sv, "method"sv, "RefreshAppReceipt"sv, "public void RefreshAppReceipt(Action<String> successCallback, Action<String> errorCallback) { }"sv, "[NullableContext(1)] [Obsolete]"sv, 17, -1},
+    {"UnityEngine.Purchasing.IAppleStoreExtendedPurchaseService"sv, "method"sv, "RefreshAppReceipt"sv, "public void RefreshAppReceipt(Action<string> successCallback, Action<string> errorCallback) { }"sv, "[NullableContext(1)] [Obsolete]"sv, 17, -1},
 }};
 }

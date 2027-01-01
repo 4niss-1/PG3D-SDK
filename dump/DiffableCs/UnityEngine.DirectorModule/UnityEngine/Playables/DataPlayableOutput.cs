@@ -13,7 +13,7 @@ internal struct DataPlayableOutput : IPlayableOutput
 
 	internal DataPlayableOutput(PlayableOutputHandle handle) { }
 
-	public override PlayableOutputHandle GetHandle() { }
+	public PlayableOutputHandle GetHandle() { }
 
 	[RequiredByNativeCode]
 	private static void Internal_CallOnPlayerChanged(PlayableOutputHandle handle, object previousPlayer, object currentPlayer) { }

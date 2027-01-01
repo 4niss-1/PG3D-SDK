@@ -3,33 +3,33 @@ namespace PuppeteerSharp;
 internal class InternalQueryHandler
 {
 	[CompilerGenerated]
-	private Func<IElementHandle, String, Task`1<IElementHandle>> <QueryOne>k__BackingField; //Field offset: 0x10
+	private Func<IElementHandle, string, Task<IElementHandle>> <QueryOne>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Func<IElementHandle, String, WaitForSelectorOptions, Task`1<IElementHandle>> <WaitFor>k__BackingField; //Field offset: 0x18
+	private Func<IElementHandle, string, WaitForSelectorOptions, Task<IElementHandle>> <WaitFor>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Func<IElementHandle, String, Task`1<IElementHandle[]>> <QueryAll>k__BackingField; //Field offset: 0x20
+	private Func<IElementHandle, string, Task<IElementHandle[]>> <QueryAll>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private Func<IElementHandle, String, Task`1<IJSHandle>> <QueryAllArray>k__BackingField; //Field offset: 0x28
+	private Func<IElementHandle, string, Task<IJSHandle>> <QueryAllArray>k__BackingField; //Field offset: 0x28
 
-	public Func<IElementHandle, String, Task`1<IElementHandle[]>> QueryAll
+	public Func<IElementHandle, string, Task<IElementHandle[]>> QueryAll
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
 
-	public Func<IElementHandle, String, Task`1<IJSHandle>> QueryAllArray
+	public Func<IElementHandle, string, Task<IJSHandle>> QueryAllArray
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
 
-	public Func<IElementHandle, String, Task`1<IElementHandle>> QueryOne
+	public Func<IElementHandle, string, Task<IElementHandle>> QueryOne
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
 
-	public Func<IElementHandle, String, WaitForSelectorOptions, Task`1<IElementHandle>> WaitFor
+	public Func<IElementHandle, string, WaitForSelectorOptions, Task<IElementHandle>> WaitFor
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -38,15 +38,15 @@ internal class InternalQueryHandler
 	public InternalQueryHandler() { }
 
 	[CompilerGenerated]
-	public void set_QueryAll(Func<IElementHandle, String, Task`1<IElementHandle[]>> value) { }
+	public void set_QueryAll(Func<IElementHandle, string, Task<IElementHandle[]>> value) { }
 
 	[CompilerGenerated]
-	public void set_QueryAllArray(Func<IElementHandle, String, Task`1<IJSHandle>> value) { }
+	public void set_QueryAllArray(Func<IElementHandle, string, Task<IJSHandle>> value) { }
 
 	[CompilerGenerated]
-	public void set_QueryOne(Func<IElementHandle, String, Task`1<IElementHandle>> value) { }
+	public void set_QueryOne(Func<IElementHandle, string, Task<IElementHandle>> value) { }
 
 	[CompilerGenerated]
-	public void set_WaitFor(Func<IElementHandle, String, WaitForSelectorOptions, Task`1<IElementHandle>> value) { }
+	public void set_WaitFor(Func<IElementHandle, string, WaitForSelectorOptions, Task<IElementHandle>> value) { }
 
 }

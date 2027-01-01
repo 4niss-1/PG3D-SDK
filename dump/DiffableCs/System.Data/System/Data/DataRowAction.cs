@@ -1,7 +1,7 @@
 namespace System.Data;
 
 [Flags]
-public enum DataRowAction : int
+public enum DataRowAction
 {
 	Nothing = 0,
 	Delete = 1,

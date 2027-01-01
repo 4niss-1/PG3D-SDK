@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_870158994c0b4f9c3e81 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ComputeBufferType.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ComputeBufferType"sv, "public enum ComputeBufferType : int"sv, "[Flags] [NativeHeader(\"Runtime/Export/Graphics/GraphicsBuffer.bindings.h\")]"sv, 5, -1},
+    {"UnityEngine"sv, "enum"sv, "ComputeBufferType"sv, "public enum ComputeBufferType"sv, "[Flags] [NativeHeader(\"Runtime/Export/Graphics/GraphicsBuffer.bindings.h\")]"sv, 5, -1},
     {"UnityEngine.ComputeBufferType"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.ComputeBufferType"sv, "enum_value"sv, "Raw"sv, "Raw = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.ComputeBufferType"sv, "enum_value"sv, "Append"sv, "Append = 2,"sv, ""sv, 9, -1},

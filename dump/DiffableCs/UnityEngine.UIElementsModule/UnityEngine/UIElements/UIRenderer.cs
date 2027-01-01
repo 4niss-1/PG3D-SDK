@@ -10,13 +10,13 @@ public sealed class UIRenderer : Renderer
 
 	internal void AddDrawCallData(int safeFrameIndex, int cmdListIndex, Material mat, uint textureSlotCount, uint forceRenderType) { }
 
-	private static void AddDrawCallData_Injected(IntPtr _unity_self, int safeFrameIndex, int cmdListIndex, IntPtr mat, uint textureSlotCount, uint forceRenderType) { }
+	private static void AddDrawCallData_Injected(nint _unity_self, int safeFrameIndex, int cmdListIndex, nint mat, uint textureSlotCount, uint forceRenderType) { }
 
 	[RequiredByNativeCode]
 	private static void OnRenderNodeExecute(UIRenderer renderer, int safeFrameIndex, int cmdListIndex) { }
 
 	internal void ResetDrawCallData() { }
 
-	private static void ResetDrawCallData_Injected(IntPtr _unity_self) { }
+	private static void ResetDrawCallData_Injected(nint _unity_self) { }
 
 }

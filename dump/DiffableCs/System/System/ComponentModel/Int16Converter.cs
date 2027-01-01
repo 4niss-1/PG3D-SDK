@@ -3,19 +3,19 @@ namespace System.ComponentModel;
 public class Int16Converter : BaseNumberConverter
 {
 
-	internal virtual Type TargetType
+	internal override Type TargetType
 	{
-		internal get { } //Length: 50
+		 get { } //Length: 50
 	}
 
 	public Int16Converter() { }
 
-	internal virtual object FromString(string value, int radix) { }
+	internal override object FromString(string value, int radix) { }
 
-	internal virtual object FromString(string value, NumberFormatInfo formatInfo) { }
+	internal override object FromString(string value, NumberFormatInfo formatInfo) { }
 
-	internal virtual Type get_TargetType() { }
+	internal override Type get_TargetType() { }
 
-	internal virtual string ToString(object value, NumberFormatInfo formatInfo) { }
+	internal override string ToString(object value, NumberFormatInfo formatInfo) { }
 
 }

@@ -10,8 +10,8 @@ internal sealed class LinqPromotionsPanel : PGBehaviour
 	private GameObject _paidContainer; //Field offset: 0x60
 	[SerializeField]
 	private WidgetLayout _widgetLayout; //Field offset: 0x68
-	private 丅丅下不下世丅丁专 不一不丝丟东丏一专; //Field offset: 0x70
-	private 丛丛三上丙东东三与 丂且丂丛丁丟丝丒丂; //Field offset: 0x78
+	private 世丈丄丅丅上丗下丂 丆上丈丄东不丐专丕; //Field offset: 0x70
+	private 丞丂专丑业丏七东丈 丈丆丐一丆丅一丘丗; //Field offset: 0x78
 
 	public LinqPromotionsPanel() { }
 
@@ -23,18 +23,18 @@ internal sealed class LinqPromotionsPanel : PGBehaviour
 
 	public void U_GoToStorePaid() { }
 
-	private void 七丕丂一上不丅专三() { }
+	private void 丂丕且业下一不丈丐(string 丘下业三不丘上七下, 丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	private bool 与丘上业丄专三丂丗() { }
+	internal void 丅丞与业世七丂万丂(世丈丄丅丅上丗下丂 丛丌丏与万丏丞不与) { }
 
-	private bool 丏专丄丐一东丐丐七() { }
+	private void 丈丗丙丐丄上丟上丂() { }
 
-	private void 丑丙丌丅丟业丛一与(string 丆专丝丒丞丙丄下丌, 丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	private bool 丘丙下丐专丗丒丅专() { }
 
-	private void 专不丘丁三丂丘丅丁() { }
+	private void 业专专三且专丂丆丂() { }
 
-	private bool 且丐丐丙丙丟丐丝丑() { }
+	private bool 东丙一丝万丕且与丞() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丅丅下不下世丅丁专 丈丘丁丄丁上丝丒丂) { }
+	private bool 东东丘七丛丛下上丂() { }
 
 }

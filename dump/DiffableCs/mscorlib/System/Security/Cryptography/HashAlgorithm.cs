@@ -4,87 +4,87 @@ public abstract class HashAlgorithm : IDisposable, ICryptoTransform
 {
 	private bool _disposed; //Field offset: 0x10
 	protected int HashSizeValue; //Field offset: 0x14
-	protected private Byte[] HashValue; //Field offset: 0x18
+	protected internal byte[] HashValue; //Field offset: 0x18
 	protected int State; //Field offset: 0x20
 
-	public override bool CanReuseTransform
+	public virtual bool CanReuseTransform
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool CanTransformMultipleBlocks
+	public virtual bool CanTransformMultipleBlocks
 	{
 		 get { } //Length: 3
 	}
 
-	public override Byte[] Hash
+	public virtual byte[] Hash
 	{
 		 get { } //Length: 264
 	}
 
-	public override int HashSize
+	public virtual int HashSize
 	{
 		 get { } //Length: 4
 	}
 
-	public override int InputBlockSize
+	public virtual int InputBlockSize
 	{
 		 get { } //Length: 6
 	}
 
-	public override int OutputBlockSize
+	public virtual int OutputBlockSize
 	{
 		 get { } //Length: 6
 	}
 
 	protected HashAlgorithm() { }
 
-	private Byte[] CaptureHashCodeAndReinitialize() { }
+	private byte[] CaptureHashCodeAndReinitialize() { }
 
 	public void Clear() { }
 
-	public Byte[] ComputeHash(Byte[] buffer) { }
+	public byte[] ComputeHash(byte[] buffer) { }
 
-	public Byte[] ComputeHash(Byte[] buffer, int offset, int count) { }
+	public byte[] ComputeHash(byte[] buffer, int offset, int count) { }
 
-	public Byte[] ComputeHash(Stream inputStream) { }
+	public byte[] ComputeHash(Stream inputStream) { }
 
 	public static HashAlgorithm Create() { }
 
 	public static HashAlgorithm Create(string hashName) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override bool get_CanReuseTransform() { }
+	public virtual bool get_CanReuseTransform() { }
 
-	public override bool get_CanTransformMultipleBlocks() { }
+	public virtual bool get_CanTransformMultipleBlocks() { }
 
-	public override Byte[] get_Hash() { }
+	public virtual byte[] get_Hash() { }
 
-	public override int get_HashSize() { }
+	public virtual int get_HashSize() { }
 
-	public override int get_InputBlockSize() { }
+	public virtual int get_InputBlockSize() { }
 
-	public override int get_OutputBlockSize() { }
+	public virtual int get_OutputBlockSize() { }
 
-	protected override void HashCore(ReadOnlySpan<Byte> source) { }
+	protected virtual void HashCore(ReadOnlySpan<byte> source) { }
 
-	protected abstract void HashCore(Byte[] array, int ibStart, int cbSize) { }
+	protected abstract void HashCore(byte[] array, int ibStart, int cbSize) { }
 
-	protected abstract Byte[] HashFinal() { }
+	protected abstract byte[] HashFinal() { }
 
 	public abstract void Initialize() { }
 
-	public override int TransformBlock(Byte[] inputBuffer, int inputOffset, int inputCount, Byte[] outputBuffer, int outputOffset) { }
+	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
 
-	public override Byte[] TransformFinalBlock(Byte[] inputBuffer, int inputOffset, int inputCount) { }
+	public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
 
-	public bool TryComputeHash(ReadOnlySpan<Byte> source, Span<Byte> destination, out int bytesWritten) { }
+	public bool TryComputeHash(ReadOnlySpan<byte> source, Span<byte> destination, out int bytesWritten) { }
 
-	protected override bool TryHashFinal(Span<Byte> destination, out int bytesWritten) { }
+	protected virtual bool TryHashFinal(Span<byte> destination, out int bytesWritten) { }
 
-	private void ValidateTransformBlock(Byte[] inputBuffer, int inputOffset, int inputCount) { }
+	private void ValidateTransformBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
 
 }

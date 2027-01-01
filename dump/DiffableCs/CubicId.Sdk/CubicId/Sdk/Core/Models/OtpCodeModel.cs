@@ -9,12 +9,12 @@ internal class OtpCodeModel
 
 	internal bool IsCodeExpired
 	{
-		internal get { } //Length: 140
+		 get { } //Length: 140
 	}
 
 	internal bool IsCodeMayBeRequestedAgain
 	{
-		internal get { } //Length: 131
+		 get { } //Length: 131
 	}
 
 	public OtpCodeModel() { }

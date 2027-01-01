@@ -11,14 +11,14 @@ internal sealed class PGTweenerAlpha : PGTweener
 
 	public PGTweenerAlpha() { }
 
-	protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }
+	protected override void 一丈丘一丛丆且下丄(float 丁丗世下七丒丑丏丒) { }
 
-	protected virtual void 丌七丞丝丝与世上丐() { }
+	internal void 丂三一世世丝三万丝(float 丑丗丛专东丐下专丐, float 下丛丏且丒丕丄丒丕) { }
 
-	internal void 丌丐丆专业丟专东丕(UIWidget 业丑三丂丕丄与下世) { }
+	internal void 丂三一世世丝三万丝(float 丑丗丛专东丐下专丐, float 下丛丏且丒丕丄丒丕, float 不丅七丞与丕丘丙丐, AnimationCurve 丆业且丆三东丘丅世 = null) { }
 
-	internal void 丘丑丆与专丘与丕丘(float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁) { }
+	internal void 丄丐丐丄上不上丗丁(UIWidget 丐丑不丛丑丗丙丄不) { }
 
-	internal void 丘丑丆与专丘与丕丘(float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七, AnimationCurve 上丑丕丌专丄不丐丕 = null) { }
+	protected override void 丞丘丛丛一丁七丒丏() { }
 
 }

@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Reflection.Metadata.MethodDebugInformation"sv, "property"sv, "Document"sv, "public DocumentHandle Document"sv, ""sv, 9, -1},
     {"System.Reflection.Metadata.MethodDebugInformation.Document"sv, "accessor"sv, "get"sv, "get { } //Length: 57"sv, ""sv, 11, -1},
     {"System.Reflection.Metadata.MethodDebugInformation"sv, "property"sv, "Handle"sv, "private MethodDebugInformationHandle Handle"sv, ""sv, 14, -1},
-    {"System.Reflection.Metadata.MethodDebugInformation.Handle"sv, "accessor"sv, "get"sv, "private get { } //Length: 4"sv, ""sv, 16, -1},
+    {"System.Reflection.Metadata.MethodDebugInformation.Handle"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 16, -1},
     {"System.Reflection.Metadata.MethodDebugInformation"sv, "property"sv, "SequencePointsBlob"sv, "public BlobHandle SequencePointsBlob"sv, ""sv, 19, -1},
     {"System.Reflection.Metadata.MethodDebugInformation.SequencePointsBlob"sv, "accessor"sv, "get"sv, "get { } //Length: 64"sv, ""sv, 21, -1},
     {"System.Reflection.Metadata.MethodDebugInformation"sv, "method"sv, "MethodDebugInformation"sv, "internal MethodDebugInformation(MetadataReader reader, MethodDebugInformationHandle handle) { }"sv, "[NullableContext(1)]"sv, 25, -1},

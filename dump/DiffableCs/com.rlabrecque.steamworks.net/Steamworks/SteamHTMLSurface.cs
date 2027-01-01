@@ -13,7 +13,7 @@ public static class SteamHTMLSurface
 
 	public static void ExecuteJavascript(HHTMLBrowser unBrowserHandle, string pchScript) { }
 
-	public static void FileLoadDialogResponse(HHTMLBrowser unBrowserHandle, IntPtr pchSelectedFiles) { }
+	public static void FileLoadDialogResponse(HHTMLBrowser unBrowserHandle, nint pchSelectedFiles) { }
 
 	public static void Find(HHTMLBrowser unBrowserHandle, string pchSearchStr, bool bCurrentlyInFind, bool bReverse) { }
 

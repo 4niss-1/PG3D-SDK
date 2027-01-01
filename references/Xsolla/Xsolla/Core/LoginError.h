@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/LoginError.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Xsolla.Core"sv, "class"sv, "LoginError"sv, "internal class LoginError"sv, ""sv, 3, -1},
-    {"Xsolla.Core.LoginError"sv, "class"sv, "Data"sv, "internal class Data"sv, ""sv, 5, -1},
+    {"Xsolla.Core.LoginError"sv, "class"sv, "Data"sv, "public class Data"sv, ""sv, 5, -1},
     {"Xsolla.Core.LoginError.Data"sv, "field"sv, "code"sv, "public string code; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Xsolla.Core.LoginError.Data"sv, "field"sv, "description"sv, "public string description; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Xsolla.Core.LoginError.Data"sv, "method"sv, "Data"sv, "public Data() { }"sv, ""sv, 10, -1},

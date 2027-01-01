@@ -6,6 +6,6 @@ public struct ProfilerMarkerData
 	private readonly byte reserved0; //Field offset: 0x1
 	private readonly ushort reserved1; //Field offset: 0x2
 	public uint Size; //Field offset: 0x4
-	public Void* Ptr; //Field offset: 0x8
+	public void* Ptr; //Field offset: 0x8
 
 }

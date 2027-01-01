@@ -2,7 +2,7 @@
 
 internal sealed class MapSpawnsSettings : MonoBehaviour
 {
-	private static MapSpawnsSettings 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private static MapSpawnsSettings 丙丞三东丐丈下丛丝; //Field offset: 0x0
 	[SerializeField]
 	private float enemySpawnBanDistance; //Field offset: 0x20
 	[SerializeField]
@@ -12,17 +12,17 @@ internal sealed class MapSpawnsSettings : MonoBehaviour
 	[SerializeField]
 	private float allySpawnBanDistance; //Field offset: 0x2C
 
-	internal static MapSpawnsSettings 下专专丆丞下东丂万
+	internal static MapSpawnsSettings 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	public MapSpawnsSettings() { }
 
 	private void Awake() { }
 
-	internal ValueTuple<Single, Single, Single, Single> 不七丘丕丕丑丛三丈() { }
+	internal ValueTuple<float, float, float, float> 丂丗上丞专丞万业世() { }
 
-	internal static MapSpawnsSettings 专丅丈丅丗七一丕丛() { }
+	internal static MapSpawnsSettings 与丟丏丏丌丛丟专丝() { }
 
 }

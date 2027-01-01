@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/InputTracking.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.XR"sv, "class"sv, "InputTracking"sv, "public static class InputTracking"sv, "[NativeConditional(\"ENABLE_VR\")] [NativeHeader(\"Modules/XR/Subsystems/Input/Public/XRInputTrackingFacade.h\")] [RequiredByNativeCode] [StaticAccessor(\"XRInputTrackingFacade::Get()\", StaticAccessorType::Dot (0))]"sv, 7, -1},
-    {"UnityEngine.XR.InputTracking"sv, "enum"sv, "TrackingStateEventType"sv, "private enum TrackingStateEventType : int"sv, ""sv, 9, -1},
+    {"UnityEngine.XR.InputTracking"sv, "enum"sv, "TrackingStateEventType"sv, "private enum TrackingStateEventType"sv, ""sv, 9, -1},
     {"UnityEngine.XR.InputTracking.TrackingStateEventType"sv, "enum_value"sv, "NodeAdded"sv, "NodeAdded = 0,"sv, ""sv, 11, -1},
     {"UnityEngine.XR.InputTracking.TrackingStateEventType"sv, "enum_value"sv, "NodeRemoved"sv, "NodeRemoved = 1,"sv, ""sv, 12, -1},
     {"UnityEngine.XR.InputTracking.TrackingStateEventType"sv, "enum_value"sv, "TrackingAcquired"sv, "TrackingAcquired = 2,"sv, ""sv, 13, -1},

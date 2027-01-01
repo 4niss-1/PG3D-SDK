@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Messaging/MCMDictionary.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "MCMDictionary"sv, "internal class MCMDictionary : MessageDictionary"sv, ""sv, 3, -1},
-    {"System.Runtime.Remoting.Messaging.MCMDictionary"sv, "field"sv, "InternalKeys"sv, "public static String[] InternalKeys; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Runtime.Remoting.Messaging.MCMDictionary"sv, "field"sv, "InternalKeys"sv, "public static string[] InternalKeys; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Runtime.Remoting.Messaging.MCMDictionary"sv, "method"sv, "MCMDictionary"sv, "private static MCMDictionary() { }"sv, ""sv, 7, -1},
     {"System.Runtime.Remoting.Messaging.MCMDictionary"sv, "method"sv, "MCMDictionary"sv, "public MCMDictionary(IMethodMessage message) { }"sv, ""sv, 9, -1},
 }};

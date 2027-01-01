@@ -4,7 +4,7 @@ internal class PointerDispatchState
 {
 	private IEventHandler[] m_PendingPointerCapture; //Field offset: 0x10
 	private IEventHandler[] m_PointerCapture; //Field offset: 0x18
-	private Boolean[] m_ShouldSendCompatibilityMouseEvents; //Field offset: 0x20
+	private bool[] m_ShouldSendCompatibilityMouseEvents; //Field offset: 0x20
 
 	public PointerDispatchState() { }
 

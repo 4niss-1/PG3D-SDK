@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/M
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.Samustai.Menu"sv, "class"sv, "GamePadSettingsCheckbox"sv, "public class GamePadSettingsCheckbox : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "field"sv, "_checkbox"sv, "private SettingsToggleButtons _checkbox; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "field"sv, "东丅三丑丏东一万三"sv, "private UIButton 东丅三丑丏东一万三; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "field"sv, "丈丂丈丄丒丏下业丛"sv, "private UIButton 丈丂丈丄丒丏下业丛; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "method"sv, "GamePadSettingsCheckbox"sv, "public GamePadSettingsCheckbox() { }"sv, ""sv, 9, -1},
     {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
     {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
     {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "method"sv, "丛丙丟丕三丈丈丒丄"sv, "private void 丛丙丟丕三丈丈丒丄(bool 丟丛下万七丘丞丙丂) { }"sv, ""sv, 21, -1},
+    {"PGCompany.Samustai.Menu.GamePadSettingsCheckbox"sv, "method"sv, "丈专丕东丌丟丂丅与"sv, "private void 丈专丕东丌丟丂丅与(bool 世丐下上东丈丑不丌) { }"sv, ""sv, 21, -1},
 }};
 }

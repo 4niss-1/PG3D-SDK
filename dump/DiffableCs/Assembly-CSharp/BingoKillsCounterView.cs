@@ -6,59 +6,59 @@ internal sealed class BingoKillsCounterView : TemplateEventViewComonentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<一丞丈丙丂丏丛丌万, IEnumerable`1<万丒万丁丙七丅上丐>> <>9__9_0; //Field offset: 0x8
-		public static Func<万丒万丁丙七丅上丐, Boolean> <>9__9_2; //Field offset: 0x10
+		public static Func<丙下丟上丐丒丘东丑, IEnumerable<丘丟丏业丝丁且丂万>> <>9__9_0; //Field offset: 0x8
+		public static Func<丘丟丏业丝丁且丂万, bool> <>9__9_2; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal IEnumerable<万丒万丁丙七丅上丐> 丌丅与东七业一东丞(一丞丈丙丂丏丛丌万 progress) { }
+		internal IEnumerable<丘丟丏业丝丁且丂万> 丐丟不丘且丗业丘七(丙下丟上丐丒丘东丑 progress) { }
 
-		internal bool 丐丘丈丂丗七丝下不(万丒万丁丙七丅上丐 cell) { }
+		internal bool 丞丆丆丄业丄丟丑丆(丘丟丏业丝丁且丂万 cell) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅业丈丞丁丗丗万丅
+	private sealed class 专丐三东与丘世下丏
 	{
-		public 上丟丄丂丄一丁丌丘 setting; //Field offset: 0x10
+		public 丅上丙丂世丌丈丝七 setting; //Field offset: 0x10
 
-		public 丅业丈丞丁丗丗万丅() { }
+		public 专丐三东与丘世下丏() { }
 
-		internal bool 丄且丕丙丒丝一丕世(万丒万丁丙七丅上丐 cell) { }
+		internal bool 丕丈丌世世丟万下丅(丘丟丏业丝丁且丂万 cell) { }
 
 	}
 
-	private const string 业丅丟丐不丌丘万且; //Field offset: 0x0
-	private const string 三丞丐丕丑丆丗下丅; //Field offset: 0x0
-	private const char 上丏与三丘丑丙世丆; //Field offset: 0x0
+	private const string 丏丛丟且丙丝丈丕丐; //Field offset: 0x0
+	private const string 丆一丗丆世丞丒东世; //Field offset: 0x0
+	private const char 丐丐东上丂丅专丒上; //Field offset: 0x0
 	[SerializeField]
 	private GameObject root; //Field offset: 0x70
 	[SerializeField]
 	private UILabel countLabel; //Field offset: 0x78
-	private int 丗丆不世丄丐一丕丟; //Field offset: 0x80
+	private int 丙丑七丗世不丌丒丑; //Field offset: 0x80
 
 	public BingoKillsCounterView() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	internal static string 丄丈一与专丞丏丝丟(string 丁业丞万丌丄丘丕上, int 丄与丞丆丆丕丕丝丑) { }
+	internal static string 七业且丛七丁三三世(string 丄七丏丝万万丈三且, int 万丛东丞业东三不丄) { }
 
-	internal static void 丄丈一与专丞丏丝丟(GameObject 丘与与丌丕一丙丂且, 一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	internal static void 七业且丛七丁三三世(GameObject 丐业业丝丈不丛丘丏, 专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	private void 丆上丂七丑七且丝丕() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal static int 万与丏与上一丑丙一(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private void 上七丘且七且丙一丂() { }
 
-	internal static string 不丐丟丝东三丙丁丞(string 丁业丞万丌丄丘丕上) { }
+	internal static string 不万且万丟丈上丈丐(string 丄七丏丝万万丈三且) { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 丐下丕丗丄丐上与丌(丟丙且丝丘丘丆下不 不丈丘丙丐丆丅一丆) { }
 
-	private void 专丂不丘丌丗丅东丂(专丛丞丅丅且上丒丐 丗丐一丕丏丌丕且丐) { }
+	internal static int 丒业丆丈丑上丅且丂(int 万丘丘七丅丛丞三丂, int 万丛东丞业东三不丄) { }
 
-	internal static int 业一一丑丗下世丙丐(int 丛丛丈丂且丗东且世, int 丄与丞丆丆丕丕丝丑) { }
+	internal static int 世不不丌东不丞丄丅(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
 }

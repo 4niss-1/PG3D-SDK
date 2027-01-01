@@ -16,8 +16,8 @@ public class XmlSchemaAttribute : XmlSchemaAnnotated
 
 	internal SchemaAttDef AttDef
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	[XmlIgnore]
@@ -29,7 +29,7 @@ public class XmlSchemaAttribute : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlSchemaDatatype Datatype
 	{
-		internal get { } //Length: 25
+		 get { } //Length: 25
 	}
 
 	[DefaultValue(null)]
@@ -64,10 +64,10 @@ public class XmlSchemaAttribute : XmlSchemaAnnotated
 	}
 
 	[XmlIgnore]
-	internal virtual string NameAttribute
+	internal override string NameAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
@@ -107,7 +107,7 @@ public class XmlSchemaAttribute : XmlSchemaAnnotated
 
 	public XmlSchemaAttribute() { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	internal SchemaAttDef get_AttDef() { }
 
@@ -123,7 +123,7 @@ public class XmlSchemaAttribute : XmlSchemaAnnotated
 
 	public string get_Name() { }
 
-	internal virtual string get_NameAttribute() { }
+	internal override string get_NameAttribute() { }
 
 	public XmlQualifiedName get_QualifiedName() { }
 
@@ -145,7 +145,7 @@ public class XmlSchemaAttribute : XmlSchemaAnnotated
 
 	public void set_Name(string value) { }
 
-	internal virtual void set_NameAttribute(string value) { }
+	internal override void set_NameAttribute(string value) { }
 
 	public void set_RefName(XmlQualifiedName value) { }
 

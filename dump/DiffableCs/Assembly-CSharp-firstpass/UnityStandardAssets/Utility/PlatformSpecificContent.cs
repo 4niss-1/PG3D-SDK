@@ -2,7 +2,7 @@ namespace UnityStandardAssets.Utility;
 
 public class PlatformSpecificContent : MonoBehaviour
 {
-	private enum BuildTargetGroup : int
+	private enum BuildTargetGroup
 	{
 		Standalone = 0,
 		Mobile = 1,

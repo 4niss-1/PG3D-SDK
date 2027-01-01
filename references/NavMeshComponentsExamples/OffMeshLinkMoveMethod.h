@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_83ffad3ffcd718185907 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "NavMeshComponentsExamples/OffMeshLinkMoveMethod.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {""sv, "enum"sv, "OffMeshLinkMoveMethod"sv, "public enum OffMeshLinkMoveMethod : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "OffMeshLinkMoveMethod"sv, "public enum OffMeshLinkMoveMethod"sv, ""sv, 3, -1},
     {"OffMeshLinkMoveMethod"sv, "enum_value"sv, "Teleport"sv, "Teleport = 0,"sv, ""sv, 5, -1},
     {"OffMeshLinkMoveMethod"sv, "enum_value"sv, "NormalSpeed"sv, "NormalSpeed = 1,"sv, ""sv, 6, -1},
     {"OffMeshLinkMoveMethod"sv, "enum_value"sv, "Parabola"sv, "Parabola = 2,"sv, ""sv, 7, -1},

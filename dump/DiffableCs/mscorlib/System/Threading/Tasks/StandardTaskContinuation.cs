@@ -8,6 +8,6 @@ internal class StandardTaskContinuation : TaskContinuation
 
 	internal StandardTaskContinuation(Task task, TaskContinuationOptions options, TaskScheduler scheduler) { }
 
-	internal virtual void Run(Task completedTask, bool bCanInlineContinuationTask) { }
+	internal override void Run(Task completedTask, bool bCanInlineContinuationTask) { }
 
 }

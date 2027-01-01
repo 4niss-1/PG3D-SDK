@@ -29,15 +29,15 @@ public class NullableConverter : TypeConverter
 
 	public NullableConverter(Type type) { }
 
-	public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
+	public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
 
-	public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
+	public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
 
-	public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
+	public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
 
-	public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
+	public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
 
-	public virtual object CreateInstance(ITypeDescriptorContext context, IDictionary propertyValues) { }
+	public override object CreateInstance(ITypeDescriptorContext context, IDictionary propertyValues) { }
 
 	[CompilerGenerated]
 	public Type get_NullableType() { }
@@ -48,18 +48,18 @@ public class NullableConverter : TypeConverter
 	[CompilerGenerated]
 	public TypeConverter get_UnderlyingTypeConverter() { }
 
-	public virtual bool GetCreateInstanceSupported(ITypeDescriptorContext context) { }
+	public override bool GetCreateInstanceSupported(ITypeDescriptorContext context) { }
 
-	public virtual PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }
+	public override PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }
 
-	public virtual bool GetPropertiesSupported(ITypeDescriptorContext context) { }
+	public override bool GetPropertiesSupported(ITypeDescriptorContext context) { }
 
-	public virtual StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }
+	public override StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }
 
-	public virtual bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }
+	public override bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }
 
-	public virtual bool GetStandardValuesSupported(ITypeDescriptorContext context) { }
+	public override bool GetStandardValuesSupported(ITypeDescriptorContext context) { }
 
-	public virtual bool IsValid(ITypeDescriptorContext context, object value) { }
+	public override bool IsValid(ITypeDescriptorContext context, object value) { }
 
 }

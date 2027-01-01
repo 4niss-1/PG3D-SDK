@@ -5,7 +5,7 @@ internal struct AttitudeState : IInputStateTypeInfo
 	[InputControl(displayName = "Attitude", processors = "CompensateRotation", noisy = True)]
 	public Quaternion attitude; //Field offset: 0x0
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 55
 	}
@@ -15,7 +15,7 @@ internal struct AttitudeState : IInputStateTypeInfo
 		 get { } //Length: 55
 	}
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_kFormat() { }
 

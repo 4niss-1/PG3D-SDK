@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum JsonContainerType : int
+internal enum JsonContainerType
 {
 	None = 0,
 	Object = 1,

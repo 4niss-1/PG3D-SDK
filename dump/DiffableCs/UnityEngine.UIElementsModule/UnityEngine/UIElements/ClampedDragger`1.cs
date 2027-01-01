@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
-internal class ClampedDragger : Clickable
+internal class ClampedDragger`1 : Clickable
 {
 	[Flags]
-	internal enum DragDirection : int
+	public enum DragDirection
 	{
 		None = 0,
 		LowToHigh = 1,
@@ -59,10 +59,10 @@ internal class ClampedDragger : Clickable
 	private BaseSlider<T> slider
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public private Vector2 startMousePosition
+	public Vector2 startMousePosition
 	{
 		[CompilerGenerated]
 		 get { } //Length: 25
@@ -86,11 +86,11 @@ internal class ClampedDragger : Clickable
 	[CompilerGenerated]
 	public Vector2 get_startMousePosition() { }
 
-	protected virtual void ProcessDownEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
+	protected override void ProcessDownEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
 
-	protected virtual void ProcessMoveEvent(EventBase evt, Vector2 localPosition) { }
+	protected override void ProcessMoveEvent(EventBase evt, Vector2 localPosition) { }
 
-	protected virtual void ProcessUpEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
+	protected override void ProcessUpEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
 
 	[CompilerGenerated]
 	public void remove_dragging(Action value) { }

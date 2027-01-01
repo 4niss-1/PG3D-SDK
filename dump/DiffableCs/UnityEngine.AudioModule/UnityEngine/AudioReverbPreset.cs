@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AudioReverbPreset : int
+public enum AudioReverbPreset
 {
 	Off = 0,
 	Generic = 1,

@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/ProductDefinitionExtensions.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "ProductDefinitionExtensions"sv, "internal static class ProductDefinitionExtensions"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.Purchasing.ProductDefinitionExtensions"sv, "method"sv, "DecodeJSON"sv, "internal static List<ProductDefinition> DecodeJSON(List<Object> productsList, string storeName) { }"sv, "[Extension]"sv, 8, -1},
+    {"UnityEngine.Purchasing.ProductDefinitionExtensions"sv, "method"sv, "DecodeJSON"sv, "internal static List<ProductDefinition> DecodeJSON(List<object> productsList, string storeName) { }"sv, "[Extension]"sv, 8, -1},
 }};
 }

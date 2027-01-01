@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public abstract class TypedUxmlAttributeDescription : UxmlAttributeDescription
+public abstract class TypedUxmlAttributeDescription`1 : UxmlAttributeDescription
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]

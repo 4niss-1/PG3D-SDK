@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-public enum OidGroup : int
+public enum OidGroup
 {
 	All = 0,
 	HashAlgorithm = 1,

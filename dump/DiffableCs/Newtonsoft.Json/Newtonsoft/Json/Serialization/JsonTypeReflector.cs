@@ -10,7 +10,7 @@ internal static class JsonTypeReflector
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<Object, Type> <>9__22_1; //Field offset: 0x8
+		public static Func<object, Type> <>9__22_1; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -27,17 +27,17 @@ internal static class JsonTypeReflector
 		[Nullable(0)]
 		public Type type; //Field offset: 0x10
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		public Func<Object> defaultConstructor; //Field offset: 0x18
+		public Func<object> defaultConstructor; //Field offset: 0x18
 
 		public <>c__DisplayClass22_0() { }
 
-		internal object <GetCreator>b__0(Object[] parameters) { }
+		internal object <GetCreator>b__0(object[] parameters) { }
 
 	}
 
-	private static Nullable<Boolean> _fullyTrusted; //Field offset: 0x0
+	private static Nullable<bool> _fullyTrusted; //Field offset: 0x0
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 1, 2, 1, 1})]
-	private static readonly ThreadSafeStore<Type, Func`2<Object[], Object>> CreatorCache; //Field offset: 0x8
+	private static readonly ThreadSafeStore<Type, Func<object[], object>> CreatorCache; //Field offset: 0x8
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
 	private static readonly ThreadSafeStore<Type, Type> AssociatedMetadataTypesCache; //Field offset: 0x10
 	[Nullable(2)]
@@ -57,9 +57,9 @@ internal static class JsonTypeReflector
 
 	public static bool CanTypeDescriptorConvertString(Type type, out TypeConverter typeConverter) { }
 
-	public static JsonConverter CreateJsonConverterInstance(Type converterType, Object[] args) { }
+	public static JsonConverter CreateJsonConverterInstance(Type converterType, object[] args) { }
 
-	public static NamingStrategy CreateNamingStrategyInstance(Type namingStrategyType, Object[] args) { }
+	public static NamingStrategy CreateNamingStrategyInstance(Type namingStrategyType, object[] args) { }
 
 	public static bool get_FullyTrusted() { }
 
@@ -79,7 +79,7 @@ internal static class JsonTypeReflector
 
 	public static NamingStrategy GetContainerNamingStrategy(JsonContainerAttribute containerAttribute) { }
 
-	private static Func<Object[], Object> GetCreator(Type type) { }
+	private static Func<object[], object> GetCreator(Type type) { }
 
 	public static DataContractAttribute GetDataContractAttribute(Type type) { }
 

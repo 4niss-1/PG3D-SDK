@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.TextCore.Text"sv, "class"sv, "FastAction"sv, "public class FastAction"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.Text.FastAction"sv, "field"sv, "delegates"sv, "private LinkedList<Action> delegates; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.TextCore.Text.FastAction"sv, "field"sv, "lookup"sv, "private Dictionary<Action, LinkedListNode`1<Action>> lookup; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"UnityEngine.TextCore.Text.FastAction"sv, "field"sv, "lookup"sv, "private Dictionary<Action, LinkedListNode<Action>> lookup; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.TextCore.Text.FastAction"sv, "method"sv, "FastAction"sv, "public FastAction() { }"sv, ""sv, 8, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class NavigationSubmitEvent : NavigationEventBase<NavigationSubmitEvent>
+public class NavigationSubmitEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

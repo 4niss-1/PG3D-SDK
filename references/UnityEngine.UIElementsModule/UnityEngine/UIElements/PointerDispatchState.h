@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "PointerDispatchState"sv, "internal class PointerDispatchState"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.PointerDispatchState"sv, "field"sv, "m_PendingPointerCapture"sv, "private IEventHandler[] m_PendingPointerCapture; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.UIElements.PointerDispatchState"sv, "field"sv, "m_PointerCapture"sv, "private IEventHandler[] m_PointerCapture; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"UnityEngine.UIElements.PointerDispatchState"sv, "field"sv, "m_ShouldSendCompatibilityMouseEvents"sv, "private Boolean[] m_ShouldSendCompatibilityMouseEvents; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"UnityEngine.UIElements.PointerDispatchState"sv, "field"sv, "m_ShouldSendCompatibilityMouseEvents"sv, "private bool[] m_ShouldSendCompatibilityMouseEvents; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.UIElements.PointerDispatchState"sv, "method"sv, "PointerDispatchState"sv, "public PointerDispatchState() { }"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.PointerDispatchState"sv, "method"sv, "ActivateCompatibilityMouseEvents"sv, "public void ActivateCompatibilityMouseEvents(int pointerId) { }"sv, ""sv, 11, -1},
     {"UnityEngine.UIElements.PointerDispatchState"sv, "method"sv, "CapturePointer"sv, "public void CapturePointer(IEventHandler handler, int pointerId) { }"sv, ""sv, 13, -1},

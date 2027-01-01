@@ -1,7 +1,7 @@
 namespace System.Data;
 
 [DefaultMember("Item")]
-internal abstract class RBTree : IEnumerable
+internal abstract class RBTree`1 : IEnumerable
 {
 	private struct Node
 	{
@@ -16,7 +16,7 @@ internal abstract class RBTree : IEnumerable
 
 	}
 
-	private enum NodeColor : int
+	private enum NodeColor
 	{
 		red = 0,
 		black = 1,
@@ -32,7 +32,7 @@ internal abstract class RBTree : IEnumerable
 
 	}
 
-	public struct RBTreeEnumerator : IEnumerator<K>, IDisposable, IEnumerator
+	internal struct RBTreeEnumerator : IEnumerator<K>, IDisposable, IEnumerator
 	{
 		private readonly RBTree<K> _tree; //Field offset: 0x0
 		private readonly int _version; //Field offset: 0x0
@@ -40,50 +40,50 @@ internal abstract class RBTree : IEnumerable
 		private int _mainTreeNodeId; //Field offset: 0x0
 		private K _current; //Field offset: 0x0
 
-		public override K Current
+		public K Current
 		{
 			 get { } //Length: 4
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 94
+			 get { } //Length: 94
 		}
 
 		internal RBTreeEnumerator(RBTree<K> tree) { }
 
 		internal RBTreeEnumerator(RBTree<K> tree, int position) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override K get_Current() { }
+		public K get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 	}
 
 	private sealed class TreePage
 	{
 		internal readonly Node<K>[] _slots; //Field offset: 0x0
-		internal readonly Int32[] _slotMap; //Field offset: 0x0
+		internal readonly int[] _slotMap; //Field offset: 0x0
 		private int _inUseCount; //Field offset: 0x0
 		private int _pageId; //Field offset: 0x0
 		private int _nextFreeSlotLine; //Field offset: 0x0
 
 		internal int InUseCount
 		{
-			internal get { } //Length: 4
-			internal set { } //Length: 4
+			 get { } //Length: 4
+			 set { } //Length: 4
 		}
 
 		internal int PageId
 		{
-			internal get { } //Length: 4
-			internal set { } //Length: 4
+			 get { } //Length: 4
+			 set { } //Length: 4
 		}
 
 		internal TreePage(int size) { }
@@ -101,7 +101,7 @@ internal abstract class RBTree : IEnumerable
 	}
 
 	private TreePage<K>[] _pageTable; //Field offset: 0x0
-	private Int32[] _pageTableMap; //Field offset: 0x0
+	private int[] _pageTableMap; //Field offset: 0x0
 	private int _inUsePageCount; //Field offset: 0x0
 	private int _nextFreePageLine; //Field offset: 0x0
 	public int root; //Field offset: 0x0
@@ -165,7 +165,7 @@ internal abstract class RBTree : IEnumerable
 
 	public K get_Item(int index) { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 	public int GetIndexByKey(K key) { }
 

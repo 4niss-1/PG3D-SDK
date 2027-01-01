@@ -3,44 +3,44 @@
 internal sealed class BundleDownloadManagerBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private sealed class 不丄且丏三丒丙七丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丐丛三丗东丛丞东 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BundleDownloadManagerBanner <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 不丄且丏三丒丙七丆(int <>1__state) { }
+		public 丅丐丛三丗东丛丞东(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private readonly WaitForSeconds 丐且上丝下万丟丘万; //Field offset: 0x1A8
+	private readonly WaitForSeconds 丏且世不丑丝一丒丁; //Field offset: 0x1A8
 	[SerializeField]
 	private BundleDownloadManagerView _downloadManagerView; //Field offset: 0x1B0
 	[SerializeField]
@@ -48,19 +48,19 @@ internal sealed class BundleDownloadManagerBanner : BannerWindowWithBack
 
 	public BundleDownloadManagerBanner() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	[IteratorStateMachine(typeof(不丄且丏三丒丙七丆))]
-	private IEnumerator 丛专万不丌丈丙丑丟() { }
+	[IteratorStateMachine(typeof(丅丐丛三丗东丛丞东))]
+	private IEnumerator 丁不上丆丐三丌七丒() { }
 
 }

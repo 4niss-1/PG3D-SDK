@@ -22,7 +22,7 @@ public static class STP
 
 	}
 
-	internal struct Config
+	public struct Config
 	{
 		public Texture2D noiseTexture; //Field offset: 0x0
 		public TextureHandle inputColor; //Field offset: 0x8
@@ -51,14 +51,14 @@ public static class STP
 
 	}
 
-	internal sealed class HistoryContext : IDisposable
+	public sealed class HistoryContext : IDisposable
 	{
 		private RTHandle[] m_textures; //Field offset: 0x10
 		private Hash128 m_hash; //Field offset: 0x18
 
 		public HistoryContext() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		internal RTHandle GetCurrentHistoryTexture(HistoryTextureType historyType, int frameIndex) { }
 
@@ -68,7 +68,7 @@ public static class STP
 
 	}
 
-	public enum HistoryTextureType : int
+	internal enum HistoryTextureType
 	{
 		DepthMotion = 0,
 		Luma = 1,
@@ -77,7 +77,7 @@ public static class STP
 		Count = 4,
 	}
 
-	internal struct HistoryUpdateInfo
+	public struct HistoryUpdateInfo
 	{
 		public Vector2Int preUpscaleSize; //Field offset: 0x0
 		public Vector2Int postUpscaleSize; //Field offset: 0x8
@@ -86,7 +86,7 @@ public static class STP
 
 	}
 
-	internal struct PerViewConfig
+	public struct PerViewConfig
 	{
 		public Matrix4x4 currentProj; //Field offset: 0x0
 		public Matrix4x4 lastProj; //Field offset: 0x40
@@ -114,7 +114,7 @@ public static class STP
 
 	}
 
-	private enum ProfileId : int
+	private enum ProfileId
 	{
 		StpSetup = 0,
 		StpPreTaa = 1,
@@ -125,7 +125,7 @@ public static class STP
 	[ElementInfo(Order = 0)]
 	[HideInInspector]
 	[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-	public class RuntimeResources : IRenderPipelineResources, IRenderPipelineGraphicsSettings
+	internal class RuntimeResources : IRenderPipelineResources, IRenderPipelineGraphicsSettings
 	{
 		[ResourcePath("Runtime/STP/StpSetup.compute", SearchType::ProjectPath (0))]
 		[SerializeField]
@@ -155,7 +155,7 @@ public static class STP
 			 set { } //Length: 101
 		}
 
-		public override int version
+		public int version
 		{
 			 get { } //Length: 3
 		}
@@ -168,7 +168,7 @@ public static class STP
 
 		public ComputeShader get_taaCS() { }
 
-		public override int get_version() { }
+		public int get_version() { }
 
 		public void set_preTaaCS(ComputeShader value) { }
 
@@ -246,7 +246,7 @@ public static class STP
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <_StpSetupPerViewConstants>e__FixedBuffer
+		public struct <_StpSetupPerViewConstants>e__FixedBuffer
 		{
 			public float FixedElementField; //Field offset: 0x0
 
@@ -271,7 +271,7 @@ public static class STP
 	}
 
 	[GenerateHLSL(PackingRules::Exact (0), True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@02dfbe8e43de\\Runtime\\STP\\STP.cs")]
-	private enum StpSetupPerViewConstants : int
+	private enum StpSetupPerViewConstants
 	{
 		Count = 8,
 	}
@@ -301,7 +301,7 @@ public static class STP
 	private const int kMaxPerViewConfigs; //Field offset: 0x0
 	private const int kNumHistoryTextureTypes; //Field offset: 0x0
 	private const int kTotalSetupViewConstantsCount; //Field offset: 0x0
-	private static readonly Int32[] s_DebugViewIndices; //Field offset: 0x8
+	private static readonly int[] s_DebugViewIndices; //Field offset: 0x8
 	private static PerViewConfig[] s_PerViewConfigs; //Field offset: 0x10
 	private static readonly int kQualcommVendorId; //Field offset: 0x18
 
@@ -310,7 +310,7 @@ public static class STP
 		 get { } //Length: 78
 	}
 
-	public static Int32[] debugViewIndices
+	public static int[] debugViewIndices
 	{
 		 get { } //Length: 79
 	}
@@ -335,7 +335,7 @@ public static class STP
 
 	public static GUIContent[] get_debugViewDescriptions() { }
 
-	public static Int32[] get_debugViewIndices() { }
+	public static int[] get_debugViewIndices() { }
 
 	public static PerViewConfig[] get_perViewConfigs() { }
 

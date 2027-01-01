@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_629fe771dd72a72fb186 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/IGrouping`2.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Linq"sv, "interface"sv, "IGrouping"sv, "public interface IGrouping : IEnumerable<TElement>, IEnumerable"sv, ""sv, 3, -1},
-    {"System.Linq.IGrouping"sv, "property"sv, "Key"sv, "public TKey Key"sv, ""sv, 6, -1},
-    {"System.Linq.IGrouping.Key"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"System.Linq.IGrouping"sv, "method"sv, "get_Key"sv, "public TKey get_Key() { }"sv, ""sv, 11, -1},
+    {"System.Linq"sv, "interface"sv, "IGrouping`2"sv, "public interface IGrouping`2 : IEnumerable<TElement>, IEnumerable"sv, ""sv, 3, -1},
+    {"System.Linq.IGrouping`2"sv, "property"sv, "Key"sv, "public TKey Key"sv, ""sv, 6, -1},
+    {"System.Linq.IGrouping`2.Key"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
+    {"System.Linq.IGrouping`2"sv, "method"sv, "get_Key"sv, "public TKey get_Key() { }"sv, ""sv, 11, -1},
 }};
 }

@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements;
 
-internal sealed class TimeMsFunction : MulticastDelegate
+internal delegate TimeMsFunction
 {
 
-	public TimeMsFunction(object object, IntPtr method) { }
+	public TimeMsFunction(object object, nint method) { }
 
-	public override long Invoke() { }
+	public virtual long Invoke() { }
 
 }

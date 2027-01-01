@@ -19,19 +19,19 @@ public class TransferCodingHeaderValue : ICloneable
 
 	internal TransferCodingHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public ICollection<NameValueHeaderValue> get_Parameters() { }
 
 	public string get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<TransferCodingHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<TransferCodingHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out TransferCodingHeaderValue parsedValue, out Token t) { }
 

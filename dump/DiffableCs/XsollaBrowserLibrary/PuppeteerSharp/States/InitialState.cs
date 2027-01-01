@@ -5,14 +5,14 @@ internal class InitialState : State
 
 	public InitialState(StateManager stateManager) { }
 
-	public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
+	public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
 
 	private Exception InvalidOperation(string v) { }
 
-	public virtual Task KillAsync(LauncherBase p) { }
+	public override Task KillAsync(LauncherBase p) { }
 
-	public virtual Task StartAsync(LauncherBase p) { }
+	public override Task StartAsync(LauncherBase p) { }
 
-	public virtual Task WaitForExitAsync(LauncherBase p) { }
+	public override Task WaitForExitAsync(LauncherBase p) { }
 
 }

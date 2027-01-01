@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Xsolla.UserAccount"sv, "class"sv, "ModifyAttributesRequest"sv, "internal class ModifyAttributesRequest"sv, ""sv, 3, -1},
     {"Xsolla.UserAccount.ModifyAttributesRequest"sv, "field"sv, "attributes"sv, "public List<UserAttribute> attributes; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Xsolla.UserAccount.ModifyAttributesRequest"sv, "field"sv, "publisher_project_id"sv, "public int publisher_project_id; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Xsolla.UserAccount.ModifyAttributesRequest"sv, "field"sv, "removing_keys"sv, "public List<String> removing_keys; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Xsolla.UserAccount.ModifyAttributesRequest"sv, "method"sv, "ModifyAttributesRequest"sv, "public ModifyAttributesRequest(List<UserAttribute> attributes, string projectId, List<String> removingKeys) { }"sv, ""sv, 9, -1},
+    {"Xsolla.UserAccount.ModifyAttributesRequest"sv, "field"sv, "removing_keys"sv, "public List<string> removing_keys; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"Xsolla.UserAccount.ModifyAttributesRequest"sv, "method"sv, "ModifyAttributesRequest"sv, "public ModifyAttributesRequest(List<UserAttribute> attributes, string projectId, List<string> removingKeys) { }"sv, ""sv, 9, -1},
 }};
 }

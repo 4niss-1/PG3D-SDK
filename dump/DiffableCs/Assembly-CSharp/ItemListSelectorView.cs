@@ -4,23 +4,23 @@ internal sealed class ItemListSelectorView : SelectableButtonController
 {
 	[SerializeField]
 	private MiniPoolMonoBehaviour buttonsPool; //Field offset: 0x68
-	private List<ItemListSelectableButton> 丂丝丒丝丙下丏丌上; //Field offset: 0x70
-	private Dictionary<String, List`1<七丗丛丁丗与三不万>> 丒业世丐丘丑丒业丘; //Field offset: 0x78
-	private Dictionary<String, List`1<七丗丛丁丗与三不万>> 丏丈丆上丏丗丝且万; //Field offset: 0x80
+	private List<ItemListSelectableButton> 丘丕东丂丝丛一丁丟; //Field offset: 0x70
+	private Dictionary<string, List<丅万丟丂丆丙且一丂>> 专丝丟东丕七世业上; //Field offset: 0x78
+	private Dictionary<string, List<丅万丟丂丆丙且一丂>> 丁丈丈专三丅专丘三; //Field offset: 0x80
 
-	internal string 业一丄丑丄丘上世与
+	internal string 与业丑丑世丛且丑三
 	{
-		internal get { } //Length: 127
+		 get { } //Length: 127
 	}
 
 	public ItemListSelectorView() { }
 
-	private void 丅丞与丟业丞万万丈() { }
+	internal void 丂丙丗丄专丝丟下世() { }
 
-	internal string 丌下丞丅丛丌丝丅且() { }
+	internal string 丄丆七下万丌丟丂下() { }
 
-	internal void 丘丅业丅不丑丟丗丟(Dictionary<String, List`1<七丗丛丁丗与三不万>> 丘上不与丞丁且不世, string 丝下丟专且业丆丌丕) { }
+	internal void 丅丞与业世七丂万丂(Dictionary<string, List<丅万丟丂丆丙且一丂>> 东丆丈丝与丑丅丟丐, string 丅万丈万丑丝丄丛丞) { }
 
-	internal void 东一世丐业丄丁一丛() { }
+	private void 丏与丑丂与万丛下丆() { }
 
 }

@@ -21,7 +21,7 @@ internal class MeshGenerationDeferrer : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x50
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ internal class MeshGenerationDeferrer : IDisposable
 
 	public void AddMeshGenerationJob(JobHandle jobHandle) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 

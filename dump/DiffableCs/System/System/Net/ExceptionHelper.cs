@@ -5,27 +5,27 @@ internal static class ExceptionHelper
 
 	internal static NotImplementedException MethodNotImplementedException
 	{
-		internal get { } //Length: 110
+		 get { } //Length: 110
 	}
 
 	internal static NotImplementedException PropertyNotImplementedException
 	{
-		internal get { } //Length: 110
+		 get { } //Length: 110
 	}
 
 	internal static NotSupportedException PropertyNotSupportedException
 	{
-		internal get { } //Length: 110
+		 get { } //Length: 110
 	}
 
 	internal static WebException RequestAbortedException
 	{
-		internal get { } //Length: 253
+		 get { } //Length: 253
 	}
 
 	internal static WebException TimeoutException
 	{
-		internal get { } //Length: 101
+		 get { } //Length: 101
 	}
 
 	internal static NotImplementedException get_MethodNotImplementedException() { }

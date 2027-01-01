@@ -2,120 +2,120 @@ namespace RilisoftBot;
 
 internal sealed class BotAnimationEventHandler : MonoBehaviour
 {
-	public sealed class 丂下丆丝不丐万丘业 : MulticastDelegate
+	internal delegate 七丏世丒专与丅上丗
 	{
 
-		public 丂下丆丝不丐万丘业(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 七丏世丒专与丅上丗(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	public sealed class 丂专业下专丁业上丅 : MulticastDelegate
+	internal delegate 丅丄丐三且丄丟专丑
 	{
 
-		public 丂专业下专丁业上丅(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 丅丄丐三且丄丟专丑(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	public sealed class 与丈上丌七丄丕与丘 : MulticastDelegate
+	internal delegate 丆下三丗七三丙丝丐
 	{
 
-		public 与丈上丌七丄丕与丘(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 丆下三丗七三丙丝丐(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	public sealed class 丘丝丈丗业丌业丕丆 : MulticastDelegate
+	internal delegate 专丙丈丏丟丅丌丏与
 	{
 
-		public 丘丝丈丗业丌业丕丆(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 专丙丈丏丟丅丌丏与(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	public sealed class 丙丌丆与七上七丅三 : MulticastDelegate
+	internal delegate 世七丆丟万世三东丂
 	{
 
-		public 丙丌丆与七上七丅三(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 世七丆丟万世三东丂(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
 	[CompilerGenerated]
-	private 丘丝丈丗业丌业丕丆 且上丛丌七下三三丏; //Field offset: 0x20
+	private 丅丄丐三且丄丟专丑 与丐专三丛与丌东与; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丂下丆丝不丐万丘业 丝丘七丞丞专丞丄专; //Field offset: 0x28
+	private 七丏世丒专与丅上丗 下上万不世丑丗丁与; //Field offset: 0x28
 	[CompilerGenerated]
-	private 与丈上丌七丄丕与丘 丁丅丌丏丕丝丛丂世; //Field offset: 0x30
+	private 世七丆丟万世三东丂 丘万丙与丟万丕丂三; //Field offset: 0x30
 	[CompilerGenerated]
-	private 丙丌丆与七上七丅三 东丟丛丕丞专东丌不; //Field offset: 0x38
+	private 丆下三丗七三丙丝丐 与丝丝丁丆丞下专与; //Field offset: 0x38
 	[CompilerGenerated]
-	private 丂专业下专丁业上丅 丌丅丈丂东丛丑且丑; //Field offset: 0x40
+	private 专丙丈丏丟丅丌丏与 丈与丅一且丄丒且丕; //Field offset: 0x40
 
-	internal event 与丈上丌七丄丕与丘 丁丅丌丏丕丝丛丂世
+	internal event 专丙丈丏丟丅丌丏与 丈与丅一且丄丒且丕
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event 丂专业下专丁业上丅 丌丅丈丂东丛丑且丑
+	internal event 七丏世丒专与丅上丗 下上万不世丑丗丁与
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event 丘丝丈丗业丌业丕丆 且上丛丌七下三三丏
+	internal event 丅丄丐三且丄丟专丑 与丐专三丛与丌东与
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event 丙丌丆与七上七丅三 东丟丛丕丞专东丌不
+	internal event 丆下三丗七三丙丝丐 与丝丝丁丆丞下专与
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event 丂下丆丝不丐万丘业 丝丘七丞丞专丞丄专
+	internal event 世七丆丟万世三东丂 丘万丙与丟万丕丂三
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public BotAnimationEventHandler() { }
@@ -131,33 +131,33 @@ internal sealed class BotAnimationEventHandler : MonoBehaviour
 	private void OnPlayAttackSound() { }
 
 	[CompilerGenerated]
-	internal void 与业丒丂丑不丄丛与(丂专业下专丁业上丅 丒丂丐丘丂三丅丐丕) { }
+	internal void 丄丛丝七丙丌丕上丙(丆下三丗七三丙丝丐 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丒丒世丌丘丒丆一丄(丂下丆丝不丐万丘业 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅丂丟丛一业不丒丐(七丏世丒专与丅上丗 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 专丂且且丗丄丁丕东(丙丌丆与七上七丅三 丒丂丐丘丂三丅丐丕) { }
+	internal void 丆丟丄世丙万业业丆(专丙丈丏丟丅丌丏与 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 且世丝世七丙世且东(丂下丆丝不丐万丘业 丒丂丐丘丂三丅丐丕) { }
+	internal void 三丂丆丈专丝与丞世(丅丄丐三且丄丟专丑 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 世丒丕一丅三专一东(丙丌丆与七上七丅三 丒丂丐丘丂三丅丐丕) { }
+	internal void 三上丝三下丝一丅且(丅丄丐三且丄丟专丑 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 业丕丁上丘业丙世丒(丘丝丈丗业丌业丕丆 丒丂丐丘丂三丅丐丕) { }
+	internal void 丘万专三丞丈且丐万(丆下三丗七三丙丝丐 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丛万丂丌不不丌上丙(与丈上丌七丄丕与丘 丒丂丐丘丂三丅丐丕) { }
+	internal void 丙下丅丅世丘丗下丆(专丙丈丏丟丅丌丏与 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丝东丞丌丗丒与与世(丘丝丈丗业丌业丕丆 丒丂丐丘丂三丅丐丕) { }
+	internal void 丛丆丅一世且与下丛(世七丆丟万世三东丂 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丞七丌丐与丛丄丂丅(丂专业下专丁业上丅 丒丂丐丘丂三丅丐丕) { }
+	internal void 丝丝丞不丂三丞丝丆(七丏世丒专与丅上丗 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丞且丐丌丑丛上丌与(与丈上丌七丄丕与丘 丒丂丐丘丂三丅丐丕) { }
+	internal void 丞丄丌一三与丌东丑(世七丆丟万世三东丂 丁丗世下七丒丑丏丒) { }
 
 }

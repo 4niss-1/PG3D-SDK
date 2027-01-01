@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/RangePo
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Xml.Schema"sv, "struct"sv, "RangePositionInfo"sv, "internal struct RangePositionInfo"sv, ""sv, 3, -1},
     {"System.Xml.Schema.RangePositionInfo"sv, "field"sv, "curpos"sv, "public BitSet curpos; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Xml.Schema.RangePositionInfo"sv, "field"sv, "rangeCounters"sv, "public Decimal[] rangeCounters; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Xml.Schema.RangePositionInfo"sv, "field"sv, "rangeCounters"sv, "public decimal[] rangeCounters; //Field offset: 0x8"sv, ""sv, 6, 8},
 }};
 }

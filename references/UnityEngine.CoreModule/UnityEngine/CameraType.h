@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_74476ea437755d46405b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/CameraType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "CameraType"sv, "public enum CameraType : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "CameraType"sv, "public enum CameraType"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.CameraType"sv, "enum_value"sv, "Game"sv, "Game = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.CameraType"sv, "enum_value"sv, "SceneView"sv, "SceneView = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.CameraType"sv, "enum_value"sv, "Preview"sv, "Preview = 4,"sv, ""sv, 8, -1},

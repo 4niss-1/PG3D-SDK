@@ -11,13 +11,13 @@ public class CustomTrackedObjectAttribute : Attribute
 	internal Type ObjectType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool SupportsInheritedTypes
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public CustomTrackedObjectAttribute(Type type, bool supportsInheritedTypes) { }

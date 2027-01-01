@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamNetworkingUtils.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
     {"Steamworks"sv, "class"sv, "SteamNetworkingUtils"sv, "public static class SteamNetworkingUtils"sv, ""sv, 3, -1},
-    {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "AllocateMessage"sv, "public static IntPtr AllocateMessage(int cbAllocateBuffer) { }"sv, ""sv, 6, -1},
+    {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "AllocateMessage"sv, "public static nint AllocateMessage(int cbAllocateBuffer) { }"sv, ""sv, 6, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "CheckPingDataUpToDate"sv, "public static bool CheckPingDataUpToDate(float flMaxAgeSeconds) { }"sv, ""sv, 8, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "ConvertPingLocationToString"sv, "public static void ConvertPingLocationToString(ref SteamNetworkPingLocation_t location, out string pszBuf, int cchBufSize) { }"sv, ""sv, 10, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "EstimatePingTimeBetweenTwoLocations"sv, "public static int EstimatePingTimeBetweenTwoLocations(ref SteamNetworkPingLocation_t location1, ref SteamNetworkPingLocation_t location2) { }"sv, ""sv, 12, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "EstimatePingTimeFromLocalHost"sv, "public static int EstimatePingTimeFromLocalHost(ref SteamNetworkPingLocation_t remoteLocation) { }"sv, ""sv, 14, -1},
-    {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "GetConfigValue"sv, "public static ESteamNetworkingGetConfigValueResult GetConfigValue(ESteamNetworkingConfigValue eValue, ESteamNetworkingConfigScope eScopeType, IntPtr scopeObj, out ESteamNetworkingConfigDataType pOutDataType, IntPtr pResult, ref ulong cbResult) { }"sv, ""sv, 16, -1},
+    {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "GetConfigValue"sv, "public static ESteamNetworkingGetConfigValueResult GetConfigValue(ESteamNetworkingConfigValue eValue, ESteamNetworkingConfigScope eScopeType, nint scopeObj, out ESteamNetworkingConfigDataType pOutDataType, nint pResult, ref ulong cbResult) { }"sv, ""sv, 16, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "GetConfigValueInfo"sv, "public static string GetConfigValueInfo(ESteamNetworkingConfigValue eValue, out ESteamNetworkingConfigDataType pOutDataType, out ESteamNetworkingConfigScope pOutScope) { }"sv, ""sv, 18, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "GetDirectPingToPOP"sv, "public static int GetDirectPingToPOP(SteamNetworkingPOPID popID) { }"sv, ""sv, 20, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "GetIPv4FakeIPType"sv, "public static ESteamNetworkingFakeIPType GetIPv4FakeIPType(uint nIPv4) { }"sv, ""sv, 22, -1},
@@ -29,7 +29,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "IsFakeIPv4"sv, "public static bool IsFakeIPv4(uint nIPv4) { }"sv, ""sv, 40, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "IterateGenericEditableConfigValues"sv, "public static ESteamNetworkingConfigValue IterateGenericEditableConfigValues(ESteamNetworkingConfigValue eCurrent, bool bEnumerateDevVars) { }"sv, ""sv, 42, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "ParsePingLocationString"sv, "public static bool ParsePingLocationString(string pszString, out SteamNetworkPingLocation_t result) { }"sv, ""sv, 44, -1},
-    {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "SetConfigValue"sv, "public static bool SetConfigValue(ESteamNetworkingConfigValue eValue, ESteamNetworkingConfigScope eScopeType, IntPtr scopeObj, ESteamNetworkingConfigDataType eDataType, IntPtr pArg) { }"sv, ""sv, 46, -1},
+    {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "SetConfigValue"sv, "public static bool SetConfigValue(ESteamNetworkingConfigValue eValue, ESteamNetworkingConfigScope eScopeType, nint scopeObj, ESteamNetworkingConfigDataType eDataType, nint pArg) { }"sv, ""sv, 46, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "SetDebugOutputFunction"sv, "public static void SetDebugOutputFunction(ESteamNetworkingSocketsDebugOutputType eDetailLevel, FSteamNetworkingSocketsDebugOutput pfnFunc) { }"sv, ""sv, 48, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "SteamNetworkingIdentity_ParseString"sv, "public static bool SteamNetworkingIdentity_ParseString(out SteamNetworkingIdentity pIdentity, string pszStr) { }"sv, ""sv, 50, -1},
     {"Steamworks.SteamNetworkingUtils"sv, "method"sv, "SteamNetworkingIdentity_ToString"sv, "public static void SteamNetworkingIdentity_ToString(ref SteamNetworkingIdentity identity, out string buf, uint cbBuf) { }"sv, ""sv, 52, -1},

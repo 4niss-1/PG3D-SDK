@@ -8,8 +8,8 @@ public class Tables1kGcmExponentiator : IGcmExponentiator
 
 	private void EnsureAvailable(int bit) { }
 
-	public override void ExponentiateX(long pow, Byte[] output) { }
+	public void ExponentiateX(long pow, byte[] output) { }
 
-	public override void Init(Byte[] x) { }
+	public void Init(byte[] x) { }
 
 }

@@ -48,30 +48,30 @@ internal class ProcessInfo
 	[CompilerGenerated]
 	private readonly Nullable<DateTimeOffset> <BootTime>k__BackingField; //Field offset: 0x28
 	private Task _preciseAppStartupTask; //Field offset: 0x40
-	private Nullable<Int32> _id; //Field offset: 0x48
+	private Nullable<int> _id; //Field offset: 0x48
 
 	internal Nullable<DateTimeOffset> BootTime
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	private Task PreciseAppStartupTask
 	{
-		private set { } //Length: 47
+		 set { } //Length: 47
 	}
 
 	internal Nullable<DateTimeOffset> StartupTime
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 21
+		 get { } //Length: 21
 		[CompilerGenerated]
 		private set { } //Length: 18
 	}
 
 	internal ProcessInfo(SentryOptions options, Func<DateTimeOffset> findPreciseStartupTime = null) { }
 
-	public Nullable<Boolean> ApplicationIsActivated(SentryOptions options) { }
+	public Nullable<bool> ApplicationIsActivated(SentryOptions options) { }
 
 	[CompilerGenerated]
 	internal Nullable<DateTimeOffset> get_BootTime() { }
@@ -79,15 +79,15 @@ internal class ProcessInfo
 	[CompilerGenerated]
 	internal Nullable<DateTimeOffset> get_StartupTime() { }
 
-	private Nullable<Int32> GetCurrentProcessId(SentryOptions options) { }
+	private Nullable<int> GetCurrentProcessId(SentryOptions options) { }
 
-	private static IntPtr GetForegroundWindow() { }
+	private static nint GetForegroundWindow() { }
 
-	public Nullable<Int32> GetId(SentryOptions options) { }
+	public Nullable<int> GetId(SentryOptions options) { }
 
 	private static DateTimeOffset GetStartupTime() { }
 
-	private static int GetWindowThreadProcessId(IntPtr handle, out int processId) { }
+	private static int GetWindowThreadProcessId(nint handle, out int processId) { }
 
 	private void set_PreciseAppStartupTask(Task value) { }
 

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine"sv, "class"sv, "AndroidJavaClass"sv, "public class AndroidJavaClass : AndroidJavaObject"sv, ""sv, 3, -1},
     {"UnityEngine.AndroidJavaClass"sv, "method"sv, "_AndroidJavaClass"sv, "private void _AndroidJavaClass(string className) { }"sv, ""sv, 6, -1},
     {"UnityEngine.AndroidJavaClass"sv, "method"sv, "AndroidJavaClass"sv, "public AndroidJavaClass(string className) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.AndroidJavaClass"sv, "method"sv, "AndroidJavaClass"sv, "internal AndroidJavaClass(IntPtr jclass) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.AndroidJavaClass"sv, "method"sv, "AndroidJavaClass"sv, "internal AndroidJavaClass(nint jclass) { }"sv, ""sv, 10, -1},
 }};
 }

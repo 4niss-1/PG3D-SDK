@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"ShopWeaponSkinView"sv, "field"sv, "_skinItemTexture"sv, "private UITextureMasked _skinItemTexture; //Field offset: 0x100"sv, "[SerializeField]"sv, 6, 256},
     {"ShopWeaponSkinView"sv, "field"sv, "bgTexture"sv, "private UITextureMasked bgTexture; //Field offset: 0x108"sv, "[SerializeField]"sv, 8, 264},
     {"ShopWeaponSkinView"sv, "method"sv, "ShopWeaponSkinView"sv, "public ShopWeaponSkinView() { }"sv, ""sv, 10, -1},
-    {"ShopWeaponSkinView"sv, "method"sv, "三丟丕丌三丕丘丟丌"sv, "internal virtual bool 三丟丕丌三丕丘丟丌(一丟丙与丝丛不丈且 业万丑丕与不丆丒丈) { }"sv, ""sv, 12, -1},
-    {"ShopWeaponSkinView"sv, "method"sv, "下丆丆专业丏丞丅上"sv, "private void 下丆丆专业丏丞丅上(七丌万不七丕丌且丈 世七不世丕三丐世丐) { }"sv, ""sv, 14, -1},
-    {"ShopWeaponSkinView"sv, "method"sv, "丛一丈与万丝三丗丝"sv, "protected virtual void 丛一丈与万丝三丗丝(GameObject 世丑丒丛丈三丈丅专) { }"sv, ""sv, 16, -1},
-    {"ShopWeaponSkinView"sv, "method"sv, "东上丅丐丙丘七万丐"sv, "internal virtual 丘东丏不丟七丌一一 东上丅丐丙丘七万丐() { }"sv, ""sv, 18, -1},
+    {"ShopWeaponSkinView"sv, "method"sv, "丏七丒丛丂丄丈三丂"sv, "internal override bool 丏七丒丛丂丄丈三丂(下丅上丐丆丁丄丒丗 丄丘下东专丁丏丝丈) { }"sv, ""sv, 12, -1},
+    {"ShopWeaponSkinView"sv, "method"sv, "丐世与丒下且一丁丅"sv, "private void 丐世与丒下且一丁丅(丑丘东丒世丑丑下丗 丌丙丛专丒专不东丛) { }"sv, ""sv, 14, -1},
+    {"ShopWeaponSkinView"sv, "method"sv, "且丛丄丘下丛下万业"sv, "internal override 丕万丑丗丏丟万东丟 且丛丄丘下丛下万业() { }"sv, ""sv, 16, -1},
+    {"ShopWeaponSkinView"sv, "method"sv, "丟丐丄不丛丂丒丅世"sv, "protected override void 丟丐丄不丛丂丒丅世(GameObject 丕七与丙丐丁丙丈丑) { }"sv, ""sv, 18, -1},
 }};
 }

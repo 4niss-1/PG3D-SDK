@@ -6,16 +6,16 @@ public class XmlUrlResolver : XmlResolver
 	private struct <GetEntityAsync>d__15 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Object> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<object> <>t__builder; //Field offset: 0x8
 		public Type ofObjectToReturn; //Field offset: 0x20
 		public Uri absoluteUri; //Field offset: 0x28
 		public XmlUrlResolver <>4__this; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<Stream> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -26,18 +26,18 @@ public class XmlUrlResolver : XmlResolver
 
 	private static XmlDownloadManager DownloadManager
 	{
-		private get { } //Length: 216
+		 get { } //Length: 216
 	}
 
 	public XmlUrlResolver() { }
 
 	private static XmlDownloadManager get_DownloadManager() { }
 
-	public virtual object GetEntity(Uri absoluteUri, string role, Type ofObjectToReturn) { }
+	public override object GetEntity(Uri absoluteUri, string role, Type ofObjectToReturn) { }
 
 	[AsyncStateMachine(typeof(<GetEntityAsync>d__15))]
-	public virtual Task<Object> GetEntityAsync(Uri absoluteUri, string role, Type ofObjectToReturn) { }
+	public override Task<object> GetEntityAsync(Uri absoluteUri, string role, Type ofObjectToReturn) { }
 
-	public virtual Uri ResolveUri(Uri baseUri, string relativeUri) { }
+	public override Uri ResolveUri(Uri baseUri, string relativeUri) { }
 
 }

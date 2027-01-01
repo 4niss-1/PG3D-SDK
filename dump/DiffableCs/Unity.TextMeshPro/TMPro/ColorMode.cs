@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum ColorMode : int
+public enum ColorMode
 {
 	Single = 0,
 	HorizontalGradient = 1,

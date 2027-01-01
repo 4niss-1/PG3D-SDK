@@ -11,14 +11,14 @@ public class UIKitButtonColorApplier : MonoBehaviour
 
 	public UIKitButtonColorApplier() { }
 
-	public void Apply(UIKitButtonColorSettings 丛万下三丐且专丂丆) { }
+	public void Apply(UIKitButtonColorSettings 世丙丂丟丂丂丌七专) { }
 
 	private void OnEnable() { }
 
-	public void SetColor(int 丄三东丂丘丅丅丄一) { }
+	public void SetColor(int 丒丐丑万丝丗七丕丑) { }
 
-	public void SetDisabled(bool 万下丁丁万丁万丄丄) { }
+	public void SetDisabled(bool 丂三七丑不且丕七丁) { }
 
-	private void 与东世三与丞丒三东() { }
+	private void 与丟上丒丕丝世不丞() { }
 
 }

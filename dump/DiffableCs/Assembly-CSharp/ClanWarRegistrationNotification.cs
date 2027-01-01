@@ -3,7 +3,7 @@
 internal sealed class ClanWarRegistrationNotification : BannerWindow
 {
 	[CompilerGenerated]
-	private static Action 东下七丑不一七一丞; //Field offset: 0x0
+	private static Action 世丐丈丅丆万业丟丘; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _regButton; //Field offset: 0x1A0
 	[SerializeField]
@@ -14,40 +14,40 @@ internal sealed class ClanWarRegistrationNotification : BannerWindow
 	private GameObject _coin; //Field offset: 0x1B8
 	[SerializeField]
 	private UILabel _price; //Field offset: 0x1C0
-	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x1C8
+	private IDisposable 上专上丗丄一世丞专; //Field offset: 0x1C8
 
-	internal static event Action 东下七丑不一七一丞
+	internal static event Action 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public ClanWarRegistrationNotification() { }
 
-	public virtual void HideSelf() { }
+	public override void HideSelf() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_Hide() { }
 
 	public void U_Registration() { }
 
-	[CompilerGenerated]
-	internal static void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 一不丙丛丛丛丝丙业() { }
+
+	private void 丏丄丞东三丒丌丘一() { }
 
 	[CompilerGenerated]
-	internal static void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丝丘丏丛与丐丛一(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丄丏且七下万万丈不() { }
+	internal static bool 东下东且世专东不丂() { }
 
-	private void 丘丗与专丑上不东不() { }
-
-	internal static bool 丝万且东三丆丕下丙() { }
+	[CompilerGenerated]
+	internal static void 丞丟丈万且专丗丟丐(Action 丁丗世下七丒丑丏丒) { }
 
 }

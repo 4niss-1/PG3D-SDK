@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum IOControlCode : long
+public enum IOControlCode
 {
 	AsyncIO = 2147772029,
 	NonBlockingIO = 2147772030,

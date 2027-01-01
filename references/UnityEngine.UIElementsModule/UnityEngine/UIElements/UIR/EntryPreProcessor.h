@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/EntryPreProcessor.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.UIElements.UIR"sv, "class"sv, "EntryPreProcessor"sv, "internal class EntryPreProcessor"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UIR.EntryPreProcessor"sv, "struct"sv, "AllocSize"sv, "internal struct AllocSize"sv, ""sv, 5, -1},
+    {"UnityEngine.UIElements.UIR.EntryPreProcessor"sv, "struct"sv, "AllocSize"sv, "public struct AllocSize"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UIR.EntryPreProcessor.AllocSize"sv, "field"sv, "vertexCount"sv, "public int vertexCount; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.UIElements.UIR.EntryPreProcessor.AllocSize"sv, "field"sv, "indexCount"sv, "public int indexCount; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"UnityEngine.UIElements.UIR.EntryPreProcessor"sv, "field"sv, "m_ChildrenIndex"sv, "private int m_ChildrenIndex; //Field offset: 0x10"sv, ""sv, 12, 16},

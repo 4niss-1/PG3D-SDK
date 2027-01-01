@@ -3,69 +3,69 @@
 public class CraftNewItemWindowController : BaseWindowController
 {
 	[CompilerGenerated]
-	private sealed class 丅丗丙丗专丘三下丕
+	private sealed class 丂专万且丁七专专与
 	{
 		public string itemId; //Field offset: 0x10
 		public CategoryNames category; //Field offset: 0x18
 		public Texture texture; //Field offset: 0x20
 
-		public 丅丗丙丗专丘三下丕() { }
+		public 丂专万且丁七专专与() { }
 
-		internal void 丛丅东丟丙丕丅且丄(ParticleSystem p) { }
+		internal void 丙丅丌丆世世丘七业(ParticleSystem p) { }
 
-		internal void 丟专业业丏不三丙七(UILabel l) { }
+		internal void 丝专丞东丛专丘丕七(UILabel l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万下丆丟丙七专丁一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈下丙丕丆上世丕上
+	{
+		public 下丅上丐丆丁丄丒丗 itemBase; //Field offset: 0x10
+		public Texture texture; //Field offset: 0x18
+
+		public 丈下丙丕丆上世丕上() { }
+
+		internal void 丙丅丌丆世世丘七业(ParticleSystem p) { }
+
+		internal void 丝专丞东丛专丘丕七(UILabel l) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐丄丆丅万上丝万与 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float delay; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万下丆丟丙七专丁一(int <>1__state) { }
+		public 丐丄丆丅万上丝万与(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-	}
-
-	[CompilerGenerated]
-	private sealed class 上东下七上丛丏一东
-	{
-		public 一丟丙与丝丛不丈且 itemBase; //Field offset: 0x10
-		public Texture texture; //Field offset: 0x18
-
-		public 上东下七上丛丏一东() { }
-
-		internal void 丛丅东丟丙丕丅且丄(ParticleSystem p) { }
-
-		internal void 丟专业业丏不三丙七(UILabel l) { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -78,15 +78,15 @@ public class CraftNewItemWindowController : BaseWindowController
 
 	public CraftNewItemWindowController() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public void Setup(string 丅丅丈东三丈且东世, CategoryNames 丌丌下一丒不丒丌业) { }
+	public void Setup(string 丘专丙丟丌下丝丈丂, CategoryNames 万下专三丟丗与丒丗) { }
 
-	[IteratorStateMachine(typeof(万下丆丟丙七专丁一))]
-	private IEnumerator 下丌丑丌丅专且专丒(float 世专丏丘丌下业与丄) { }
+	internal void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 且丑丕丙万丝丑七丄) { }
 
-	internal static CraftNewItemWindowController 下丘丕万丕丒丁丏三(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业, Transform 上丈丛丕丙三丆下丙, string 世丗丈三丒七丛丕下, int 丒丑三且下万丂三丆 = 100500) { }
+	[IteratorStateMachine(typeof(丐丄丆丅万上丝万与))]
+	private IEnumerator 下丆丟丏丞丈与一丁(float 东丄三丑丁丁丌丏丙) { }
 
-	internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }
+	internal static CraftNewItemWindowController 丛丅丅下丆丐丆业丆(下丅上丐丆丁丄丒丗 且丑丕丙万丝丑七丄, Transform 丄丝丑东丞丆丈不丞, string 业丘丁且丝不丂上丟, int 丆丂且上一丘丒万丂 = 100500) { }
 
 }

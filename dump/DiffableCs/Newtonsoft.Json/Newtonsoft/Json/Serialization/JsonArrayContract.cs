@@ -11,9 +11,9 @@ public class JsonArrayContract : JsonContainerContract
 	private readonly Type _genericCollectionDefinitionType; //Field offset: 0xD0
 	private Type _genericWrapperType; //Field offset: 0xD8
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private ObjectConstructor<Object> _genericWrapperCreator; //Field offset: 0xE0
+	private ObjectConstructor<object> _genericWrapperCreator; //Field offset: 0xE0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Func<Object> _genericTemporaryCollectionCreator; //Field offset: 0xE8
+	private Func<object> _genericTemporaryCollectionCreator; //Field offset: 0xE8
 	[CompilerGenerated]
 	private readonly bool <IsArray>k__BackingField; //Field offset: 0xF0
 	[CompilerGenerated]
@@ -22,16 +22,16 @@ public class JsonArrayContract : JsonContainerContract
 	private bool <CanDeserialize>k__BackingField; //Field offset: 0xF2
 	private readonly ConstructorInfo _parameterizedConstructor; //Field offset: 0xF8
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private ObjectConstructor<Object> _parameterizedCreator; //Field offset: 0x100
+	private ObjectConstructor<object> _parameterizedCreator; //Field offset: 0x100
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private ObjectConstructor<Object> _overrideCreator; //Field offset: 0x108
+	private ObjectConstructor<object> _overrideCreator; //Field offset: 0x108
 	[CompilerGenerated]
 	private bool <HasParameterizedCreator>k__BackingField; //Field offset: 0x110
 
 	internal bool CanDeserialize
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -52,13 +52,13 @@ public class JsonArrayContract : JsonContainerContract
 
 	internal bool HasParameterizedCreatorInternal
 	{
-		internal get { } //Length: 110
+		 get { } //Length: 110
 	}
 
 	internal bool IsArray
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public bool IsMultidimensionalArray
@@ -68,22 +68,22 @@ public class JsonArrayContract : JsonContainerContract
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public ObjectConstructor<Object> OverrideCreator
+	public ObjectConstructor<object> OverrideCreator
 	{
 		 get { } //Length: 8
 		 set { } //Length: 41
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	internal ObjectConstructor<Object> ParameterizedCreator
+	internal ObjectConstructor<object> ParameterizedCreator
 	{
-		internal get { } //Length: 221
+		 get { } //Length: 221
 	}
 
 	internal bool ShouldCreateWrapper
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[NullableContext(1)]
@@ -112,9 +112,9 @@ public class JsonArrayContract : JsonContainerContract
 	[CompilerGenerated]
 	public bool get_IsMultidimensionalArray() { }
 
-	public ObjectConstructor<Object> get_OverrideCreator() { }
+	public ObjectConstructor<object> get_OverrideCreator() { }
 
-	internal ObjectConstructor<Object> get_ParameterizedCreator() { }
+	internal ObjectConstructor<object> get_ParameterizedCreator() { }
 
 	[CompilerGenerated]
 	internal bool get_ShouldCreateWrapper() { }
@@ -125,7 +125,7 @@ public class JsonArrayContract : JsonContainerContract
 	[CompilerGenerated]
 	public void set_HasParameterizedCreator(bool value) { }
 
-	public void set_OverrideCreator(ObjectConstructor<Object> value) { }
+	public void set_OverrideCreator(ObjectConstructor<object> value) { }
 
 	[NullableContext(1)]
 	private void StoreFSharpListCreatorIfNecessary(Type underlyingType) { }

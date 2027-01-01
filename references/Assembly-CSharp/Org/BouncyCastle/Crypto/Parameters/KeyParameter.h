@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Parameters/KeyParameter.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "KeyParameter"sv, "public class KeyParameter : ICipherParameters"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.KeyParameter"sv, "field"sv, "key"sv, "private readonly Byte[] key; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Parameters.KeyParameter"sv, "method"sv, "KeyParameter"sv, "public KeyParameter(Byte[] key) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.KeyParameter"sv, "method"sv, "KeyParameter"sv, "public KeyParameter(Byte[] key, int keyOff, int keyLen) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.KeyParameter"sv, "method"sv, "GetKey"sv, "public Byte[] GetKey() { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.KeyParameter"sv, "field"sv, "key"sv, "private readonly byte[] key; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Org.BouncyCastle.Crypto.Parameters.KeyParameter"sv, "method"sv, "KeyParameter"sv, "public KeyParameter(byte[] key) { }"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.KeyParameter"sv, "method"sv, "KeyParameter"sv, "public KeyParameter(byte[] key, int keyOff, int keyLen) { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.KeyParameter"sv, "method"sv, "GetKey"sv, "public byte[] GetKey() { }"sv, ""sv, 11, -1},
 }};
 }

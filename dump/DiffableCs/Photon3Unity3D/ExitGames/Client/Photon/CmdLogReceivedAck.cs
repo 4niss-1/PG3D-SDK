@@ -6,6 +6,6 @@ internal class CmdLogReceivedAck : CmdLogItem
 
 	public CmdLogReceivedAck(NCommand command, int timeInt, int rtt, int variance) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

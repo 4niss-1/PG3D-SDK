@@ -32,7 +32,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -41,7 +41,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -50,7 +50,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -59,7 +59,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"Alternate"})]
@@ -68,7 +68,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"Primary"})]
@@ -77,7 +77,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -86,7 +86,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"primary2DAxisClicked"})]
@@ -95,7 +95,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"primary2DAxisTouch"})]
@@ -104,7 +104,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -113,7 +113,7 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -122,12 +122,12 @@ public class OpenVROculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public OpenVROculusTouchController() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public Vector3Control get_deviceAngularVelocity() { }

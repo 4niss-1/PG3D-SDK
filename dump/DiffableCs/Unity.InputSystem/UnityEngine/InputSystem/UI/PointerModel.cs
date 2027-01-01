@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.UI;
 
 internal struct PointerModel
 {
-	internal struct ButtonState
+	public struct ButtonState
 	{
 		private bool m_IsPressed; //Field offset: 0x0
 		private FramePressState m_FramePressState; //Field offset: 0x4

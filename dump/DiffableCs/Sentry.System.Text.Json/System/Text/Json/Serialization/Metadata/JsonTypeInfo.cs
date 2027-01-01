@@ -9,17 +9,17 @@ internal abstract class JsonTypeInfo
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<String, JsonPropertyInfo>, Int32> <>9__201_0; //Field offset: 0x8
-		public static Action<Object> <>9__206_0; //Field offset: 0x10
-		public static Action<Object> <>9__206_1; //Field offset: 0x18
-		public static Action<Object> <>9__206_2; //Field offset: 0x20
-		public static Action<Object> <>9__206_3; //Field offset: 0x28
+		public static Func<KeyValuePair<string, JsonPropertyInfo>, int> <>9__201_0; //Field offset: 0x8
+		public static Action<object> <>9__206_0; //Field offset: 0x10
+		public static Action<object> <>9__206_1; //Field offset: 0x18
+		public static Action<object> <>9__206_2; //Field offset: 0x20
+		public static Action<object> <>9__206_3; //Field offset: 0x28
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int <ConfigureProperties>b__201_0(KeyValuePair<String, JsonPropertyInfo> propInfo) { }
+		internal int <ConfigureProperties>b__201_0(KeyValuePair<string, JsonPropertyInfo> propInfo) { }
 
 		internal void <MapInterfaceTypesToCallbacks>b__206_0(object obj) { }
 
@@ -31,20 +31,20 @@ internal abstract class JsonTypeInfo
 
 	}
 
-	private enum ConfigurationState : byte
+	private enum ConfigurationState
 	{
 		NotConfigured = 0,
 		Configuring = 1,
 		Configured = 2,
 	}
 
-	public sealed class JsonPropertyInfoList : ConfigurationList<JsonPropertyInfo>
+	internal sealed class JsonPropertyInfoList
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<JsonPropertyInfo, Int32> <>9__6_0; //Field offset: 0x8
+			public static Func<JsonPropertyInfo, int> <>9__6_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -56,7 +56,7 @@ internal abstract class JsonTypeInfo
 
 		private readonly JsonTypeInfo _jsonTypeInfo; //Field offset: 0x18
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 52
 		}
@@ -65,22 +65,22 @@ internal abstract class JsonTypeInfo
 
 		public void AddPropertyWithConflictResolution(JsonPropertyInfo jsonPropertyInfo, ref PropertyHierarchyResolutionState state) { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		protected virtual void OnCollectionModifying() { }
+		protected override void OnCollectionModifying() { }
 
 		public void SortProperties() { }
 
-		protected virtual void ValidateAddedValue(JsonPropertyInfo item) { }
+		protected override void ValidateAddedValue(JsonPropertyInfo item) { }
 
 	}
 
-	public sealed class ParameterizedConstructorDelegate : MulticastDelegate
+	internal delegate ParameterizedConstructorDelegate`5
 	{
 
-		public ParameterizedConstructorDelegate`5(object object, IntPtr method) { }
+		public ParameterizedConstructorDelegate`5(object object, nint method) { }
 
-		public override T Invoke(TArg0 arg0, TArg1 arg1, TArg2 arg2, TArg3 arg3) { }
+		public virtual T Invoke(TArg0 arg0, TArg1 arg1, TArg2 arg2, TArg3 arg3) { }
 
 	}
 
@@ -105,7 +105,7 @@ internal abstract class JsonTypeInfo
 
 		public ParameterLookupKey(string name, Type type) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		[CompilerGenerated]
 		public string get_Name() { }
@@ -113,7 +113,7 @@ internal abstract class JsonTypeInfo
 		[CompilerGenerated]
 		public Type get_Type() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
@@ -153,11 +153,11 @@ internal abstract class JsonTypeInfo
 
 	[IsByRefLike]
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	public struct PropertyHierarchyResolutionState
+	internal struct PropertyHierarchyResolutionState
 	{
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {null, "index"})]
-		public Dictionary<String, ValueTuple`2<JsonPropertyInfo, Int32>> AddedProperties; //Field offset: 0x0
-		public Dictionary<String, JsonPropertyInfo> IgnoredProperties; //Field offset: 0x8
+		public Dictionary<string, ValueTuple<JsonPropertyInfo, int>> AddedProperties; //Field offset: 0x0
+		public Dictionary<string, JsonPropertyInfo> IgnoredProperties; //Field offset: 0x8
 		public bool IsPropertyOrderSpecified; //Field offset: 0x10
 
 		public PropertyHierarchyResolutionState(JsonSerializerOptions options) { }
@@ -173,18 +173,18 @@ internal abstract class JsonTypeInfo
 	private JsonPropertyDictionary<JsonPropertyInfo> <PropertyCache>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private int <NumberOfRequiredProperties>k__BackingField; //Field offset: 0x28
-	private Action<Object> _onSerializing; //Field offset: 0x30
-	private Action<Object> _onSerialized; //Field offset: 0x38
-	private Action<Object> _onDeserializing; //Field offset: 0x40
-	private Action<Object> _onDeserialized; //Field offset: 0x48
-	 Func<Object> _createObject; //Field offset: 0x50
+	private Action<object> _onSerializing; //Field offset: 0x30
+	private Action<object> _onSerialized; //Field offset: 0x38
+	private Action<object> _onDeserializing; //Field offset: 0x40
+	private Action<object> _onDeserialized; //Field offset: 0x48
+	private protected Func<object> _createObject; //Field offset: 0x50
 	[CompilerGenerated]
-	private Func<Object> <CreateObjectForExtensionDataProperty>k__BackingField; //Field offset: 0x58
+	private Func<object> <CreateObjectForExtensionDataProperty>k__BackingField; //Field offset: 0x58
 	private Func<JsonSerializerContext, JsonPropertyInfo[]> _sourceGenDelayedPropertyInitializer; //Field offset: 0x60
 	private JsonPropertyInfoList _properties; //Field offset: 0x68
 	[CompilerGenerated]
 	private bool <IsReadOnly>k__BackingField; //Field offset: 0x70
-	 JsonPolymorphismOptions _polymorphismOptions; //Field offset: 0x78
+	private protected JsonPolymorphismOptions _polymorphismOptions; //Field offset: 0x78
 	[CompilerGenerated]
 	private object <CreateObjectWithArgs>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
@@ -235,19 +235,19 @@ internal abstract class JsonTypeInfo
 	internal object AddMethodDelegate
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	internal JsonTypeInfo AncestorPolymorphicType
 	{
-		internal get { } //Length: 91
+		 get { } //Length: 91
 	}
 
 	internal bool CanUseSerializeHandler
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -261,48 +261,48 @@ internal abstract class JsonTypeInfo
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Func<Object> CreateObject
+	public Func<object> CreateObject
 	{
 		 get { } //Length: 5
 		 set { } //Length: 20
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	internal Func<Object> CreateObjectForExtensionDataProperty
+	internal Func<object> CreateObjectForExtensionDataProperty
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal object CreateObjectWithArgs
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 16
+		 set { } //Length: 16
 	}
 
 	private JsonUnmappedMemberHandling EffectiveUnmappedMemberHandling
 	{
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal Type ElementType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	internal JsonTypeInfo ElementTypeInfo
 	{
-		internal get { } //Length: 64
-		internal set { } //Length: 19
+		 get { } //Length: 64
+		 set { } //Length: 19
 	}
 
 	internal JsonPropertyInfo ExtensionDataProperty
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -310,33 +310,33 @@ internal abstract class JsonTypeInfo
 	internal bool HasSerializeHandler
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 7
+		private protected set { } //Length: 7
 	}
 
 	private bool IsCompatibleWithCurrentOptions
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal bool IsConfigured
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	internal bool IsCustomized
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public private bool IsReadOnly
+	public bool IsReadOnly
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -347,17 +347,17 @@ internal abstract class JsonTypeInfo
 	internal Type KeyType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	internal JsonTypeInfo KeyTypeInfo
 	{
-		internal get { } //Length: 64
-		internal set { } //Length: 19
+		 get { } //Length: 64
+		 set { } //Length: 19
 	}
 
-	public private JsonTypeInfoKind Kind
+	public JsonTypeInfoKind Kind
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -374,30 +374,30 @@ internal abstract class JsonTypeInfo
 	private int NumberOfRequiredProperties
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Action<Object> OnDeserialized
+	public Action<object> OnDeserialized
 	{
 		 set { } //Length: 84
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Action<Object> OnDeserializing
+	public Action<object> OnDeserializing
 	{
 		 set { } //Length: 84
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Action<Object> OnSerialized
+	public Action<object> OnSerialized
 	{
 		 get { } //Length: 5
 		 set { } //Length: 84
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Action<Object> OnSerializing
+	public Action<object> OnSerializing
 	{
 		 get { } //Length: 5
 		 set { } //Length: 84
@@ -422,28 +422,28 @@ internal abstract class JsonTypeInfo
 	private JsonPropertyDictionary<JsonParameterInfo> ParameterCache
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private int ParameterCount
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	internal JsonParameterInfoValues[] ParameterInfoValues
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal PolymorphicTypeResolver PolymorphicTypeResolver
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -463,7 +463,7 @@ internal abstract class JsonTypeInfo
 	internal JsonPropertyDictionary<JsonPropertyInfo> PropertyCache
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -472,26 +472,26 @@ internal abstract class JsonTypeInfo
 	internal JsonPropertyInfo PropertyInfoForTypeInfo
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	[Nullable(1)]
 	internal JsonPropertyInfoList PropertyList
 	{
-		internal get { } //Length: 221
+		 get { } //Length: 221
 	}
 
 	internal bool PropertyMetadataSerializationNotSupported
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	internal bool SupportsPolymorphicDeserialization
 	{
-		internal get { } //Length: 18
+		 get { } //Length: 18
 	}
 
 	[Nullable(1)]
@@ -527,7 +527,7 @@ internal abstract class JsonTypeInfo
 
 	internal void ConfigureProperties() { }
 
-	abstract JsonPropertyInfo CreateJsonPropertyInfo(JsonTypeInfo declaringTypeInfo, Type declaringType, JsonSerializerOptions options) { }
+	private protected abstract JsonPropertyInfo CreateJsonPropertyInfo(JsonTypeInfo declaringTypeInfo, Type declaringType, JsonSerializerOptions options) { }
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
@@ -535,7 +535,7 @@ internal abstract class JsonTypeInfo
 
 	internal JsonPropertyDictionary<JsonPropertyInfo> CreatePropertyCache(int capacity) { }
 
-	abstract JsonPropertyInfo CreatePropertyInfoForTypeInfo() { }
+	private protected abstract JsonPropertyInfo CreatePropertyInfoForTypeInfo() { }
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
@@ -556,7 +556,7 @@ internal abstract class JsonTypeInfo
 	[NullableContext(1)]
 	public JsonConverter get_Converter() { }
 
-	public Func<Object> get_CreateObject() { }
+	public Func<object> get_CreateObject() { }
 
 	[CompilerGenerated]
 	internal Type get_ElementType() { }
@@ -590,9 +590,9 @@ internal abstract class JsonTypeInfo
 
 	public Nullable<JsonNumberHandling> get_NumberHandling() { }
 
-	public Action<Object> get_OnSerialized() { }
+	public Action<object> get_OnSerialized() { }
 
-	public Action<Object> get_OnSerializing() { }
+	public Action<object> get_OnSerializing() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
@@ -651,10 +651,10 @@ internal abstract class JsonTypeInfo
 	[CompilerGenerated]
 	private void set_CanUseSerializeHandler(bool value) { }
 
-	public void set_CreateObject(Func<Object> value) { }
+	public void set_CreateObject(Func<object> value) { }
 
 	[CompilerGenerated]
-	internal void set_CreateObjectForExtensionDataProperty(Func<Object> value) { }
+	internal void set_CreateObjectForExtensionDataProperty(Func<object> value) { }
 
 	[CompilerGenerated]
 	internal void set_CreateObjectWithArgs(object value) { }
@@ -668,7 +668,7 @@ internal abstract class JsonTypeInfo
 	private void set_ExtensionDataProperty(JsonPropertyInfo value) { }
 
 	[CompilerGenerated]
-	 void set_HasSerializeHandler(bool value) { }
+	private protected void set_HasSerializeHandler(bool value) { }
 
 	[CompilerGenerated]
 	private void set_IsCompatibleWithCurrentOptions(bool value) { }
@@ -689,13 +689,13 @@ internal abstract class JsonTypeInfo
 	[CompilerGenerated]
 	private void set_NumberOfRequiredProperties(int value) { }
 
-	public void set_OnDeserialized(Action<Object> value) { }
+	public void set_OnDeserialized(Action<object> value) { }
 
-	public void set_OnDeserializing(Action<Object> value) { }
+	public void set_OnDeserializing(Action<object> value) { }
 
-	public void set_OnSerialized(Action<Object> value) { }
+	public void set_OnSerialized(Action<object> value) { }
 
-	public void set_OnSerializing(Action<Object> value) { }
+	public void set_OnSerializing(Action<object> value) { }
 
 	public void set_OriginatingResolver(IJsonTypeInfoResolver value) { }
 
@@ -718,7 +718,7 @@ internal abstract class JsonTypeInfo
 
 	public void set_UnmappedMemberHandling(Nullable<JsonUnmappedMemberHandling> value) { }
 
-	abstract void SetCreateObject(Delegate createObject) { }
+	private protected abstract void SetCreateObject(Delegate createObject) { }
 
 	internal void SetCreateObjectIfCompatible(Delegate createObject) { }
 

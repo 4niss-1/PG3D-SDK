@@ -63,7 +63,7 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	}
 
-	public struct QName
+	internal struct QName
 	{
 		public string prefix; //Field offset: 0x0
 		public string localname; //Field offset: 0x8
@@ -75,9 +75,9 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 		public void Clear() { }
 
-		public virtual bool Equals(object other) { }
+		public override bool Equals(object other) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		public int GetNSHashCode(SecureStringHasher hasher) { }
 
@@ -89,11 +89,11 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 		public void Set(string prefix, string lname, string nsUri) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	private enum ScanState : int
+	private enum ScanState
 	{
 		Doc = 0,
 		XmlText = 1,
@@ -108,7 +108,7 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	private struct SymbolTables
 	{
-		public String[] symtable; //Field offset: 0x0
+		public string[] symtable; //Field offset: 0x0
 		public int symCount; //Field offset: 0x8
 		public QName[] qnametable; //Field offset: 0x10
 		public int qnameCount; //Field offset: 0x18
@@ -120,10 +120,10 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 	internal static readonly Type TypeOfObject; //Field offset: 0x0
 	internal static readonly Type TypeOfString; //Field offset: 0x8
 	private static Type[] TokenTypeMap; //Field offset: 0x10
-	private static Byte[] XsdKatmaiTimeScaleToValueLengthMap; //Field offset: 0x18
+	private static byte[] XsdKatmaiTimeScaleToValueLengthMap; //Field offset: 0x18
 	private static ReadState[] ScanState2ReadState; //Field offset: 0x20
 	private Stream inStrm; //Field offset: 0x10
-	private Byte[] data; //Field offset: 0x18
+	private byte[] data; //Field offset: 0x18
 	private int pos; //Field offset: 0x20
 	private int mark; //Field offset: 0x24
 	private int end; //Field offset: 0x28
@@ -149,7 +149,7 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 	private ElemInfo[] elementStack; //Field offset: 0xD8
 	private int elemDepth; //Field offset: 0xE0
 	private AttrInfo[] attributes; //Field offset: 0xE8
-	private Int32[] attrHashTbl; //Field offset: 0xF0
+	private int[] attrHashTbl; //Field offset: 0xF0
 	private int attrCount; //Field offset: 0xF8
 	private int posAfterAttrs; //Field offset: 0xFC
 	private bool xmlspacePreserve; //Field offset: 0x100
@@ -158,7 +158,7 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 	private bool hasTypedValue; //Field offset: 0x10C
 	private Type valueType; //Field offset: 0x110
 	private string stringValue; //Field offset: 0x118
-	private Dictionary<String, NamespaceDecl> namespaces; //Field offset: 0x120
+	private Dictionary<string, NamespaceDecl> namespaces; //Field offset: 0x120
 	private NestedBinXml prevNameInfo; //Field offset: 0x128
 	private XmlReader textXmlReader; //Field offset: 0x130
 	private bool closeInput; //Field offset: 0x138
@@ -172,89 +172,89 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 	private Encoding unicode; //Field offset: 0x158
 	private byte version; //Field offset: 0x160
 
-	public virtual int AttributeCount
+	public override int AttributeCount
 	{
 		 get { } //Length: 93
 	}
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual int Depth
+	public override int Depth
 	{
 		 get { } //Length: 206
 	}
 
-	public virtual bool EOF
+	public override bool EOF
 	{
 		 get { } //Length: 11
 	}
 
-	public virtual bool IsEmptyElement
+	public override bool IsEmptyElement
 	{
 		 get { } //Length: 17
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual string NamespaceURI
+	public override string NamespaceURI
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual XmlNameTable NameTable
+	public override XmlNameTable NameTable
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual string Prefix
+	public override string Prefix
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual ReadState ReadState
+	public override ReadState ReadState
 	{
 		 get { } //Length: 117
 	}
 
-	public virtual XmlReaderSettings Settings
+	public override XmlReaderSettings Settings
 	{
 		 get { } //Length: 272
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 912
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual string XmlLang
+	public override string XmlLang
 	{
 		 get { } //Length: 159
 	}
 
-	public virtual XmlSpace XmlSpace
+	public override XmlSpace XmlSpace
 	{
 		 get { } //Length: 143
 	}
 
 	private static XmlSqlBinaryReader() { }
 
-	public XmlSqlBinaryReader(Stream stream, Byte[] data, int len, string baseUri, bool closeInput, XmlReaderSettings settings) { }
+	public XmlSqlBinaryReader(Stream stream, byte[] data, int len, string baseUri, bool closeInput, XmlReaderSettings settings) { }
 
 	private void AddInitNamespace(string prefix, string uri) { }
 
@@ -274,7 +274,7 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	private void ClearAttributes() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	private void Fill(int require) { }
 
@@ -290,43 +290,43 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	private void GenerateTokenTypeMap() { }
 
-	public virtual int get_AttributeCount() { }
+	public override int get_AttributeCount() { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
-	public virtual int get_Depth() { }
+	public override int get_Depth() { }
 
-	public virtual bool get_EOF() { }
+	public override bool get_EOF() { }
 
-	public virtual bool get_IsEmptyElement() { }
+	public override bool get_IsEmptyElement() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_NamespaceURI() { }
+	public override string get_NamespaceURI() { }
 
-	public virtual XmlNameTable get_NameTable() { }
+	public override XmlNameTable get_NameTable() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual string get_Prefix() { }
+	public override string get_Prefix() { }
 
-	public virtual ReadState get_ReadState() { }
+	public override ReadState get_ReadState() { }
 
-	public virtual XmlReaderSettings get_Settings() { }
+	public override XmlReaderSettings get_Settings() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	public virtual string get_XmlLang() { }
+	public override string get_XmlLang() { }
 
-	public virtual XmlSpace get_XmlSpace() { }
+	public override XmlSpace get_XmlSpace() { }
 
-	public virtual string GetAttribute(int i) { }
+	public override string GetAttribute(int i) { }
 
-	public virtual string GetAttribute(string name, string ns) { }
+	public override string GetAttribute(string name, string ns) { }
 
-	public virtual string GetAttribute(string name) { }
+	public override string GetAttribute(string name) { }
 
 	private string GetAttributeText(int i) { }
 
@@ -342,7 +342,7 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	private string GetString(int pos, int cch) { }
 
-	private string GetStringAligned(Byte[] data, int offset, int cch) { }
+	private string GetStringAligned(byte[] data, int offset, int cch) { }
 
 	private ushort GetUInt16(int pos) { }
 
@@ -384,17 +384,17 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	private int LocateAttribute(string name) { }
 
-	public virtual string LookupNamespace(string prefix) { }
+	public override string LookupNamespace(string prefix) { }
 
-	public virtual bool MoveToAttribute(string name) { }
+	public override bool MoveToAttribute(string name) { }
 
-	public virtual void MoveToAttribute(int i) { }
+	public override void MoveToAttribute(int i) { }
 
-	public virtual bool MoveToElement() { }
+	public override bool MoveToElement() { }
 
-	public virtual bool MoveToFirstAttribute() { }
+	public override bool MoveToFirstAttribute() { }
 
-	public virtual bool MoveToNextAttribute() { }
+	public override bool MoveToNextAttribute() { }
 
 	private void NameFlush() { }
 
@@ -424,9 +424,9 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	private void PushNamespace(string prefix, string ns, bool implied) { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
-	public virtual bool ReadAttributeValue() { }
+	public override bool ReadAttributeValue() { }
 
 	private byte ReadByte() { }
 
@@ -446,7 +446,7 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	private void ReScanOverValue(BinXmlToken token) { }
 
-	public virtual void ResolveEntity() { }
+	public override void ResolveEntity() { }
 
 	private void ScanAttributes() { }
 
@@ -460,9 +460,9 @@ internal sealed class XmlSqlBinaryReader : XmlReader, IXmlNamespaceResolver
 
 	private void SkipExtn() { }
 
-	private override IDictionary<String, String> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
+	private IDictionary<string, string> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
 
 	private Exception ThrowNotSupported(string res) { }
 

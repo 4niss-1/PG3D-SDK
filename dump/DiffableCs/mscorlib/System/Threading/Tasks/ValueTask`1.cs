@@ -2,9 +2,9 @@ namespace System.Threading.Tasks;
 
 [AsyncMethodBuilder(typeof(AsyncValueTaskMethodBuilder`1))]
 [IsReadOnly]
-public struct ValueTask : IEquatable<ValueTask`1<TResult>>
+public struct ValueTask`1 : IEquatable<ValueTask<TResult>>
 {
-	private sealed class ValueTaskSourceAsTask : Task<TResult>
+	private sealed class ValueTaskSourceAsTask
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -19,7 +19,7 @@ public struct ValueTask : IEquatable<ValueTask`1<TResult>>
 
 		}
 
-		private static readonly Action<Object> s_completionAction; //Field offset: 0x0
+		private static readonly Action<object> s_completionAction; //Field offset: 0x0
 		private IValueTaskSource<TResult> _source; //Field offset: 0x0
 		private readonly short _token; //Field offset: 0x0
 
@@ -62,9 +62,9 @@ public struct ValueTask : IEquatable<ValueTask`1<TResult>>
 
 	public ConfiguredValueTaskAwaitable<TResult> ConfigureAwait(bool continueOnCapturedContext) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(ValueTask<TResult> other) { }
+	public bool Equals(ValueTask<TResult> other) { }
 
 	public bool get_IsCompleted() { }
 
@@ -74,10 +74,10 @@ public struct ValueTask : IEquatable<ValueTask`1<TResult>>
 
 	public ValueTaskAwaiter<TResult> GetAwaiter() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private Task<TResult> GetTaskForValueTaskSource(IValueTaskSource<TResult> t) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1005696ad0838f5423a4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AuthModeOption.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {""sv, "enum"sv, "AuthModeOption"sv, "public enum AuthModeOption : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "AuthModeOption"sv, "public enum AuthModeOption"sv, ""sv, 3, -1},
     {"AuthModeOption"sv, "enum_value"sv, "Auth"sv, "Auth = 0,"sv, ""sv, 5, -1},
     {"AuthModeOption"sv, "enum_value"sv, "AuthOnce"sv, "AuthOnce = 1,"sv, ""sv, 6, -1},
     {"AuthModeOption"sv, "enum_value"sv, "AuthOnceWss"sv, "AuthOnceWss = 2,"sv, ""sv, 7, -1},

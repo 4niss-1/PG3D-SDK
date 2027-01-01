@@ -1,7 +1,7 @@
 namespace System.Threading.Tasks;
 
 [Flags]
-internal enum InternalTaskOptions : int
+internal enum InternalTaskOptions
 {
 	None = 0,
 	InternalOptionsMask = 65280,

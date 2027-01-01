@@ -1,13 +1,13 @@
 namespace System.Xml.Linq;
 
-internal sealed class XHashtable
+internal sealed class XHashtable`1
 {
-	internal sealed class ExtractKeyDelegate : MulticastDelegate
+	public delegate ExtractKeyDelegate
 	{
 
-		public ExtractKeyDelegate(object object, IntPtr method) { }
+		public ExtractKeyDelegate(object object, nint method) { }
 
-		public override string Invoke(TValue value) { }
+		public virtual string Invoke(TValue value) { }
 
 	}
 
@@ -21,7 +21,7 @@ internal sealed class XHashtable
 
 		}
 
-		private Int32[] _buckets; //Field offset: 0x0
+		private int[] _buckets; //Field offset: 0x0
 		private Entry<TValue>[] _entries; //Field offset: 0x0
 		private int _numEntries; //Field offset: 0x0
 		private ExtractKeyDelegate<TValue> _extractKey; //Field offset: 0x0

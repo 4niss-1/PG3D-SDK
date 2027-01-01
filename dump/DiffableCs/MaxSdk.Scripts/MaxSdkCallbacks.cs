@@ -3,7 +3,7 @@
 public static class MaxSdkCallbacks
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass15_0
+	private sealed class <>c__DisplayClass15_0`1
 	{
 		public Action<T> evt; //Field offset: 0x0
 		public T param; //Field offset: 0x0
@@ -15,7 +15,7 @@ public static class MaxSdkCallbacks
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass16_0
+	private sealed class <>c__DisplayClass16_0`2
 	{
 		public Action<T1, T2> evt; //Field offset: 0x0
 		public T1 param1; //Field offset: 0x0
@@ -28,7 +28,7 @@ public static class MaxSdkCallbacks
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass17_0
+	private sealed class <>c__DisplayClass17_0`3
 	{
 		public Action<T1, T2, T3> evt; //Field offset: 0x0
 		public T1 param1; //Field offset: 0x0
@@ -41,486 +41,486 @@ public static class MaxSdkCallbacks
 
 	}
 
-	internal static class AppOpen
+	public static class AppOpen
 	{
-		internal static Action<String, AdInfo> onAdLoadedEvent; //Field offset: 0x0
-		internal static Action<String, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
-		internal static Action<String, AdInfo> onAdDisplayedEvent; //Field offset: 0x10
-		internal static Action<String, ErrorInfo, AdInfo> onAdDisplayFailedEvent; //Field offset: 0x18
-		internal static Action<String, AdInfo> onAdClickedEvent; //Field offset: 0x20
-		internal static Action<String, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x28
-		internal static Action<String, AdInfo, AdInfo> onExpiredAdReloadedEvent; //Field offset: 0x30
-		internal static Action<String, AdInfo> onAdHiddenEvent; //Field offset: 0x38
+		internal static Action<string, AdInfo> onAdLoadedEvent; //Field offset: 0x0
+		internal static Action<string, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
+		internal static Action<string, AdInfo> onAdDisplayedEvent; //Field offset: 0x10
+		internal static Action<string, ErrorInfo, AdInfo> onAdDisplayFailedEvent; //Field offset: 0x18
+		internal static Action<string, AdInfo> onAdClickedEvent; //Field offset: 0x20
+		internal static Action<string, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x28
+		internal static Action<string, AdInfo, AdInfo> onExpiredAdReloadedEvent; //Field offset: 0x30
+		internal static Action<string, AdInfo> onAdHiddenEvent; //Field offset: 0x38
 
-		public static event Action<String, AdInfo> OnAdClickedEvent
+		public static event Action<string, AdInfo> OnAdClickedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdDisplayedEvent
+		public static event Action<string, AdInfo> OnAdDisplayedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, ErrorInfo, AdInfo> OnAdDisplayFailedEvent
+		public static event Action<string, ErrorInfo, AdInfo> OnAdDisplayFailedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdHiddenEvent
+		public static event Action<string, AdInfo> OnAdHiddenEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdLoadedEvent
+		public static event Action<string, AdInfo> OnAdLoadedEvent
 		{
 			 add { } //Length: 303
 			 remove { } //Length: 303
 		}
 
-		public static event Action<String, ErrorInfo> OnAdLoadFailedEvent
+		public static event Action<string, ErrorInfo> OnAdLoadFailedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdRevenuePaidEvent
+		public static event Action<string, AdInfo> OnAdRevenuePaidEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo, AdInfo> OnExpiredAdReloadedEvent
+		public static event Action<string, AdInfo, AdInfo> OnExpiredAdReloadedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static void add_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdDisplayedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdDisplayedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdDisplayFailedEvent(Action<String, ErrorInfo, AdInfo> value) { }
+		public static void add_OnAdDisplayFailedEvent(Action<string, ErrorInfo, AdInfo> value) { }
 
-		public static void add_OnAdHiddenEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdHiddenEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void add_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void add_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnExpiredAdReloadedEvent(Action<String, AdInfo, AdInfo> value) { }
+		public static void add_OnExpiredAdReloadedEvent(Action<string, AdInfo, AdInfo> value) { }
 
-		public static void remove_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdDisplayedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdDisplayedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdDisplayFailedEvent(Action<String, ErrorInfo, AdInfo> value) { }
+		public static void remove_OnAdDisplayFailedEvent(Action<string, ErrorInfo, AdInfo> value) { }
 
-		public static void remove_OnAdHiddenEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdHiddenEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void remove_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void remove_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnExpiredAdReloadedEvent(Action<String, AdInfo, AdInfo> value) { }
+		public static void remove_OnExpiredAdReloadedEvent(Action<string, AdInfo, AdInfo> value) { }
 
 	}
 
-	internal static class Banner
+	public static class Banner
 	{
-		internal static Action<String, AdInfo> onAdLoadedEvent; //Field offset: 0x0
-		internal static Action<String, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
-		internal static Action<String, AdInfo> onAdClickedEvent; //Field offset: 0x10
-		internal static Action<String, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x18
-		internal static Action<String, String, AdInfo> onAdReviewCreativeIdGeneratedEvent; //Field offset: 0x20
-		internal static Action<String, AdInfo> onAdExpandedEvent; //Field offset: 0x28
-		internal static Action<String, AdInfo> onAdCollapsedEvent; //Field offset: 0x30
+		internal static Action<string, AdInfo> onAdLoadedEvent; //Field offset: 0x0
+		internal static Action<string, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
+		internal static Action<string, AdInfo> onAdClickedEvent; //Field offset: 0x10
+		internal static Action<string, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x18
+		internal static Action<string, string, AdInfo> onAdReviewCreativeIdGeneratedEvent; //Field offset: 0x20
+		internal static Action<string, AdInfo> onAdExpandedEvent; //Field offset: 0x28
+		internal static Action<string, AdInfo> onAdCollapsedEvent; //Field offset: 0x30
 
-		public static event Action<String, AdInfo> OnAdClickedEvent
+		public static event Action<string, AdInfo> OnAdClickedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdCollapsedEvent
+		public static event Action<string, AdInfo> OnAdCollapsedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdExpandedEvent
+		public static event Action<string, AdInfo> OnAdExpandedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdLoadedEvent
+		public static event Action<string, AdInfo> OnAdLoadedEvent
 		{
 			 add { } //Length: 303
 			 remove { } //Length: 303
 		}
 
-		public static event Action<String, ErrorInfo> OnAdLoadFailedEvent
+		public static event Action<string, ErrorInfo> OnAdLoadFailedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdRevenuePaidEvent
+		public static event Action<string, AdInfo> OnAdRevenuePaidEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, String, AdInfo> OnAdReviewCreativeIdGeneratedEvent
+		public static event Action<string, string, AdInfo> OnAdReviewCreativeIdGeneratedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static void add_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdCollapsedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdCollapsedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdExpandedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdExpandedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void add_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void add_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdReviewCreativeIdGeneratedEvent(Action<String, String, AdInfo> value) { }
+		public static void add_OnAdReviewCreativeIdGeneratedEvent(Action<string, string, AdInfo> value) { }
 
-		public static void remove_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdCollapsedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdCollapsedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdExpandedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdExpandedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void remove_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void remove_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdReviewCreativeIdGeneratedEvent(Action<String, String, AdInfo> value) { }
+		public static void remove_OnAdReviewCreativeIdGeneratedEvent(Action<string, string, AdInfo> value) { }
 
 	}
 
-	internal static class Interstitial
+	public static class Interstitial
 	{
-		internal static Action<String, AdInfo> onAdLoadedEvent; //Field offset: 0x0
-		internal static Action<String, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
-		internal static Action<String, AdInfo> onAdDisplayedEvent; //Field offset: 0x10
-		internal static Action<String, ErrorInfo, AdInfo> onAdDisplayFailedEvent; //Field offset: 0x18
-		internal static Action<String, AdInfo> onAdClickedEvent; //Field offset: 0x20
-		internal static Action<String, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x28
-		internal static Action<String, AdInfo, AdInfo> onExpiredAdReloadedEvent; //Field offset: 0x30
-		internal static Action<String, String, AdInfo> onAdReviewCreativeIdGeneratedEvent; //Field offset: 0x38
-		internal static Action<String, AdInfo> onAdHiddenEvent; //Field offset: 0x40
+		internal static Action<string, AdInfo> onAdLoadedEvent; //Field offset: 0x0
+		internal static Action<string, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
+		internal static Action<string, AdInfo> onAdDisplayedEvent; //Field offset: 0x10
+		internal static Action<string, ErrorInfo, AdInfo> onAdDisplayFailedEvent; //Field offset: 0x18
+		internal static Action<string, AdInfo> onAdClickedEvent; //Field offset: 0x20
+		internal static Action<string, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x28
+		internal static Action<string, AdInfo, AdInfo> onExpiredAdReloadedEvent; //Field offset: 0x30
+		internal static Action<string, string, AdInfo> onAdReviewCreativeIdGeneratedEvent; //Field offset: 0x38
+		internal static Action<string, AdInfo> onAdHiddenEvent; //Field offset: 0x40
 
-		public static event Action<String, AdInfo> OnAdClickedEvent
+		public static event Action<string, AdInfo> OnAdClickedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdDisplayedEvent
+		public static event Action<string, AdInfo> OnAdDisplayedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, ErrorInfo, AdInfo> OnAdDisplayFailedEvent
+		public static event Action<string, ErrorInfo, AdInfo> OnAdDisplayFailedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdHiddenEvent
+		public static event Action<string, AdInfo> OnAdHiddenEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdLoadedEvent
+		public static event Action<string, AdInfo> OnAdLoadedEvent
 		{
 			 add { } //Length: 303
 			 remove { } //Length: 303
 		}
 
-		public static event Action<String, ErrorInfo> OnAdLoadFailedEvent
+		public static event Action<string, ErrorInfo> OnAdLoadFailedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdRevenuePaidEvent
+		public static event Action<string, AdInfo> OnAdRevenuePaidEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, String, AdInfo> OnAdReviewCreativeIdGeneratedEvent
+		public static event Action<string, string, AdInfo> OnAdReviewCreativeIdGeneratedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo, AdInfo> OnExpiredAdReloadedEvent
+		public static event Action<string, AdInfo, AdInfo> OnExpiredAdReloadedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static void add_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdDisplayedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdDisplayedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdDisplayFailedEvent(Action<String, ErrorInfo, AdInfo> value) { }
+		public static void add_OnAdDisplayFailedEvent(Action<string, ErrorInfo, AdInfo> value) { }
 
-		public static void add_OnAdHiddenEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdHiddenEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void add_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void add_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdReviewCreativeIdGeneratedEvent(Action<String, String, AdInfo> value) { }
+		public static void add_OnAdReviewCreativeIdGeneratedEvent(Action<string, string, AdInfo> value) { }
 
-		public static void add_OnExpiredAdReloadedEvent(Action<String, AdInfo, AdInfo> value) { }
+		public static void add_OnExpiredAdReloadedEvent(Action<string, AdInfo, AdInfo> value) { }
 
-		public static void remove_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdDisplayedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdDisplayedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdDisplayFailedEvent(Action<String, ErrorInfo, AdInfo> value) { }
+		public static void remove_OnAdDisplayFailedEvent(Action<string, ErrorInfo, AdInfo> value) { }
 
-		public static void remove_OnAdHiddenEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdHiddenEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void remove_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void remove_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdReviewCreativeIdGeneratedEvent(Action<String, String, AdInfo> value) { }
+		public static void remove_OnAdReviewCreativeIdGeneratedEvent(Action<string, string, AdInfo> value) { }
 
-		public static void remove_OnExpiredAdReloadedEvent(Action<String, AdInfo, AdInfo> value) { }
+		public static void remove_OnExpiredAdReloadedEvent(Action<string, AdInfo, AdInfo> value) { }
 
 	}
 
-	internal static class MRec
+	public static class MRec
 	{
-		internal static Action<String, AdInfo> onAdLoadedEvent; //Field offset: 0x0
-		internal static Action<String, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
-		internal static Action<String, AdInfo> onAdClickedEvent; //Field offset: 0x10
-		internal static Action<String, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x18
-		internal static Action<String, String, AdInfo> onAdReviewCreativeIdGeneratedEvent; //Field offset: 0x20
-		internal static Action<String, AdInfo> onAdExpandedEvent; //Field offset: 0x28
-		internal static Action<String, AdInfo> onAdCollapsedEvent; //Field offset: 0x30
+		internal static Action<string, AdInfo> onAdLoadedEvent; //Field offset: 0x0
+		internal static Action<string, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
+		internal static Action<string, AdInfo> onAdClickedEvent; //Field offset: 0x10
+		internal static Action<string, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x18
+		internal static Action<string, string, AdInfo> onAdReviewCreativeIdGeneratedEvent; //Field offset: 0x20
+		internal static Action<string, AdInfo> onAdExpandedEvent; //Field offset: 0x28
+		internal static Action<string, AdInfo> onAdCollapsedEvent; //Field offset: 0x30
 
-		public static event Action<String, AdInfo> OnAdClickedEvent
+		public static event Action<string, AdInfo> OnAdClickedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdCollapsedEvent
+		public static event Action<string, AdInfo> OnAdCollapsedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdExpandedEvent
+		public static event Action<string, AdInfo> OnAdExpandedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdLoadedEvent
+		public static event Action<string, AdInfo> OnAdLoadedEvent
 		{
 			 add { } //Length: 303
 			 remove { } //Length: 303
 		}
 
-		public static event Action<String, ErrorInfo> OnAdLoadFailedEvent
+		public static event Action<string, ErrorInfo> OnAdLoadFailedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdRevenuePaidEvent
+		public static event Action<string, AdInfo> OnAdRevenuePaidEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, String, AdInfo> OnAdReviewCreativeIdGeneratedEvent
+		public static event Action<string, string, AdInfo> OnAdReviewCreativeIdGeneratedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static void add_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdCollapsedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdCollapsedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdExpandedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdExpandedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void add_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void add_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdReviewCreativeIdGeneratedEvent(Action<String, String, AdInfo> value) { }
+		public static void add_OnAdReviewCreativeIdGeneratedEvent(Action<string, string, AdInfo> value) { }
 
-		public static void remove_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdCollapsedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdCollapsedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdExpandedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdExpandedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void remove_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void remove_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdReviewCreativeIdGeneratedEvent(Action<String, String, AdInfo> value) { }
+		public static void remove_OnAdReviewCreativeIdGeneratedEvent(Action<string, string, AdInfo> value) { }
 
 	}
 
-	internal static class Rewarded
+	public static class Rewarded
 	{
-		internal static Action<String, AdInfo> onAdLoadedEvent; //Field offset: 0x0
-		internal static Action<String, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
-		internal static Action<String, AdInfo> onAdDisplayedEvent; //Field offset: 0x10
-		internal static Action<String, ErrorInfo, AdInfo> onAdDisplayFailedEvent; //Field offset: 0x18
-		internal static Action<String, AdInfo> onAdClickedEvent; //Field offset: 0x20
-		internal static Action<String, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x28
-		internal static Action<String, AdInfo, AdInfo> onExpiredAdReloadedEvent; //Field offset: 0x30
-		internal static Action<String, String, AdInfo> onAdReviewCreativeIdGeneratedEvent; //Field offset: 0x38
-		internal static Action<String, Reward, AdInfo> onAdReceivedRewardEvent; //Field offset: 0x40
-		internal static Action<String, AdInfo> onAdHiddenEvent; //Field offset: 0x48
+		internal static Action<string, AdInfo> onAdLoadedEvent; //Field offset: 0x0
+		internal static Action<string, ErrorInfo> onAdLoadFailedEvent; //Field offset: 0x8
+		internal static Action<string, AdInfo> onAdDisplayedEvent; //Field offset: 0x10
+		internal static Action<string, ErrorInfo, AdInfo> onAdDisplayFailedEvent; //Field offset: 0x18
+		internal static Action<string, AdInfo> onAdClickedEvent; //Field offset: 0x20
+		internal static Action<string, AdInfo> onAdRevenuePaidEvent; //Field offset: 0x28
+		internal static Action<string, AdInfo, AdInfo> onExpiredAdReloadedEvent; //Field offset: 0x30
+		internal static Action<string, string, AdInfo> onAdReviewCreativeIdGeneratedEvent; //Field offset: 0x38
+		internal static Action<string, Reward, AdInfo> onAdReceivedRewardEvent; //Field offset: 0x40
+		internal static Action<string, AdInfo> onAdHiddenEvent; //Field offset: 0x48
 
-		public static event Action<String, AdInfo> OnAdClickedEvent
+		public static event Action<string, AdInfo> OnAdClickedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdDisplayedEvent
+		public static event Action<string, AdInfo> OnAdDisplayedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, ErrorInfo, AdInfo> OnAdDisplayFailedEvent
+		public static event Action<string, ErrorInfo, AdInfo> OnAdDisplayFailedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdHiddenEvent
+		public static event Action<string, AdInfo> OnAdHiddenEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdLoadedEvent
+		public static event Action<string, AdInfo> OnAdLoadedEvent
 		{
 			 add { } //Length: 303
 			 remove { } //Length: 303
 		}
 
-		public static event Action<String, ErrorInfo> OnAdLoadFailedEvent
+		public static event Action<string, ErrorInfo> OnAdLoadFailedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, Reward, AdInfo> OnAdReceivedRewardEvent
+		public static event Action<string, Reward, AdInfo> OnAdReceivedRewardEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo> OnAdRevenuePaidEvent
+		public static event Action<string, AdInfo> OnAdRevenuePaidEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, String, AdInfo> OnAdReviewCreativeIdGeneratedEvent
+		public static event Action<string, string, AdInfo> OnAdReviewCreativeIdGeneratedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static event Action<String, AdInfo, AdInfo> OnExpiredAdReloadedEvent
+		public static event Action<string, AdInfo, AdInfo> OnExpiredAdReloadedEvent
 		{
 			 add { } //Length: 310
 			 remove { } //Length: 310
 		}
 
-		public static void add_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdDisplayedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdDisplayedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdDisplayFailedEvent(Action<String, ErrorInfo, AdInfo> value) { }
+		public static void add_OnAdDisplayFailedEvent(Action<string, ErrorInfo, AdInfo> value) { }
 
-		public static void add_OnAdHiddenEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdHiddenEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void add_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void add_OnAdReceivedRewardEvent(Action<String, Reward, AdInfo> value) { }
+		public static void add_OnAdReceivedRewardEvent(Action<string, Reward, AdInfo> value) { }
 
-		public static void add_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void add_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void add_OnAdReviewCreativeIdGeneratedEvent(Action<String, String, AdInfo> value) { }
+		public static void add_OnAdReviewCreativeIdGeneratedEvent(Action<string, string, AdInfo> value) { }
 
-		public static void add_OnExpiredAdReloadedEvent(Action<String, AdInfo, AdInfo> value) { }
+		public static void add_OnExpiredAdReloadedEvent(Action<string, AdInfo, AdInfo> value) { }
 
-		public static void remove_OnAdClickedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdClickedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdDisplayedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdDisplayedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdDisplayFailedEvent(Action<String, ErrorInfo, AdInfo> value) { }
+		public static void remove_OnAdDisplayFailedEvent(Action<string, ErrorInfo, AdInfo> value) { }
 
-		public static void remove_OnAdHiddenEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdHiddenEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadedEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdLoadedEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdLoadFailedEvent(Action<String, ErrorInfo> value) { }
+		public static void remove_OnAdLoadFailedEvent(Action<string, ErrorInfo> value) { }
 
-		public static void remove_OnAdReceivedRewardEvent(Action<String, Reward, AdInfo> value) { }
+		public static void remove_OnAdReceivedRewardEvent(Action<string, Reward, AdInfo> value) { }
 
-		public static void remove_OnAdRevenuePaidEvent(Action<String, AdInfo> value) { }
+		public static void remove_OnAdRevenuePaidEvent(Action<string, AdInfo> value) { }
 
-		public static void remove_OnAdReviewCreativeIdGeneratedEvent(Action<String, String, AdInfo> value) { }
+		public static void remove_OnAdReviewCreativeIdGeneratedEvent(Action<string, string, AdInfo> value) { }
 
-		public static void remove_OnExpiredAdReloadedEvent(Action<String, AdInfo, AdInfo> value) { }
+		public static void remove_OnExpiredAdReloadedEvent(Action<string, AdInfo, AdInfo> value) { }
 
 	}
 
 	private static Action<SdkConfiguration> onSdkInitializedEvent; //Field offset: 0x0
-	private static Action<Boolean> onApplicationStateChangedEvent; //Field offset: 0x8
+	private static Action<bool> onApplicationStateChangedEvent; //Field offset: 0x8
 
-	public static event Action<Boolean> OnApplicationStateChangedEvent
+	public static event Action<bool> OnApplicationStateChangedEvent
 	{
 		 add { } //Length: 310
 		 remove { } //Length: 310
@@ -532,7 +532,7 @@ public static class MaxSdkCallbacks
 		 remove { } //Length: 303
 	}
 
-	public static void add_OnApplicationStateChangedEvent(Action<Boolean> value) { }
+	public static void add_OnApplicationStateChangedEvent(Action<bool> value) { }
 
 	public static void add_OnSdkInitializedEvent(Action<SdkConfiguration> value) { }
 
@@ -552,7 +552,7 @@ public static class MaxSdkCallbacks
 
 	private static void LogUnsubscribedToEvent(string eventName) { }
 
-	public static void remove_OnApplicationStateChangedEvent(Action<Boolean> value) { }
+	public static void remove_OnApplicationStateChangedEvent(Action<bool> value) { }
 
 	public static void remove_OnSdkInitializedEvent(Action<SdkConfiguration> value) { }
 

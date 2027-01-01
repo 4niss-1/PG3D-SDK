@@ -6,6 +6,6 @@ public class LocalizationLanguageStore : ScriptableObject
 
 	public LocalizationLanguageStore() { }
 
-	public void 三丄七丅丗丞且下丙(string 一且丂业丕万且丆与, int 丄三东丂丘丅丅丄一, string 丒丂丐丘丂三丅丐丕, string 丂丞七不丌下专丆丝) { }
+	public void 丂业丑一且丗丘丟世(string 丈丟丐与三丕丈万七, int 丒丐丑万丝丗七丕丑, string 丁丗世下七丒丑丏丒, string 丑东丁丌丒丐丑丄万) { }
 
 }

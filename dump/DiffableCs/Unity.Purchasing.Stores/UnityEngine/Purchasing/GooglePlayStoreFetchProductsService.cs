@@ -14,12 +14,12 @@ internal class GooglePlayStoreFetchProductsService : IGooglePlayStoreFetchProduc
 
 	private void ExtractCurrencyFromProducts(List<ProductDescription> products) { }
 
-	public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
+	public void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
 
 	private void OnFetchProductsFailed(GoogleFetchProductException exception) { }
 
 	private void OnProductsFetched(List<ProductDescription> retrievedProducts) { }
 
-	public override void SetProductsCallback(IStoreProductsCallback productsCallback) { }
+	public void SetProductsCallback(IStoreProductsCallback productsCallback) { }
 
 }

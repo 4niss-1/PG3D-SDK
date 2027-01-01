@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public enum StoreName : int
+public enum StoreName
 {
 	AddressBook = 1,
 	AuthRoot = 2,

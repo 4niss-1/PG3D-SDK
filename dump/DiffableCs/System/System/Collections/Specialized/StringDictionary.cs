@@ -5,51 +5,51 @@ public class StringDictionary : IEnumerable
 {
 	internal Hashtable contents; //Field offset: 0x10
 
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 42
 	}
 
-	public override string Item
+	public virtual string Item
 	{
 		 get { } //Length: 184
 		 set { } //Length: 157
 	}
 
-	public override ICollection Keys
+	public virtual ICollection Keys
 	{
 		 get { } //Length: 42
 	}
 
-	public override ICollection Values
+	public virtual ICollection Values
 	{
 		 get { } //Length: 42
 	}
 
 	public StringDictionary() { }
 
-	public override void Add(string key, string value) { }
+	public virtual void Add(string key, string value) { }
 
-	internal IDictionary<String, String> AsGenericDictionary() { }
+	internal IDictionary<string, string> AsGenericDictionary() { }
 
-	public override void Clear() { }
+	public virtual void Clear() { }
 
-	public override bool ContainsKey(string key) { }
+	public virtual bool ContainsKey(string key) { }
 
-	public override bool ContainsValue(string value) { }
+	public virtual bool ContainsValue(string value) { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override string get_Item(string key) { }
+	public virtual string get_Item(string key) { }
 
-	public override ICollection get_Keys() { }
+	public virtual ICollection get_Keys() { }
 
-	public override ICollection get_Values() { }
+	public virtual ICollection get_Values() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public virtual IEnumerator GetEnumerator() { }
 
-	public override void Remove(string key) { }
+	public virtual void Remove(string key) { }
 
-	public override void set_Item(string key, string value) { }
+	public virtual void set_Item(string key, string value) { }
 
 }

@@ -14,7 +14,7 @@ public sealed class InputControlAttribute : PropertyAttribute
 	[CompilerGenerated]
 	private string <usage>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private String[] <usages>k__BackingField; //Field offset: 0x40
+	private string[] <usages>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	private string <parameters>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
@@ -22,7 +22,7 @@ public sealed class InputControlAttribute : PropertyAttribute
 	[CompilerGenerated]
 	private string <alias>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
-	private String[] <aliases>k__BackingField; //Field offset: 0x60
+	private string[] <aliases>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
 	private string <useStateFrom>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
@@ -58,7 +58,7 @@ public sealed class InputControlAttribute : PropertyAttribute
 		 set { } //Length: 13
 	}
 
-	public String[] aliases
+	public string[] aliases
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -210,7 +210,7 @@ public sealed class InputControlAttribute : PropertyAttribute
 		 set { } //Length: 13
 	}
 
-	public String[] usages
+	public string[] usages
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -240,7 +240,7 @@ public sealed class InputControlAttribute : PropertyAttribute
 	public string get_alias() { }
 
 	[CompilerGenerated]
-	public String[] get_aliases() { }
+	public string[] get_aliases() { }
 
 	[CompilerGenerated]
 	public int get_arraySize() { }
@@ -297,7 +297,7 @@ public sealed class InputControlAttribute : PropertyAttribute
 	public string get_usage() { }
 
 	[CompilerGenerated]
-	public String[] get_usages() { }
+	public string[] get_usages() { }
 
 	[CompilerGenerated]
 	public string get_useStateFrom() { }
@@ -309,7 +309,7 @@ public sealed class InputControlAttribute : PropertyAttribute
 	public void set_alias(string value) { }
 
 	[CompilerGenerated]
-	public void set_aliases(String[] value) { }
+	public void set_aliases(string[] value) { }
 
 	[CompilerGenerated]
 	public void set_arraySize(int value) { }
@@ -366,7 +366,7 @@ public sealed class InputControlAttribute : PropertyAttribute
 	public void set_usage(string value) { }
 
 	[CompilerGenerated]
-	public void set_usages(String[] value) { }
+	public void set_usages(string[] value) { }
 
 	[CompilerGenerated]
 	public void set_useStateFrom(string value) { }

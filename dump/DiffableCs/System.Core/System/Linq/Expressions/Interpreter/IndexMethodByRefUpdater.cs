@@ -8,8 +8,8 @@ internal sealed class IndexMethodByRefUpdater : ByRefUpdater
 
 	public IndexMethodByRefUpdater(Nullable<LocalDefinition> obj, LocalDefinition[] args, MethodInfo indexer, int argumentIndex) { }
 
-	public virtual void UndefineTemps(InstructionList instructions, LocalVariables locals) { }
+	public override void UndefineTemps(InstructionList instructions, LocalVariables locals) { }
 
-	public virtual void Update(InterpretedFrame frame, object value) { }
+	public override void Update(InterpretedFrame frame, object value) { }
 
 }

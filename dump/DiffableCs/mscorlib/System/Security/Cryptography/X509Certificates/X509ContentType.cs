@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public enum X509ContentType : int
+public enum X509ContentType
 {
 	Unknown = 0,
 	Cert = 1,

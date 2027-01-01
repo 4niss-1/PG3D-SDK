@@ -31,8 +31,8 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"ParallaxBackgroundView"sv, "method"sv, "ParallaxBackgroundView"sv, "public ParallaxBackgroundView() { }"sv, ""sv, 46, -1},
     {"ParallaxBackgroundView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 48, -1},
     {"ParallaxBackgroundView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 50, -1},
-    {"ParallaxBackgroundView"sv, "method"sv, "丈丕丏丕丑丟且丁丘"sv, "internal void 丈丕丏丕丑丟且丁丘() { }"sv, ""sv, 52, -1},
-    {"ParallaxBackgroundView"sv, "method"sv, "丐丙丈丈丅丝丕丐下"sv, "private void 丐丙丈丈丅丝丕丐下(UIPanel 丂丟上下丏不丝丒一) { }"sv, ""sv, 54, -1},
-    {"ParallaxBackgroundView"sv, "method"sv, "丙丞丁丟丅丅丕一一"sv, "private void 丙丞丁丟丅丅丕一一(bool 丝上上丑丝丏业丆与) { }"sv, ""sv, 56, -1},
+    {"ParallaxBackgroundView"sv, "method"sv, "丄专与丝丐世丑丗东"sv, "private void 丄专与丝丐世丑丗东(UIPanel 丘业丟丏丕丕丟丙与) { }"sv, ""sv, 52, -1},
+    {"ParallaxBackgroundView"sv, "method"sv, "上丛与三丙丙丞丈且"sv, "private void 上丛与三丙丙丞丈且(bool 万丅丙一下丁丌丑丆) { }"sv, ""sv, 54, -1},
+    {"ParallaxBackgroundView"sv, "method"sv, "丐丅丄与不世丛业丐"sv, "internal void 丐丅丄与不世丛业丐() { }"sv, ""sv, 56, -1},
 }};
 }

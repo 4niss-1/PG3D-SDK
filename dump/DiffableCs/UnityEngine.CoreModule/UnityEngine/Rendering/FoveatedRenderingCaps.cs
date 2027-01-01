@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum FoveatedRenderingCaps : int
+public enum FoveatedRenderingCaps
 {
 	None = 0,
 	FoveationImage = 1,

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/IncludeAdditionalRPAssets.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "IncludeAdditionalRPAssets"sv, "public class IncludeAdditionalRPAssets : IRenderPipelineGraphicsSettings"sv, "[CategoryInfo(Name = \"H: RP Assets Inclusion\", Order = 990)] [HideInInspector] [SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]"sv, 6, -1},
-    {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "enum"sv, "Version"sv, "private enum Version : int"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "enum"sv, "Version"sv, "private enum Version"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets.Version"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets.Version"sv, "enum_value"sv, "Count"sv, "Count = 1,"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets.Version"sv, "enum_value"sv, "Last"sv, "Last = 0,"sv, ""sv, 12, -1},
@@ -26,8 +26,8 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "property"sv, "labelToInclude"sv, "public string labelToInclude"sv, ""sv, 37, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets.labelToInclude"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 39, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets.labelToInclude"sv, "accessor"sv, "set"sv, "set { } //Length: 101"sv, ""sv, 40, -1},
-    {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "property"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, "private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, ""sv, 43, -1},
-    {"UnityEngine.Rendering.IncludeAdditionalRPAssets.UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, "accessor"sv, "get"sv, "private get { } //Length: 4"sv, ""sv, 45, -1},
+    {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "property"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, "private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, ""sv, 43, -1},
+    {"UnityEngine.Rendering.IncludeAdditionalRPAssets.UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 45, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "method"sv, "IncludeAdditionalRPAssets"sv, "public IncludeAdditionalRPAssets() { }"sv, ""sv, 48, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "method"sv, "get_includeAssetsByLabel"sv, "public bool get_includeAssetsByLabel() { }"sv, ""sv, 50, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "method"sv, "get_includeReferencedInScenes"sv, "public bool get_includeReferencedInScenes() { }"sv, ""sv, 52, -1},
@@ -35,6 +35,6 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "method"sv, "set_includeAssetsByLabel"sv, "public void set_includeAssetsByLabel(bool value) { }"sv, ""sv, 56, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "method"sv, "set_includeReferencedInScenes"sv, "public void set_includeReferencedInScenes(bool value) { }"sv, ""sv, 58, -1},
     {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "method"sv, "set_labelToInclude"sv, "public void set_labelToInclude(string value) { }"sv, ""sv, 60, -1},
-    {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "method"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version"sv, "private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }"sv, ""sv, 62, -1},
+    {"UnityEngine.Rendering.IncludeAdditionalRPAssets"sv, "method"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version"sv, "private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }"sv, ""sv, 62, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum InternalPrimitiveTypeE : int
+internal enum InternalPrimitiveTypeE
 {
 	Invalid = 0,
 	Boolean = 1,

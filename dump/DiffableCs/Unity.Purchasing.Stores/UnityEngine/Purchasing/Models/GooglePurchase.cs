@@ -12,7 +12,7 @@ internal class GooglePurchase : IGooglePurchase
 		[Nullable(0)]
 		public static Func<AndroidJavaObject, ProductDescription> <>9__35_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<ProductDescription, String> <>9__35_1; //Field offset: 0x10
+		public static Func<ProductDescription, string> <>9__35_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -31,7 +31,7 @@ internal class GooglePurchase : IGooglePurchase
 	[CompilerGenerated]
 	private readonly int <purchaseState>k__BackingField; //Field offset: 0x14
 	[CompilerGenerated]
-	private readonly List<String> <skus>k__BackingField; //Field offset: 0x18
+	private readonly List<string> <skus>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	[Nullable(2)]
 	private readonly string <orderId>k__BackingField; //Field offset: 0x20
@@ -59,7 +59,7 @@ internal class GooglePurchase : IGooglePurchase
 	}
 
 	[Nullable(2)]
-	public override string obfuscatedAccountId
+	public string obfuscatedAccountId
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -67,7 +67,7 @@ internal class GooglePurchase : IGooglePurchase
 	}
 
 	[Nullable(2)]
-	public override string obfuscatedProfileId
+	public string obfuscatedProfileId
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -75,57 +75,57 @@ internal class GooglePurchase : IGooglePurchase
 	}
 
 	[Nullable(2)]
-	public override string orderId
+	public string orderId
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
 		 get { } //Length: 5
 	}
 
-	public override string originalJson
+	public string originalJson
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override IEnumerable<ProductDescription> productDescriptions
+	public IEnumerable<ProductDescription> productDescriptions
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override int purchaseState
+	public int purchaseState
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public override string purchaseToken
+	public string purchaseToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override string receipt
+	public string receipt
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override string signature
+	public string signature
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[Nullable(2)]
-	public override string sku
+	public string sku
 	{
 		[NullableContext(2)]
 		 get { } //Length: 58
 	}
 
-	public override List<String> skus
+	public List<string> skus
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -138,44 +138,44 @@ internal class GooglePurchase : IGooglePurchase
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_obfuscatedAccountId() { }
+	public string get_obfuscatedAccountId() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_obfuscatedProfileId() { }
+	public string get_obfuscatedProfileId() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_orderId() { }
+	public string get_orderId() { }
 
 	[CompilerGenerated]
-	public override string get_originalJson() { }
+	public string get_originalJson() { }
 
 	[CompilerGenerated]
-	public override IEnumerable<ProductDescription> get_productDescriptions() { }
+	public IEnumerable<ProductDescription> get_productDescriptions() { }
 
 	[CompilerGenerated]
-	public override int get_purchaseState() { }
+	public int get_purchaseState() { }
 
 	[CompilerGenerated]
-	public override string get_purchaseToken() { }
+	public string get_purchaseToken() { }
 
 	[CompilerGenerated]
-	public override string get_receipt() { }
+	public string get_receipt() { }
 
 	[CompilerGenerated]
-	public override string get_signature() { }
+	public string get_signature() { }
 
 	[NullableContext(2)]
-	public override string get_sku() { }
+	public string get_sku() { }
 
 	[CompilerGenerated]
-	public override List<String> get_skus() { }
+	public List<string> get_skus() { }
 
-	public override bool IsAcknowledged() { }
+	public virtual bool IsAcknowledged() { }
 
-	public override bool IsPending() { }
+	public virtual bool IsPending() { }
 
-	public override bool IsPurchased() { }
+	public virtual bool IsPurchased() { }
 
 }

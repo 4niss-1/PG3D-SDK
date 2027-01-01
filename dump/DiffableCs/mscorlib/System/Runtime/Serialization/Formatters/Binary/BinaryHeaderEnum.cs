@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum BinaryHeaderEnum : int
+internal enum BinaryHeaderEnum
 {
 	SerializedStreamHeader = 0,
 	Object = 1,

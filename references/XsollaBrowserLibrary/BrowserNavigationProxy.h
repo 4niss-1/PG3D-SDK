@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "BrowserNavigationProxy"sv, "internal class BrowserNavigationProxy : BaseQueueProxy, IBrowserNavigation"sv, ""sv, 3, -1},
     {"BrowserNavigationProxy"sv, "field"sv, "driver"sv, "private readonly IBrowserNavigation driver; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"BrowserNavigationProxy"sv, "method"sv, "BrowserNavigationProxy"sv, "public BrowserNavigationProxy(IBrowserNavigation driver, ConcurrentQueue<IBrowserCommand> commands) { }"sv, ""sv, 7, -1},
-    {"BrowserNavigationProxy"sv, "method"sv, "Back"sv, "public override IBrowserCommand Back(Action<String> callback = null) { }"sv, ""sv, 9, -1},
-    {"BrowserNavigationProxy"sv, "method"sv, "Forward"sv, "public override IBrowserCommand Forward(Action<String> callback = null) { }"sv, ""sv, 11, -1},
-    {"BrowserNavigationProxy"sv, "method"sv, "IBrowserNavigation.GetUrl"sv, "private override IBrowserCommand IBrowserNavigation.GetUrl(Action<String> callback) { }"sv, ""sv, 13, -1},
-    {"BrowserNavigationProxy"sv, "method"sv, "IBrowserNavigation.To"sv, "private override IBrowserCommand IBrowserNavigation.To(string url, Action<String> callback) { }"sv, ""sv, 15, -1},
-    {"BrowserNavigationProxy"sv, "method"sv, "SetOnAlertListener"sv, "public override IBrowserCommand SetOnAlertListener(Action<Dialog> callback) { }"sv, ""sv, 17, -1},
-    {"BrowserNavigationProxy"sv, "method"sv, "SetOnPopupListener"sv, "public override IBrowserCommand SetOnPopupListener(Action<String> callback) { }"sv, ""sv, 19, -1},
+    {"BrowserNavigationProxy"sv, "method"sv, "Back"sv, "public IBrowserCommand Back(Action<string> callback = null) { }"sv, ""sv, 9, -1},
+    {"BrowserNavigationProxy"sv, "method"sv, "Forward"sv, "public IBrowserCommand Forward(Action<string> callback = null) { }"sv, ""sv, 11, -1},
+    {"BrowserNavigationProxy"sv, "method"sv, "IBrowserNavigation.GetUrl"sv, "private IBrowserCommand IBrowserNavigation.GetUrl(Action<string> callback) { }"sv, ""sv, 13, -1},
+    {"BrowserNavigationProxy"sv, "method"sv, "IBrowserNavigation.To"sv, "private IBrowserCommand IBrowserNavigation.To(string url, Action<string> callback) { }"sv, ""sv, 15, -1},
+    {"BrowserNavigationProxy"sv, "method"sv, "SetOnAlertListener"sv, "public IBrowserCommand SetOnAlertListener(Action<Dialog> callback) { }"sv, ""sv, 17, -1},
+    {"BrowserNavigationProxy"sv, "method"sv, "SetOnPopupListener"sv, "public IBrowserCommand SetOnPopupListener(Action<string> callback) { }"sv, ""sv, 19, -1},
 }};
 }

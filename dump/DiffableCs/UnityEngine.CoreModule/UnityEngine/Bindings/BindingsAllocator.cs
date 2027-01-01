@@ -7,17 +7,17 @@ internal static class BindingsAllocator
 {
 	private struct NativeOwnedMemory
 	{
-		public Void* data; //Field offset: 0x0
+		public void* data; //Field offset: 0x0
 
 	}
 
 
 	[ThreadSafe]
-	public static void Free(Void* ptr) { }
+	public static void Free(void* ptr) { }
 
 	[ThreadSafe]
-	public static void FreeNativeOwnedMemory(Void* ptr) { }
+	public static void FreeNativeOwnedMemory(void* ptr) { }
 
-	public static Void* GetNativeOwnedDataPointer(Void* ptr) { }
+	public static void* GetNativeOwnedDataPointer(void* ptr) { }
 
 }

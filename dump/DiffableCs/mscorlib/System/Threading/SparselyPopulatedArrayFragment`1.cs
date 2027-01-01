@@ -1,7 +1,7 @@
 namespace System.Threading;
 
 [DefaultMember("Item")]
-internal class SparselyPopulatedArrayFragment
+internal class SparselyPopulatedArrayFragment`1
 {
 	internal readonly T[] _elements; //Field offset: 0x0
 	internal int _freeCount; //Field offset: 0x0
@@ -10,17 +10,17 @@ internal class SparselyPopulatedArrayFragment
 
 	internal T Item
 	{
-		internal get { } //Length: 53
+		 get { } //Length: 53
 	}
 
 	internal int Length
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	internal SparselyPopulatedArrayFragment<T> Prev
 	{
-		internal get { } //Length: 24
+		 get { } //Length: 24
 	}
 
 	internal SparselyPopulatedArrayFragment`1(int size) { }

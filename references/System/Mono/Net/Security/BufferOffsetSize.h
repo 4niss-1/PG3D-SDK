@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Net/Security/BufferOffsetSize.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Mono.Net.Security"sv, "class"sv, "BufferOffsetSize"sv, "internal class BufferOffsetSize"sv, ""sv, 3, -1},
-    {"Mono.Net.Security.BufferOffsetSize"sv, "field"sv, "Buffer"sv, "public Byte[] Buffer; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Mono.Net.Security.BufferOffsetSize"sv, "field"sv, "Buffer"sv, "public byte[] Buffer; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Mono.Net.Security.BufferOffsetSize"sv, "field"sv, "Offset"sv, "public int Offset; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Mono.Net.Security.BufferOffsetSize"sv, "field"sv, "Size"sv, "public int Size; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"Mono.Net.Security.BufferOffsetSize"sv, "field"sv, "TotalBytes"sv, "public int TotalBytes; //Field offset: 0x20"sv, ""sv, 8, 32},
@@ -18,9 +18,9 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Mono.Net.Security.BufferOffsetSize.EndOffset"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 13, -1},
     {"Mono.Net.Security.BufferOffsetSize"sv, "property"sv, "Remaining"sv, "public int Remaining"sv, ""sv, 16, -1},
     {"Mono.Net.Security.BufferOffsetSize.Remaining"sv, "accessor"sv, "get"sv, "get { } //Length: 32"sv, ""sv, 18, -1},
-    {"Mono.Net.Security.BufferOffsetSize"sv, "method"sv, "BufferOffsetSize"sv, "public BufferOffsetSize(Byte[] buffer, int offset, int size) { }"sv, ""sv, 21, -1},
+    {"Mono.Net.Security.BufferOffsetSize"sv, "method"sv, "BufferOffsetSize"sv, "public BufferOffsetSize(byte[] buffer, int offset, int size) { }"sv, ""sv, 21, -1},
     {"Mono.Net.Security.BufferOffsetSize"sv, "method"sv, "get_EndOffset"sv, "public int get_EndOffset() { }"sv, ""sv, 23, -1},
     {"Mono.Net.Security.BufferOffsetSize"sv, "method"sv, "get_Remaining"sv, "public int get_Remaining() { }"sv, ""sv, 25, -1},
-    {"Mono.Net.Security.BufferOffsetSize"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 27, -1},
+    {"Mono.Net.Security.BufferOffsetSize"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 27, -1},
 }};
 }

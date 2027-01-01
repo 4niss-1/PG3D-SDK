@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EAuthSessionResponse : int
+public enum EAuthSessionResponse
 {
 	k_EAuthSessionResponseOK = 0,
 	k_EAuthSessionResponseUserNotConnectedToSteam = 1,

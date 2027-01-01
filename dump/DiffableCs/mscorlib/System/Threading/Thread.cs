@@ -40,7 +40,7 @@ public sealed class Thread : CriticalFinalizerObject
 
 	internal static int CurrentThreadId
 	{
-		internal get { } //Length: 100
+		 get { } //Length: 100
 	}
 
 	public CultureInfo CurrentUICulture
@@ -50,13 +50,13 @@ public sealed class Thread : CriticalFinalizerObject
 
 	internal bool ExecutionContextBelongsToCurrentScope
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	private InternalThread Internal
 	{
-		private get { } //Length: 41
+		 get { } //Length: 41
 	}
 
 	public bool IsAlive
@@ -76,7 +76,7 @@ public sealed class Thread : CriticalFinalizerObject
 
 	internal bool IsThreadPoolThreadInternal
 	{
-		internal get { } //Length: 48
+		 get { } //Length: 48
 	}
 
 	public int ManagedThreadId
@@ -113,7 +113,7 @@ public sealed class Thread : CriticalFinalizerObject
 	public static void EndCriticalRegion() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public static Context get_CurrentContext() { }
 
@@ -155,7 +155,7 @@ public sealed class Thread : CriticalFinalizerObject
 	internal Reader GetExecutionContextReader() { }
 
 	[ComVisible(False)]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
 	internal ExecutionContext GetMutableExecutionContext() { }
@@ -190,7 +190,7 @@ public sealed class Thread : CriticalFinalizerObject
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	internal void SetExecutionContext(ExecutionContext value, bool belongsToCurrentScope) { }
 
-	private static void SetName_icall(InternalThread thread, Char* name, int nameLength) { }
+	private static void SetName_icall(InternalThread thread, char* name, int nameLength) { }
 
 	private static void SetName_internal(InternalThread thread, string name) { }
 

@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UniversalPromotionView"sv, "field"sv, "backgroundTextures"sv, "private List<UIBasicSprite> backgroundTextures; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"UniversalPromotionView"sv, "field"sv, "backgroundRenderers"sv, "private List<Renderer> backgroundRenderers; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"UniversalPromotionView"sv, "method"sv, "UniversalPromotionView"sv, "public UniversalPromotionView() { }"sv, ""sv, 12, -1},
-    {"UniversalPromotionView"sv, "method"sv, "丁丛丙丐丙丗丂丌丟"sv, "internal virtual void 丁丛丙丐丙丗丂丌丟() { }"sv, ""sv, 14, -1},
-    {"UniversalPromotionView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual bool 丒丝专下专丐丛丛专() { }"sv, ""sv, 16, -1},
-    {"UniversalPromotionView"sv, "method"sv, "丘三丙丑且世丒丙丛"sv, "internal virtual void 丘三丙丑且世丒丙丛() { }"sv, ""sv, 18, -1},
-    {"UniversalPromotionView"sv, "method"sv, "东丆上上与丕专上丁"sv, "internal virtual void 东丆上上与丕专上丁() { }"sv, ""sv, 20, -1},
+    {"UniversalPromotionView"sv, "method"sv, "七专丕丗丛丝丗七丙"sv, "internal override void 七专丕丗丛丝丗七丙() { }"sv, ""sv, 14, -1},
+    {"UniversalPromotionView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override bool 丆一专丝丒丗丄世一() { }"sv, ""sv, 16, -1},
+    {"UniversalPromotionView"sv, "method"sv, "上丂丄且丗丘丄丁丆"sv, "internal override void 上丂丄且丗丘丄丁丆() { }"sv, ""sv, 18, -1},
+    {"UniversalPromotionView"sv, "method"sv, "丐丅上与丌丈丁三一"sv, "internal override void 丐丅上与丌丈丁三一() { }"sv, ""sv, 20, -1},
 }};
 }

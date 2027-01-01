@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3ece22cc139581027959 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ColorGamut.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ColorGamut"sv, "public enum ColorGamut : int"sv, "[NativeHeader(\"Runtime/Graphics/ColorGamut.h\")] [UsedByNativeCode]"sv, 5, -1},
+    {"UnityEngine"sv, "enum"sv, "ColorGamut"sv, "public enum ColorGamut"sv, "[NativeHeader(\"Runtime/Graphics/ColorGamut.h\")] [UsedByNativeCode]"sv, 5, -1},
     {"UnityEngine.ColorGamut"sv, "enum_value"sv, "sRGB"sv, "sRGB = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.ColorGamut"sv, "enum_value"sv, "Rec709"sv, "Rec709 = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.ColorGamut"sv, "enum_value"sv, "Rec2020"sv, "Rec2020 = 2,"sv, ""sv, 9, -1},

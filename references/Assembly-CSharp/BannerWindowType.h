@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_44bcf589958bfa01d507 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BannerWindowType.cs"sv;
 inline constexpr std::array<Declaration, 182> declarations{{
-    {""sv, "enum"sv, "BannerWindowType"sv, "public enum BannerWindowType : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "BannerWindowType"sv, "public enum BannerWindowType"sv, ""sv, 3, -1},
     {"BannerWindowType"sv, "enum_value"sv, "DeepLinkPromotionBanner"sv, "DeepLinkPromotionBanner = 0,"sv, ""sv, 5, -1},
     {"BannerWindowType"sv, "enum_value"sv, "IosIdfaPermission"sv, "IosIdfaPermission = 1,"sv, ""sv, 6, -1},
     {"BannerWindowType"sv, "enum_value"sv, "Privacy"sv, "Privacy = 2,"sv, ""sv, 7, -1},

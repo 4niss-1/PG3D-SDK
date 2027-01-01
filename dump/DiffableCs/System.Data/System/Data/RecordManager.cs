@@ -7,30 +7,30 @@ internal sealed class RecordManager
 	private int _lastFreeRecord; //Field offset: 0x18
 	private int _minimumCapacity; //Field offset: 0x1C
 	private int _recordCapacity; //Field offset: 0x20
-	private readonly List<Int32> _freeRecordList; //Field offset: 0x28
+	private readonly List<int> _freeRecordList; //Field offset: 0x28
 	private DataRow[] _rows; //Field offset: 0x30
 
 	internal DataRow Item
 	{
-		internal get { } //Length: 43
-		internal set { } //Length: 123
+		 get { } //Length: 43
+		 set { } //Length: 123
 	}
 
 	internal int LastFreeRecord
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int MinimumCapacity
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 64
+		 get { } //Length: 4
+		 set { } //Length: 64
 	}
 
 	internal int RecordCapacity
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 170
+		 get { } //Length: 4
+		 set { } //Length: 170
 	}
 
 	internal RecordManager(DataTable table) { }

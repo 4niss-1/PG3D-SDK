@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Local
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects"sv, "class"sv, "TrackedLayoutGroup"sv, "public class TrackedLayoutGroup : JsonSerializerTrackedObject"sv, "[CustomTrackedObject(typeof(LayoutGroup), True)] [DisplayName(\"Layout Group\", null)]"sv, 5, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedLayoutGroup"sv, "method"sv, "TrackedLayoutGroup"sv, "public TrackedLayoutGroup() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedLayoutGroup"sv, "method"sv, "PostApplyTrackedProperties"sv, "protected virtual void PostApplyTrackedProperties() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedLayoutGroup"sv, "method"sv, "PostApplyTrackedProperties"sv, "protected override void PostApplyTrackedProperties() { }"sv, ""sv, 10, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6af0da6495310fa81155 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/VertexAttributeFormat.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "VertexAttributeFormat"sv, "public enum VertexAttributeFormat : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "VertexAttributeFormat"sv, "public enum VertexAttributeFormat"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.VertexAttributeFormat"sv, "enum_value"sv, "Float32"sv, "Float32 = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.VertexAttributeFormat"sv, "enum_value"sv, "Float16"sv, "Float16 = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.VertexAttributeFormat"sv, "enum_value"sv, "UNorm8"sv, "UNorm8 = 2,"sv, ""sv, 7, -1},

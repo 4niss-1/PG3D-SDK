@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/WorldSpaceInput.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "WorldSpaceInput"sv, "internal static class WorldSpaceInput"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.WorldSpaceInput"sv, "struct"sv, "PickResult"sv, "internal struct PickResult"sv, ""sv, 5, -1},
+    {"UnityEngine.UIElements.WorldSpaceInput"sv, "struct"sv, "PickResult"sv, "public struct PickResult"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.WorldSpaceInput.PickResult"sv, "field"sv, "Empty"sv, "public static readonly PickResult Empty; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.UIElements.WorldSpaceInput.PickResult"sv, "field"sv, "collider"sv, "public Collider collider; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.UIElements.WorldSpaceInput.PickResult"sv, "field"sv, "document"sv, "public UIDocument document; //Field offset: 0x8"sv, ""sv, 9, 8},

@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "field"sv, "<ToFirstBlock>k__BackingField"sv, "private int <ToFirstBlock>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 10, -1},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 60"sv, ""sv, 12, -1},
-    {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "property"sv, "DebugSymbols"sv, "public private List<SymbolRef> DebugSymbols"sv, ""sv, 15, -1},
+    {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "property"sv, "DebugSymbols"sv, "public List<SymbolRef> DebugSymbols"sv, ""sv, 15, -1},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame.DebugSymbols"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 18, -1},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame.DebugSymbols"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "property"sv, "ToFirstBlock"sv, "public internal int ToFirstBlock"sv, ""sv, 23, -1},
+    {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "property"sv, "ToFirstBlock"sv, "public int ToFirstBlock"sv, ""sv, 23, -1},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame.ToFirstBlock"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 26, -1},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame.ToFirstBlock"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, "[CompilerGenerated]"sv, 28, -1},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "method"sv, "RuntimeScopeFrame"sv, "public RuntimeScopeFrame() { }"sv, ""sv, 31, -1},
@@ -25,6 +25,6 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "method"sv, "get_ToFirstBlock"sv, "public int get_ToFirstBlock() { }"sv, "[CompilerGenerated]"sv, 39, -1},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "method"sv, "set_DebugSymbols"sv, "private void set_DebugSymbols(List<SymbolRef> value) { }"sv, "[CompilerGenerated]"sv, 42, -1},
     {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "method"sv, "set_ToFirstBlock"sv, "internal void set_ToFirstBlock(int value) { }"sv, "[CompilerGenerated]"sv, 45, -1},
-    {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 47, -1},
+    {"MoonSharp.Interpreter.Execution.RuntimeScopeFrame"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 47, -1},
 }};
 }

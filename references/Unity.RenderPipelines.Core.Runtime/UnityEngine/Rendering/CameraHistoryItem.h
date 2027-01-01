@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Rendering.CameraHistoryItem"sv, "method"sv, "GetCurrentFrameRT"sv, "protected RTHandle GetCurrentFrameRT(int id) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.CameraHistoryItem"sv, "method"sv, "GetPreviousFrameRT"sv, "protected RTHandle GetPreviousFrameRT(int id) { }"sv, ""sv, 23, -1},
     {"UnityEngine.Rendering.CameraHistoryItem"sv, "method"sv, "MakeId"sv, "protected int MakeId(uint index) { }"sv, ""sv, 25, -1},
-    {"UnityEngine.Rendering.CameraHistoryItem"sv, "method"sv, "OnCreate"sv, "public override void OnCreate(BufferedRTHandleSystem owner, uint typeId) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Rendering.CameraHistoryItem"sv, "method"sv, "OnCreate"sv, "public virtual void OnCreate(BufferedRTHandleSystem owner, uint typeId) { }"sv, ""sv, 27, -1},
     {"UnityEngine.Rendering.CameraHistoryItem"sv, "method"sv, "ReleaseHistoryFrameRT"sv, "protected void ReleaseHistoryFrameRT(int id) { }"sv, ""sv, 29, -1},
 }};
 }

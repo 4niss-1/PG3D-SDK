@@ -33,7 +33,7 @@ internal sealed class ListenerPrefix
 
 	public static void CheckUri(string uri) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
 	public string get_Host() { }
 
@@ -43,10 +43,10 @@ internal sealed class ListenerPrefix
 
 	public bool get_Secure() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private void Parse(string uri) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

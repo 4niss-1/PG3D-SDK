@@ -2,7 +2,7 @@
 
 public class StartPlayerButton : MonoBehaviour
 {
-	internal enum 丈丆且丆与丘丝丝且 : int
+	public enum 七东专丆丙丌专丏丐
 	{
 		Start = 0,
 		Team1 = 1,
@@ -11,14 +11,14 @@ public class StartPlayerButton : MonoBehaviour
 		TeamBattle = 4,
 	}
 
-	public 丈丆且丆与丘丝丝且 command; //Field offset: 0x20
+	public 七东专丆丙丌专丏丐 command; //Field offset: 0x20
 	public BlueRedButtonController buttonController; //Field offset: 0x28
-	private float 下丆丗丏丘丌与丂丒; //Field offset: 0x30
-	private UIButton 东丅三丑丏东一万三; //Field offset: 0x38
+	private float 丆丝丂丁世丟丛丑不; //Field offset: 0x30
+	private UIButton 丈丂丈丄丒丏下业丛; //Field offset: 0x38
 
-	private UIButton 丂丝专七丂丌丘东丁
+	private UIButton 丂丈丛东不丟专丑七
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public StartPlayerButton() { }
@@ -33,10 +33,10 @@ public class StartPlayerButton : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 与东世三与丞丒三东() { }
+	private UIButton 丂业丄下专丈丆且丄() { }
 
-	private UIButton 丒七丕七丑丐且丄世() { }
+	internal void 与丟上丒丕丝世不丞() { }
 
-	private bool 丛世丗丘东专丐丒东() { }
+	private bool 丏丙丌上丟丙丅丞丞() { }
 
 }

@@ -5,7 +5,7 @@ namespace Purchasing.Utilities;
 internal class MonoBehaviourUtil : MonoBehaviour, IMonoBehaviourUtil
 {
 	[CompilerGenerated]
-	private sealed class <DelayedCoroutine>d__1 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <DelayedCoroutine>d__1 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,34 +13,34 @@ internal class MonoBehaviourUtil : MonoBehaviour, IMonoBehaviourUtil
 		public MonoBehaviourUtil <>4__this; //Field offset: 0x28
 		public IEnumerator coroutine; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <DelayedCoroutine>d__1(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -48,10 +48,10 @@ internal class MonoBehaviourUtil : MonoBehaviour, IMonoBehaviourUtil
 	public MonoBehaviourUtil() { }
 
 	[IteratorStateMachine(typeof(<DelayedCoroutine>d__1))]
-	public override IEnumerator DelayedCoroutine(IEnumerator coroutine, int delay) { }
+	public IEnumerator DelayedCoroutine(IEnumerator coroutine, int delay) { }
 
-	public override GameObject[] GetGameObjects() { }
+	public GameObject[] GetGameObjects() { }
 
-	private override Coroutine Purchasing.Utilities.IMonoBehaviourUtil.StartCoroutine(IEnumerator start) { }
+	private Coroutine Purchasing.Utilities.IMonoBehaviourUtil.StartCoroutine(IEnumerator start) { }
 
 }

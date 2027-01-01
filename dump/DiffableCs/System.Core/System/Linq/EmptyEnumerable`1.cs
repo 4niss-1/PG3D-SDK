@@ -1,6 +1,6 @@
 namespace System.Linq;
 
-internal class EmptyEnumerable
+internal class EmptyEnumerable`1
 {
 	public static readonly TElement[] Instance; //Field offset: 0x0
 

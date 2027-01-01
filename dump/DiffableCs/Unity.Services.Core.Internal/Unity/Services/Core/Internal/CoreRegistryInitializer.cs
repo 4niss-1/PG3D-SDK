@@ -13,10 +13,10 @@ internal class CoreRegistryInitializer
 			public IInitializablePackage package; //Field offset: 0x28
 			private TaskAwaiter <>u__1; //Field offset: 0x30
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -28,10 +28,10 @@ internal class CoreRegistryInitializer
 			public IInitializablePackage package; //Field offset: 0x28
 			private TaskAwaiter <>u__1; //Field offset: 0x30
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -59,27 +59,27 @@ internal class CoreRegistryInitializer
 	private struct <InitializeRegistryAsync>d__3 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<List`1<PackageInitializationInfo>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<PackageInitializationInfo>> <>t__builder; //Field offset: 0x8
 		public CoreRegistryInitializer <>4__this; //Field offset: 0x20
 		private <>c__DisplayClass3_0 <>8__1; //Field offset: 0x28
 		private int <i>5__2; //Field offset: 0x30
 		private TaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[NotNull]
 	private readonly CoreRegistry m_Registry; //Field offset: 0x10
 	[NotNull]
-	private readonly List<Int32> m_SortedPackageTypeHashes; //Field offset: 0x18
+	private readonly List<int> m_SortedPackageTypeHashes; //Field offset: 0x18
 
-	public CoreRegistryInitializer(CoreRegistry registry, List<Int32> sortedPackageTypeHashes) { }
+	public CoreRegistryInitializer(CoreRegistry registry, List<int> sortedPackageTypeHashes) { }
 
 	[AsyncStateMachine(typeof(<InitializeRegistryAsync>d__3))]
-	public Task<List`1<PackageInitializationInfo>> InitializeRegistryAsync() { }
+	public Task<List<PackageInitializationInfo>> InitializeRegistryAsync() { }
 
 }

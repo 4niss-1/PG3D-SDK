@@ -5,6 +5,6 @@ public class DefaultValidatorSelector : IValidatorSelector
 
 	public DefaultValidatorSelector() { }
 
-	public override bool CanExecute(IValidationRule rule, string propertyPath, IValidationContext context) { }
+	public bool CanExecute(IValidationRule rule, string propertyPath, IValidationContext context) { }
 
 }

@@ -12,14 +12,14 @@ public class WebProxy : IWebProxy, ISerializable
 	private Hashtable _ProxyHostAddresses; //Field offset: 0x38
 	private AutoWebProxyScriptEngine m_ScriptEngine; //Field offset: 0x40
 
-	public override ICredentials Credentials
+	public ICredentials Credentials
 	{
 		 get { } //Length: 5
 	}
 
 	internal AutoWebProxyScriptEngine ScriptEngine
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool UseDefaultCredentials
@@ -30,29 +30,29 @@ public class WebProxy : IWebProxy, ISerializable
 
 	public WebProxy() { }
 
-	public WebProxy(Uri Address, bool BypassOnLocal, String[] BypassList, ICredentials Credentials) { }
+	public WebProxy(Uri Address, bool BypassOnLocal, string[] BypassList, ICredentials Credentials) { }
 
 	internal WebProxy(bool enableAutoproxy) { }
 
 	protected WebProxy(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	private static bool AreAllBypassed(IEnumerable<String> proxies, bool checkFirstOnly) { }
+	private static bool AreAllBypassed(IEnumerable<string> proxies, bool checkFirstOnly) { }
 
 	public static IWebProxy CreateDefaultProxy() { }
 
-	public override ICredentials get_Credentials() { }
+	public ICredentials get_Credentials() { }
 
 	internal AutoWebProxyScriptEngine get_ScriptEngine() { }
 
 	public bool get_UseDefaultCredentials() { }
 
-	protected override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	protected virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public override Uri GetProxy(Uri destination) { }
+	public Uri GetProxy(Uri destination) { }
 
 	private bool GetProxyAuto(Uri destination, out Uri proxyUri) { }
 
-	public override bool IsBypassed(Uri host) { }
+	public bool IsBypassed(Uri host) { }
 
 	private bool IsBypassedAuto(Uri destination, out bool isBypassed) { }
 
@@ -68,7 +68,7 @@ public class WebProxy : IWebProxy, ISerializable
 
 	public void set_UseDefaultCredentials(bool value) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 	internal void UnsafeUpdateFromRegistry() { }
 

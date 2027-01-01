@@ -21,8 +21,8 @@ internal class LocalizationGroupOperation : GroupOperation
 
 	public LocalizationGroupOperation() { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual bool InvokeWaitForCompletion() { }
+	protected override bool InvokeWaitForCompletion() { }
 
 }

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 一丙丘七东丂世专丒
+internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	private ConstructableOfferView constructableOfferView; //Field offset: 0x1B0
@@ -8,25 +8,25 @@ internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 一�
 	private GameObject lightHolder; //Field offset: 0x1B8
 	[SerializeField]
 	private bool _isPresentationBanner; //Field offset: 0x1C0
-	private Color 丘不丞且与丝一一三; //Field offset: 0x1C4
-	private bool 专丂七丏丄丌丝丄丅; //Field offset: 0x1D4
+	private Color 丑丛下丂丄丐专丅丟; //Field offset: 0x1C4
+	private bool 三东丄丌丈专丈一东; //Field offset: 0x1D4
 
 	public ConstructableOfferBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 }

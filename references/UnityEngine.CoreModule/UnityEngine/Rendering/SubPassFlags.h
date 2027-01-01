@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4c6f59645642056c8b3f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/SubPassFlags.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "SubPassFlags"sv, "public enum SubPassFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "SubPassFlags"sv, "public enum SubPassFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.SubPassFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.SubPassFlags"sv, "enum_value"sv, "ReadOnlyDepth"sv, "ReadOnlyDepth = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.SubPassFlags"sv, "enum_value"sv, "ReadOnlyStencil"sv, "ReadOnlyStencil = 4,"sv, ""sv, 8, -1},

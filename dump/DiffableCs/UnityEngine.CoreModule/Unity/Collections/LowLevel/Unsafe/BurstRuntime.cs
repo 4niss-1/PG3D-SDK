@@ -3,7 +3,7 @@ namespace Unity.Collections.LowLevel.Unsafe;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.AudioModule"})]
 internal static class BurstRuntime
 {
-	private struct HashCode64
+	private struct HashCode64`1
 	{
 		public static readonly long Value; //Field offset: 0x0
 

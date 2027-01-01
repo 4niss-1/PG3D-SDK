@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a5ab373bf0103df9df8d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderingLayerMaskParameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "RenderingLayerMaskParameter"sv, "public class RenderingLayerMaskParameter : VolumeParameter<RenderingLayerMask>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "RenderingLayerMaskParameter"sv, "public class RenderingLayerMaskParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderingLayerMaskParameter"sv, "method"sv, "RenderingLayerMaskParameter"sv, "public RenderingLayerMaskParameter(RenderingLayerMask value, bool overrideState = false) { }"sv, ""sv, 7, -1},
 }};
 }

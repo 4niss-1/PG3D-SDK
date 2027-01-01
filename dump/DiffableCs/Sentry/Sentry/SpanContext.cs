@@ -18,12 +18,12 @@ public class SpanContext : ITraceContext
 	[CompilerGenerated]
 	private readonly Nullable<SpanStatus> <Status>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private readonly Nullable<Boolean> <IsSampled>k__BackingField; //Field offset: 0x50
+	private readonly Nullable<bool> <IsSampled>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private Instrumenter <Instrumenter>k__BackingField; //Field offset: 0x54
 	private string _origin; //Field offset: 0x58
 
-	public override string Description
+	public string Description
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,14 +35,14 @@ public class SpanContext : ITraceContext
 		 get { } //Length: 4
 	}
 
-	public override Nullable<Boolean> IsSampled
+	public Nullable<bool> IsSampled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[Nullable(1)]
-	public override string Operation
+	public string Operation
 	{
 		[CompilerGenerated]
 		[NullableContext(1)]
@@ -52,64 +52,64 @@ public class SpanContext : ITraceContext
 		 set { } //Length: 13
 	}
 
-	public override string Origin
+	public string Origin
 	{
 		 get { } //Length: 5
 	}
 
-	public override Nullable<SpanId> ParentSpanId
+	public Nullable<SpanId> ParentSpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
-	public override SpanId SpanId
+	public SpanId SpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override Nullable<SpanStatus> Status
+	public Nullable<SpanStatus> Status
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override SentryId TraceId
+	public SentryId TraceId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
 	[NullableContext(1)]
-	public SpanContext(string operation, Nullable<SpanId> spanId = null, Nullable<SpanId> parentSpanId = null, Nullable<SentryId> traceId = null, string description = null, Nullable<SpanStatus> status = null, Nullable<Boolean> isSampled = null) { }
+	public SpanContext(string operation, Nullable<SpanId> spanId = null, Nullable<SpanId> parentSpanId = null, Nullable<SentryId> traceId = null, string description = null, Nullable<SpanStatus> status = null, Nullable<bool> isSampled = null) { }
 
 	[CompilerGenerated]
-	public override string get_Description() { }
+	public string get_Description() { }
 
 	[CompilerGenerated]
 	public Instrumenter get_Instrumenter() { }
 
 	[CompilerGenerated]
-	public override Nullable<Boolean> get_IsSampled() { }
+	public Nullable<bool> get_IsSampled() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
-	public override string get_Operation() { }
+	public string get_Operation() { }
 
-	public override string get_Origin() { }
-
-	[CompilerGenerated]
-	public override Nullable<SpanId> get_ParentSpanId() { }
+	public string get_Origin() { }
 
 	[CompilerGenerated]
-	public override SpanId get_SpanId() { }
+	public Nullable<SpanId> get_ParentSpanId() { }
 
 	[CompilerGenerated]
-	public override Nullable<SpanStatus> get_Status() { }
+	public SpanId get_SpanId() { }
 
 	[CompilerGenerated]
-	public override SentryId get_TraceId() { }
+	public Nullable<SpanStatus> get_Status() { }
+
+	[CompilerGenerated]
+	public SentryId get_TraceId() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]

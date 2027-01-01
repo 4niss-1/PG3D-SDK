@@ -11,7 +11,7 @@ public sealed class DirectoryInfo : FileSystemInfo
 
 	public void Create() { }
 
-	public virtual void Delete() { }
+	public override void Delete() { }
 
 	public DirectoryInfo[] GetDirectories(string searchPattern) { }
 

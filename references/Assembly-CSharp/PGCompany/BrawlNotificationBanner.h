@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "BrawlNotificationBanner"sv, "internal sealed class BrawlNotificationBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.BrawlNotificationBanner"sv, "field"sv, "_rewardIcon"sv, "private UIBasicSprite _rewardIcon; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "BrawlNotificationBanner"sv, "public BrawlNotificationBanner() { }"sv, ""sv, 8, -1},
-    {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 12, -1},
+    {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 12, -1},
     {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "ToGameModeBrawl"sv, "public void ToGameModeBrawl() { }"sv, ""sv, 14, -1},
-    {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "丒丑专丌专下上业丈"sv, "private void 丒丑专丌专下上业丈(IEnumerable<Object> 下丆下丑丁丞丘丒丈) { }"sv, ""sv, 16, -1},
+    {"PGCompany.BrawlNotificationBanner"sv, "method"sv, "丌丑丕丑丂丑东丙专"sv, "private void 丌丑丕丑丂丑东丙专(IEnumerable<object> 丆丌丈不业下丟与万) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -12,7 +12,7 @@ public class TimeFormatter : FormatterBase
 		 set { } //Length: 4
 	}
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 231
 	}
@@ -27,7 +27,7 @@ public class TimeFormatter : FormatterBase
 
 	public TimeSpanFormatOptions get_DefaultFormatOptions() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
 	public string get_DefaultTwoLetterISOLanguageName() { }
 
@@ -37,6 +37,6 @@ public class TimeFormatter : FormatterBase
 
 	public void set_DefaultTwoLetterISOLanguageName(string value) { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
 }

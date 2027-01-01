@@ -32,7 +32,7 @@ inline constexpr std::array<Declaration, 133> declarations{{
     {"UnityEngine.RenderTextureDescriptor.colorFormat"sv, "accessor"sv, "get"sv, "get { } //Length: 105"sv, ""sv, 55, -1},
     {"UnityEngine.RenderTextureDescriptor.colorFormat"sv, "accessor"sv, "set"sv, "set { } //Length: 362"sv, ""sv, 56, -1},
     {"UnityEngine.RenderTextureDescriptor"sv, "property"sv, "createdFromScript"sv, "internal bool createdFromScript"sv, ""sv, 59, -1},
-    {"UnityEngine.RenderTextureDescriptor.createdFromScript"sv, "accessor"sv, "set"sv, "internal set { } //Length: 25"sv, ""sv, 61, -1},
+    {"UnityEngine.RenderTextureDescriptor.createdFromScript"sv, "accessor"sv, "set"sv, "set { } //Length: 25"sv, ""sv, 61, -1},
     {"UnityEngine.RenderTextureDescriptor"sv, "property"sv, "depthBufferBits"sv, "public int depthBufferBits"sv, ""sv, 64, -1},
     {"UnityEngine.RenderTextureDescriptor.depthBufferBits"sv, "accessor"sv, "get"sv, "get { } //Length: 75"sv, ""sv, 66, -1},
     {"UnityEngine.RenderTextureDescriptor.depthBufferBits"sv, "accessor"sv, "set"sv, "set { } //Length: 37"sv, ""sv, 67, -1},

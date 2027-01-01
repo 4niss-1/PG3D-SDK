@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_281505a88725efb43a37 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/AudioClipLoadType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AudioClipLoadType"sv, "public enum AudioClipLoadType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AudioClipLoadType"sv, "public enum AudioClipLoadType"sv, ""sv, 3, -1},
     {"UnityEngine.AudioClipLoadType"sv, "enum_value"sv, "DecompressOnLoad"sv, "DecompressOnLoad = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AudioClipLoadType"sv, "enum_value"sv, "CompressedInMemory"sv, "CompressedInMemory = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AudioClipLoadType"sv, "enum_value"sv, "Streaming"sv, "Streaming = 2,"sv, ""sv, 7, -1},

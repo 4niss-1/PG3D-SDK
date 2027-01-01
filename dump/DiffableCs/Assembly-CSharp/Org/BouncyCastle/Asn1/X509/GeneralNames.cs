@@ -16,8 +16,8 @@ public class GeneralNames : Asn1Encodable
 
 	public GeneralName[] GetNames() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -35,13 +35,13 @@ public struct TrophiesMemento : IEquatable<TrophiesMemento>
 		 get { } //Length: 4
 	}
 
-	public TrophiesMemento(int 丙上丙业万丈一丁丏, int 丒丞丑丏丕下丟丌丑, int 丘专丈丈丙丛丆丗丅) { }
+	public TrophiesMemento(int 一下丝丐且丙丄丑不, int 丂且丟东丒三不丏丕, int 丙丗七丝丗丑丞丑丐) { }
 
-	public TrophiesMemento(int 丙上丙业万丈一丁丏, int 丒丞丑丏丕下丟丌丑, int 丘专丈丈丙丛丆丗丅, bool 丘丑丞与丈丗丆丛东) { }
+	public TrophiesMemento(int 一下丝丐且丙丄丑不, int 丂且丟东丒三不丏丕, int 丙丗七丝丗丑丞丑丐, bool 丘丏丗丐丏丐专丈丘) { }
 
-	public override bool Equals(TrophiesMemento 丑丙与与万不世丈三) { }
+	public bool Equals(TrophiesMemento 丆丘丒丘与丝丗丗万) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
 	public bool get_Conflicted() { }
 
@@ -53,10 +53,10 @@ public struct TrophiesMemento : IEquatable<TrophiesMemento>
 
 	public int get_TrophiesPositive() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static TrophiesMemento 业业丙不丝一丕与丈(TrophiesMemento 丙丘丄三丙丗丁丟丑, TrophiesMemento 丒丟丂与下丅丒丅丝) { }
+	internal static TrophiesMemento 一丐万丒丒世丕丞丑(TrophiesMemento 专丗东三丕丛业业且, TrophiesMemento 业七丛丌丐丅业丏丅) { }
 
 }

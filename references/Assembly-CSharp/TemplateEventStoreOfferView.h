@@ -7,17 +7,18 @@
 namespace pg3d::sdk_reference::file_0c19ab838407fba6740a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventStoreOfferView.cs"sv;
-inline constexpr std::array<Declaration, 11> declarations{{
+inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "TemplateEventStoreOfferView"sv, "internal sealed class TemplateEventStoreOfferView : PGBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventStoreOfferView"sv, "field"sv, "七丒丞丂上与丏且丝"sv, "private const string 七丒丞丂上与丏且丝; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TemplateEventStoreOfferView"sv, "field"sv, "一上世世丌业丌下丌"sv, "private const string 一上世世丌业丌下丌; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"TemplateEventStoreOfferView"sv, "field"sv, "simpleBunner"sv, "private SimpleBunner simpleBunner; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"TemplateEventStoreOfferView"sv, "field"sv, "messageLabel"sv, "private UILabel messageLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
-    {"TemplateEventStoreOfferView"sv, "field"sv, "丅七丛丝不丘丞丛且"sv, "private 七丗丛丁丗与三不万 丅七丛丝不丘丞丛且; //Field offset: 0x60"sv, ""sv, 10, 96},
+    {"TemplateEventStoreOfferView"sv, "field"sv, "一七丂丗丛丘丛丁丞"sv, "private 丅万丟丂丆丙且一丂 一七丂丗丛丘丛丁丞; //Field offset: 0x60"sv, ""sv, 10, 96},
     {"TemplateEventStoreOfferView"sv, "method"sv, "TemplateEventStoreOfferView"sv, "public TemplateEventStoreOfferView() { }"sv, ""sv, 12, -1},
     {"TemplateEventStoreOfferView"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 14, -1},
-    {"TemplateEventStoreOfferView"sv, "method"sv, "Show"sv, "public void Show(七丗丛丁丗与三不万 丘万丗丙丆丟丒丂万) { }"sv, ""sv, 16, -1},
+    {"TemplateEventStoreOfferView"sv, "method"sv, "Show"sv, "public void Show(丅万丟丂丆丙且一丂 丟七且丞丛东丗三丘) { }"sv, ""sv, 16, -1},
     {"TemplateEventStoreOfferView"sv, "method"sv, "U_Close"sv, "public void U_Close() { }"sv, ""sv, 18, -1},
     {"TemplateEventStoreOfferView"sv, "method"sv, "U_ToStore"sv, "public void U_ToStore() { }"sv, ""sv, 20, -1},
-    {"TemplateEventStoreOfferView"sv, "method"sv, "丘丝丞丐丘丗丝下不"sv, "private static 丛丛三上丙东东三与 丘丝丞丐丘丗丝下不(七丗丛丁丗与三不万 丘万丗丙丆丟丒丂万) { }"sv, ""sv, 22, -1},
+    {"TemplateEventStoreOfferView"sv, "method"sv, "丐七东丂丗丄丗丛丙"sv, "internal static void 丐七东丂丗丄丗丛丙(丅万丟丂丆丙且一丂 丟七且丞丛东丗三丘) { }"sv, ""sv, 22, -1},
+    {"TemplateEventStoreOfferView"sv, "method"sv, "丕东丘业丕丒下丝丘"sv, "private static 丞丂专丑业丏七东丈 丕东丘业丕丒下丝丘(丅万丟丂丆丙且一丂 丟七且丞丛东丗三丘) { }"sv, ""sv, 24, -1},
 }};
 }

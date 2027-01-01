@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4b97cbcff627c2c45ac4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncApplicationQuitTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncApplicationQuitTrigger"sv, "public sealed class AsyncApplicationQuitTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncApplicationQuitTrigger"sv, "public sealed class AsyncApplicationQuitTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationQuitTrigger"sv, "method"sv, "AsyncApplicationQuitTrigger"sv, "public AsyncApplicationQuitTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationQuitTrigger"sv, "method"sv, "GetOnApplicationQuitAsyncHandler"sv, "public IAsyncOnApplicationQuitHandler GetOnApplicationQuitAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationQuitTrigger"sv, "method"sv, "GetOnApplicationQuitAsyncHandler"sv, "public IAsyncOnApplicationQuitHandler GetOnApplicationQuitAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

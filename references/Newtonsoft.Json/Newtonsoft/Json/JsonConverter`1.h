@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_4d099c00844af148bb3f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/JsonConverter`1.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Newtonsoft.Json"sv, "class"sv, "JsonConverter"sv, "public abstract class JsonConverter : JsonConverter"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "JsonConverter`1"sv, "protected JsonConverter`1() { }"sv, ""sv, 8, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 10, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 12, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "ReadJson"sv, "public abstract T ReadJson(JsonReader reader, Type objectType, T existingValue, bool hasExistingValue, JsonSerializer serializer) { }"sv, ""sv, 14, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 16, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "WriteJson"sv, "public abstract void WriteJson(JsonWriter writer, T value, JsonSerializer serializer) { }"sv, ""sv, 18, -1},
+    {"Newtonsoft.Json"sv, "class"sv, "JsonConverter`1"sv, "public abstract class JsonConverter`1 : JsonConverter"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
+    {"Newtonsoft.Json.JsonConverter`1"sv, "method"sv, "JsonConverter`1"sv, "protected JsonConverter`1() { }"sv, ""sv, 8, -1},
+    {"Newtonsoft.Json.JsonConverter`1"sv, "method"sv, "CanConvert"sv, "public sealed override bool CanConvert(Type objectType) { }"sv, ""sv, 10, -1},
+    {"Newtonsoft.Json.JsonConverter`1"sv, "method"sv, "ReadJson"sv, "public sealed override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 12, -1},
+    {"Newtonsoft.Json.JsonConverter`1"sv, "method"sv, "ReadJson"sv, "public abstract T ReadJson(JsonReader reader, Type objectType, T existingValue, bool hasExistingValue, JsonSerializer serializer) { }"sv, ""sv, 14, -1},
+    {"Newtonsoft.Json.JsonConverter`1"sv, "method"sv, "WriteJson"sv, "public sealed override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 16, -1},
+    {"Newtonsoft.Json.JsonConverter`1"sv, "method"sv, "WriteJson"sv, "public abstract void WriteJson(JsonWriter writer, T value, JsonSerializer serializer) { }"sv, ""sv, 18, -1},
 }};
 }

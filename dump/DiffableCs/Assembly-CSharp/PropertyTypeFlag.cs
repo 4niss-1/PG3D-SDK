@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [Flags]
-public enum PropertyTypeFlag : byte
+public enum PropertyTypeFlag
 {
 	None = 0,
 	Game = 1,

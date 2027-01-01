@@ -6,30 +6,30 @@ public class EndlessScrollCell : MonoBehaviour
 	private UIWidget _widget; //Field offset: 0x20
 	[SerializeField]
 	private int _spaceBetweenCells; //Field offset: 0x28
-	private EndlessScroll 丞丄下丄丐七丁丄丞; //Field offset: 0x30
+	private EndlessScroll 丟下丏三丅一东丘业; //Field offset: 0x30
 	public string id; //Field offset: 0x38
 	[SerializeField]
 	public List<UIRect> rectsToUpdate; //Field offset: 0x40
-	private int 丗上丌世丗丛丅丈东; //Field offset: 0x48
+	private int 七丐专不世上丌丝且; //Field offset: 0x48
 	[CompilerGenerated]
-	private bool <丑且丈丟丙丝丕丂丂>k__BackingField; //Field offset: 0x4C
+	private bool <丗丑丆丒专丘专丌丟>k__BackingField; //Field offset: 0x4C
 
-	public bool 丁丅丙丑上丏丏丛三
+	public bool 一丕世丌丆丂丝丆世
 	{
 		 get { } //Length: 35
 	}
 
-	public int 丕丁丘丆下丞一丐一
+	internal bool 万丙丆且丟与丂一丟
 	{
-		 get { } //Length: 4
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 4
 	}
 
-	internal bool 业丑丒丗丒丆万丞丅
+	public int 丗丅下丄七丏七一丙
 	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		internal set { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public EndlessScrollCell() { }
@@ -38,24 +38,24 @@ public class EndlessScrollCell : MonoBehaviour
 
 	public bool get_Selected() { }
 
-	public void Init(EndlessScroll 丞丄下丄丐七丁丄丞) { }
+	public void Init(EndlessScroll 丟下丏三丅一东丘业) { }
 
 	private void OnClick() { }
 
-	public override void OnSelectStateUpdate() { }
+	public virtual void OnSelectStateUpdate() { }
 
-	public void Select(bool 丗丑丕业不丂丑丐丂) { }
+	public void Select(bool 上丏丁且业三世上七) { }
 
-	public bool SetIndex(int 丄三东丂丘丅丅丄一) { }
+	public bool SetIndex(int 丒丐丑万丝丗七丕丑) { }
 
 	public void UpdateRects() { }
 
-	internal void 一丆丕丟丐丙丅丏丝(int 上丟下丈丑丛丂下丁) { }
+	[CompilerGenerated]
+	internal bool 丁丌丘一下丟上丑丕() { }
 
 	[CompilerGenerated]
-	internal bool 丁丕不丅丟与三丗丗() { }
+	internal void 专丞丁业丒三丑丁丁(bool 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	internal void 业东下丁丘世业下不(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 丘下丅丑万不三丙三(int 一业七丛东丑东丕世) { }
 
 }

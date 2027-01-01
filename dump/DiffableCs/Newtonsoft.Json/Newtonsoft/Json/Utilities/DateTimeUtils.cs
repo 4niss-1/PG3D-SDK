@@ -6,8 +6,8 @@ namespace Newtonsoft.Json.Utilities;
 internal static class DateTimeUtils
 {
 	internal static readonly long InitialJavaScriptDateTicks; //Field offset: 0x0
-	private static readonly Int32[] DaysToMonth365; //Field offset: 0x8
-	private static readonly Int32[] DaysToMonth366; //Field offset: 0x10
+	private static readonly int[] DaysToMonth365; //Field offset: 0x8
+	private static readonly int[] DaysToMonth366; //Field offset: 0x10
 
 	private static DateTimeUtils() { }
 
@@ -19,7 +19,7 @@ internal static class DateTimeUtils
 
 	internal static DateTime ConvertJavaScriptTicksToDateTime(long javaScriptTicks) { }
 
-	private static void CopyIntToCharArray(Char[] chars, int start, int value, int digits) { }
+	private static void CopyIntToCharArray(char[] chars, int start, int value, int digits) { }
 
 	private static DateTime CreateDateTime(DateTimeParser dateTimeParser) { }
 
@@ -66,14 +66,14 @@ internal static class DateTimeUtils
 
 	private static long UniversalTicksToJavaScriptTicks(long universalTicks) { }
 
-	internal static int WriteDateTimeOffset(Char[] chars, int start, TimeSpan offset, DateFormatHandling format) { }
+	internal static int WriteDateTimeOffset(char[] chars, int start, TimeSpan offset, DateFormatHandling format) { }
 
 	internal static void WriteDateTimeOffsetString(TextWriter writer, DateTimeOffset value, DateFormatHandling format, string formatString, CultureInfo culture) { }
 
 	internal static void WriteDateTimeString(TextWriter writer, DateTime value, DateFormatHandling format, string formatString, CultureInfo culture) { }
 
-	internal static int WriteDateTimeString(Char[] chars, int start, DateTime value, Nullable<TimeSpan> offset, DateTimeKind kind, DateFormatHandling format) { }
+	internal static int WriteDateTimeString(char[] chars, int start, DateTime value, Nullable<TimeSpan> offset, DateTimeKind kind, DateFormatHandling format) { }
 
-	internal static int WriteDefaultIsoDate(Char[] chars, int start, DateTime dt) { }
+	internal static int WriteDefaultIsoDate(char[] chars, int start, DateTime dt) { }
 
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.Components.SPViewABTest"sv, "field"sv, "_bCohort"sv, "private bool _bCohort; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"PGCompany.Components.SPViewABTest"sv, "field"sv, "_allwaysEnabledForSilver"sv, "private bool _allwaysEnabledForSilver; //Field offset: 0x59"sv, "[SerializeField]"sv, 8, 89},
     {"PGCompany.Components.SPViewABTest"sv, "method"sv, "SPViewABTest"sv, "public SPViewABTest() { }"sv, ""sv, 10, -1},
-    {"PGCompany.Components.SPViewABTest"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 12, -1},
+    {"PGCompany.Components.SPViewABTest"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 12, -1},
 }};
 }

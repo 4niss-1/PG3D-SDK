@@ -3,15 +3,15 @@
 public class WeaponSecondTimeFireRocketAction : WeaponSecondTimeFireAction
 {
 
-	internal virtual bool 丁丏七世丑丝一丕七
+	internal override bool 丁丒丑丄业七丅丅丝
 	{
-		internal get { } //Length: 293
+		 get { } //Length: 293
 	}
 
 	public WeaponSecondTimeFireRocketAction() { }
 
-	internal virtual void 万丄丅三丝业丒丒东() { }
+	internal override void 世丙七七与丛七且丅() { }
 
-	internal virtual bool 丏丂丐世且东上丅丈() { }
+	internal override bool 丛与业下丁不世丂丆() { }
 
 }

@@ -3,22 +3,22 @@ namespace Unity.Jobs;
 [Extension]
 public static class IJobForExtensions
 {
-	public struct ForJobStruct
+	internal struct ForJobStruct`1
 	{
-		internal sealed class ExecuteJobFunction : MulticastDelegate
+		public delegate ExecuteJobFunction
 		{
 
-			public ExecuteJobFunction(object object, IntPtr method) { }
+			public ExecuteJobFunction(object object, nint method) { }
 
-			public override void Invoke(ref T data, IntPtr additionalPtr, IntPtr bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
+			public virtual void Invoke(ref T data, nint additionalPtr, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
 
 		}
 
-		internal static readonly SharedStatic<IntPtr> jobReflectionData; //Field offset: 0x0
+		internal static readonly SharedStatic<nint> jobReflectionData; //Field offset: 0x0
 
 		private static ForJobStruct`1() { }
 
-		public static void Execute(ref T jobData, IntPtr additionalPtr, IntPtr bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
+		public static void Execute(ref T jobData, nint additionalPtr, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
 
 		[BurstDiscard]
 		internal static void Initialize() { }
@@ -26,7 +26,7 @@ public static class IJobForExtensions
 	}
 
 
-	private static IntPtr GetReflectionData() { }
+	private static nint GetReflectionData() { }
 
 	[Extension]
 	public static JobHandle ScheduleParallelByRef(ref T jobData, int arrayLength, int innerloopBatchCount, JobHandle dependency) { }

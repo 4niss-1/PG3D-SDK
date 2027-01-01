@@ -9,13 +9,13 @@ public struct HSteamNetPollGroup : IEquatable<HSteamNetPollGroup>, IComparable<H
 
 	public HSteamNetPollGroup(uint value) { }
 
-	public override int CompareTo(HSteamNetPollGroup other) { }
+	public int CompareTo(HSteamNetPollGroup other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HSteamNetPollGroup other) { }
+	public bool Equals(HSteamNetPollGroup other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HSteamNetPollGroup x, HSteamNetPollGroup y) { }
 
@@ -25,6 +25,6 @@ public struct HSteamNetPollGroup : IEquatable<HSteamNetPollGroup>, IComparable<H
 
 	public static bool op_Inequality(HSteamNetPollGroup x, HSteamNetPollGroup y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

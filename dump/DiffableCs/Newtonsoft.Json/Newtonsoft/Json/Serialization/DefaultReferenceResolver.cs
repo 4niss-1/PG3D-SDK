@@ -8,14 +8,14 @@ internal class DefaultReferenceResolver : IReferenceResolver
 
 	public DefaultReferenceResolver() { }
 
-	public override void AddReference(object context, string reference, object value) { }
+	public void AddReference(object context, string reference, object value) { }
 
-	private BidirectionalDictionary<String, Object> GetMappings(object context) { }
+	private BidirectionalDictionary<string, object> GetMappings(object context) { }
 
-	public override string GetReference(object context, object value) { }
+	public string GetReference(object context, object value) { }
 
-	public override bool IsReferenced(object context, object value) { }
+	public bool IsReferenced(object context, object value) { }
 
-	public override object ResolveReference(object context, string reference) { }
+	public object ResolveReference(object context, string reference) { }
 
 }

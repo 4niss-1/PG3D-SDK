@@ -7,22 +7,22 @@ public class SoapAttribute : Attribute
 	protected string ProtXmlNamespace; //Field offset: 0x18
 	protected object ReflectInfo; //Field offset: 0x20
 
-	public override bool UseAttribute
+	public virtual bool UseAttribute
 	{
 		 get { } //Length: 5
 	}
 
-	public override string XmlNamespace
+	public virtual string XmlNamespace
 	{
 		 get { } //Length: 5
 	}
 
 	public SoapAttribute() { }
 
-	public override bool get_UseAttribute() { }
+	public virtual bool get_UseAttribute() { }
 
-	public override string get_XmlNamespace() { }
+	public virtual string get_XmlNamespace() { }
 
-	internal override void SetReflectionObject(object reflectionObject) { }
+	internal virtual void SetReflectionObject(object reflectionObject) { }
 
 }

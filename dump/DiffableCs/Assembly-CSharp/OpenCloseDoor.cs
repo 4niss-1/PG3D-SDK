@@ -3,7 +3,7 @@
 internal class OpenCloseDoor : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅丛万三丙丏丂七与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗东丕上丅七丑丗丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,39 +12,39 @@ internal class OpenCloseDoor : MonoBehaviour
 		private Vector3 <startPosition>5__3; //Field offset: 0x2C
 		private Quaternion <startRotation>5__4; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅丛万三丙丏丂七与(int <>1__state) { }
+		public 丗东丕上丅七丑丗丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒一东丑丄丁丛丌丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘业业丁下七丕丘丝 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -53,34 +53,34 @@ internal class OpenCloseDoor : MonoBehaviour
 		private Vector3 <startPosition>5__3; //Field offset: 0x2C
 		private Quaternion <startRotation>5__4; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丒一东丑丄丁丛丌丑(int <>1__state) { }
+		public 丘业业丁下七丕丘丝(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -96,32 +96,32 @@ internal class OpenCloseDoor : MonoBehaviour
 	private Quaternion _closeRotationDoor; //Field offset: 0x4C
 	[SerializeField]
 	private float _deltaTime; //Field offset: 0x5C
-	private float 丑世下丛丆丟丘七一; //Field offset: 0x60
+	private float 丄下丁丛世下丘与万; //Field offset: 0x60
 	[SerializeField]
 	private AudioSource myAudio; //Field offset: 0x68
 	[SerializeField]
 	private AudioClip openSound; //Field offset: 0x70
 	[SerializeField]
 	private AudioClip closeSound; //Field offset: 0x78
-	private Coroutine 丂且丙丏七不丐东丘; //Field offset: 0x80
-	private Coroutine 丌七丈一东丂丑上丘; //Field offset: 0x88
+	private Coroutine 一丁丐丏丙丛丘下丒; //Field offset: 0x80
+	private Coroutine 丁七丙业东三丕与上; //Field offset: 0x88
 
 	public OpenCloseDoor() { }
 
 	private void Awake() { }
 
-	public void StartCloseDoor(bool 丝丟丘丙丗丕丛与丙 = false) { }
+	public void StartCloseDoor(bool 与丌不丏下不三丙丙 = false) { }
 
 	public void StartOpenDoor() { }
 
-	[IteratorStateMachine(typeof(丒一东丑丄丁丛丌丑))]
-	private IEnumerator 丆丂三丘丟且丏万丘() { }
+	[IteratorStateMachine(typeof(丗东丕上丅七丑丗丒))]
+	private IEnumerator 一不一丈丟三丌丒一() { }
 
-	private void 丑丒丁丂丌下丙下七() { }
+	private void 丅丌上与丐丅丞一万() { }
 
-	private void 丒丂且丂丕丑一万丑() { }
+	private void 丅丌丘丏丑丟万丆丞() { }
 
-	[IteratorStateMachine(typeof(丅丛万三丙丏丂七与))]
-	private IEnumerator 丛丂业万丌丁丈不丝() { }
+	[IteratorStateMachine(typeof(丘业业丁下七丕丘丝))]
+	private IEnumerator 丐丐世丂东丈丗一与() { }
 
 }

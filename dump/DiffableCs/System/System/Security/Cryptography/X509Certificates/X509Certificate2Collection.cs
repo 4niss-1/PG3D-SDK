@@ -3,7 +3,7 @@ namespace System.Security.Cryptography.X509Certificates;
 [DefaultMember("Item")]
 public class X509Certificate2Collection : X509CertificateCollection
 {
-	private static String[] newline_split; //Field offset: 0x0
+	private static string[] newline_split; //Field offset: 0x0
 
 	public X509Certificate2 Item
 	{

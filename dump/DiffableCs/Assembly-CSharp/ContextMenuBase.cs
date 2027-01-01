@@ -1,23 +1,23 @@
 //Type is in global namespace
 
-public class ContextMenuBase : MonoBehaviour, 丝丛世丐与丄七世世
+public class ContextMenuBase : MonoBehaviour, 且东丆东丄不七一丑
 {
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20
 	public List<ContextMenuItemBase> MenuItems; //Field offset: 0x28
 	public Transform Pointer; //Field offset: 0x30
 
 	public ContextMenuBase() { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void OnInteractWithItem(丅万不丏三丏上丛下 万丙且丛丝专一丅丅) { }
+	public virtual void OnInteractWithItem(上世一丌不一丘丕丑 丈丙三丕丁万丅丅丑) { }
 
-	public override void Show(Transform 丗丛与丝丂丟业上丗, Vector3 一丄丗丕丒丟丐与且) { }
+	public virtual void Show(Transform 世丐不世不东万丘丈, Vector3 丂七丒丌丏不万不丛) { }
 
-	protected override void 丒万丗专丌丅丑丟七(丅万不丏三丏上丛下 万丙且丛丝专一丅丅) { }
+	protected virtual void 丏东丛丗丅丗丑丅专(上世一丌不一丘丕丑 丈丙三丕丁万丅丅丑) { }
 
 }

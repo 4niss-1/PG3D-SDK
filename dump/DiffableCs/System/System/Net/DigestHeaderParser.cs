@@ -2,11 +2,11 @@ namespace System.Net;
 
 internal class DigestHeaderParser
 {
-	private static String[] keywords; //Field offset: 0x0
+	private static string[] keywords; //Field offset: 0x0
 	private string header; //Field offset: 0x10
 	private int length; //Field offset: 0x18
 	private int pos; //Field offset: 0x1C
-	private String[] values; //Field offset: 0x20
+	private string[] values; //Field offset: 0x20
 
 	public string Algorithm
 	{

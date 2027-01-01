@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d2b5fed85428e6aff906 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RenderGraphResourceType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RenderGraphResourceType"sv, "internal enum RenderGraphResourceType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RenderGraphResourceType"sv, "internal enum RenderGraphResourceType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResourceType"sv, "enum_value"sv, "Texture"sv, "Texture = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResourceType"sv, "enum_value"sv, "Buffer"sv, "Buffer = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResourceType"sv, "enum_value"sv, "AccelerationStructure"sv, "AccelerationStructure = 2,"sv, ""sv, 7, -1},

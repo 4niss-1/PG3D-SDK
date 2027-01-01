@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_ec86c9a97ac072284aee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Collections/Generic/ArrayBuilder`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Collections.Generic"sv, "struct"sv, "ArrayBuilder"sv, "internal struct ArrayBuilder"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
-    {"System.Collections.Generic.ArrayBuilder"sv, "field"sv, "_array"sv, "private T[] _array; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"System.Collections.Generic.ArrayBuilder"sv, "field"sv, "_count"sv, "private int _count; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"System.Collections.Generic.ArrayBuilder"sv, "method"sv, "ArrayBuilder`1"sv, "public ArrayBuilder`1(int capacity) { }"sv, ""sv, 9, -1},
-    {"System.Collections.Generic.ArrayBuilder"sv, "method"sv, "ToArray"sv, "public T[] ToArray() { }"sv, ""sv, 11, -1},
-    {"System.Collections.Generic.ArrayBuilder"sv, "method"sv, "UncheckedAdd"sv, "public void UncheckedAdd(T item) { }"sv, ""sv, 13, -1},
+    {"System.Collections.Generic"sv, "struct"sv, "ArrayBuilder`1"sv, "internal struct ArrayBuilder`1"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
+    {"System.Collections.Generic.ArrayBuilder`1"sv, "field"sv, "_array"sv, "private T[] _array; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.Collections.Generic.ArrayBuilder`1"sv, "field"sv, "_count"sv, "private int _count; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"System.Collections.Generic.ArrayBuilder`1"sv, "method"sv, "ArrayBuilder`1"sv, "public ArrayBuilder`1(int capacity) { }"sv, ""sv, 9, -1},
+    {"System.Collections.Generic.ArrayBuilder`1"sv, "method"sv, "ToArray"sv, "public T[] ToArray() { }"sv, ""sv, 11, -1},
+    {"System.Collections.Generic.ArrayBuilder`1"sv, "method"sv, "UncheckedAdd"sv, "public void UncheckedAdd(T item) { }"sv, ""sv, 13, -1},
 }};
 }

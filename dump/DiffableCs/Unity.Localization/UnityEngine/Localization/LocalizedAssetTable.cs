@@ -1,9 +1,9 @@
 namespace UnityEngine.Localization;
 
-public class LocalizedAssetTable : LocalizedTable<AssetTable, AssetTableEntry>
+public class LocalizedAssetTable
 {
 
-	protected virtual LocalizedDatabase<AssetTable, AssetTableEntry> Database
+	protected override LocalizedDatabase<AssetTable, AssetTableEntry> Database
 	{
 		 get { } //Length: 48
 	}
@@ -12,6 +12,6 @@ public class LocalizedAssetTable : LocalizedTable<AssetTable, AssetTableEntry>
 
 	public LocalizedAssetTable(TableReference tableReference) { }
 
-	protected virtual LocalizedDatabase<AssetTable, AssetTableEntry> get_Database() { }
+	protected override LocalizedDatabase<AssetTable, AssetTableEntry> get_Database() { }
 
 }

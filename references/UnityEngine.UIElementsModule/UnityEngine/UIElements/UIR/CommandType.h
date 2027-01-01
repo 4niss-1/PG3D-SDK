@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0f37de9af7ccd302129c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/CommandType.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "CommandType"sv, "internal enum CommandType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "CommandType"sv, "internal enum CommandType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.CommandType"sv, "enum_value"sv, "Draw"sv, "Draw = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UIR.CommandType"sv, "enum_value"sv, "ImmediateCull"sv, "ImmediateCull = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.UIR.CommandType"sv, "enum_value"sv, "Immediate"sv, "Immediate = 2,"sv, ""sv, 7, -1},

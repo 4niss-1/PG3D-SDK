@@ -2,10 +2,10 @@ namespace System;
 
 [ComVisible(True)]
 [IsReadOnly]
-public struct IntPtr : ISerializable, IEquatable<IntPtr>
+public struct nint : ISerializable, IEquatable<nint>
 {
-	public static readonly IntPtr Zero; //Field offset: 0x0
-	private readonly Void* m_value; //Field offset: 0x0
+	public static readonly nint Zero; //Field offset: 0x0
+	private readonly void* m_value; //Field offset: 0x0
 
 	public static int Size
 	{
@@ -14,62 +14,62 @@ public struct IntPtr : ISerializable, IEquatable<IntPtr>
 	}
 
 	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public IntPtr(int value) { }
+	public nint(int value) { }
 
 	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public IntPtr(long value) { }
+	public nint(long value) { }
 
 	[CLSCompliant(False)]
 	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public IntPtr(Void* value) { }
+	public nint(void* value) { }
 
-	private IntPtr(SerializationInfo info, StreamingContext context) { }
+	private nint(SerializationInfo info, StreamingContext context) { }
 
 	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public static IntPtr Add(IntPtr pointer, int offset) { }
+	public static nint Add(nint pointer, int offset) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public static int get_Size() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	internal bool IsNull() { }
 
 	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public static IntPtr op_Addition(IntPtr pointer, int offset) { }
+	public static nint op_Addition(nint pointer, int offset) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public static bool op_Equality(IntPtr value1, IntPtr value2) { }
+	public static bool op_Equality(nint value1, nint value2) { }
 
 	[CLSCompliant(False)]
 	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public static IntPtr op_Explicit(Void* value) { }
+	public static nint op_Explicit(void* value) { }
 
 	[CLSCompliant(False)]
-	public static Void* op_Explicit(IntPtr value) { }
+	public static void* op_Explicit(nint value) { }
 
-	public static long op_Explicit(IntPtr value) { }
-
-	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public static IntPtr op_Explicit(int value) { }
+	public static long op_Explicit(nint value) { }
 
 	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public static IntPtr op_Explicit(long value) { }
+	public static nint op_Explicit(int value) { }
 
-	public static int op_Explicit(IntPtr value) { }
+	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
+	public static nint op_Explicit(long value) { }
+
+	public static int op_Explicit(nint value) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public static bool op_Inequality(IntPtr value1, IntPtr value2) { }
+	public static bool op_Inequality(nint value1, nint value2) { }
 
 	[ReliabilityContract(Consistency::MayCorruptInstance (2), Cer::MayFail (1))]
-	public static IntPtr op_Subtraction(IntPtr pointer, int offset) { }
+	public static nint op_Subtraction(nint pointer, int offset) { }
 
-	private override bool System.IEquatable<System.IntPtr>.Equals(IntPtr other) { }
+	private bool System.IEquatable<System.IntPtr>.Equals(nint other) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public int ToInt32() { }
@@ -79,9 +79,9 @@ public struct IntPtr : ISerializable, IEquatable<IntPtr>
 
 	[CLSCompliant(False)]
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public Void* ToPointer() { }
+	public void* ToPointer() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(string format) { }
 

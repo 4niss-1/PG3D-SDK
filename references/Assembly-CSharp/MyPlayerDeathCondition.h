@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/MyPlayerDeathConditi
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "MyPlayerDeathCondition"sv, "internal sealed class MyPlayerDeathCondition : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"MyPlayerDeathCondition"sv, "method"sv, "MyPlayerDeathCondition"sv, "public MyPlayerDeathCondition() { }"sv, ""sv, 6, -1},
-    {"MyPlayerDeathCondition"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 8, -1},
-    {"MyPlayerDeathCondition"sv, "method"sv, "丈丞丟丂专丂丒丆丝"sv, "private void 丈丞丟丂专丂丒丆丝() { }"sv, ""sv, 10, -1},
-    {"MyPlayerDeathCondition"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 12, -1},
-    {"MyPlayerDeathCondition"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 14, -1},
+    {"MyPlayerDeathCondition"sv, "method"sv, "丄丕丁丐万与丛丏业"sv, "internal override void 丄丕丁丐万与丛丏业() { }"sv, ""sv, 8, -1},
+    {"MyPlayerDeathCondition"sv, "method"sv, "丆丈丒不且与与万上"sv, "private void 丆丈丒不且与与万上() { }"sv, ""sv, 10, -1},
+    {"MyPlayerDeathCondition"sv, "method"sv, "三丅丁丙万七丂东三"sv, "internal override void 三丅丁丙万七丂东三() { }"sv, ""sv, 12, -1},
+    {"MyPlayerDeathCondition"sv, "method"sv, "专上丌丕与七东丞七"sv, "internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }"sv, ""sv, 14, -1},
 }};
 }

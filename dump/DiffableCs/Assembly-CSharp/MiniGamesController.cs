@@ -1,16 +1,16 @@
 //Type is in global namespace
 
-internal class MiniGamesController : MonoBehaviour, 丂丘东丈三丏专丈专
+internal class MiniGamesController : MonoBehaviour, 业丐丌专七丞丙丘丌
 {
-	private struct 丟丆且丗丈丗丙丗三
+	private struct 专丏丈下丂丅丟丕丘
 	{
-		public float 丅且丑丙专丞丙丗丗; //Field offset: 0x0
-		public float 丘业丌东丄丐三丒丂; //Field offset: 0x4
+		public float 七丈上且丕下业丗丂; //Field offset: 0x0
+		public float 丁丘丄不丑丞丐三万; //Field offset: 0x4
 
 	}
 
-	private static readonly IDictionary<丅丐不丈丐下丒丝丈, 丟丆且丗丈丗丙丗三> 丈丝东上丘不丅与丗; //Field offset: 0x0
-	private static MiniGamesController 丏世丑丌且丂业丒世; //Field offset: 0x8
+	private static readonly IDictionary<三丌业丏专七丘三丕, 专丏丈下丂丅丟丕丘> 丆丞丛丘且丛丈丁丟; //Field offset: 0x0
+	private static MiniGamesController 丙丞三东丐丈下丛丝; //Field offset: 0x8
 	public bool isStartGame; //Field offset: 0x20
 	public bool isStartTimer; //Field offset: 0x21
 	public bool isShowGo; //Field offset: 0x22
@@ -23,27 +23,27 @@ internal class MiniGamesController : MonoBehaviour, 丂丘东丈三丏专丈专
 	public float gameTimer; //Field offset: 0x30
 	[HideInInspector]
 	public float timeInGame; //Field offset: 0x34
-	private float 丟丕丁东专丆东丄丑; //Field offset: 0x38
-	private float 丑丛丈业丄不三丗丑; //Field offset: 0x3C
-	private int 丛丏世丐丁丏上丐丂; //Field offset: 0x40
+	private float 丝一专丒丆七东七与; //Field offset: 0x38
+	private float 丄上丕上丆三丒丆丗; //Field offset: 0x3C
+	private int 业丌丑丒丂丆丁丕丅; //Field offset: 0x40
 	public int minCountPlayer; //Field offset: 0x44
 	public bool isEnd; //Field offset: 0x48
 	public bool isDraw; //Field offset: 0x49
-	private int 丙丂丗丏与上丐丏丈; //Field offset: 0x4C
+	private int 丄丛一七丆东丁丂与; //Field offset: 0x4C
 	[HideInInspector]
 	public int playersOnStart; //Field offset: 0x50
 	[HideInInspector]
 	public PhotonView photonView; //Field offset: 0x58
-	internal Dictionary<String, 丅一三丝丅丗丅不三> 丞世丁丐专丅丄丐丏; //Field offset: 0x60
-	private string 丛丛丌丈丟三丛丗不; //Field offset: 0x68
-	private string 丑与丈丅丏一上丘三; //Field offset: 0x70
-	private string 丐上丘丁丑丐专与丗; //Field offset: 0x78
-	private double 丘丈丐丈丕丝丘不丛; //Field offset: 0x80
-	internal bool 丝丒万丏与丘丕下一; //Field offset: 0x88
+	internal Dictionary<string, 专与丂不丞丘丅丅丒> 丝丝且与丙且三一丅; //Field offset: 0x60
+	private string 世业丕一七丌世丄丝; //Field offset: 0x68
+	private string 世丈丟丆丟丄丁一三; //Field offset: 0x70
+	private string 一丏丘七丅丝丂丙丑; //Field offset: 0x78
+	private double 丝一且丆万丞不丂丝; //Field offset: 0x80
+	internal bool 丏丆丞专东万丛专丛; //Field offset: 0x88
 
-	internal static MiniGamesController 下专专丆丞下东丂万
+	internal static MiniGamesController 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static MiniGamesController() { }
@@ -58,7 +58,7 @@ internal class MiniGamesController : MonoBehaviour, 丂丘东丈三丏专丈专
 
 	private void OnDisable() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	public void OnPlayerRespawn() { }
 
@@ -68,30 +68,30 @@ internal class MiniGamesController : MonoBehaviour, 丂丘东丈三丏专丈专
 
 	public void UpdatePlayerScores() { }
 
-	protected override void 丂上丄丄丈丘丞丙丗() { }
+	internal void 一与丒丂一丘丒七丁() { }
 
-	internal void 丂不三不三丐丐丒丏() { }
+	internal void 丁丌丗丒丁丆且丁专(bool 下丞丈丅丒下丗丏三) { }
 
-	internal void 丄丂丐丅丗丐丐东不(float 丂丟七万且丆不业丕) { }
+	internal void 七丅七丅丒丈上与丘(NetworkStartTable 不丄与七丛一丙丕东) { }
 
-	private void 丄万丒丆丛丏丞丛丁() { }
+	internal void 丄丟丞丗丑丝业丆万() { }
 
-	internal void 丈世世丗丗万丝丑丁(float 下丙且丅丂三丛下世) { }
+	internal void 下一世世万万丘丝丟(float 万丆丟业丘丒丛与一) { }
 
-	private void 下丟不丆丗不一世丛() { }
+	private void 下丒丘业丛一东丂丙() { }
 
-	internal void 与不丈世一下丗丅丙(NetworkStartTable 丂下与丞丏丟三且业) { }
+	protected virtual void 丌丁丕三丌丗七丝业() { }
 
-	internal void 专丅丄世丒东下与丞() { }
+	internal static MiniGamesController 与丟丏丏丌丛丟专丝() { }
 
-	internal static MiniGamesController 专丅丈丅丗七一丕丛() { }
+	private void 丏丏丂丅丟丏下下丝() { }
 
-	private void 丕一丑丏丗专丛丞七() { }
+	private void 专丐丛丐丐丝丟丌丑() { }
 
-	internal void 丕丏丄丙丙丗世丒专(float 丐上丅丏丑丐丐业丙) { }
+	private void 丕丅丅且丛丗丆丟丆() { }
 
-	private void 东丝七且丕丅世丘不() { }
+	internal void 世丈丈不丁丌丝丘丑(float 且丌丞丟丛七丛丝丈) { }
 
-	internal void 丟丐万下丞三下丘与(bool 且丁丈丁与丁丄丞丐) { }
+	internal void 世丏丝上丘丁万丑丐(float 业三丐上丌不丛万丙) { }
 
 }

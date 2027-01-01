@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamInputActionEvent_t.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Steamworks"sv, "struct"sv, "SteamInputActionEvent_t"sv, "public struct SteamInputActionEvent_t"sv, ""sv, 3, -1},
-    {"Steamworks.SteamInputActionEvent_t"sv, "struct"sv, "AnalogAction_t"sv, "internal struct AnalogAction_t"sv, ""sv, 5, -1},
+    {"Steamworks.SteamInputActionEvent_t"sv, "struct"sv, "AnalogAction_t"sv, "public struct AnalogAction_t"sv, ""sv, 5, -1},
     {"Steamworks.SteamInputActionEvent_t.AnalogAction_t"sv, "field"sv, "actionHandle"sv, "public InputAnalogActionHandle_t actionHandle; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.SteamInputActionEvent_t.AnalogAction_t"sv, "field"sv, "analogActionData"sv, "public InputAnalogActionData_t analogActionData; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Steamworks.SteamInputActionEvent_t"sv, "struct"sv, "DigitalAction_t"sv, "internal struct DigitalAction_t"sv, ""sv, 12, -1},
+    {"Steamworks.SteamInputActionEvent_t"sv, "struct"sv, "DigitalAction_t"sv, "public struct DigitalAction_t"sv, ""sv, 12, -1},
     {"Steamworks.SteamInputActionEvent_t.DigitalAction_t"sv, "field"sv, "actionHandle"sv, "public InputDigitalActionHandle_t actionHandle; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"Steamworks.SteamInputActionEvent_t.DigitalAction_t"sv, "field"sv, "digitalActionData"sv, "public InputDigitalActionData_t digitalActionData; //Field offset: 0x8"sv, ""sv, 15, 8},
-    {"Steamworks.SteamInputActionEvent_t"sv, "struct"sv, "OptionValue"sv, "internal struct OptionValue"sv, ""sv, 19, -1},
+    {"Steamworks.SteamInputActionEvent_t"sv, "struct"sv, "OptionValue"sv, "public struct OptionValue"sv, ""sv, 19, -1},
     {"Steamworks.SteamInputActionEvent_t.OptionValue"sv, "field"sv, "analogAction"sv, "public AnalogAction_t analogAction; //Field offset: 0x0"sv, ""sv, 21, 0},
     {"Steamworks.SteamInputActionEvent_t.OptionValue"sv, "field"sv, "digitalAction"sv, "public DigitalAction_t digitalAction; //Field offset: 0x0"sv, ""sv, 22, 0},
     {"Steamworks.SteamInputActionEvent_t"sv, "field"sv, "controllerHandle"sv, "public InputHandle_t controllerHandle; //Field offset: 0x0"sv, ""sv, 26, 0},

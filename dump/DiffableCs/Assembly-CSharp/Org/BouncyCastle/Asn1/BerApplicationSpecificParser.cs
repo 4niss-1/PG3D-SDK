@@ -7,8 +7,8 @@ public class BerApplicationSpecificParser : IAsn1ApplicationSpecificParser, IAsn
 
 	internal BerApplicationSpecificParser(int tag, Asn1StreamParser parser) { }
 
-	public override IAsn1Convertible ReadObject() { }
+	public IAsn1Convertible ReadObject() { }
 
-	public override Asn1Object ToAsn1Object() { }
+	public Asn1Object ToAsn1Object() { }
 
 }

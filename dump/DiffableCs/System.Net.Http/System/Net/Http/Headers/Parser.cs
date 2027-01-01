@@ -2,7 +2,7 @@ namespace System.Net.Http.Headers;
 
 internal static class Parser
 {
-	internal static class DateTime
+	public static class DateTime
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -17,7 +17,7 @@ internal static class Parser
 
 		}
 
-		public static readonly Func<Object, String> ToString; //Field offset: 0x0
+		public static readonly Func<object, string> ToString; //Field offset: 0x0
 
 		private static DateTime() { }
 
@@ -25,35 +25,35 @@ internal static class Parser
 
 	}
 
-	internal static class EmailAddress
+	public static class EmailAddress
 	{
 
 		public static bool TryParse(string input, out string result) { }
 
 	}
 
-	internal static class Host
+	public static class Host
 	{
 
 		public static bool TryParse(string input, out string result) { }
 
 	}
 
-	internal static class Int
+	public static class Int
 	{
 
 		public static bool TryParse(string input, out int result) { }
 
 	}
 
-	internal static class Long
+	public static class Long
 	{
 
 		public static bool TryParse(string input, out long result) { }
 
 	}
 
-	internal static class MD5
+	public static class MD5
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -68,22 +68,22 @@ internal static class Parser
 
 		}
 
-		public static readonly Func<Object, String> ToString; //Field offset: 0x0
+		public static readonly Func<object, string> ToString; //Field offset: 0x0
 
 		private static MD5() { }
 
-		public static bool TryParse(string input, out Byte[] result) { }
+		public static bool TryParse(string input, out byte[] result) { }
 
 	}
 
-	internal static class TimeSpanSeconds
+	public static class TimeSpanSeconds
 	{
 
 		public static bool TryParse(string input, out TimeSpan result) { }
 
 	}
 
-	internal static class Token
+	public static class Token
 	{
 
 		public static void Check(string s) { }
@@ -92,7 +92,7 @@ internal static class Parser
 
 	}
 
-	internal static class Uri
+	public static class Uri
 	{
 
 		public static bool TryParse(string input, out Uri result) { }

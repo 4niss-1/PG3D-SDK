@@ -6,7 +6,7 @@ namespace UnityEngine.XR;
 [StaticAccessor("XRInputTrackingFacade::Get()", StaticAccessorType::Dot (0))]
 public static class InputTracking
 {
-	private enum TrackingStateEventType : int
+	private enum TrackingStateEventType
 	{
 		NodeAdded = 0,
 		NodeRemoved = 1,

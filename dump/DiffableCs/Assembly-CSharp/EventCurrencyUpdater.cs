@@ -4,40 +4,40 @@ public class EventCurrencyUpdater : CurrencyUpdater
 {
 	[SerializeField]
 	private UITexture _currencyTexture; //Field offset: 0x80
-	private 丑一丞丏丁万丁一丟 不丕不丌三且丝丞七; //Field offset: 0x88
-	private string 丙世丛丟上丄丂丝丝; //Field offset: 0x90
-	private Nullable<Color> 丝丌丄上丞丁丂专且; //Field offset: 0x98
+	private 丑七丙不丈丑丈丂丑 丝世下与丂且三丏与; //Field offset: 0x88
+	private string 且丒下东上一丟东丛; //Field offset: 0x90
+	private Nullable<Color> 丙丆丈丛丌下不丌丂; //Field offset: 0x98
 
-	protected virtual string 丆丒不丘丞丌且丂丞
-	{
-		 get { } //Length: 44
-	}
-
-	protected virtual Color 且丞丄业丏世丌七东
+	protected override Color 三丅丞丆东万丝丑不
 	{
 		 get { } //Length: 194
 	}
 
+	protected override string 丒丕丛不且东丐上不
+	{
+		 get { } //Length: 44
+	}
+
 	public EventCurrencyUpdater() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 丁丕不与丕一丅上丒() { }
+	protected override Color 七丄万丙不丛丙一丁() { }
 
-	private void 丅丁丟不一七一丂且() { }
+	protected override string 丅上丗三上万丗且丂() { }
 
-	private 业丕丆三丁丏丒且丒 丌且丏丌丝不丆丅上() { }
+	private 丁不一丒丂丗丆东丂 丌丆丛丛丁丐东专丑() { }
 
-	protected virtual string 不丆丕丈且丛丟万东() { }
+	private void 丙丆丕丁丛丈丙丟三() { }
 
-	private 丑一丞丏丁万丁一丟 与丁丅丞上丐丏丙万() { }
+	private void 业丒下丛丈七丌上丘() { }
 
-	private void 丙丁丘丘丐丁万丆丛() { }
+	protected override int 丝丈丝业丕且丆一丁() { }
 
-	protected virtual Color 丛世丑丝丒丌丆七专() { }
+	private 丑七丙不丈丑丈丂丑 丝丐丁丛且业一世丁() { }
 
-	protected virtual int 丝上一丞不丆丌世万() { }
+	private void 丝丗丁三丈丘与世丝() { }
 
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileSer
 inline constexpr std::array<Declaration, 7> declarations{{
     {"HuaweiMobileServices.Drive"sv, "class"sv, "MimeType"sv, "public class MimeType"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Drive.MimeType"sv, "field"sv, "DEFAULT"sv, "public static string DEFAULT; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"HuaweiMobileServices.Drive.MimeType"sv, "field"sv, "MIME_TYPE_MAP"sv, "public static IMap<String, String> MIME_TYPE_MAP; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"HuaweiMobileServices.Drive.MimeType"sv, "field"sv, "MIME_TYPE_MAP"sv, "public static IMap<string, string> MIME_TYPE_MAP; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"HuaweiMobileServices.Drive.MimeType"sv, "method"sv, "MimeType"sv, "private static MimeType() { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Drive.MimeType"sv, "method"sv, "MimeType"sv, "public MimeType() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Drive.MimeType"sv, "method"sv, "InitMap"sv, "private static void InitMap() { }"sv, ""sv, 12, -1},

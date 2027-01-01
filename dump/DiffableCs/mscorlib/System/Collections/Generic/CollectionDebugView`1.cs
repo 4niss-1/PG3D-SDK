@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal sealed class CollectionDebugView
+internal sealed class CollectionDebugView`1
 {
 
 }

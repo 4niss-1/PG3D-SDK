@@ -17,24 +17,24 @@ public class MemberExpression : Expression
 		 get { } //Length: 20
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
 	internal MemberExpression(Expression expression) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
 	[CompilerGenerated]
 	public Expression get_Expression() { }
 
 	public MemberInfo get_Member() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
 	[ExcludeFromCodeCoverage]
-	internal override MemberInfo GetMember() { }
+	internal virtual MemberInfo GetMember() { }
 
 	internal static PropertyExpression Make(Expression expression, PropertyInfo property) { }
 

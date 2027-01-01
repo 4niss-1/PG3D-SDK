@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/SoundFXVolume.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "SoundFXVolume"sv, "public class SoundFXVolume : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.SoundFXVolume"sv, "field"sv, "东丁世三万且丘丂下"sv, "private static AudioMixerGroup 东丁世三万且丘丂下; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.SoundFXVolume"sv, "field"sv, "丘丒丑丁东上丈丁丏"sv, "private static AudioMixerGroup 丘丒丑丁东上丈丁丏; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.SoundFXVolume"sv, "field"sv, "group"sv, "public AudioMixerGroup group; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"PGCompany.SoundFXVolume"sv, "field"sv, "且丈丈丌丗丆东丕世"sv, "private float 且丈丈丌丗丆东丕世; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"PGCompany.SoundFXVolume"sv, "field"sv, "丒丄丅业万且万上丂"sv, "private float 丒丄丅业万且万上丂; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"PGCompany.SoundFXVolume"sv, "method"sv, "SoundFXVolume"sv, "public SoundFXVolume() { }"sv, ""sv, 9, -1},
     {"PGCompany.SoundFXVolume"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"PGCompany.SoundFXVolume"sv, "method"sv, "GetDbValue"sv, "public float GetDbValue(float 丁丄下专一且下丕上) { }"sv, ""sv, 13, -1},
-    {"PGCompany.SoundFXVolume"sv, "method"sv, "ProcessSoundFX"sv, "public static void ProcessSoundFX(AudioSource 丒下丏丈业丕东丐与) { }"sv, ""sv, 15, -1},
+    {"PGCompany.SoundFXVolume"sv, "method"sv, "GetDbValue"sv, "public float GetDbValue(float 下丕世下丟与丑与丏) { }"sv, ""sv, 13, -1},
+    {"PGCompany.SoundFXVolume"sv, "method"sv, "ProcessSoundFX"sv, "public static void ProcessSoundFX(AudioSource 丐丌丅东丛丝丛不且) { }"sv, ""sv, 15, -1},
     {"PGCompany.SoundFXVolume"sv, "method"sv, "Update"sv, "public void Update() { }"sv, ""sv, 17, -1},
 }};
 }

@@ -4,7 +4,7 @@ internal struct DualShockHIDOutputReport : IInputDeviceCommandInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <unknown1>e__FixedBuffer
+	public struct <unknown1>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -12,14 +12,14 @@ internal struct DualShockHIDOutputReport : IInputDeviceCommandInfo
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <unknown2>e__FixedBuffer
+	public struct <unknown2>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
 	[Flags]
-	internal enum Flags : int
+	public enum Flags
 	{
 		Rumble = 1,
 		Color = 2,
@@ -45,7 +45,7 @@ internal struct DualShockHIDOutputReport : IInputDeviceCommandInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -54,7 +54,7 @@ internal struct DualShockHIDOutputReport : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 	public void SetColor(Color color) { }
 

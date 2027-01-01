@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_59f5e2dab8afaeafc87f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/JsonDictionaryConverter`1.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Text.Json.Serialization"sv, "class"sv, "JsonDictionaryConverter"sv, "internal abstract class JsonDictionaryConverter : JsonResumableConverter<TDictionary>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.JsonDictionaryConverter"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal virtual bool SupportsCreateObjectDelegate"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.JsonDictionaryConverter.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.JsonDictionaryConverter"sv, "method"sv, "JsonDictionaryConverter`1"sv, "protected JsonDictionaryConverter`1() { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.JsonDictionaryConverter"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal virtual bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.JsonDictionaryConverter"sv, "method"sv, "GetDefaultConverterStrategy"sv, "virtual ConverterStrategy GetDefaultConverterStrategy() { }"sv, ""sv, 15, -1},
-    {"System.Text.Json.Serialization.JsonDictionaryConverter"sv, "method"sv, "OnWriteResume"sv, "protected private abstract bool OnWriteResume(Utf8JsonWriter writer, TDictionary dictionary, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 17, -1},
+    {"System.Text.Json.Serialization"sv, "class"sv, "JsonDictionaryConverter`1"sv, "internal abstract class JsonDictionaryConverter`1"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.JsonDictionaryConverter`1"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal override bool SupportsCreateObjectDelegate"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.JsonDictionaryConverter`1.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.JsonDictionaryConverter`1"sv, "method"sv, "JsonDictionaryConverter`1"sv, "protected JsonDictionaryConverter`1() { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.JsonDictionaryConverter`1"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal override bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.JsonDictionaryConverter`1"sv, "method"sv, "GetDefaultConverterStrategy"sv, "private protected sealed override ConverterStrategy GetDefaultConverterStrategy() { }"sv, ""sv, 15, -1},
+    {"System.Text.Json.Serialization.JsonDictionaryConverter`1"sv, "method"sv, "OnWriteResume"sv, "protected internal abstract bool OnWriteResume(Utf8JsonWriter writer, TDictionary dictionary, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 17, -1},
 }};
 }

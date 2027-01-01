@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Sentry.Internal.DelimitedPrefixOrPatternMatcher"sv, "field"sv, "<delimiter>P"sv, "private char <delimiter>P; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Sentry.Internal.DelimitedPrefixOrPatternMatcher"sv, "field"sv, "<comparison>P"sv, "private StringComparison <comparison>P; //Field offset: 0x14"sv, "[CompilerGenerated]"sv, 8, 20},
     {"Sentry.Internal.DelimitedPrefixOrPatternMatcher"sv, "method"sv, "DelimitedPrefixOrPatternMatcher"sv, "public DelimitedPrefixOrPatternMatcher(char delimiter = ., StringComparison comparison = 5) { }"sv, ""sv, 10, -1},
-    {"Sentry.Internal.DelimitedPrefixOrPatternMatcher"sv, "method"sv, "IsMatch"sv, "public override bool IsMatch(StringOrRegex stringOrRegex, string value) { }"sv, "[NullableContext(1)]"sv, 13, -1},
+    {"Sentry.Internal.DelimitedPrefixOrPatternMatcher"sv, "method"sv, "IsMatch"sv, "public bool IsMatch(StringOrRegex stringOrRegex, string value) { }"sv, "[NullableContext(1)]"sv, 13, -1},
 }};
 }

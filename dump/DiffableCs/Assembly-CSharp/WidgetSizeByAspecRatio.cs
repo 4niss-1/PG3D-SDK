@@ -12,34 +12,34 @@ internal sealed class WidgetSizeByAspecRatio : PGBehaviour
 
 		public <>c() { }
 
-		internal void 业万专下丈东不丞丝(UIRect x) { }
+		internal void 丕丝丑业世不丏东丆(UIRect x) { }
 
 	}
 
 	private struct RatioSettings
 	{
-		public 东丐丐世丅上丐丒丌 aspectRatio; //Field offset: 0x0
+		public 丁下丙下丏丒丏丑丗 aspectRatio; //Field offset: 0x0
 		public int width; //Field offset: 0x4
 		public int height; //Field offset: 0x8
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丟七丏丏不上丄丅丛
 	{
-		public 东丐丐世丅上丐丒丌 ratio; //Field offset: 0x10
+		public 丁下丙下丏丒丏丑丗 ratio; //Field offset: 0x10
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丟七丏丏不上丄丅丛() { }
 
-		internal bool 丑业丞丝丌三三一万(RatioSettings x) { }
+		internal bool 且丅丏不与丄业专与(RatioSettings x) { }
 
-		internal bool 丗丘且丙丙丆丏丂专(RatioSettings x) { }
+		internal bool 业专丙世丂丛丅丞业(RatioSettings x) { }
 
 	}
 
 	[SerializeField]
 	private List<RatioSettings> _settings; //Field offset: 0x50
-	internal UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x58
+	internal UIWidget 丕上丅丞业东丟东丌; //Field offset: 0x58
 	[SerializeField]
 	private List<UIRect> _anchoredRects; //Field offset: 0x60
 	[SerializeField]
@@ -47,20 +47,20 @@ internal sealed class WidgetSizeByAspecRatio : PGBehaviour
 	[SerializeField]
 	private WidgetLayoutConstrained widgetLayoutConstrained; //Field offset: 0x70
 
-	internal UIWidget 且丂一丈丐丞丛专丕
+	internal UIWidget 丕与不丞不丕丑与业
 	{
-		internal get { } //Length: 141
-		internal set { } //Length: 13
+		 get { } //Length: 141
+		 set { } //Length: 13
 	}
 
 	public WidgetSizeByAspecRatio() { }
 
 	private void OnEnable() { }
 
-	internal UIWidget 丅丑丗丁丑上丕丅丈() { }
+	internal void 丈丅丆丏丁丄丟东丑(UIWidget 丁丗世下七丒丑丏丒) { }
 
-	internal void 丕与丈与东东丄丝丞() { }
+	internal void 丈丞丕上丁丝专七丆() { }
 
-	internal void 丝丆下七丙丙丆世丂(UIWidget 丒丂丐丘丂三丅丐丕) { }
+	internal UIWidget 丐丑万丈丕下丞丆世() { }
 
 }

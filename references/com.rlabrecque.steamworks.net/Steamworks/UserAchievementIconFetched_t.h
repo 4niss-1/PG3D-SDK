@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Steamworks"sv, "struct"sv, "UserAchievementIconFetched_t"sv, "public struct UserAchievementIconFetched_t"sv, "[CallbackIdentity(1109)]"sv, 4, -1},
     {"Steamworks.UserAchievementIconFetched_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.UserAchievementIconFetched_t"sv, "field"sv, "m_nGameID"sv, "public CGameID m_nGameID; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Steamworks.UserAchievementIconFetched_t"sv, "field"sv, "m_rgchAchievementName_"sv, "private Byte[] m_rgchAchievementName_; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"Steamworks.UserAchievementIconFetched_t"sv, "field"sv, "m_rgchAchievementName_"sv, "private byte[] m_rgchAchievementName_; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Steamworks.UserAchievementIconFetched_t"sv, "field"sv, "m_bAchieved"sv, "public bool m_bAchieved; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Steamworks.UserAchievementIconFetched_t"sv, "field"sv, "m_nIconHandle"sv, "public int m_nIconHandle; //Field offset: 0x14"sv, ""sv, 10, 20},
     {"Steamworks.UserAchievementIconFetched_t"sv, "property"sv, "m_rgchAchievementName"sv, "public string m_rgchAchievementName"sv, ""sv, 12, -1},

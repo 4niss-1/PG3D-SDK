@@ -4,7 +4,7 @@
 [ExecuteInEditMode]
 public class UIStretch : MonoBehaviour
 {
-	internal enum 丙东一七丐丘与东专 : int
+	public enum 丂丂丝丈丙东丆丛丘
 	{
 		None = 0,
 		Horizontal = 1,
@@ -17,7 +17,7 @@ public class UIStretch : MonoBehaviour
 
 	public Camera uiCamera; //Field offset: 0x20
 	public GameObject container; //Field offset: 0x28
-	public 丙东一七丐丘与东专 style; //Field offset: 0x30
+	public 丂丂丝丈丙东丆丛丘 style; //Field offset: 0x30
 	public bool runOnlyOnce; //Field offset: 0x34
 	public Vector2 relativeSize; //Field offset: 0x38
 	public Vector2 initialSize; //Field offset: 0x40
@@ -25,14 +25,14 @@ public class UIStretch : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	private UIWidget widgetContainer; //Field offset: 0x50
-	private Transform 业专丑万丘丂丑世七; //Field offset: 0x58
-	private UIWidget 丟专丞丆与丌丄且且; //Field offset: 0x60
-	private UISprite 丗丗丄丈丝丄与专且; //Field offset: 0x68
-	private UIPanel 三丌七一且与丝万丛; //Field offset: 0x70
-	private UIRoot 丁专丛且丐东三丒丝; //Field offset: 0x78
-	private Animation 丏丄丆下万丑丁丟丗; //Field offset: 0x80
-	private Rect 不世丐与且丏丄世丘; //Field offset: 0x88
-	private bool 丒专丝不世丞业丐万; //Field offset: 0x98
+	private Transform 丑上丁丞专丏下丘丝; //Field offset: 0x58
+	private UIWidget 七世业上丂万丁丆丄; //Field offset: 0x60
+	private UISprite 丛三丞丗与丆丒一一; //Field offset: 0x68
+	private UIPanel 丁丁丞下丈丁丝丕丒; //Field offset: 0x70
+	private UIRoot 业丌业与丛丙丁丂丐; //Field offset: 0x78
+	private Animation 丅专丂七丆上丐万丁; //Field offset: 0x80
+	private Rect 业丁丄丁丏丗丅丐三; //Field offset: 0x88
+	private bool 一丐丟与丑三不下丂; //Field offset: 0x98
 
 	public UIStretch() { }
 
@@ -44,6 +44,6 @@ public class UIStretch : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丌与世三七丅丒丗丒() { }
+	private void 丒丑丝丕丞不七世丛() { }
 
 }

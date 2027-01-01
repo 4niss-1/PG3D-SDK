@@ -3,7 +3,7 @@ namespace UnityEngine.ResourceManagement.ResourceProviders;
 [DisplayName("Binary Data Provider")]
 public class BinaryDataProvider : ResourceProviderBase
 {
-	public class InternalOp
+	internal class InternalOp
 	{
 		private BinaryDataProvider m_Provider; //Field offset: 0x10
 		private UnityWebRequestAsyncOperation m_RequestOperation; //Field offset: 0x18
@@ -18,15 +18,15 @@ public class BinaryDataProvider : ResourceProviderBase
 		[CompilerGenerated]
 		private void <SendWebRequest>b__13_0(UnityWebRequestAsyncOperation asyncOperation) { }
 
-		protected void CompleteOperation(Byte[] data, Exception exception) { }
+		protected void CompleteOperation(byte[] data, Exception exception) { }
 
-		private object ConvertBytes(Byte[] data) { }
+		private object ConvertBytes(byte[] data) { }
 
 		private float GetPercentComplete() { }
 
 		private void RequestOperation_completed(AsyncOperation op) { }
 
-		protected override void SendWebRequest(string path) { }
+		protected virtual void SendWebRequest(string path) { }
 
 		public void Start(ProvideHandle provideHandle, BinaryDataProvider rawProvider) { }
 
@@ -47,12 +47,12 @@ public class BinaryDataProvider : ResourceProviderBase
 
 	public BinaryDataProvider() { }
 
-	public override object Convert(Type type, Byte[] data) { }
+	public virtual object Convert(Type type, byte[] data) { }
 
 	[CompilerGenerated]
 	public bool get_IgnoreFailures() { }
 
-	public virtual void Provide(ProvideHandle provideHandle) { }
+	public override void Provide(ProvideHandle provideHandle) { }
 
 	[CompilerGenerated]
 	public void set_IgnoreFailures(bool value) { }

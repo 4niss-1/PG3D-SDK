@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon;
 
-public enum SerializationProtocol : int
+public enum SerializationProtocol
 {
 	GpBinaryV16 = 0,
 }

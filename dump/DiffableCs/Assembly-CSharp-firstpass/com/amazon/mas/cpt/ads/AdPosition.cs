@@ -58,7 +58,7 @@ public sealed class AdPosition : Jsonable
 
 	public AdPosition() { }
 
-	public static AdPosition CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static AdPosition CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static AdPosition CreateFromJson(string jsonMessage) { }
 
@@ -77,11 +77,11 @@ public sealed class AdPosition : Jsonable
 	[CompilerGenerated]
 	public int get_YCoordinate() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<AdPosition> ListFromJson(List<Object> array) { }
+	public static List<AdPosition> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, AdPosition> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, AdPosition> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_Ad(Ad value) { }

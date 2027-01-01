@@ -20,7 +20,7 @@ internal class SourceRef
 	[CompilerGenerated]
 	private bool <CannotBreakpoint>k__BackingField; //Field offset: 0x2A
 
-	public private bool CannotBreakpoint
+	public bool CannotBreakpoint
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -28,7 +28,7 @@ internal class SourceRef
 		private set { } //Length: 4
 	}
 
-	public private int FromChar
+	public int FromChar
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -36,7 +36,7 @@ internal class SourceRef
 		private set { } //Length: 4
 	}
 
-	public private int FromLine
+	public int FromLine
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -44,7 +44,7 @@ internal class SourceRef
 		private set { } //Length: 4
 	}
 
-	public private bool IsClrLocation
+	public bool IsClrLocation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -52,7 +52,7 @@ internal class SourceRef
 		private set { } //Length: 4
 	}
 
-	public private bool IsStepStop
+	public bool IsStepStop
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -60,7 +60,7 @@ internal class SourceRef
 		private set { } //Length: 4
 	}
 
-	public private int SourceIdx
+	public int SourceIdx
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -68,7 +68,7 @@ internal class SourceRef
 		private set { } //Length: 4
 	}
 
-	public private int ToChar
+	public int ToChar
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -76,7 +76,7 @@ internal class SourceRef
 		private set { } //Length: 4
 	}
 
-	public private int ToLine
+	public int ToLine
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -146,6 +146,6 @@ internal class SourceRef
 
 	public SourceRef SetNoBreakPoint() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace BestHTTP.Decompression.Zlib;
 
-public enum CompressionLevel : int
+public enum CompressionLevel
 {
 	None = 0,
 	Level0 = 0,

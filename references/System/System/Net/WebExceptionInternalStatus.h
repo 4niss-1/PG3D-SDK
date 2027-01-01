@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c177bae359452fd14041 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/WebExceptionInternalStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Net"sv, "enum"sv, "WebExceptionInternalStatus"sv, "internal enum WebExceptionInternalStatus : int"sv, ""sv, 3, -1},
+    {"System.Net"sv, "enum"sv, "WebExceptionInternalStatus"sv, "internal enum WebExceptionInternalStatus"sv, ""sv, 3, -1},
     {"System.Net.WebExceptionInternalStatus"sv, "enum_value"sv, "RequestFatal"sv, "RequestFatal = 0,"sv, ""sv, 5, -1},
     {"System.Net.WebExceptionInternalStatus"sv, "enum_value"sv, "ServicePointFatal"sv, "ServicePointFatal = 1,"sv, ""sv, 6, -1},
     {"System.Net.WebExceptionInternalStatus"sv, "enum_value"sv, "Recoverable"sv, "Recoverable = 2,"sv, ""sv, 7, -1},

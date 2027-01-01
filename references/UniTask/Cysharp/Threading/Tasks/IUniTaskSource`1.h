@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6f26174d9ae1bda30094 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/IUniTaskSource`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Cysharp.Threading.Tasks"sv, "interface"sv, "IUniTaskSource"sv, "public interface IUniTaskSource : IUniTaskSource"sv, ""sv, 3, -1},
-    {"Cysharp.Threading.Tasks.IUniTaskSource"sv, "method"sv, "GetResult"sv, "public T GetResult(short token) { }"sv, ""sv, 6, -1},
+    {"Cysharp.Threading.Tasks"sv, "interface"sv, "IUniTaskSource`1"sv, "public interface IUniTaskSource`1 : IUniTaskSource"sv, ""sv, 3, -1},
+    {"Cysharp.Threading.Tasks.IUniTaskSource`1"sv, "method"sv, "GetResult"sv, "public T GetResult(short token) { }"sv, ""sv, 6, -1},
 }};
 }

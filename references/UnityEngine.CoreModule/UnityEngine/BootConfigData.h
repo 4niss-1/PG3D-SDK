@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/BootConfigData.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine"sv, "class"sv, "BootConfigData"sv, "internal class BootConfigData"sv, "[NativeHeader(\"Runtime/Export/Bootstrap/BootConfig.bindings.h\")]"sv, 4, -1},
-    {"UnityEngine.BootConfigData"sv, "field"sv, "m_Ptr"sv, "private IntPtr m_Ptr; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"UnityEngine.BootConfigData"sv, "method"sv, "BootConfigData"sv, "private BootConfigData(IntPtr nativeHandle) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.BootConfigData"sv, "method"sv, "WrapBootConfigData"sv, "private static BootConfigData WrapBootConfigData(IntPtr nativeHandle) { }"sv, "[RequiredByNativeCode]"sv, 11, -1},
+    {"UnityEngine.BootConfigData"sv, "field"sv, "m_Ptr"sv, "private nint m_Ptr; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"UnityEngine.BootConfigData"sv, "method"sv, "BootConfigData"sv, "private BootConfigData(nint nativeHandle) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.BootConfigData"sv, "method"sv, "WrapBootConfigData"sv, "private static BootConfigData WrapBootConfigData(nint nativeHandle) { }"sv, "[RequiredByNativeCode]"sv, 11, -1},
 }};
 }

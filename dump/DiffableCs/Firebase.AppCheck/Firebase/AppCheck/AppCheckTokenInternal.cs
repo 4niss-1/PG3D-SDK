@@ -15,13 +15,13 @@ internal class AppCheckTokenInternal : IDisposable
 		 get { } //Length: 321
 	}
 
-	internal AppCheckTokenInternal(IntPtr cPtr, bool cMemoryOwn) { }
+	internal AppCheckTokenInternal(nint cPtr, bool cMemoryOwn) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public long get_expire_time_millis() { }
 

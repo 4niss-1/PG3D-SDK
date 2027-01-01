@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CamPlayerObzorController.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "CamPlayerObzorController"sv, "internal sealed class CamPlayerObzorController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CamPlayerObzorController"sv, "field"sv, "专丗丆丈丏三丆丝丏"sv, "private bool 专丗丆丈丏三丆丝丏; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"CamPlayerObzorController"sv, "field"sv, "丟丟丘丘专三丘一丁"sv, "private bool 丟丟丘丘专三丘一丁; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"CamPlayerObzorController"sv, "field"sv, "playerGameObject"sv, "public GameObject playerGameObject; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"CamPlayerObzorController"sv, "method"sv, "CamPlayerObzorController"sv, "public CamPlayerObzorController() { }"sv, ""sv, 8, -1},
     {"CamPlayerObzorController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 10, -1},

@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/CardRouletteCollecte
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "CardRouletteCollectedRewardsView"sv, "internal sealed class CardRouletteCollectedRewardsView : PGBehaviour"sv, ""sv, 3, -1},
     {"CardRouletteCollectedRewardsView"sv, "field"sv, "rewardListView"sv, "private CardRouletteRewardViewList rewardListView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"CardRouletteCollectedRewardsView"sv, "field"sv, "不丒丄上丑丑且丑丏"sv, "private 丟不丂业一丕与三东 不丒丄上丑丑且丑丏; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"CardRouletteCollectedRewardsView"sv, "property"sv, "丐专丐丟下丞丈世丘"sv, "internal 丟不丂业一丕与三东 丐专丐丟下丞丈世丘"sv, ""sv, 9, -1},
-    {"CardRouletteCollectedRewardsView.丐专丐丟下丞丈世丘"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"CardRouletteCollectedRewardsView"sv, "field"sv, "上丂丝丑且专三丒不"sv, "private 丄丅丏上丐丏丛世丛 上丂丝丑且专三丒不; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"CardRouletteCollectedRewardsView"sv, "property"sv, "丂丅下丏丞丁且丆丘"sv, "internal 丄丅丏上丐丏丛世丛 丂丅下丏丞丁且丆丘"sv, ""sv, 9, -1},
+    {"CardRouletteCollectedRewardsView.丂丅下丏丞丁且丆丘"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"CardRouletteCollectedRewardsView"sv, "method"sv, "CardRouletteCollectedRewardsView"sv, "public CardRouletteCollectedRewardsView() { }"sv, ""sv, 14, -1},
-    {"CardRouletteCollectedRewardsView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 16, -1},
-    {"CardRouletteCollectedRewardsView"sv, "method"sv, "世与丒丐丘丛不东丂"sv, "internal 丟不丂业一丕与三东 世与丒丐丘丛不东丂() { }"sv, ""sv, 18, -1},
-    {"CardRouletteCollectedRewardsView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丟不丂业一丕与三东 丕七丏丞丕丏业丗万) { }"sv, ""sv, 20, -1},
+    {"CardRouletteCollectedRewardsView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丄丅丏上丐丏丛世丛 丁丕丐丕丗丞三丝丁) { }"sv, ""sv, 16, -1},
+    {"CardRouletteCollectedRewardsView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 18, -1},
+    {"CardRouletteCollectedRewardsView"sv, "method"sv, "东丅三丝下丒丞丂丟"sv, "internal 丄丅丏上丐丏丛世丛 东丅三丝下丒丞丂丟() { }"sv, ""sv, 20, -1},
 }};
 }

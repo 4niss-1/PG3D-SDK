@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5b3f3f16e228685f3c8d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExitGames/Client/Photon/Chat/ChatState.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"ExitGames.Client.Photon.Chat"sv, "enum"sv, "ChatState"sv, "public enum ChatState : int"sv, ""sv, 3, -1},
+    {"ExitGames.Client.Photon.Chat"sv, "enum"sv, "ChatState"sv, "public enum ChatState"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.Chat.ChatState"sv, "enum_value"sv, "Uninitialized"sv, "Uninitialized = 0,"sv, ""sv, 5, -1},
     {"ExitGames.Client.Photon.Chat.ChatState"sv, "enum_value"sv, "ConnectingToNameServer"sv, "ConnectingToNameServer = 1,"sv, ""sv, 6, -1},
     {"ExitGames.Client.Photon.Chat.ChatState"sv, "enum_value"sv, "ConnectedToNameServer"sv, "ConnectedToNameServer = 2,"sv, ""sv, 7, -1},

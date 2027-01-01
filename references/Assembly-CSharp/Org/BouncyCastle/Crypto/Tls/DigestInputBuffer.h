@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer"sv, "class"sv, "DigStream"sv, "private class DigStream : BaseOutputStream"sv, ""sv, 5, -1},
     {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer.DigStream"sv, "field"sv, "d"sv, "private readonly IDigest d; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer.DigStream"sv, "method"sv, "DigStream"sv, "internal DigStream(IDigest d) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer.DigStream"sv, "method"sv, "Write"sv, "public virtual void Write(Byte[] buf, int off, int len) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer.DigStream"sv, "method"sv, "WriteByte"sv, "public virtual void WriteByte(byte b) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer.DigStream"sv, "method"sv, "Write"sv, "public override void Write(byte[] buf, int off, int len) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer.DigStream"sv, "method"sv, "WriteByte"sv, "public override void WriteByte(byte b) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer"sv, "method"sv, "DigestInputBuffer"sv, "public DigestInputBuffer() { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Crypto.Tls.DigestInputBuffer"sv, "method"sv, "UpdateDigest"sv, "internal void UpdateDigest(IDigest d) { }"sv, ""sv, 20, -1},
 }};

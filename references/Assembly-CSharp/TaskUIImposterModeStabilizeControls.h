@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"TaskUIImposterModeStabilizeControls"sv, "field"sv, "yRandomPositionRange"sv, "private int yRandomPositionRange; //Field offset: 0x88"sv, "[SerializeField]"sv, 16, 136},
     {"TaskUIImposterModeStabilizeControls"sv, "field"sv, "completeMessage"sv, "private GameObject completeMessage; //Field offset: 0x90"sv, "[SerializeField]"sv, 18, 144},
     {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "TaskUIImposterModeStabilizeControls"sv, "public TaskUIImposterModeStabilizeControls() { }"sv, ""sv, 20, -1},
-    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 22, -1},
-    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 24, -1},
-    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnPointerDown"sv, "public void OnPointerDown(bool 不一丞丘丄丘丐丑丏) { }"sv, ""sv, 26, -1},
+    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 22, -1},
+    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 24, -1},
+    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnPointerDown"sv, "public void OnPointerDown(bool 丐丏丗丙丏丟七丘业) { }"sv, ""sv, 26, -1},
     {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 28, -1},
-    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "丙丑丆万丁丂丈下与"sv, "protected virtual void 丙丑丆万丁丂丈下与() { }"sv, ""sv, 30, -1},
-    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "丞丂专丞世丛七与丑"sv, "protected virtual void 丞丂专丞世丛七与丑() { }"sv, ""sv, 32, -1},
+    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "丙丟丟丕专丙下丅三"sv, "protected override void 丙丟丟丕专丙下丅三() { }"sv, ""sv, 30, -1},
+    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "业丕丟丁不专一万丟"sv, "protected override void 业丕丟丁不专一万丟() { }"sv, ""sv, 32, -1},
 }};
 }

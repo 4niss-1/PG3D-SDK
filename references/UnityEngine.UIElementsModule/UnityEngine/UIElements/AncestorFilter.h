@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "AncestorFilter"sv, "internal class AncestorFilter"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.AncestorFilter"sv, "field"sv, "m_CountingBloomFilter"sv, "private CountingBloomFilter m_CountingBloomFilter; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.UIElements.AncestorFilter"sv, "field"sv, "m_HashStack"sv, "private Stack<Int32> m_HashStack; //Field offset: 0x4010"sv, ""sv, 6, 16400},
+    {"UnityEngine.UIElements.AncestorFilter"sv, "field"sv, "m_HashStack"sv, "private Stack<int> m_HashStack; //Field offset: 0x4010"sv, ""sv, 6, 16400},
     {"UnityEngine.UIElements.AncestorFilter"sv, "method"sv, "AncestorFilter"sv, "public AncestorFilter() { }"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.AncestorFilter"sv, "method"sv, "AddHash"sv, "private void AddHash(int hash) { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.AncestorFilter"sv, "method"sv, "IsCandidate"sv, "public bool IsCandidate(StyleComplexSelector complexSel) { }"sv, ""sv, 12, -1},

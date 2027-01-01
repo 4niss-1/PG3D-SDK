@@ -27,9 +27,9 @@ public struct FilterParameter : IEquatable<FilterParameter>
 		 set { } //Length: 3
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(FilterParameter other) { }
+	public bool Equals(FilterParameter other) { }
 
 	public Color get_colorValue() { }
 
@@ -37,7 +37,7 @@ public struct FilterParameter : IEquatable<FilterParameter>
 
 	public FilterParameterType get_type() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(FilterParameter a, FilterParameter b) { }
 
@@ -49,6 +49,6 @@ public struct FilterParameter : IEquatable<FilterParameter>
 
 	public void set_type(FilterParameterType value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

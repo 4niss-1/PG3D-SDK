@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Settings;
 
-public enum AsynchronousBehaviour : int
+public enum AsynchronousBehaviour
 {
 	Default = 0,
 	ForceSynchronous = 1,

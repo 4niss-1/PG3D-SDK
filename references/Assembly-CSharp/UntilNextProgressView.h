@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UntilNextProgressView"sv, "field"sv, "enableIfHasNext"sv, "private List<GameObject> enableIfHasNext; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"UntilNextProgressView"sv, "field"sv, "state_Locked"sv, "private List<GameObject> state_Locked; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"UntilNextProgressView"sv, "field"sv, "state_Unlocked"sv, "private List<GameObject> state_Unlocked; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"UntilNextProgressView"sv, "field"sv, "丝丝七丅东丆下丛丗"sv, "private 丌丞丂丕丘丌万不丆 丝丝七丅东丆下丛丗; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"UntilNextProgressView"sv, "field"sv, "且与东丝不丅与七丝"sv, "private 与专丙七东且丞丐东 且与东丝不丅与七丝; //Field offset: 0x70"sv, ""sv, 13, 112},
     {"UntilNextProgressView"sv, "method"sv, "UntilNextProgressView"sv, "public UntilNextProgressView() { }"sv, ""sv, 15, -1},
-    {"UntilNextProgressView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 17, -1},
-    {"UntilNextProgressView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 19, -1},
+    {"UntilNextProgressView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }"sv, ""sv, 17, -1},
+    {"UntilNextProgressView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 19, -1},
 }};
 }

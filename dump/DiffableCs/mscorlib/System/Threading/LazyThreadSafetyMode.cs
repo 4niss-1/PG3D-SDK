@@ -1,6 +1,6 @@
 namespace System.Threading;
 
-public enum LazyThreadSafetyMode : int
+public enum LazyThreadSafetyMode
 {
 	None = 0,
 	PublicationOnly = 1,

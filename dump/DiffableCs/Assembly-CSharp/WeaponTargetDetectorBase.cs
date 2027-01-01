@@ -3,23 +3,23 @@
 internal class WeaponTargetDetectorBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上东下七上丛丏一东
+	private sealed class 丈下丙丕丆上世丕上
 	{
 		public WeaponTargetDetectorBase <>4__this; //Field offset: 0x10
 		public Vector3 myPlayerPosition; //Field offset: 0x18
 
-		public 上东下七上丛丏一东() { }
+		public 丈下丙丕丆上世丕上() { }
 
-		internal bool 丅丅上业丝丑专丅丆(Transform x) { }
+		internal bool 丒丞业丏丄丈丌下且(Transform x) { }
 
-		internal int 世丌东丘丌丗丘丙世(Transform hit1, Transform hit2) { }
+		internal int 丞丏丅业丑与丝丞丟(Transform hit1, Transform hit2) { }
 
 	}
 
 	public int targetsCount; //Field offset: 0x20
 	public float detectionRadius; //Field offset: 0x24
-	private float 世丈不丂下丈丅丒丒; //Field offset: 0x28
-	private float 专丁上不丛专且丆专; //Field offset: 0x2C
+	private float 丁丄丂丁与丈万丏且; //Field offset: 0x28
+	private float 世丆丅专丄且丈丒丆; //Field offset: 0x2C
 
 	public WeaponTargetDetectorBase() { }
 
@@ -27,8 +27,8 @@ internal class WeaponTargetDetectorBase : MonoBehaviour
 
 	private void Update() { }
 
-	internal override void 一丏丂专丅丘丟丛三(Transform 丗丛与丝丂丟业上丗, float 下七丅丈一丕丗不一) { }
+	internal virtual void 丌丌与丌丛万丐三丄(Transform 世丐不世不东万丘丈, float 下东万丑万丌一丛丒) { }
 
-	internal override void 一丏丂专丅丘丟丛三(List<Transform> 丑东丟与丘世丅丘丁) { }
+	internal virtual void 丌丌与丌丛万丐三丄(List<Transform> 丄丄业丏丑丂七下丛) { }
 
 }

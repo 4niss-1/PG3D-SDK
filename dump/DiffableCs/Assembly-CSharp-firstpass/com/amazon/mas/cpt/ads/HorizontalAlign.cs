@@ -1,6 +1,6 @@
 namespace com.amazon.mas.cpt.ads;
 
-public enum HorizontalAlign : int
+public enum HorizontalAlign
 {
 	LEFT = 0,
 	CENTER = 1,

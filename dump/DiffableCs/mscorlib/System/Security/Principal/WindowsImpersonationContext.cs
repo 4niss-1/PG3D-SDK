@@ -3,21 +3,21 @@ namespace System.Security.Principal;
 [ComVisible(True)]
 public class WindowsImpersonationContext : IDisposable
 {
-	private IntPtr _token; //Field offset: 0x10
+	private nint _token; //Field offset: 0x10
 	private bool undo; //Field offset: 0x18
 
-	internal WindowsImpersonationContext(IntPtr token) { }
+	internal WindowsImpersonationContext(nint token) { }
 
-	private static bool CloseToken(IntPtr token) { }
+	private static bool CloseToken(nint token) { }
 
 	[ComVisible(False)]
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	private static IntPtr DuplicateToken(IntPtr token) { }
+	private static nint DuplicateToken(nint token) { }
 
 	private static bool RevertToSelf() { }
 
-	private static bool SetCurrentToken(IntPtr token) { }
+	private static bool SetCurrentToken(nint token) { }
 
 	public void Undo() { }
 

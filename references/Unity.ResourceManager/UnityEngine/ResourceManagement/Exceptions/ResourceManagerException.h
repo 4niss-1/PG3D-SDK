@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.ResourceManagement.Exceptions.ResourceManagerException"sv, "method"sv, "ResourceManagerException"sv, "public ResourceManagerException(string message) { }"sv, ""sv, 8, -1},
     {"UnityEngine.ResourceManagement.Exceptions.ResourceManagerException"sv, "method"sv, "ResourceManagerException"sv, "public ResourceManagerException(string message, Exception innerException) { }"sv, ""sv, 10, -1},
     {"UnityEngine.ResourceManagement.Exceptions.ResourceManagerException"sv, "method"sv, "ResourceManagerException"sv, "protected ResourceManagerException(SerializationInfo message, StreamingContext context) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.ResourceManagement.Exceptions.ResourceManagerException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.ResourceManagement.Exceptions.ResourceManagerException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 14, -1},
 }};
 }

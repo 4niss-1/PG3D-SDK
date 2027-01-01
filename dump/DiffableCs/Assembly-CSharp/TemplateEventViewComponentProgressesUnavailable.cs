@@ -6,19 +6,19 @@ internal sealed class TemplateEventViewComponentProgressesUnavailable : Template
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丌丞丂丕丘丌万不丆, IEnumerable`1<万丒万丁丙七丅上丐>> <>9__8_1; //Field offset: 0x8
-		public static Func<万丒万丁丙七丅上丐, Boolean> <>9__8_2; //Field offset: 0x10
-		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__8_0; //Field offset: 0x18
+		public static Func<与专丙七东且丞丐东, IEnumerable<丘丟丏业丝丁且丂万>> <>9__8_1; //Field offset: 0x8
+		public static Func<丘丟丏业丝丁且丂万, bool> <>9__8_2; //Field offset: 0x10
+		public static Func<与专丙七东且丞丐东, bool> <>9__8_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal IEnumerable<万丒万丁丙七丅上丐> 下丆丝丅下丈不专世(丌丞丂丕丘丌万不丆 progress) { }
+		internal bool 丁丅与丕业丕专且世(与专丙七东且丞丐东 x) { }
 
-		internal bool 丛东一丏丌丝世丙丑(丌丞丂丕丘丌万不丆 x) { }
+		internal bool 七丙东与丗上丅万七(丘丟丏业丝丁且丂万 cell) { }
 
-		internal bool 丟丐万丘世丘上丞世(万丒万丁丙七丅上丐 cell) { }
+		internal IEnumerable<丘丟丏业丝丁且丂万> 上丄丗专万世且丆不(与专丙七东且丞丐东 progress) { }
 
 	}
 
@@ -31,18 +31,18 @@ internal sealed class TemplateEventViewComponentProgressesUnavailable : Template
 
 	public TemplateEventViewComponentProgressesUnavailable() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	private void 丄七丂丝万上万丈业(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private void 丁与不丌丞东丆丅丏(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	private void 丒丗丛丄下丟业七丈() { }
+	private void 丂上东丕与丛丁不丒() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private void 丘上上丕三丒专丛丁() { }
+	private void 丌丌丟丞丈丌下丛三() { }
 
-	private void 丙丌与三丐不且丈丅() { }
+	private void 丌丑丈丑东七丁丆下() { }
 
 }

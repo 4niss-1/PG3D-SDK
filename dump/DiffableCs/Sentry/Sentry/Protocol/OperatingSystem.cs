@@ -15,7 +15,7 @@ public sealed class OperatingSystem : ISentryJsonSerializable, ICloneable<Operat
 	[CompilerGenerated]
 	private string <KernelVersion>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Nullable<Boolean> <Rooted>k__BackingField; //Field offset: 0x38
+	private Nullable<bool> <Rooted>k__BackingField; //Field offset: 0x38
 
 	public string Build
 	{
@@ -49,7 +49,7 @@ public sealed class OperatingSystem : ISentryJsonSerializable, ICloneable<Operat
 		 set { } //Length: 13
 	}
 
-	public Nullable<Boolean> Rooted
+	public Nullable<bool> Rooted
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -83,19 +83,19 @@ public sealed class OperatingSystem : ISentryJsonSerializable, ICloneable<Operat
 	public string get_RawDescription() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_Rooted() { }
+	public Nullable<bool> get_Rooted() { }
 
 	[CompilerGenerated]
 	public string get_Version() { }
 
 	[NullableContext(1)]
-	private override OperatingSystem Sentry.Internal.ICloneable<Sentry.Protocol.OperatingSystem>.Clone() { }
+	private OperatingSystem Sentry.Internal.ICloneable<Sentry.Protocol.OperatingSystem>.Clone() { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
+	private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable<Sentry.Protocol.OperatingSystem>.UpdateFrom(OperatingSystem source) { }
+	private void Sentry.Internal.IUpdatable<Sentry.Protocol.OperatingSystem>.UpdateFrom(OperatingSystem source) { }
 
 	[CompilerGenerated]
 	public void set_Build(string value) { }
@@ -110,12 +110,12 @@ public sealed class OperatingSystem : ISentryJsonSerializable, ICloneable<Operat
 	public void set_RawDescription(string value) { }
 
 	[CompilerGenerated]
-	public void set_Rooted(Nullable<Boolean> value) { }
+	public void set_Rooted(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_Version(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
 
 }

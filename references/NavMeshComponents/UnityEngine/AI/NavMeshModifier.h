@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"UnityEngine.AI.NavMeshModifier"sv, "field"sv, "m_OverrideArea"sv, "private bool m_OverrideArea; //Field offset: 0x20"sv, "[SerializeField]"sv, 10, 32},
     {"UnityEngine.AI.NavMeshModifier"sv, "field"sv, "m_Area"sv, "private int m_Area; //Field offset: 0x24"sv, "[SerializeField]"sv, 12, 36},
     {"UnityEngine.AI.NavMeshModifier"sv, "field"sv, "m_IgnoreFromBuild"sv, "private bool m_IgnoreFromBuild; //Field offset: 0x28"sv, "[SerializeField]"sv, 14, 40},
-    {"UnityEngine.AI.NavMeshModifier"sv, "field"sv, "m_AffectedAgents"sv, "private List<Int32> m_AffectedAgents; //Field offset: 0x30"sv, "[SerializeField]"sv, 16, 48},
+    {"UnityEngine.AI.NavMeshModifier"sv, "field"sv, "m_AffectedAgents"sv, "private List<int> m_AffectedAgents; //Field offset: 0x30"sv, "[SerializeField]"sv, 16, 48},
     {"UnityEngine.AI.NavMeshModifier"sv, "property"sv, "activeModifiers"sv, "public static List<NavMeshModifier> activeModifiers"sv, ""sv, 18, -1},
     {"UnityEngine.AI.NavMeshModifier.activeModifiers"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, ""sv, 20, -1},
     {"UnityEngine.AI.NavMeshModifier"sv, "property"sv, "area"sv, "public int area"sv, ""sv, 23, -1},

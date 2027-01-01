@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "field"sv, "m_Location"sv, "private readonly IResourceLocation m_Location; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "field"sv, "m_DesiredType"sv, "private readonly Type m_DesiredType; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "method"sv, "LocationCacheKey"sv, "public LocationCacheKey(IResourceLocation location, Type desiredType) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "method"sv, "Equals"sv, "public override bool Equals(IOperationCacheKey other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "method"sv, "Equals"sv, "public bool Equals(IOperationCacheKey other) { }"sv, ""sv, 12, -1},
     {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "method"sv, "Equals"sv, "private bool Equals(LocationCacheKey other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.ResourceManagement.Util.LocationCacheKey"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 16, -1},
 }};
 }

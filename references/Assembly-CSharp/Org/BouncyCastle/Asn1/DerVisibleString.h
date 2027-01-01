@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "DerVisibleString"sv, "public class DerVisibleString : DerStringBase"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "field"sv, "str"sv, "private readonly string str; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "DerVisibleString"sv, "public DerVisibleString(Byte[] str) { }"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "DerVisibleString"sv, "public DerVisibleString(byte[] str) { }"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "DerVisibleString"sv, "public DerVisibleString(string str) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "Asn1Equals"sv, "protected virtual bool Asn1Equals(Asn1Object asn1Object) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "Asn1GetHashCode"sv, "protected virtual int Asn1GetHashCode() { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "Asn1Equals"sv, "protected override bool Asn1Equals(Asn1Object asn1Object) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "Asn1GetHashCode"sv, "protected override int Asn1GetHashCode() { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "GetInstance"sv, "public static DerVisibleString GetInstance(object obj) { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "GetInstance"sv, "public static DerVisibleString GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "GetOctets"sv, "public Byte[] GetOctets() { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "GetString"sv, "public virtual string GetString() { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "GetOctets"sv, "public byte[] GetOctets() { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Asn1.DerVisibleString"sv, "method"sv, "GetString"sv, "public override string GetString() { }"sv, ""sv, 23, -1},
 }};
 }

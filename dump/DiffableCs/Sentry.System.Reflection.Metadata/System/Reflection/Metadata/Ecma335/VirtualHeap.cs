@@ -15,17 +15,17 @@ internal sealed class VirtualHeap : CriticalDisposableObject
 
 	}
 
-	private Dictionary<UInt32, PinnedBlob> _blobs; //Field offset: 0x10
+	private Dictionary<uint, PinnedBlob> _blobs; //Field offset: 0x10
 
 	private VirtualHeap() { }
 
-	internal MemoryBlock AddBlob(uint rawHandle, Byte[] value) { }
+	internal MemoryBlock AddBlob(uint rawHandle, byte[] value) { }
 
-	private Dictionary<UInt32, PinnedBlob> GetBlobs() { }
+	private Dictionary<uint, PinnedBlob> GetBlobs() { }
 
 	internal static VirtualHeap GetOrCreateVirtualHeap(ref VirtualHeap lazyHeap) { }
 
-	protected virtual void Release() { }
+	protected override void Release() { }
 
 	public bool TryGetMemoryBlock(uint rawHandle, out MemoryBlock block) { }
 

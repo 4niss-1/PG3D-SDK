@@ -1,7 +1,7 @@
 namespace UnityEngine.Localization.Metadata;
 
 [Flags]
-public enum MetadataType : int
+public enum MetadataType
 {
 	Locale = 1,
 	SharedTableData = 2,

@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum PerObjectData : int
+public enum PerObjectData
 {
 	None = 0,
 	LightProbe = 1,

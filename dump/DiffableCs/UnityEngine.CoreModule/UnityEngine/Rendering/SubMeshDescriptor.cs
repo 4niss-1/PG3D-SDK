@@ -101,6 +101,6 @@ public struct SubMeshDescriptor
 	[IsReadOnly]
 	public int get_vertexCount() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace System;
 
-public enum UriKind : int
+public enum UriKind
 {
 	RelativeOrAbsolute = 0,
 	Absolute = 1,

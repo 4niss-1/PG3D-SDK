@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XmlSche
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "XmlSchemaAll"sv, "public class XmlSchemaAll : XmlSchemaGroupBase"sv, ""sv, 3, -1},
     {"System.Xml.Schema.XmlSchemaAll"sv, "field"sv, "items"sv, "private XmlSchemaObjectCollection items; //Field offset: 0x78"sv, ""sv, 5, 120},
-    {"System.Xml.Schema.XmlSchemaAll"sv, "property"sv, "IsEmpty"sv, "internal virtual bool IsEmpty"sv, ""sv, 7, -1},
-    {"System.Xml.Schema.XmlSchemaAll.IsEmpty"sv, "accessor"sv, "get"sv, "internal get { } //Length: 60"sv, ""sv, 9, -1},
-    {"System.Xml.Schema.XmlSchemaAll"sv, "property"sv, "Items"sv, "public virtual XmlSchemaObjectCollection Items"sv, "[XmlElement(\"element\", typeof(XmlSchemaElement))]"sv, 13, -1},
+    {"System.Xml.Schema.XmlSchemaAll"sv, "property"sv, "IsEmpty"sv, "internal override bool IsEmpty"sv, ""sv, 7, -1},
+    {"System.Xml.Schema.XmlSchemaAll.IsEmpty"sv, "accessor"sv, "get"sv, "get { } //Length: 60"sv, ""sv, 9, -1},
+    {"System.Xml.Schema.XmlSchemaAll"sv, "property"sv, "Items"sv, "public override XmlSchemaObjectCollection Items"sv, "[XmlElement(\"element\", typeof(XmlSchemaElement))]"sv, 13, -1},
     {"System.Xml.Schema.XmlSchemaAll.Items"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"System.Xml.Schema.XmlSchemaAll"sv, "method"sv, "XmlSchemaAll"sv, "public XmlSchemaAll() { }"sv, ""sv, 18, -1},
-    {"System.Xml.Schema.XmlSchemaAll"sv, "method"sv, "get_IsEmpty"sv, "internal virtual bool get_IsEmpty() { }"sv, ""sv, 20, -1},
-    {"System.Xml.Schema.XmlSchemaAll"sv, "method"sv, "get_Items"sv, "public virtual XmlSchemaObjectCollection get_Items() { }"sv, ""sv, 22, -1},
-    {"System.Xml.Schema.XmlSchemaAll"sv, "method"sv, "SetItems"sv, "internal virtual void SetItems(XmlSchemaObjectCollection newItems) { }"sv, ""sv, 24, -1},
+    {"System.Xml.Schema.XmlSchemaAll"sv, "method"sv, "get_IsEmpty"sv, "internal override bool get_IsEmpty() { }"sv, ""sv, 20, -1},
+    {"System.Xml.Schema.XmlSchemaAll"sv, "method"sv, "get_Items"sv, "public override XmlSchemaObjectCollection get_Items() { }"sv, ""sv, 22, -1},
+    {"System.Xml.Schema.XmlSchemaAll"sv, "method"sv, "SetItems"sv, "internal override void SetItems(XmlSchemaObjectCollection newItems) { }"sv, ""sv, 24, -1},
 }};
 }

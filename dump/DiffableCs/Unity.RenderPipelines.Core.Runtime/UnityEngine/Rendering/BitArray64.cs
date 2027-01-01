@@ -7,27 +7,27 @@ public struct BitArray64 : IBitArray
 	[SerializeField]
 	private ulong data; //Field offset: 0x0
 
-	public override bool allFalse
+	public bool allFalse
 	{
 		 get { } //Length: 8
 	}
 
-	public override bool allTrue
+	public bool allTrue
 	{
 		 get { } //Length: 8
 	}
 
-	public override uint capacity
+	public uint capacity
 	{
 		 get { } //Length: 6
 	}
 
-	public override string humanizedData
+	public string humanizedData
 	{
 		 get { } //Length: 316
 	}
 
-	public override bool Item
+	public bool Item
 	{
 		 get { } //Length: 24
 		 set { } //Length: 27
@@ -35,27 +35,27 @@ public struct BitArray64 : IBitArray
 
 	public BitArray64(ulong initValue) { }
 
-	public BitArray64(IEnumerable<UInt32> bitIndexTrue) { }
+	public BitArray64(IEnumerable<uint> bitIndexTrue) { }
 
-	public override IBitArray BitAnd(IBitArray other) { }
+	public IBitArray BitAnd(IBitArray other) { }
 
-	public override IBitArray BitNot() { }
+	public IBitArray BitNot() { }
 
-	public override IBitArray BitOr(IBitArray other) { }
+	public IBitArray BitOr(IBitArray other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool get_allFalse() { }
+	public bool get_allFalse() { }
 
-	public override bool get_allTrue() { }
+	public bool get_allTrue() { }
 
-	public override uint get_capacity() { }
+	public uint get_capacity() { }
 
-	public override string get_humanizedData() { }
+	public string get_humanizedData() { }
 
-	public override bool get_Item(uint index) { }
+	public bool get_Item(uint index) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static BitArray64 op_BitwiseAnd(BitArray64 a, BitArray64 b) { }
 
@@ -67,6 +67,6 @@ public struct BitArray64 : IBitArray
 
 	public static BitArray64 op_OnesComplement(BitArray64 a) { }
 
-	public override void set_Item(uint index, bool value) { }
+	public void set_Item(uint index, bool value) { }
 
 }

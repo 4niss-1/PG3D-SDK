@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Threading/Tasks/TaskExtensions.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System.Threading.Tasks"sv, "class"sv, "TaskExtensions"sv, "public static class TaskExtensions"sv, "[Extension]"sv, 4, -1},
-    {"System.Threading.Tasks.TaskExtensions"sv, "method"sv, "Unwrap"sv, "public static Task<TResult> Unwrap(Task<Task`1<TResult>> task) { }"sv, "[Extension]"sv, 8, -1},
+    {"System.Threading.Tasks.TaskExtensions"sv, "method"sv, "Unwrap"sv, "public static Task<TResult> Unwrap(Task<Task<TResult>> task) { }"sv, "[Extension]"sv, 8, -1},
 }};
 }

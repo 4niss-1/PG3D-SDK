@@ -2,58 +2,58 @@
 
 public class ClanTankBuildController : PGBehaviour
 {
-	internal static ClanTankBuildController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static ClanTankBuildController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Int32> 丞东不丑丒丄上世且; //Field offset: 0x8
-	internal static float 丑丛丆七丌丂丅七丌; //Field offset: 0x10
-	private bool 丅丒与丌专丅丌一丞; //Field offset: 0x50
+	private static Action<int> 丟丝丄且下丛且业丐; //Field offset: 0x8
+	internal static float 丛万丏丟且专丗丆丄; //Field offset: 0x10
+	private bool 且丁丟七下三丑丒丛; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 七三三丐丐东丘丌三; //Field offset: 0x58
-	internal ClanTankPlaceableItemPoint 专丁丘世丂丄丌东业; //Field offset: 0x60
-	internal Dictionary<ClanTankPlaceableItemPoint, PlaceableItemSettings> 东丕丂丘丕丑丛丝业; //Field offset: 0x68
-	private 丅丂丈丄丆丟专丟万 丐与一三丅上下不丙; //Field offset: 0x70
+	private Action 上丝专东丝丘丁丐且; //Field offset: 0x58
+	internal ClanTankPlaceableItemPoint 下世丙专丄丗丈东丆; //Field offset: 0x60
+	internal Dictionary<ClanTankPlaceableItemPoint, PlaceableItemSettings> 丝且丛丟丆专世万丅; //Field offset: 0x68
+	private 丝且世丝丐业丏丂丟 丁业丞丙丝一丕丛万; //Field offset: 0x70
 
-	internal event Action 七三三丐丐东丘丌三
+	internal event Action 上丝专东丝丘丁丐且
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal static event Action<Int32> 丞东不丑丒丄上世且
+	internal static event Action<int> 丟丝丄且下丛且业丐
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
-	internal int 一丟丁丐丘丗万一丏
+	internal 七上丒一丒不上丛七 一专业丟一一丑丛丆
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 187
+		 get { } //Length: 64
 	}
 
-	internal 三丑丏丑丕丅丕与不 丄三与丗丕丌丈丐业
+	internal int 下丛业丘业三丏丘与
 	{
-		internal get { } //Length: 64
+		 get { } //Length: 11
+		 set { } //Length: 187
 	}
 
-	internal int 丄丗七丘与丁三东丐
+	private static string 丒丄丐丈丈不丘万三
 	{
-		internal get { } //Length: 134
+		 get { } //Length: 61
 	}
 
-	internal int 丈东一丗业东丏丏东
+	internal int 丛丁丄丂丞丛不丁丌
 	{
-		internal get { } //Length: 100
-		internal set { } //Length: 3
+		 get { } //Length: 134
 	}
 
-	private static string 丞丐丈丅下上世丙丛
+	internal int 东丆东丛万东业且世
 	{
-		private get { } //Length: 61
+		 get { } //Length: 100
+		 set { } //Length: 3
 	}
 
 	private static ClanTankBuildController() { }
@@ -68,74 +68,74 @@ public class ClanTankBuildController : PGBehaviour
 
 	private void Start() { }
 
-	private void 一丆东丙下丌丞业丆() { }
+	internal static float 一丅丘专专丞丄丞丅(PlaceableItemSettings 丙丈三丘丄与丙丁东, int 丘丙丝与专丆东丞丘) { }
 
-	internal static void 丂丄丟丘上丙下丑丌(List<ClanTankEquipInfo> 业丑丞世丝丟丞丂丕) { }
+	internal static List<ClanTankEquipInfo> 丂丒且下丆下丅专丄() { }
 
-	internal int 丂丅丙且七与丈丐丑(PlaceableItemSettings 三东丄三一且丈专丄) { }
+	internal bool 七不丛丒丈丄丂不丞(PlaceableItemSettings 丁东东一专业丐丘丆, ClanTankPlaceableItemPoint 世上丗专丁丝丙丏丛 = null) { }
 
-	internal static void 丄世丂且七专丅一丟(List<ClanTankEquipInfo> 业丑丞世丝丟丞丂丕) { }
+	internal int 丄不丂丌三丈丌业丂(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
-	[CompilerGenerated]
-	internal void 丆三丝丛丘丌专世丗(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丄东世丕丒丞丏且丛(int 丁丗世下七丒丑丏丒) { }
 
-	internal int 丆业丝与三万丐三丂() { }
+	internal int 丅丁下一丄一丄七丘(PlaceableItemSettings 丙丈三丘丄与丙丁东) { }
 
-	internal static List<ClanTankEquipInfo> 万丘丝下丗与丏与丏() { }
+	internal void 丅万三业丞丗丈专丐() { }
 
-	[CompilerGenerated]
-	internal void 丈丌丕三丕丂专万七(Action 丒丂丐丘丂三丅丐丕) { }
+	internal int 丅上丒业丗丌丂丕上(PlaceableItemSettings 丙丈三丘丄与丙丁东) { }
 
-	internal static int 三丑丌丒丈丝七丟丐(PlaceableItemSettings 三东丄三一且丈专丄, int 世丟下丝万丆丂且与) { }
+	private void 丅丏丕与且世丏丟世() { }
 
-	private static string 下丂与丞丒丄丗丅世() { }
+	internal static List<ClanTankEquipInfo> 丈丈世业下丛专下丛() { }
 
-	internal int 丌世丗丅下世世丛丆(PlaceableItemSettings 三东丄三一且丈专丄) { }
+	internal static void 下丐丄一东丞丝下丆(List<ClanTankEquipInfo> 七上业丄丙七三丏下) { }
 
-	internal void 不丘万丛下丆丘万丂() { }
+	internal PlaceableItemSettings 丌丈七丛东专东丌东(ClanTankPlaceableItemPoint 业上丘丏丕不下上丆) { }
 
-	internal static bool 丏三丏不下丞丅与一(IEnumerable<ClanTankEquipInfo> 与世七丅丑丗丘丛且, IEnumerable<ClanTankEquipInfo> 丟丏丗一丒丛丑业一) { }
+	internal bool 丌丙丌丙丛丈世上下(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
-	internal static float 丏丟丅丙七丛丒业丗(PlaceableItemSettings 三东丄三一且丈专丄, int 世丟下丝万丆丂且与) { }
+	internal static void 不且丂丞丕不丒丒上(List<ClanTankEquipInfo> 七上业丄丙七三丏下) { }
 
-	internal void 丐东丅丅丙丅丞不万() { }
+	internal int 与丈世丕东丐丒丛不() { }
 
-	internal int 丑丆且丙丙丛东七万() { }
-
-	internal static List<ClanTankEquipInfo> 丑丏专丙不丑丞与丆() { }
-
-	internal void 丒丄与丁丗丄丑下丑(int 丒丂丐丘丂三丅丐丕) { }
+	internal bool 丐丆丟丁下东丅业一(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
 	[CompilerGenerated]
-	internal static void 专丁丗丝丆丆丅丒丏(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丐丛丗七丒丟丑丞丑(Action 丁丗世下七丒丑丏丒) { }
 
-	internal int 专丙丁上丒丂下万丂() { }
+	internal 七上丒一丒不上丛七 专丒丙下丑且业丞丄() { }
 
-	internal int 丗丂上丏丑且万丗不(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	internal void 且丘且丄万三丏丞世() { }
 
-	private void 且丂丏与七专丆丆不(int 丈丐丑丌丕丒丏丂与) { }
+	internal int 丕丁业丐丗一丗丒丌() { }
 
-	internal PlaceableItemSettings 且三丐丅丈一丂丞丙(ClanTankPlaceableItemPoint 丟上下不一业东万上) { }
+	internal static void 丕丙丗世丈世丕丞丏(List<ClanTankEquipInfo> 七上业丄丙七三丏下) { }
 
-	internal static void 世七与业不丘丛丏丘(List<ClanTankEquipInfo> 业丑丞世丝丟丞丂丕) { }
-
-	internal bool 世万东丆一上丞丈丟(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
-
-	internal 三丑丏丑丕丅丕与不 世丗三丟东业丌丂与() { }
+	internal void 世不丄丆万且且丑丗() { }
 
 	[CompilerGenerated]
-	internal static void 世丞三丆一丑丕七丄(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 世丒丆东丑丂七业世(Action<int> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丛七丅丝东丕丂丒不(int 丒丂丐丘丂三丅丐丕) { }
+	[CompilerGenerated]
+	internal void 世业丁丈丅一丈丘丛(Action 丁丗世下七丒丑丏丒) { }
 
-	internal bool 丛万七丘业丁丛丌上(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	internal static int 丘丁丐世丂七东万东(PlaceableItemSettings 丙丈三丘丄与丙丁东, int 丘丙丝与专丆东丞丘) { }
 
-	internal void 丝上丝丗丄七下丙丂() { }
+	[CompilerGenerated]
+	internal static void 丘丁丝丄且世丌丒丌(Action<int> 丁丗世下七丒丑丏丒) { }
 
-	private void 丞丌丌不丛丏丈三丙() { }
+	private static string 丛万丙且东万丂万丆() { }
 
-	internal bool 丞丏业丏丙七不丒丂(PlaceableItemSettings 业丏丆丐三七丗丑丌, ClanTankPlaceableItemPoint 且东丏丆丛丌与业万 = null) { }
+	private void 丛丒丞东业丐丆丝且(int 丕丘丆丛丁丛下丈丄) { }
 
-	internal void 丟且丝丅上丕上业业() { }
+	private void 丛丗东丘丄丝业丒丗() { }
+
+	internal static bool 丛丟丄不专丝丞世一(IEnumerable<ClanTankEquipInfo> 不丂丒丄与专不丌业, IEnumerable<ClanTankEquipInfo> 三业丈丝丌丞丗与上) { }
+
+	internal int 东业丑三丅丆丌丘三() { }
+
+	internal void 丝东一世万丒上三丑() { }
+
+	internal void 丟丛丂丂业与丁三丂(int 丁丗世下七丒丑丏丒) { }
 
 }

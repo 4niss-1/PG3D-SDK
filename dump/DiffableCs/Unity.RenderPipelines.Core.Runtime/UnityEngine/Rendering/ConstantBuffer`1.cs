@@ -1,8 +1,8 @@
 namespace UnityEngine.Rendering;
 
-public class ConstantBuffer : ConstantBufferBase
+public class ConstantBuffer`1 : ConstantBufferBase
 {
-	private HashSet<Int32> m_GlobalBindings; //Field offset: 0x0
+	private HashSet<int> m_GlobalBindings; //Field offset: 0x0
 	private CBType[] m_Data; //Field offset: 0x0
 	private ComputeBuffer m_GPUConstantBuffer; //Field offset: 0x0
 
@@ -14,7 +14,7 @@ public class ConstantBuffer : ConstantBufferBase
 
 	public void PushGlobal(in CBType data, int shaderId) { }
 
-	public virtual void Release() { }
+	public override void Release() { }
 
 	public void Set(CommandBuffer cmd, ComputeShader cs, int shaderId) { }
 

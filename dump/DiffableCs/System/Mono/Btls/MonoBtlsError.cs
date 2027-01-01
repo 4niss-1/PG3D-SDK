@@ -13,9 +13,9 @@ internal static class MonoBtlsError
 
 	private static void mono_btls_error_clear_error() { }
 
-	private static int mono_btls_error_get_error_line(out IntPtr file, out int line) { }
+	private static int mono_btls_error_get_error_line(out nint file, out int line) { }
 
-	private static void mono_btls_error_get_error_string_n(int error, IntPtr buf, int len) { }
+	private static void mono_btls_error_get_error_string_n(int error, nint buf, int len) { }
 
 	private static int mono_btls_error_get_reason(int error) { }
 

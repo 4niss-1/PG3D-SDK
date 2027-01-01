@@ -45,7 +45,7 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 		 get { } //Length: 155
 	}
 
-	public override Color color
+	public virtual Color color
 	{
 		 get { } //Length: 11
 		 set { } //Length: 72
@@ -56,7 +56,7 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 		 get { } //Length: 242
 	}
 
-	public override Material defaultMaterial
+	public virtual Material defaultMaterial
 	{
 		 get { } //Length: 288
 	}
@@ -66,18 +66,18 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 		 get { } //Length: 35
 	}
 
-	public override Texture mainTexture
+	public virtual Texture mainTexture
 	{
 		 get { } //Length: 79
 	}
 
-	public override Material material
+	public virtual Material material
 	{
 		 get { } //Length: 131
 		 set { } //Length: 146
 	}
 
-	public override Material materialForRendering
+	public virtual Material materialForRendering
 	{
 		 get { } //Length: 463
 	}
@@ -88,13 +88,13 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 		 set { } //Length: 8
 	}
 
-	public override bool raycastTarget
+	public virtual bool raycastTarget
 	{
 		 get { } //Length: 5
 		 set { } //Length: 219
 	}
 
-	public override RectTransform rectTransform
+	public RectTransform rectTransform
 	{
 		 get { } //Length: 85
 	}
@@ -120,11 +120,11 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 
 	private static Color CreateColorFromAlpha(float alpha) { }
 
-	public override void CrossFadeAlpha(float alpha, float duration, bool ignoreTimeScale) { }
+	public virtual void CrossFadeAlpha(float alpha, float duration, bool ignoreTimeScale) { }
 
-	public override void CrossFadeColor(Color targetColor, float duration, bool ignoreTimeScale, bool useAlpha, bool useRGB) { }
+	public virtual void CrossFadeColor(Color targetColor, float duration, bool ignoreTimeScale, bool useAlpha, bool useRGB) { }
 
-	public override void CrossFadeColor(Color targetColor, float duration, bool ignoreTimeScale, bool useAlpha) { }
+	public virtual void CrossFadeColor(Color targetColor, float duration, bool ignoreTimeScale, bool useAlpha) { }
 
 	private void DoLegacyMeshGeneration() { }
 
@@ -134,25 +134,25 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 
 	public CanvasRenderer get_canvasRenderer() { }
 
-	public override Color get_color() { }
+	public virtual Color get_color() { }
 
 	public static Material get_defaultGraphicMaterial() { }
 
-	public override Material get_defaultMaterial() { }
+	public virtual Material get_defaultMaterial() { }
 
 	public int get_depth() { }
 
-	public override Texture get_mainTexture() { }
+	public virtual Texture get_mainTexture() { }
 
-	public override Material get_material() { }
+	public virtual Material get_material() { }
 
-	public override Material get_materialForRendering() { }
+	public virtual Material get_materialForRendering() { }
 
 	public Vector4 get_raycastPadding() { }
 
-	public override bool get_raycastTarget() { }
+	public virtual bool get_raycastTarget() { }
 
-	public override RectTransform get_rectTransform() { }
+	public RectTransform get_rectTransform() { }
 
 	[CompilerGenerated]
 	protected bool get_useLegacyMeshGeneration() { }
@@ -161,44 +161,44 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 
 	public Rect GetPixelAdjustedRect() { }
 
-	public override void GraphicUpdateComplete() { }
+	public virtual void GraphicUpdateComplete() { }
 
-	public override void LayoutComplete() { }
+	public virtual void LayoutComplete() { }
 
-	protected virtual void OnBeforeTransformParentChanged() { }
+	protected override void OnBeforeTransformParentChanged() { }
 
-	protected virtual void OnCanvasHierarchyChanged() { }
+	protected override void OnCanvasHierarchyChanged() { }
 
-	public override void OnCullingChanged() { }
+	public virtual void OnCullingChanged() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[Obsolete("Use OnPopulateMesh instead.", True)]
-	protected override void OnFillVBO(List<UIVertex> vbo) { }
+	protected virtual void OnFillVBO(List<UIVertex> vbo) { }
 
-	protected override void OnPopulateMesh(VertexHelper vh) { }
+	protected virtual void OnPopulateMesh(VertexHelper vh) { }
 
 	[Obsolete("Use OnPopulateMesh(VertexHelper vh) instead.", False)]
-	protected override void OnPopulateMesh(Mesh m) { }
+	protected virtual void OnPopulateMesh(Mesh m) { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
 	public Vector2 PixelAdjustPoint(Vector2 point) { }
 
-	public override bool Raycast(Vector2 sp, Camera eventCamera) { }
+	public virtual bool Raycast(Vector2 sp, Camera eventCamera) { }
 
 	protected bool Raycast(Vector2 sp, Camera eventCamera, bool ignoreMasks) { }
 
-	public override void Rebuild(CanvasUpdate update) { }
+	public virtual void Rebuild(CanvasUpdate update) { }
 
 	public void RegisterDirtyLayoutCallback(UnityAction action) { }
 
@@ -206,30 +206,30 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 
 	public void RegisterDirtyVerticesCallback(UnityAction action) { }
 
-	public override void set_color(Color value) { }
+	public virtual void set_color(Color value) { }
 
-	public override void set_material(Material value) { }
+	public virtual void set_material(Material value) { }
 
 	public void set_raycastPadding(Vector4 value) { }
 
-	public override void set_raycastTarget(bool value) { }
+	public virtual void set_raycastTarget(bool value) { }
 
 	[CompilerGenerated]
 	protected void set_useLegacyMeshGeneration(bool value) { }
 
-	public override void SetAllDirty() { }
+	public virtual void SetAllDirty() { }
 
-	public override void SetLayoutDirty() { }
+	public virtual void SetLayoutDirty() { }
 
-	public override void SetMaterialDirty() { }
+	public virtual void SetMaterialDirty() { }
 
-	public override void SetNativeSize() { }
+	public virtual void SetNativeSize() { }
 
 	public void SetRaycastDirty() { }
 
-	public override void SetVerticesDirty() { }
+	public virtual void SetVerticesDirty() { }
 
-	private override Transform UnityEngine.UI.ICanvasElement.get_transform() { }
+	private Transform UnityEngine.UI.ICanvasElement.get_transform() { }
 
 	public void UnregisterDirtyLayoutCallback(UnityAction action) { }
 
@@ -237,8 +237,8 @@ public abstract class Graphic : UIBehaviour, ICanvasElement
 
 	public void UnregisterDirtyVerticesCallback(UnityAction action) { }
 
-	protected override void UpdateGeometry() { }
+	protected virtual void UpdateGeometry() { }
 
-	protected override void UpdateMaterial() { }
+	protected virtual void UpdateMaterial() { }
 
 }

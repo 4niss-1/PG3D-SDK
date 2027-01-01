@@ -10,4 +10,8 @@ internal sealed class <PrivateImplementationDetails>
 
 	internal static readonly __StaticArrayInitTypeSize=20 49099593592620E150DA54A7EF0F932A27DCDB0B8F245B90432DA0E622C461C1; //Field offset: 0x0
 
+
+
+
+
 }

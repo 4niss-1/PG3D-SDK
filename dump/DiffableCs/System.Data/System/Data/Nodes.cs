@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal enum Nodes : int
+internal enum Nodes
 {
 	Noop = 0,
 	Unop = 1,

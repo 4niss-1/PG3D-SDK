@@ -2,13 +2,13 @@
 
 internal sealed class FreemodeSecretPoint : PGBehaviour
 {
-	internal short 丄三东丂丘丅丅丄一; //Field offset: 0x50
+	internal short 丒丐丑万丝丗七丕丑; //Field offset: 0x50
 	[SerializeField]
 	private FreemodeSecret mySecret; //Field offset: 0x58
 
 	public FreemodeSecretPoint() { }
 
-	public void SetIndex(short 一丌万丈丝丗不丕丞) { }
+	public void SetIndex(short 专丘丑丙丘三专丟专) { }
 
 	public void SetStatusByIndex() { }
 

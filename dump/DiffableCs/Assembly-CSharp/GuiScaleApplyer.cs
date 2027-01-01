@@ -2,28 +2,28 @@
 
 public class GuiScaleApplyer : GuiApplyer
 {
-	internal static Vector3 专业世三业丘丛丂丞; //Field offset: 0x0
-	private Vector3 业丈一丛丏丏丞丐丂; //Field offset: 0x30
-	private bool 东三丕丁万且丝丙与; //Field offset: 0x3C
-	private Nullable<Vector3> 丑丐一七七世七丒三; //Field offset: 0x40
+	internal static Vector3 丙与七丞丒丌丆丞丑; //Field offset: 0x0
+	private Vector3 丐万丁丄丝丝东丁丆; //Field offset: 0x30
+	private bool 丈与七丕丈丌丒三丆; //Field offset: 0x3C
+	private Nullable<Vector3> 东万丑丝丐与丒一丒; //Field offset: 0x40
 
-	internal static Vector3 一万丗东丄三丝三丝
+	internal static Vector3 七世丗三世不不丄丑
 	{
-		internal get { } //Length: 345
+		 get { } //Length: 345
 	}
 
 	private static GuiScaleApplyer() { }
 
 	public GuiScaleApplyer() { }
 
-	internal static Vector3 丁专业上专丈上丝与() { }
+	internal static Vector3 丆丛与不丞丆丘不丛() { }
 
-	internal virtual bool 丆丗丛上丝丆丞下丅() { }
+	internal void 下丞丄丄七世丐下丑(Vector3 一丑丛丒丁丗丛丝丏) { }
 
-	internal void 三丘一与丞丅丕丄丄(Vector3 丆丆丄世不丆丘三丂) { }
+	protected override void 丌丐一七丛七丞丘东() { }
 
-	internal Vector3 与下丙丆与且与丆东() { }
+	internal override bool 丏不丛丅丈下专丄丕() { }
 
-	protected virtual void 且七丗丄丆丆专丐丏() { }
+	internal Vector3 丗丕业万丟丁丕丆且() { }
 
 }

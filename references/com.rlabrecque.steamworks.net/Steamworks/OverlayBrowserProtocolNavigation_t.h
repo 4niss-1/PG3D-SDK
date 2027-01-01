@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamw
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Steamworks"sv, "struct"sv, "OverlayBrowserProtocolNavigation_t"sv, "public struct OverlayBrowserProtocolNavigation_t"sv, "[CallbackIdentity(349)]"sv, 4, -1},
     {"Steamworks.OverlayBrowserProtocolNavigation_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Steamworks.OverlayBrowserProtocolNavigation_t"sv, "field"sv, "rgchURI_"sv, "private Byte[] rgchURI_; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Steamworks.OverlayBrowserProtocolNavigation_t"sv, "field"sv, "rgchURI_"sv, "private byte[] rgchURI_; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.OverlayBrowserProtocolNavigation_t"sv, "property"sv, "rgchURI"sv, "public string rgchURI"sv, ""sv, 9, -1},
     {"Steamworks.OverlayBrowserProtocolNavigation_t.rgchURI"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 11, -1},
     {"Steamworks.OverlayBrowserProtocolNavigation_t.rgchURI"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 12, -1},

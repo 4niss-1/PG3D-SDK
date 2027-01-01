@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_893b7f710ee75650392e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Linq/MergeArrayHandling.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Newtonsoft.Json.Linq"sv, "enum"sv, "MergeArrayHandling"sv, "public enum MergeArrayHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Linq"sv, "enum"sv, "MergeArrayHandling"sv, "public enum MergeArrayHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Linq.MergeArrayHandling"sv, "enum_value"sv, "Concat"sv, "Concat = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.Linq.MergeArrayHandling"sv, "enum_value"sv, "Union"sv, "Union = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Linq.MergeArrayHandling"sv, "enum_value"sv, "Replace"sv, "Replace = 2,"sv, ""sv, 7, -1},

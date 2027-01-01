@@ -11,12 +11,12 @@ internal class XmlTextEncoder
 
 	internal string AttributeValue
 	{
-		internal get { } //Length: 70
+		 get { } //Length: 70
 	}
 
 	internal char QuoteChar
 	{
-		internal set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	internal XmlTextEncoder(TextWriter textWriter) { }
@@ -29,7 +29,7 @@ internal class XmlTextEncoder
 
 	internal void StartAttribute(bool cacheAttrValue) { }
 
-	internal void Write(Char[] array, int offset, int count) { }
+	internal void Write(char[] array, int offset, int count) { }
 
 	internal void Write(string text) { }
 
@@ -43,11 +43,11 @@ internal class XmlTextEncoder
 
 	private void WriteEntityRefImpl(string name) { }
 
-	internal void WriteRaw(Char[] array, int offset, int count) { }
+	internal void WriteRaw(char[] array, int offset, int count) { }
 
 	internal void WriteRawWithSurrogateChecking(string text) { }
 
-	private void WriteStringFragment(string str, int offset, int count, Char[] helperBuffer) { }
+	private void WriteStringFragment(string str, int offset, int count, char[] helperBuffer) { }
 
 	internal void WriteSurrogateChar(char lowChar, char highChar) { }
 

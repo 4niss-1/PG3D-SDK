@@ -1,6 +1,6 @@
 namespace UnityEngine.TerrainUtils;
 
-internal enum TerrainMapStatusCode : int
+internal enum TerrainMapStatusCode
 {
 	OK = 0,
 	Overlapping = 1,

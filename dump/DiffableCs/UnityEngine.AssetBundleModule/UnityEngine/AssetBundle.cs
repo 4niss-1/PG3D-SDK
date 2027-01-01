@@ -11,7 +11,7 @@ namespace UnityEngine;
 [NativeHeader("Modules/AssetBundle/Public/AssetBundleLoadFromMemoryAsyncOperation.h")]
 [NativeHeader("Modules/AssetBundle/Public/AssetBundleLoadAssetUtility.h")]
 [NativeHeader("Runtime/Scripting/ScriptingExportUtility.h")]
-public class AssetBundle : object
+public class AssetBundle : Object
 {
 
 	private AssetBundle() { }
@@ -33,7 +33,7 @@ public class AssetBundle : object
 	[NativeThrows]
 	private AssetBundleRequest LoadAssetAsync_Internal(string name, Type type) { }
 
-	private static IntPtr LoadAssetAsync_Internal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper name, Type type) { }
+	private static nint LoadAssetAsync_Internal_Injected(nint _unity_self, ref ManagedSpanWrapper name, Type type) { }
 
 	public AssetBundleRequest LoadAssetWithSubAssetsAsync(string name, Type type) { }
 
@@ -41,7 +41,7 @@ public class AssetBundle : object
 	[NativeThrows]
 	private AssetBundleRequest LoadAssetWithSubAssetsAsync_Internal(string name, Type type) { }
 
-	private static IntPtr LoadAssetWithSubAssetsAsync_Internal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper name, Type type) { }
+	private static nint LoadAssetWithSubAssetsAsync_Internal_Injected(nint _unity_self, ref ManagedSpanWrapper name, Type type) { }
 
 	public static AssetBundleCreateRequest LoadFromFileAsync(string path) { }
 
@@ -50,18 +50,18 @@ public class AssetBundle : object
 	[FreeFunction("LoadFromFileAsync")]
 	internal static AssetBundleCreateRequest LoadFromFileAsync_Internal(string path, uint crc, ulong offset) { }
 
-	private static IntPtr LoadFromFileAsync_Internal_Injected(ref ManagedSpanWrapper path, uint crc, ulong offset) { }
+	private static nint LoadFromFileAsync_Internal_Injected(ref ManagedSpanWrapper path, uint crc, ulong offset) { }
 
 	[NativeMethod("Unload")]
 	[NativeThrows]
 	public void Unload(bool unloadAllLoadedObjects) { }
 
-	private static void Unload_Injected(IntPtr _unity_self, bool unloadAllLoadedObjects) { }
+	private static void Unload_Injected(nint _unity_self, bool unloadAllLoadedObjects) { }
 
 	[NativeMethod("UnloadAsync")]
 	[NativeThrows]
 	public AssetBundleUnloadOperation UnloadAsync(bool unloadAllLoadedObjects) { }
 
-	private static IntPtr UnloadAsync_Injected(IntPtr _unity_self, bool unloadAllLoadedObjects) { }
+	private static nint UnloadAsync_Injected(nint _unity_self, bool unloadAllLoadedObjects) { }
 
 }

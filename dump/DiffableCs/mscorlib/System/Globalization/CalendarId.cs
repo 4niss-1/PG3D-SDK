@@ -1,6 +1,6 @@
 namespace System.Globalization;
 
-internal enum CalendarId : ushort
+internal enum CalendarId
 {
 	UNINITIALIZED_VALUE = 0,
 	GREGORIAN = 1,

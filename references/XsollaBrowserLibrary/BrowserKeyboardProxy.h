@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "BrowserKeyboardProxy"sv, "internal class BrowserKeyboardProxy : BaseQueueProxy, IBrowserKeyboardInput"sv, ""sv, 3, -1},
     {"BrowserKeyboardProxy"sv, "field"sv, "driver"sv, "private readonly IBrowserKeyboardInput driver; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"BrowserKeyboardProxy"sv, "method"sv, "BrowserKeyboardProxy"sv, "public BrowserKeyboardProxy(IBrowserKeyboardInput driver, ConcurrentQueue<IBrowserCommand> commands) { }"sv, ""sv, 7, -1},
-    {"BrowserKeyboardProxy"sv, "method"sv, "KeyDown"sv, "public override IBrowserCommand KeyDown(string key, Action<String> callback = null) { }"sv, ""sv, 9, -1},
-    {"BrowserKeyboardProxy"sv, "method"sv, "KeyUp"sv, "public override IBrowserCommand KeyUp(string key, Action<String> callback = null) { }"sv, ""sv, 11, -1},
-    {"BrowserKeyboardProxy"sv, "method"sv, "PressKey"sv, "public override IBrowserCommand PressKey(string key, Action<String> callback = null) { }"sv, ""sv, 13, -1},
+    {"BrowserKeyboardProxy"sv, "method"sv, "KeyDown"sv, "public IBrowserCommand KeyDown(string key, Action<string> callback = null) { }"sv, ""sv, 9, -1},
+    {"BrowserKeyboardProxy"sv, "method"sv, "KeyUp"sv, "public IBrowserCommand KeyUp(string key, Action<string> callback = null) { }"sv, ""sv, 11, -1},
+    {"BrowserKeyboardProxy"sv, "method"sv, "PressKey"sv, "public IBrowserCommand PressKey(string key, Action<string> callback = null) { }"sv, ""sv, 13, -1},
 }};
 }

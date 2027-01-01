@@ -2,7 +2,7 @@
 
 [AddComponentMenu("Photon Networking/Photon Transform View")]
 [RequireComponent(typeof(PhotonView))]
-public class PhotonTransformView : MonoBehaviour, 世且丁丂丝丑丏丐丝
+public class PhotonTransformView : MonoBehaviour, 丘丁不丒丕丙上丁业
 {
 	[SerializeField]
 	public PhotonTransformViewPositionModel m_PositionModel; //Field offset: 0x20
@@ -10,17 +10,17 @@ public class PhotonTransformView : MonoBehaviour, 世且丁丂丝丑丏丐丝
 	public PhotonTransformViewRotationModel m_RotationModel; //Field offset: 0x28
 	[SerializeField]
 	public PhotonTransformViewScaleModel m_ScaleModel; //Field offset: 0x30
-	private 东三丟与且丛丗丙丝 下丆三丛七丐丑丁丅; //Field offset: 0x38
-	private 丙丆丞且与丄下丂万 上丞三丕丈丁不丞业; //Field offset: 0x40
-	private 上丘专三丌七且下丕 丛丝三一丞丅万业世; //Field offset: 0x48
-	private PhotonView 东上丂丏下丘下业丏; //Field offset: 0x50
-	private bool 丁业丄丅丏丛丙世丒; //Field offset: 0x58
-	private bool 丌丁专三丏丂丏业世; //Field offset: 0x59
-	private Transform 世丙一丑丐上上下丑; //Field offset: 0x60
+	private 三丕丂丟与丞世上世 三丒且下且丈业丐丆; //Field offset: 0x38
+	private 丌丕专丏三丙丄丛下 世丈丞丙业一丏专且; //Field offset: 0x40
+	private 不丘与三丂业丟丌丕 不东丌丒丙三丅丐一; //Field offset: 0x48
+	private PhotonView 专丌丐丟丄丁丘不与; //Field offset: 0x50
+	private bool 下丛丄且与专丆丈丑; //Field offset: 0x58
+	private bool 上丑丈七且世丟丆丙; //Field offset: 0x59
+	private Transform 不上丅丛丒东丙丘万; //Field offset: 0x60
 
-	private Transform 丆丈丟下丏丗下丟下
+	private Transform 丄丕丈丂丅丟丄丈七
 	{
-		private get { } //Length: 124
+		 get { } //Length: 124
 	}
 
 	public PhotonTransformView() { }
@@ -29,20 +29,20 @@ public class PhotonTransformView : MonoBehaviour, 世且丁丂丝丑丏丐丝
 
 	private void OnEnable() { }
 
-	public override void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	public void OnPhotonSerializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
-	public void SetSynchronizedValues(Vector3 万丐丙丝下丛丁丛业, float 丐丝业上丐下七世丅) { }
+	public void SetSynchronizedValues(Vector3 三与丛业三上丝丐丑, float 丁一上下丐丕丏丅下) { }
 
 	private void Update() { }
 
-	private void 丆丐丒丙丌不丅丄不() { }
+	private void 一下三且丗丒业下丌() { }
 
-	private void 丌下丒七专丈世丒业() { }
+	private void 丌七丙丞东上世三丏() { }
 
-	private void 不丈丝丕丁一专且丘() { }
+	private void 丌万一业三专三丁丛() { }
 
-	private Transform 专丐丈七丅丌且丆丂() { }
+	private void 不丅七与丘丂丙丞丑() { }
 
-	private void 丘丏与一下丄丛与丛() { }
+	private Transform 丛丞世丅丁丙丅与专() { }
 
 }

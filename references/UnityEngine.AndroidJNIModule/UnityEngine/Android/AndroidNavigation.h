@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a23a9c9826a74680bada {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AndroidJNIModule/UnityEngine/Android/AndroidNavigation.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Android"sv, "enum"sv, "AndroidNavigation"sv, "public enum AndroidNavigation : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Android"sv, "enum"sv, "AndroidNavigation"sv, "public enum AndroidNavigation"sv, ""sv, 3, -1},
     {"UnityEngine.Android.AndroidNavigation"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Android.AndroidNavigation"sv, "enum_value"sv, "NoNav"sv, "NoNav = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Android.AndroidNavigation"sv, "enum_value"sv, "Dpad"sv, "Dpad = 2,"sv, ""sv, 7, -1},

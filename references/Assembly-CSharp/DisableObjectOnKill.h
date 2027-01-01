@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"DisableObjectOnKill"sv, "method"sv, "DisableObjectOnKill"sv, "public DisableObjectOnKill() { }"sv, ""sv, 10, -1},
     {"DisableObjectOnKill"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"DisableObjectOnKill"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 14, -1},
-    {"DisableObjectOnKill"sv, "method"sv, "丙与丕丅万丄七丐一"sv, "private void 丙与丕丅万丄七丐一() { }"sv, ""sv, 16, -1},
+    {"DisableObjectOnKill"sv, "method"sv, "丄丅一三丌东丌一三"sv, "private void 丄丅一三丌东丌一三() { }"sv, ""sv, 16, -1},
 }};
 }

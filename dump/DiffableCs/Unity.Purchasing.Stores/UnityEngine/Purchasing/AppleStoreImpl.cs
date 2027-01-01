@@ -10,9 +10,9 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<KeyValuePair`2<String, Object>, String> <>9__82_0; //Field offset: 0x8
+		public static Func<KeyValuePair<string, object>, string> <>9__82_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<KeyValuePair`2<String, Object>, String> <>9__82_1; //Field offset: 0x10
+		public static Func<KeyValuePair<string, object>, string> <>9__82_1; //Field offset: 0x10
 		[Nullable(0)]
 		public static Comparison<AppleInAppPurchaseReceipt> <>9__117_1; //Field offset: 0x18
 
@@ -24,10 +24,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		internal int <FindMostRecentReceipt>b__117_1(AppleInAppPurchaseReceipt b, AppleInAppPurchaseReceipt a) { }
 
 		[NullableContext(0)]
-		internal string <OnFetchStorePromotionVisibilitySucceeded>b__82_0(KeyValuePair<String, Object> k) { }
+		internal string <OnFetchStorePromotionVisibilitySucceeded>b__82_0(KeyValuePair<string, object> k) { }
 
 		[NullableContext(0)]
-		internal string <OnFetchStorePromotionVisibilitySucceeded>b__82_1(KeyValuePair<String, Object> k) { }
+		internal string <OnFetchStorePromotionVisibilitySucceeded>b__82_1(KeyValuePair<string, object> k) { }
 
 	}
 
@@ -93,8 +93,8 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass84_0
 	{
-		public IntPtr subjectPtr; //Field offset: 0x10
-		public IntPtr payloadPtr; //Field offset: 0x18
+		public nint subjectPtr; //Field offset: 0x10
+		public nint payloadPtr; //Field offset: 0x18
 		public int entitlementStatus; //Field offset: 0x20
 
 		public <>c__DisplayClass84_0() { }
@@ -118,10 +118,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Product> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -130,7 +130,7 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public AsyncTaskMethodBuilder<List`1<Order>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<Order>> <>t__builder; //Field offset: 0x8
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public ReadOnlyObservableCollection<Product> products; //Field offset: 0x20
 		[Nullable(0)]
@@ -146,10 +146,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<ConfirmedOrder> <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -158,20 +158,20 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public AsyncTaskMethodBuilder<List`1<Order>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<Order>> <>t__builder; //Field offset: 0x8
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1, 1, 1})]
-		public Dictionary<String, Dictionary`2<String, Object>> fetchedPurchases; //Field offset: 0x20
+		public Dictionary<string, Dictionary<string, object>> fetchedPurchases; //Field offset: 0x20
 		[Nullable(0)]
 		public AppleStoreImpl <>4__this; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private List<Order> <pendingOrders>5__2; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<Order>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<List<Order>> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -185,12 +185,12 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public IReadOnlyCollection<ProductDefinition> products; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<ProductDescription>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<List<ProductDescription>> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -219,10 +219,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Cart> <>u__1; //Field offset: 0x70
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -249,10 +249,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Cart> <>u__1; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -281,10 +281,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Cart> <>u__1; //Field offset: 0x70
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -293,16 +293,16 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public AsyncTaskMethodBuilder<List`1<Order>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<Order>> <>t__builder; //Field offset: 0x8
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public Dictionary<String, Object> transactions; //Field offset: 0x20
+		public Dictionary<string, object> transactions; //Field offset: 0x20
 		public bool isPending; //Field offset: 0x28
 		[Nullable(0)]
 		public AppleStoreImpl <>4__this; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private List<Order> <orders>5__2; //Field offset: 0x38
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private Enumerator<String, Object> <>7__wrap2; //Field offset: 0x40
+		private Enumerator<string, object> <>7__wrap2; //Field offset: 0x40
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private List<Order> <>7__wrap3; //Field offset: 0x68
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
@@ -310,10 +310,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<ConfirmedOrder> <>u__2; //Field offset: 0x78
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -329,10 +329,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<DeferredOrder> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -348,10 +348,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<DeferredOrder> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -383,10 +383,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<ConfirmedOrder> <>u__2; //Field offset: 0x90
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -400,12 +400,12 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(0)]
 		public AppleStoreImpl <>4__this; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<Order>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<List<Order>> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -417,12 +417,12 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(0)]
 		public AppleStoreImpl <>4__this; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<Order>> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<List<Order>> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -436,13 +436,13 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(0)]
 		public string purchaseDetailsJson; //Field offset: 0x30
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x38
 		private TaskAwaiter <>u__2; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -464,10 +464,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		public string originalTransactionId; //Field offset: 0x50
 		private TaskAwaiter <>u__1; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -495,10 +495,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<ConfirmedOrder> <>u__1; //Field offset: 0x70
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -524,10 +524,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<PendingOrder> <>u__1; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -558,10 +558,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		private string <answeredProductId>5__2; //Field offset: 0x78
 		private TaskAwaiter <>u__1; //Field offset: 0x80
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -574,26 +574,26 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	private static readonly UnityPurchasingCallback s_MessageCallback; //Field offset: 0x18
 	private static readonly Sk1UnityPurchasingCallback s_Sk1MessageCallback; //Field offset: 0x20
 	[Nullable(2)]
-	private Action<Boolean, String> m_RestoreCallback; //Field offset: 0x90
+	private Action<bool, string> m_RestoreCallback; //Field offset: 0x90
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Action<String> m_FetchStorePromotionOrderError; //Field offset: 0x98
+	private Action<string> m_FetchStorePromotionOrderError; //Field offset: 0x98
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Action<List`1<Product>> m_FetchStorePromotionOrderSuccess; //Field offset: 0xA0
+	private Action<List<Product>> m_FetchStorePromotionOrderSuccess; //Field offset: 0xA0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Action<String> m_FetchStorePromotionVisibilityError; //Field offset: 0xA8
+	private Action<string> m_FetchStorePromotionVisibilityError; //Field offset: 0xA8
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Action<String, AppleStorePromotionVisibility> m_FetchStorePromotionVisibilitySuccess; //Field offset: 0xB0
+	private Action<string, AppleStorePromotionVisibility> m_FetchStorePromotionVisibilitySuccess; //Field offset: 0xB0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Action<String> m_RefreshAppReceiptSuccessCallback; //Field offset: 0xB8
+	private Action<string> m_RefreshAppReceiptSuccessCallback; //Field offset: 0xB8
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Action<String> m_RefreshAppReceiptErrorCallback; //Field offset: 0xC0
+	private Action<string> m_RefreshAppReceiptErrorCallback; //Field offset: 0xC0
 	[Nullable(2)]
-	private TaskCompletionSource<Boolean> m_RefreshAppReceiptTask; //Field offset: 0xC8
+	private TaskCompletionSource<bool> m_RefreshAppReceiptTask; //Field offset: 0xC8
 	private bool m_RefreshAppReceipt; //Field offset: 0xD0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private Action<AppleStorefront> m_FetchStorefrontSuccessCallback; //Field offset: 0xD8
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Action<String> m_FetchStorefrontErrorCallback; //Field offset: 0xE0
+	private Action<string> m_FetchStorefrontErrorCallback; //Field offset: 0xE0
 	[Nullable(2)]
 	private INativeAppleStore m_Native; //Field offset: 0xE8
 	internal readonly IAppleFetchProductsService m_FetchProductsService; //Field offset: 0xF0
@@ -609,15 +609,15 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
 	private Action<PendingOrder, ConfirmedOrder> OnExpiredPurchaseFinished; //Field offset: 0x130
-	private readonly HashSet<String> m_ExpiredPurchasesProcessed; //Field offset: 0x138
-	private readonly Dictionary<String, Int32> m_InFlightPurchases; //Field offset: 0x140
-	private readonly Dictionary<String, HashSet`1<String>> m_DeliveredDuringFlight; //Field offset: 0x148
-	private readonly HashSet<String> m_UnconfirmedDeliveries; //Field offset: 0x150
+	private readonly HashSet<string> m_ExpiredPurchasesProcessed; //Field offset: 0x138
+	private readonly Dictionary<string, int> m_InFlightPurchases; //Field offset: 0x140
+	private readonly Dictionary<string, HashSet<string>> m_DeliveredDuringFlight; //Field offset: 0x148
+	private readonly HashSet<string> m_UnconfirmedDeliveries; //Field offset: 0x150
 	[CompilerGenerated]
 	private bool <simulateAskToBuy>k__BackingField; //Field offset: 0x158
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	public override event Action<PendingOrder, ConfirmedOrder> OnExpiredPurchaseFinished
+	public event Action<PendingOrder, ConfirmedOrder> OnExpiredPurchaseFinished
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -625,7 +625,7 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 		 remove { } //Length: 186
 	}
 
-	public override bool simulateAskToBuy
+	public bool simulateAskToBuy
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -646,45 +646,45 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	internal static bool <IsRestored>g__IsSubscriptionRestored|121_0(AppleInAppPurchaseReceipt productReceipt, Product previousProduct) { }
 
 	[CompilerGenerated]
-	public override void add_OnExpiredPurchaseFinished(Action<PendingOrder, ConfirmedOrder> value) { }
+	public void add_OnExpiredPurchaseFinished(Action<PendingOrder, ConfirmedOrder> value) { }
 
 	[NullableContext(2)]
-	public override string AppReceipt() { }
+	public string AppReceipt() { }
 
 	private void AutoFetchStorefront() { }
 
 	[AsyncStateMachine(typeof(<BuildCartForApple>d__110))]
 	private Task<Cart> BuildCartForApple(string storeSpecificId, string catalogListingId) { }
 
-	public virtual void CheckEntitlement(ProductDefinition productDefinition) { }
+	public override void CheckEntitlement(ProductDefinition productDefinition) { }
 
-	public virtual void Connect() { }
+	public override void Connect() { }
 
 	private bool ConsumeDeliveredDuringFlight(string requestedProductId, string transactionId) { }
 
-	private string ConvertPtrToString(IntPtr subjectPtr) { }
+	private string ConvertPtrToString(nint subjectPtr) { }
 
 	[AsyncStateMachine(typeof(<CreateConfirmedOrdersForSK1>d__53))]
-	private Task<List`1<Order>> CreateConfirmedOrdersForSK1(ReadOnlyObservableCollection<Product> products, AppleReceipt appleReceipt) { }
+	private Task<List<Order>> CreateConfirmedOrdersForSK1(ReadOnlyObservableCollection<Product> products, AppleReceipt appleReceipt) { }
 
 	[AsyncStateMachine(typeof(<CreateOrdersFromFetchedPurchases>d__69))]
-	private Task<List`1<Order>> CreateOrdersFromFetchedPurchases(Dictionary<String, Dictionary`2<String, Object>> fetchedPurchases) { }
+	private Task<List<Order>> CreateOrdersFromFetchedPurchases(Dictionary<string, Dictionary<string, object>> fetchedPurchases) { }
 
 	private void EnsureConfirmedOrderIsFinished(ConfirmedOrder confirmedOrder, string requestedProductId) { }
 
 	private void ExtractCurrencyFromProducts(List<ProductDescription> productDescriptions) { }
 
 	[AsyncStateMachine(typeof(<FetchProducts>d__50))]
-	public virtual void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
+	public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
 
-	public virtual void FetchPurchases() { }
+	public override void FetchPurchases() { }
 
 	[NullableContext(2)]
 	private static AppleInAppPurchaseReceipt FindMostRecentReceipt(AppleReceipt appleReceipt, string productId) { }
 
-	public virtual void FinishTransaction(PendingOrder pendingOrder) { }
+	public override void FinishTransaction(PendingOrder pendingOrder) { }
 
-	protected virtual void FinishTransaction(ProductDefinition productDefinition, string transactionId) { }
+	protected override void FinishTransaction(ProductDefinition productDefinition, string transactionId) { }
 
 	private static AppleInAppPurchaseReceipt FirstNonCancelledReceipt(AppleInAppPurchaseReceipt[] foundReceipts) { }
 
@@ -698,10 +698,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	private Task<PendingOrder> GenerateApplePendingOrder(string storeSpecificId, string transactionID, string originalTransactionId, OwnershipType ownershipType, Nullable<Guid> appAccountToken, string signatureJws, IAppleTransactionSubscriptionInfo subscriptionInfo, string catalogListingId = null) { }
 
 	[AsyncStateMachine(typeof(<GenerateOrdersFromProducts>d__70))]
-	private Task<List`1<Order>> GenerateOrdersFromProducts(Dictionary<String, Object> transactions, bool isPending) { }
+	private Task<List<Order>> GenerateOrdersFromProducts(Dictionary<string, object> transactions, bool isPending) { }
 
 	[CompilerGenerated]
-	public override bool get_simulateAskToBuy() { }
+	public bool get_simulateAskToBuy() { }
 
 	[NullableContext(2)]
 	private static AppleReceipt GetAppleReceiptFromBase64String(string receipt) { }
@@ -716,7 +716,7 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 
 	private void InvokeDuplicateTransactionFailure(ConfirmedOrder confirmedOrder, string details) { }
 
-	private static bool IsPromotional(Dictionary<String, Object> payload) { }
+	private static bool IsPromotional(Dictionary<string, object> payload) { }
 
 	private bool IsRestored(string productId, AppleInAppPurchaseReceipt productReceipt, string transactionId, string originalTransactionId) { }
 
@@ -726,7 +726,7 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	private void MarkDeliveredDuringFlights(string transactionId) { }
 
 	[MonoPInvokeCallback(typeof(UnityPurchasingCallback))]
-	private static void MessageCallback(IntPtr subjectPtr, IntPtr payloadPtr, int entitlementStatus) { }
+	private static void MessageCallback(nint subjectPtr, nint payloadPtr, int entitlementStatus) { }
 
 	private void OnAppReceiptRefreshedFailed(string error) { }
 
@@ -757,7 +757,7 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	private void OnPromotionalPurchaseAttempted(string productId) { }
 
 	[AsyncStateMachine(typeof(<OnPurchaseDeferred>d__64))]
-	public virtual void OnPurchaseDeferred(string productDetails) { }
+	public override void OnPurchaseDeferred(string productDetails) { }
 
 	[AsyncStateMachine(typeof(<OnPurchaseDeferredSk1>d__124))]
 	private void OnPurchaseDeferredSk1(string productId) { }
@@ -770,7 +770,7 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	private void OnPurchaseFailedSk2(string json) { }
 
 	[AsyncStateMachine(typeof(<OnPurchasesFetched>d__68))]
-	public virtual void OnPurchasesFetched(string json) { }
+	public override void OnPurchasesFetched(string json) { }
 
 	[AsyncStateMachine(typeof(<OnPurchasesFetchedStoreKit1>d__52))]
 	private void OnPurchasesFetchedStoreKit1() { }
@@ -791,9 +791,9 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 
 	private static OwnershipType OwnershipTypeFromString(string ownershipTypeString) { }
 
-	private double ParseTransactionDate(Dictionary<String, Object> purchaseDetails) { }
+	private double ParseTransactionDate(Dictionary<string, object> purchaseDetails) { }
 
-	private void ProcessCallbackMessage(IntPtr subjectPtr, IntPtr payloadPtr, int entitlementStatus) { }
+	private void ProcessCallbackMessage(nint subjectPtr, nint payloadPtr, int entitlementStatus) { }
 
 	[AsyncStateMachine(typeof(<ProcessLoggedPurchase>d__106))]
 	private Task ProcessLoggedPurchase(string id, string transactionId, string originalTransactionId, string expirationDate, OwnershipType ownershipType, Nullable<Guid> appAccountToken, string signatureJws, IAppleTransactionSubscriptionInfo subscriptionInfo, string requestedProductId) { }
@@ -806,14 +806,14 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	[AsyncStateMachine(typeof(<ProcessValidPurchase>d__104))]
 	private Task ProcessValidPurchase(string id, string transactionId, string originalTransactionId, string expirationDate, OwnershipType ownershipType, Nullable<Guid> appAccountToken, string signatureJws, IAppleTransactionSubscriptionInfo subscriptionInfo, string requestedProductId) { }
 
-	public virtual void Purchase(ICart cart) { }
+	public override void Purchase(ICart cart) { }
 
 	private string PurchaseOptions() { }
 
-	private Task<Boolean> RefreshAppReceiptAsync() { }
+	private Task<bool> RefreshAppReceiptAsync() { }
 
 	[CompilerGenerated]
-	public override void remove_OnExpiredPurchaseFinished(Action<PendingOrder, ConfirmedOrder> value) { }
+	public void remove_OnExpiredPurchaseFinished(Action<PendingOrder, ConfirmedOrder> value) { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void ResetStaticsOnLoad() { }
@@ -824,10 +824,10 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 
 	public void SetNativeStore(INativeAppleStore apple) { }
 
-	public override void SetRefreshAppReceiptCallbacks(Action<String> successCallback, Action<String> errorCallback) { }
+	public void SetRefreshAppReceiptCallbacks(Action<string> successCallback, Action<string> errorCallback) { }
 
 	[NullableContext(2)]
-	public override void SetRestoreTransactionsCallback(Action<Boolean, String> successCallback) { }
+	public void SetRestoreTransactionsCallback(Action<bool, string> successCallback) { }
 
 	[MonoPInvokeCallback(typeof(Sk1UnityPurchasingCallback))]
 	private static void Sk1MessageCallback(string subject, string payload, string receipt, string transactionId, string originalTransactionId, bool isRestored) { }
@@ -838,7 +838,7 @@ internal class AppleStoreImpl : JsonStore, IAppleStoreCallbacks, IAppleAppReceip
 	[NullableContext(2)]
 	private static AppleStoreProductType TryGetProductTypeForTransaction(string productTypeString) { }
 
-	private static IAppleTransactionSubscriptionInfo TryGetSubscriptionInfoFromPayload(Dictionary<String, Object> purchaseDetails) { }
+	private static IAppleTransactionSubscriptionInfo TryGetSubscriptionInfoFromPayload(Dictionary<string, object> purchaseDetails) { }
 
 	private void UpdateAppleProductFields(string id, string originalTransactionId, bool isRestored) { }
 

@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 public static class UQuery
 {
-	public class FirstQueryMatcher : SingleQueryMatcher
+	internal class FirstQueryMatcher : SingleQueryMatcher
 	{
 		public static readonly FirstQueryMatcher Instance; //Field offset: 0x0
 
@@ -10,13 +10,13 @@ public static class UQuery
 
 		public FirstQueryMatcher() { }
 
-		public virtual SingleQueryMatcher CreateNew() { }
+		public override SingleQueryMatcher CreateNew() { }
 
-		protected virtual bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
+		protected override bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
 
 	}
 
-	public class IsOfType : IVisualPredicateWrapper
+	internal class IsOfType`1 : IVisualPredicateWrapper
 	{
 		public static IsOfType<T> s_Instance; //Field offset: 0x0
 
@@ -24,18 +24,18 @@ public static class UQuery
 
 		public IsOfType`1() { }
 
-		public override bool Predicate(object e) { }
+		public bool Predicate(object e) { }
 
 	}
 
-	public interface IVisualPredicateWrapper
+	internal interface IVisualPredicateWrapper
 	{
 
 		public bool Predicate(object e) { }
 
 	}
 
-	public abstract class SingleQueryMatcher : UQueryMatcher
+	internal abstract class SingleQueryMatcher : UQueryMatcher
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -58,14 +58,14 @@ public static class UQuery
 
 		public bool IsInUse() { }
 
-		public virtual void Run(VisualElement root, List<RuleMatcher> matchers) { }
+		public override void Run(VisualElement root, List<RuleMatcher> matchers) { }
 
 		[CompilerGenerated]
 		public void set_match(VisualElement value) { }
 
 	}
 
-	public abstract class UQueryMatcher : HierarchyTraversal
+	internal abstract class UQueryMatcher : HierarchyTraversal
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -87,13 +87,13 @@ public static class UQuery
 
 		private static void NoProcessResult(VisualElement e, MatchResultInfo i) { }
 
-		protected override bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
+		protected virtual bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
 
-		public override void Run(VisualElement root, List<RuleMatcher> matchers) { }
+		public virtual void Run(VisualElement root, List<RuleMatcher> matchers) { }
 
-		public virtual void Traverse(VisualElement element) { }
+		public override void Traverse(VisualElement element) { }
 
-		public virtual void TraverseRecursive(VisualElement element, int depth) { }
+		public override void TraverseRecursive(VisualElement element, int depth) { }
 
 	}
 

@@ -1,10 +1,10 @@
 namespace MoonSharp.Interpreter.Interop;
 
-internal class PropertyTableAssigner : IPropertyTableAssigner
+internal class PropertyTableAssigner`1 : IPropertyTableAssigner
 {
 	private PropertyTableAssigner m_InternalAssigner; //Field offset: 0x0
 
-	public PropertyTableAssigner`1(String[] expectedMissingProperties) { }
+	public PropertyTableAssigner`1(string[] expectedMissingProperties) { }
 
 	public void AddExpectedMissingProperty(string name) { }
 
@@ -12,7 +12,7 @@ internal class PropertyTableAssigner : IPropertyTableAssigner
 
 	public PropertyTableAssigner GetTypeUnsafeAssigner() { }
 
-	private override void MoonSharp.Interpreter.Interop.IPropertyTableAssigner.AssignObjectUnchecked(object o, Table data) { }
+	private void MoonSharp.Interpreter.Interop.IPropertyTableAssigner.AssignObjectUnchecked(object o, Table data) { }
 
 	public void SetSubassigner(PropertyTableAssigner<SubassignerType> assigner) { }
 

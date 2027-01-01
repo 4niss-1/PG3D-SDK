@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Drive;
 
 public class Comment : JavaObjectWrapper
 {
-	internal class QuotedContent : JavaObjectWrapper
+	public class QuotedContent : JavaObjectWrapper
 	{
 
 		public QuotedContent(AndroidJavaObject javaObject) { }

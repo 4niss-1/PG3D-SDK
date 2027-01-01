@@ -9,10 +9,10 @@ internal sealed class BinaryAssembly
 
 	public void Dump() { }
 
-	public override void Read(__BinaryParser input) { }
+	public void Read(__BinaryParser input) { }
 
 	internal void Set(int assemId, string assemblyString) { }
 
-	public override void Write(__BinaryWriter sout) { }
+	public void Write(__BinaryWriter sout) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_538c6bcad9523e7e1666 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Firebase.App/Firebase/InitResult.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Firebase"sv, "enum"sv, "InitResult"sv, "public enum InitResult : int"sv, ""sv, 3, -1},
+    {"Firebase"sv, "enum"sv, "InitResult"sv, "public enum InitResult"sv, ""sv, 3, -1},
     {"Firebase.InitResult"sv, "enum_value"sv, "Success"sv, "Success = 0,"sv, ""sv, 5, -1},
     {"Firebase.InitResult"sv, "enum_value"sv, "FailedMissingDependency"sv, "FailedMissingDependency = 1,"sv, ""sv, 6, -1},
 }};

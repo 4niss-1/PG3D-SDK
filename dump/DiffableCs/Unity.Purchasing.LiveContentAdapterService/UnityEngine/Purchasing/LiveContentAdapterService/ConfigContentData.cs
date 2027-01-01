@@ -7,8 +7,8 @@ internal class ConfigContentData
 	public string contentHash; //Field offset: 0x20
 	public long contentSize; //Field offset: 0x28
 	public string content; //Field offset: 0x30
-	public List<String> schemas; //Field offset: 0x38
-	public List<String> variantTag; //Field offset: 0x40
+	public List<string> schemas; //Field offset: 0x38
+	public List<string> variantTag; //Field offset: 0x40
 
 	public ConfigContentData() { }
 

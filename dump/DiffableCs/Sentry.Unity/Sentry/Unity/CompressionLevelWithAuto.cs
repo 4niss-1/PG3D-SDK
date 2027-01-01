@@ -1,6 +1,6 @@
 namespace Sentry.Unity;
 
-public enum CompressionLevelWithAuto : int
+public enum CompressionLevelWithAuto
 {
 	Auto = -1,
 	Optimal = 0,

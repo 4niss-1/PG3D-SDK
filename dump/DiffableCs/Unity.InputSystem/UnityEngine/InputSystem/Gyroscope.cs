@@ -13,10 +13,10 @@ public class Gyroscope : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
-	public private static Gyroscope current
+	public static Gyroscope current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -26,7 +26,7 @@ public class Gyroscope : Sensor
 
 	public Gyroscope() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public Vector3Control get_angularVelocity() { }
@@ -34,9 +34,9 @@ public class Gyroscope : Sensor
 	[CompilerGenerated]
 	public static Gyroscope get_current() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	protected void set_angularVelocity(Vector3Control value) { }

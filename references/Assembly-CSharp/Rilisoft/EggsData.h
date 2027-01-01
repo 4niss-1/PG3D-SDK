@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Rilisoft"sv, "class"sv, "EggsData"sv, "public class EggsData : ScriptableObject"sv, ""sv, 3, -1},
     {"Rilisoft.EggsData"sv, "field"sv, "Eggs"sv, "public List<EggData> Eggs; //Field offset: 0x18"sv, "[SerializeField]"sv, 6, 24},
     {"Rilisoft.EggsData"sv, "method"sv, "EggsData"sv, "public EggsData() { }"sv, ""sv, 8, -1},
-    {"Rilisoft.EggsData"sv, "method"sv, "丆丝丁丁东与东且丕"sv, "public string 丆丝丁丁东与东且丕() { }"sv, ""sv, 10, -1},
+    {"Rilisoft.EggsData"sv, "method"sv, "丌丘一万三丂丘丝丅"sv, "public string 丌丘一万三丂丘丝丅() { }"sv, ""sv, 10, -1},
 }};
 }

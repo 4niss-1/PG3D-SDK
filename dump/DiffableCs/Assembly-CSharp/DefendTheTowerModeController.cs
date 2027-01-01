@@ -9,30 +9,30 @@ internal sealed class DefendTheTowerModeController : OnlineModeController
 
 	public DefendTheTowerModeController() { }
 
-	public virtual void AfterInitialization() { }
+	public override void AfterInitialization() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
-	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
+	internal override void 丁一丘业丈丝丌七一() { }
 
-	internal virtual void 丆三丕丌丏丏丟丑七() { }
+	private void 丅三丞丒丒三丌下且() { }
 
-	internal virtual void 丈丞丟丂专丂丒丆丝() { }
+	internal override void 丆丈丒不且与与万上() { }
 
-	protected virtual void 上专丟丛一丈丁丁丅(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
+	protected override 万丅七丈与丕丏丟丑 丈丛丕丅上丝丑丘且(三丈丑一丁丂业世丅 万丁丘三丅三丛丙世) { }
 
-	internal void 丒丆丐不丅丏丕丄丐() { }
+	private void 下丑丛丂丕丕丅丆丒() { }
 
-	internal virtual void 专丙世丁丒丏丁丈一() { }
+	protected override void 专丐丛丐丐丝丟丌丑(bool 丒丁不一丌丆丟业丙) { }
 
-	private void 丗丂世丄丗与不与丒() { }
+	protected override void 丗丅丈一丙丐丆七丙(三丈丑一丁丂业世丅 万丁丘三丅三丛丙世) { }
 
-	private void 且丙丁丐丕丄丈丁万() { }
+	internal override bool 丕上世东三丈与上丆() { }
 
-	protected virtual void 丘与丏丛万丐丂世不() { }
+	internal override void 丕业丟丕丑丞三丘丟() { }
 
-	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
+	internal void 业丞丙丈不丈东下一() { }
 
-	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
+	protected override void 丛丈专丅丗丄且丕不() { }
 
 }

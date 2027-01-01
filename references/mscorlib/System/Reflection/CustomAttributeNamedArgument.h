@@ -25,14 +25,14 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "CustomAttributeNamedArgument"sv, "internal CustomAttributeNamedArgument(Type attributeType, string memberName, bool isField, CustomAttributeTypedArgument typedValue) { }"sv, ""sv, 40, -1},
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "CustomAttributeNamedArgument"sv, "public CustomAttributeNamedArgument(MemberInfo memberInfo, object value) { }"sv, ""sv, 42, -1},
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "CustomAttributeNamedArgument"sv, "public CustomAttributeNamedArgument(MemberInfo memberInfo, CustomAttributeTypedArgument typedArgument) { }"sv, ""sv, 44, -1},
-    {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 46, -1},
+    {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 46, -1},
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "get_IsField"sv, "public bool get_IsField() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 50, -1},
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "get_MemberInfo"sv, "public MemberInfo get_MemberInfo() { }"sv, ""sv, 52, -1},
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "get_MemberName"sv, "public string get_MemberName() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 56, -1},
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "get_TypedValue"sv, "public CustomAttributeTypedArgument get_TypedValue() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 60, -1},
-    {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 62, -1},
+    {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 62, -1},
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(CustomAttributeNamedArgument left, CustomAttributeNamedArgument right) { }"sv, ""sv, 64, -1},
     {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(CustomAttributeNamedArgument left, CustomAttributeNamedArgument right) { }"sv, ""sv, 66, -1},
-    {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 68, -1},
+    {"System.Reflection.CustomAttributeNamedArgument"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 68, -1},
 }};
 }

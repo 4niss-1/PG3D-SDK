@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.PaymentProviderService/UnityEngine/Purchasing/PaymentProviderService/Models/UpdateOrderRequest.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing.PaymentProviderService.Models"sv, "class"sv, "UpdateOrderRequest"sv, "internal class UpdateOrderRequest"sv, "[DataContract(Name = \"update-order-request\")] [Preserve]"sv, 5, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Models.UpdateOrderRequest"sv, "enum"sv, "StatusOptions"sv, "internal enum StatusOptions : int"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 9, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Models.UpdateOrderRequest"sv, "enum"sv, "StatusOptions"sv, "public enum StatusOptions"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 9, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Models.UpdateOrderRequest.StatusOptions"sv, "enum_value"sv, "Fulfilled"sv, "Fulfilled = 1,"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Models.UpdateOrderRequest.StatusOptions"sv, "enum_value"sv, "Cancelled"sv, "Cancelled = 2,"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Models.UpdateOrderRequest.StatusOptions"sv, "enum_value"sv, "Revoked"sv, "Revoked = 3,"sv, ""sv, 13, -1},

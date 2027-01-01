@@ -1,6 +1,6 @@
 namespace Xsolla.Core;
 
-public enum VirtualItemType : int
+public enum VirtualItemType
 {
 	None = 0,
 	Consumable = 1,

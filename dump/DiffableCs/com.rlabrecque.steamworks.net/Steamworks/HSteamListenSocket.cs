@@ -9,13 +9,13 @@ public struct HSteamListenSocket : IEquatable<HSteamListenSocket>, IComparable<H
 
 	public HSteamListenSocket(uint value) { }
 
-	public override int CompareTo(HSteamListenSocket other) { }
+	public int CompareTo(HSteamListenSocket other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HSteamListenSocket other) { }
+	public bool Equals(HSteamListenSocket other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HSteamListenSocket x, HSteamListenSocket y) { }
 
@@ -25,6 +25,6 @@ public struct HSteamListenSocket : IEquatable<HSteamListenSocket>, IComparable<H
 
 	public static bool op_Inequality(HSteamListenSocket x, HSteamListenSocket y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

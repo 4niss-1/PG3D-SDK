@@ -3,7 +3,7 @@ namespace System.Security.Cryptography.X509Certificates;
 [DefaultMember("Item")]
 public class X509CertificateCollection : CollectionBase
 {
-	internal class X509CertificateEnumerator : IEnumerator
+	public class X509CertificateEnumerator : IEnumerator
 	{
 		private IEnumerator enumerator; //Field offset: 0x10
 
@@ -12,9 +12,9 @@ public class X509CertificateCollection : CollectionBase
 			 get { } //Length: 149
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 73
+			 get { } //Length: 73
 		}
 
 		public X509CertificateEnumerator(X509CertificateCollection mappings) { }
@@ -23,11 +23,11 @@ public class X509CertificateCollection : CollectionBase
 
 		public bool MoveNext() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override bool System.Collections.IEnumerator.MoveNext() { }
+		private bool System.Collections.IEnumerator.MoveNext() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 	}
 
@@ -49,6 +49,6 @@ public class X509CertificateCollection : CollectionBase
 
 	public X509CertificateEnumerator GetEnumerator() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

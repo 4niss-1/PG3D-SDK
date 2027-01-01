@@ -36,9 +36,9 @@ public class ErrorContext
 	internal bool Traced
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal ErrorContext(object originalObject, object member, string path, Exception error) { }

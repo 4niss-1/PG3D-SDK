@@ -7,7 +7,7 @@ public class AuthenticationToken
 	[CompilerGenerated]
 	private string <Nonce>k__BackingField; //Field offset: 0x18
 
-	public private string Nonce
+	public string Nonce
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class AuthenticationToken
 		private set { } //Length: 13
 	}
 
-	public private string TokenString
+	public string TokenString
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,6 +37,6 @@ public class AuthenticationToken
 	[CompilerGenerated]
 	private void set_TokenString(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

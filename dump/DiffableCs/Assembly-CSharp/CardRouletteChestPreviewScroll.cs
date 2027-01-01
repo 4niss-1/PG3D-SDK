@@ -6,33 +6,33 @@ internal sealed class CardRouletteChestPreviewScroll : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<CardRouletteChestPreview, Boolean> <>9__30_1; //Field offset: 0x8
+		public static Func<CardRouletteChestPreview, bool> <>9__30_1; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 专且丘丐丑下专丐丘(CardRouletteChestPreview x) { }
+		internal bool 丄下丙丘丁三丌万丄(CardRouletteChestPreview x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒业七丙丙一丙丟丁
+	private sealed class 三丘丞丁丅业丁与丂
 	{
-		public 丟不丂业一丕与三东 chestToSelect; //Field offset: 0x10
+		public 丄丅丏上丐丏丛世丛 chestToSelect; //Field offset: 0x10
 		public CardRouletteChestPreviewScroll <>4__this; //Field offset: 0x18
 		public CardRouletteChestPreview chestPreviewToSelect; //Field offset: 0x20
 
-		public 丒业七丙丙一丙丟丁() { }
+		public 三丘丞丁丅业丁与丂() { }
 
-		internal void 且丌且丈且丗丒丅东() { }
+		internal void 丅下丁一不世专丞丏() { }
 
-		internal bool 丟专业业丏不三丙七(CardRouletteChestPreview x) { }
+		internal bool 丝专丞东丛专丘丕七(CardRouletteChestPreview x) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 万丝东丞丅丟丞不且; //Field offset: 0x50
+	private Action 丒专丟丅世丒丈业世; //Field offset: 0x50
 	[SerializeField]
 	private SelectableButtonController selectableButtonController; //Field offset: 0x58
 	[SerializeField]
@@ -61,27 +61,27 @@ internal sealed class CardRouletteChestPreviewScroll : PGBehaviour
 	private GameObject enableIfHaveServerTime; //Field offset: 0xB8
 	[SerializeField]
 	private GameObject enableIfNoServerTime; //Field offset: 0xC0
-	private List<丟不丂业一丕与三东> 丐丞且且丕且七丑丕; //Field offset: 0xC8
-	internal CardRouletteChestPreview 七世丘万且丙上丟丞; //Field offset: 0xD0
-	private List<CardRouletteChestPreview> 下丕丕丁世世一世丙; //Field offset: 0xD8
-	private 丏业丑万丞业丙丒丕 丛不上丞丙丕丝不丅; //Field offset: 0xE0
+	private List<丄丅丏上丐丏丛世丛> 不丗且丁丟丙丐世丆; //Field offset: 0xC8
+	internal CardRouletteChestPreview 丙丘丕丝三业且不七; //Field offset: 0xD0
+	private List<CardRouletteChestPreview> 丁万丁世下丟不且丆; //Field offset: 0xD8
+	private 东丐东丂丂丒三七丘 丕丄丁丗东专丟丐丞; //Field offset: 0xE0
 
-	internal event Action 万丝东丞丅丟丞不且
+	internal event Action 丒专丟丅世丒丈业世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal CardRouletteChestPreview 三三丌东上丄世丛丗
+	internal CardRouletteChestPreview 三丗世三丂丛丑业业
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	private List<丟不丂业一丕与三东> 三丌丒一丄一不下与
+	private List<丄丅丏上丐丏丛世丛> 丝丈一丄丁丆丛丝丏
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public CardRouletteChestPreviewScroll() { }
@@ -96,30 +96,30 @@ internal sealed class CardRouletteChestPreviewScroll : PGBehaviour
 
 	public void U_Prev() { }
 
-	private void 丆丘丕专丙与专丂下() { }
+	internal CardRouletteChestPreview 丂丞丗丄专丙与且下() { }
 
-	private List<丟不丂业一丕与三东> 上丒丑丝丁上丑世丗() { }
+	internal void 丅丞与业世七丂万丂(List<丄丅丏上丐丏丛世丛> 丗且丞丞丟丏专不丅, 丄丅丏上丐丏丛世丛 下丙丌七丑丟丑丄专) { }
 
-	[CompilerGenerated]
-	internal void 上丒丙一万且丘丙与(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丌七下与丌七丈丏专() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	private void 丌不丁丏丂丟不丌下() { }
-
-	private void 与丗丒万丞丐丐丂丐() { }
-
-	private void 丐三丆丅上世丆丑丛() { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	internal void 丘丅业丅不丑丟丗丟(List<丟不丂业一丕与三东> 丂丛东专丁丈丅丂下, 丟不丂业一丕与三东 丞上万丝丟丙下下丁) { }
-
-	private void 业丒丕上丈丐与下丝(GameObject 丄丕专上丁三丈七丁) { }
+	private void 三丙丁丟七丘不世丆() { }
 
 	[CompilerGenerated]
-	internal void 丛丐丕一万丏丄且世(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 上上丌业丌业丏丏丁(Action 丁丗世下七丒丑丏丒) { }
 
-	internal CardRouletteChestPreview 丛世丐万上丈丁万丟() { }
+	private void 不丒一上且丏丟丑且() { }
+
+	private void 丑丆业丛丄三丌丆丐() { }
+
+	private void 丑万万丄万丟丐丐东() { }
+
+	private List<丄丅丏上丐丏丛世丛> 丕丈丈丒丁丘丞丌世() { }
+
+	[CompilerGenerated]
+	internal void 丙丛丗东丌丁丗丙丒(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 东丁业丒万丑业丏丐(GameObject 丗与且丕丈东丆丒世) { }
 
 }

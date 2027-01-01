@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "field"sv, "encryptor"sv, "protected Aes encryptor; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "field"sv, "hmacsha256"sv, "protected HMACSHA256 hmacsha256; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "method"sv, "CryptoBase"sv, "public CryptoBase() { }"sv, ""sv, 11, -1},
-    {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 13, -1},
+    {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 13, -1},
     {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "method"sv, "Dispose"sv, "private void Dispose(bool dispose) { }"sv, ""sv, 15, -1},
-    {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 17, -1},
-    {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "method"sv, "Init"sv, "public void Init(Byte[] encryptionSecret, Byte[] hmacSecret) { }"sv, ""sv, 19, -1},
+    {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 17, -1},
+    {"ExitGames.Client.Photon.EncryptorManaged.CryptoBase"sv, "method"sv, "Init"sv, "public void Init(byte[] encryptionSecret, byte[] hmacSecret) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/BaseCommandBuffer.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "BaseCommandBuffer"sv, "public class BaseCommandBuffer"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "field"sv, "m_WrappedCommandBuffer"sv, "protected private CommandBuffer m_WrappedCommandBuffer; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "field"sv, "m_WrappedCommandBuffer"sv, "protected internal CommandBuffer m_WrappedCommandBuffer; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Rendering.BaseCommandBuffer"sv, "field"sv, "m_ExecutingPass"sv, "internal RenderGraphPass m_ExecutingPass; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Rendering.BaseCommandBuffer"sv, "property"sv, "name"sv, "public string name"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.BaseCommandBuffer.name"sv, "accessor"sv, "get"sv, "get { } //Length: 29"sv, ""sv, 10, -1},
@@ -18,10 +18,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "BaseCommandBuffer"sv, "internal BaseCommandBuffer(CommandBuffer wrapped, RenderGraphPass executingPass, bool isAsync) { }"sv, ""sv, 18, -1},
     {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "get_name"sv, "public string get_name() { }"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "get_sizeInBytes"sv, "public int get_sizeInBytes() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ThrowIfGlobalStateNotAllowed"sv, "protected private void ThrowIfGlobalStateNotAllowed() { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 26, -1},
-    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ThrowIfRasterNotAllowed"sv, "protected private void ThrowIfRasterNotAllowed() { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 30, -1},
-    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ValidateTextureHandle"sv, "protected private void ValidateTextureHandle(in TextureHandle h) { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 34, -1},
-    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ValidateTextureHandleRead"sv, "protected private void ValidateTextureHandleRead(in TextureHandle h) { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 38, -1},
-    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ValidateTextureHandleWrite"sv, "protected private void ValidateTextureHandleWrite(in TextureHandle h) { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 42, -1},
+    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ThrowIfGlobalStateNotAllowed"sv, "protected internal void ThrowIfGlobalStateNotAllowed() { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 26, -1},
+    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ThrowIfRasterNotAllowed"sv, "protected internal void ThrowIfRasterNotAllowed() { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 30, -1},
+    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ValidateTextureHandle"sv, "protected internal void ValidateTextureHandle(in TextureHandle h) { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 34, -1},
+    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ValidateTextureHandleRead"sv, "protected internal void ValidateTextureHandleRead(in TextureHandle h) { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 38, -1},
+    {"UnityEngine.Rendering.BaseCommandBuffer"sv, "method"sv, "ValidateTextureHandleWrite"sv, "protected internal void ValidateTextureHandleWrite(in TextureHandle h) { }"sv, "[Conditional(\"DEVELOPMENT_BUILD\")] [Conditional(\"UNITY_EDITOR\")]"sv, 42, -1},
 }};
 }

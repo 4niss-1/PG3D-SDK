@@ -4,7 +4,7 @@ namespace Steamworks;
 public struct SteamRemotePlayTogetherGuestInvite_t
 {
 	public const int k_iCallback; //Field offset: 0x0
-	private Byte[] m_szConnectURL_; //Field offset: 0x0
+	private byte[] m_szConnectURL_; //Field offset: 0x0
 
 	public string m_szConnectURL
 	{

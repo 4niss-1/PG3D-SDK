@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Remoting.Lifetime"sv, "class"sv, "LeaseSink"sv, "internal class LeaseSink : IMessageSink"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Lifetime.LeaseSink"sv, "field"sv, "_nextSink"sv, "private IMessageSink _nextSink; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Remoting.Lifetime.LeaseSink"sv, "method"sv, "LeaseSink"sv, "public LeaseSink(IMessageSink nextSink) { }"sv, ""sv, 7, -1},
-    {"System.Runtime.Remoting.Lifetime.LeaseSink"sv, "method"sv, "AsyncProcessMessage"sv, "public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 9, -1},
+    {"System.Runtime.Remoting.Lifetime.LeaseSink"sv, "method"sv, "AsyncProcessMessage"sv, "public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 9, -1},
     {"System.Runtime.Remoting.Lifetime.LeaseSink"sv, "method"sv, "RenewLease"sv, "private void RenewLease(IMessage msg) { }"sv, ""sv, 11, -1},
-    {"System.Runtime.Remoting.Lifetime.LeaseSink"sv, "method"sv, "SyncProcessMessage"sv, "public override IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 13, -1},
+    {"System.Runtime.Remoting.Lifetime.LeaseSink"sv, "method"sv, "SyncProcessMessage"sv, "public IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 13, -1},
 }};
 }

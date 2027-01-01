@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Data/System/Data/DefaultValue
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Data"sv, "class"sv, "DefaultValueTypeConverter"sv, "internal sealed class DefaultValueTypeConverter : StringConverter"sv, ""sv, 3, -1},
     {"System.Data.DefaultValueTypeConverter"sv, "method"sv, "DefaultValueTypeConverter"sv, "public DefaultValueTypeConverter() { }"sv, ""sv, 6, -1},
-    {"System.Data.DefaultValueTypeConverter"sv, "method"sv, "ConvertFrom"sv, "public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 8, -1},
-    {"System.Data.DefaultValueTypeConverter"sv, "method"sv, "ConvertTo"sv, "public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 10, -1},
+    {"System.Data.DefaultValueTypeConverter"sv, "method"sv, "ConvertFrom"sv, "public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 8, -1},
+    {"System.Data.DefaultValueTypeConverter"sv, "method"sv, "ConvertTo"sv, "public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 10, -1},
 }};
 }

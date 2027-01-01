@@ -5,7 +5,7 @@ internal struct Tetrahedron
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <indices>e__FixedBuffer
+	public struct <indices>e__FixedBuffer
 	{
 		public int FixedElementField; //Field offset: 0x0
 
@@ -13,7 +13,7 @@ internal struct Tetrahedron
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <neighbors>e__FixedBuffer
+	public struct <neighbors>e__FixedBuffer
 	{
 		public int FixedElementField; //Field offset: 0x0
 

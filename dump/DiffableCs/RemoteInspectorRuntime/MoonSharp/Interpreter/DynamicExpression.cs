@@ -8,7 +8,7 @@ internal class DynamicExpression : IScriptPrivateResource
 	[CompilerGenerated]
 	private Script <OwnerScript>k__BackingField; //Field offset: 0x28
 
-	public private override Script OwnerScript
+	public Script OwnerScript
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -20,16 +20,16 @@ internal class DynamicExpression : IScriptPrivateResource
 
 	internal DynamicExpression(Script S, string strExpr, DynValue constant) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public DynValue Evaluate(ScriptExecutionContext context = null) { }
 
 	public SymbolRef FindSymbol(ScriptExecutionContext context) { }
 
 	[CompilerGenerated]
-	public override Script get_OwnerScript() { }
+	public Script get_OwnerScript() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsConstant() { }
 

@@ -5,7 +5,7 @@ internal class SubscriptionsResult : ResultBase, ISubscriptionsResult, IResult
 	[CompilerGenerated]
 	private IList<Subscription> <Subscriptions>k__BackingField; //Field offset: 0x50
 
-	public private override IList<Subscription> Subscriptions
+	public IList<Subscription> Subscriptions
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,11 +16,11 @@ internal class SubscriptionsResult : ResultBase, ISubscriptionsResult, IResult
 	public SubscriptionsResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override IList<Subscription> get_Subscriptions() { }
+	public IList<Subscription> get_Subscriptions() { }
 
 	[CompilerGenerated]
 	private void set_Subscriptions(IList<Subscription> value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

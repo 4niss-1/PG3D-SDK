@@ -28,6 +28,6 @@ public sealed class Vignette : PostProcessEffectSettings
 
 	public Vignette() { }
 
-	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 }

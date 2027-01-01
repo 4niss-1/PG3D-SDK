@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/EdgeUtility.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.ProBuilder"sv, "class"sv, "EdgeUtility"sv, "internal static class EdgeUtility"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.ProBuilder.EdgeUtility"sv, "method"sv, "AllTriangles"sv, "internal static Int32[] AllTriangles(Edge[] edges) { }"sv, "[Extension]"sv, 8, -1},
+    {"UnityEngine.ProBuilder.EdgeUtility"sv, "method"sv, "AllTriangles"sv, "internal static int[] AllTriangles(Edge[] edges) { }"sv, "[Extension]"sv, 8, -1},
 }};
 }

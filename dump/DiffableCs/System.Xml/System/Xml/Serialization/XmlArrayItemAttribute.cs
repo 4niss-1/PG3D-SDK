@@ -34,7 +34,7 @@ public class XmlArrayItemAttribute : Attribute
 
 	internal bool IsNullableSpecified
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string Namespace

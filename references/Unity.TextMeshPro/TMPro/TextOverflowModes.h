@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dcc9649371a0a9401a86 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TextOverflowModes.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"TMPro"sv, "enum"sv, "TextOverflowModes"sv, "public enum TextOverflowModes : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "TextOverflowModes"sv, "public enum TextOverflowModes"sv, ""sv, 3, -1},
     {"TMPro.TextOverflowModes"sv, "enum_value"sv, "Overflow"sv, "Overflow = 0,"sv, ""sv, 5, -1},
     {"TMPro.TextOverflowModes"sv, "enum_value"sv, "Ellipsis"sv, "Ellipsis = 1,"sv, ""sv, 6, -1},
     {"TMPro.TextOverflowModes"sv, "enum_value"sv, "Masking"sv, "Masking = 2,"sv, ""sv, 7, -1},

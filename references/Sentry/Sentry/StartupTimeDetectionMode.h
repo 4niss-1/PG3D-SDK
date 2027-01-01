@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_79195c911a698dd1d6f6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/StartupTimeDetectionMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Sentry"sv, "enum"sv, "StartupTimeDetectionMode"sv, "public enum StartupTimeDetectionMode : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "StartupTimeDetectionMode"sv, "public enum StartupTimeDetectionMode"sv, ""sv, 3, -1},
     {"Sentry.StartupTimeDetectionMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Sentry.StartupTimeDetectionMode"sv, "enum_value"sv, "Fast"sv, "Fast = 1,"sv, ""sv, 6, -1},
     {"Sentry.StartupTimeDetectionMode"sv, "enum_value"sv, "Best"sv, "Best = 2,"sv, ""sv, 7, -1},

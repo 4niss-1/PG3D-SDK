@@ -8,7 +8,7 @@ internal class ConnectionsSettingsClient
 	private sealed class <>c__DisplayClass19_0
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		public TaskCompletionSource<String> tcs; //Field offset: 0x10
+		public TaskCompletionSource<string> tcs; //Field offset: 0x10
 		[Nullable(0)]
 		public UnityWebRequest request; //Field offset: 0x18
 
@@ -27,12 +27,12 @@ internal class ConnectionsSettingsClient
 		[Nullable(0)]
 		public ConnectionsSettingsClient <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2, 1})]
-		private TaskAwaiter<HashSet`1<String>> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<HashSet<string>> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -41,26 +41,26 @@ internal class ConnectionsSettingsClient
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public AsyncTaskMethodBuilder<HashSet`1<String>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<HashSet<string>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public ConnectionsSettingsClient <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private static readonly HashSet<String> k_Empty; //Field offset: 0x0
+	private static readonly HashSet<string> k_Empty; //Field offset: 0x0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private static HashSet<String> s_Cached; //Field offset: 0x8
+	private static HashSet<string> s_Cached; //Field offset: 0x8
 	private static bool s_FetchInProgress; //Field offset: 0x10
 	private readonly ICoreRegistryHelper m_CoreRegistry; //Field offset: 0x10
 
-	public HashSet<String> CachedEnabledAttributes
+	public HashSet<string> CachedEnabledAttributes
 	{
 		 get { } //Length: 207
 	}
@@ -75,13 +75,13 @@ internal class ConnectionsSettingsClient
 	private Task FetchAndCacheAsync() { }
 
 	[AsyncStateMachine(typeof(<FetchEnabledAttributesAsync>d__17))]
-	protected override Task<HashSet`1<String>> FetchEnabledAttributesAsync() { }
+	protected virtual Task<HashSet<string>> FetchEnabledAttributesAsync() { }
 
-	public HashSet<String> get_CachedEnabledAttributes() { }
+	public HashSet<string> get_CachedEnabledAttributes() { }
 
-	internal static HashSet<String> ParseEnabledAttributes(string json) { }
+	internal static HashSet<string> ParseEnabledAttributes(string json) { }
 
-	private static Task<String> PostAsync(string url, string body) { }
+	private static Task<string> PostAsync(string url, string body) { }
 
 	internal string ResolveHost() { }
 

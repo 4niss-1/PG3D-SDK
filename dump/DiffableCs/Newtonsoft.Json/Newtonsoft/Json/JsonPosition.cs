@@ -4,7 +4,7 @@ namespace Newtonsoft.Json;
 [NullableContext(1)]
 internal struct JsonPosition
 {
-	private static readonly Char[] SpecialCharacters; //Field offset: 0x0
+	private static readonly char[] SpecialCharacters; //Field offset: 0x0
 	internal JsonContainerType Type; //Field offset: 0x0
 	internal int Position; //Field offset: 0x4
 	[Nullable(2)]
@@ -24,6 +24,6 @@ internal struct JsonPosition
 	internal static bool TypeHasIndex(JsonContainerType type) { }
 
 	[NullableContext(2)]
-	internal void WriteTo(StringBuilder sb, ref StringWriter writer, ref Char[] buffer) { }
+	internal void WriteTo(StringBuilder sb, ref StringWriter writer, ref char[] buffer) { }
 
 }

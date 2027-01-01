@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Steamworks.SteamScreenshots"sv, "method"sv, "TagPublishedFile"sv, "public static bool TagPublishedFile(ScreenshotHandle hScreenshot, PublishedFileId_t unPublishedFileID) { }"sv, ""sv, 16, -1},
     {"Steamworks.SteamScreenshots"sv, "method"sv, "TagUser"sv, "public static bool TagUser(ScreenshotHandle hScreenshot, CSteamID steamID) { }"sv, ""sv, 18, -1},
     {"Steamworks.SteamScreenshots"sv, "method"sv, "TriggerScreenshot"sv, "public static void TriggerScreenshot() { }"sv, ""sv, 20, -1},
-    {"Steamworks.SteamScreenshots"sv, "method"sv, "WriteScreenshot"sv, "public static ScreenshotHandle WriteScreenshot(Byte[] pubRGB, uint cubRGB, int nWidth, int nHeight) { }"sv, ""sv, 22, -1},
+    {"Steamworks.SteamScreenshots"sv, "method"sv, "WriteScreenshot"sv, "public static ScreenshotHandle WriteScreenshot(byte[] pubRGB, uint cubRGB, int nWidth, int nHeight) { }"sv, ""sv, 22, -1},
 }};
 }

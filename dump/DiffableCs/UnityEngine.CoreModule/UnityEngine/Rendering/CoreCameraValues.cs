@@ -7,10 +7,10 @@ internal struct CoreCameraValues : IEquatable<CoreCameraValues>
 	private uint cullingMask; //Field offset: 0x4
 	private int instanceID; //Field offset: 0x8
 
-	public override bool Equals(CoreCameraValues other) { }
+	public bool Equals(CoreCameraValues other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -9,13 +9,13 @@ public struct HServerQuery : IEquatable<HServerQuery>, IComparable<HServerQuery>
 
 	public HServerQuery(int value) { }
 
-	public override int CompareTo(HServerQuery other) { }
+	public int CompareTo(HServerQuery other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HServerQuery other) { }
+	public bool Equals(HServerQuery other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HServerQuery x, HServerQuery y) { }
 
@@ -25,6 +25,6 @@ public struct HServerQuery : IEquatable<HServerQuery>, IComparable<HServerQuery>
 
 	public static bool op_Inequality(HServerQuery x, HServerQuery y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

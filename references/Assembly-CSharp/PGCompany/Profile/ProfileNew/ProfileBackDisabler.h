@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.Profile.ProfileNew"sv, "class"sv, "ProfileBackDisabler"sv, "internal sealed class ProfileBackDisabler : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Profile.ProfileNew.ProfileBackDisabler"sv, "field"sv, "_backObject"sv, "private GameObject _backObject; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.Profile.ProfileNew.ProfileBackDisabler"sv, "method"sv, "ProfileBackDisabler"sv, "public ProfileBackDisabler() { }"sv, ""sv, 8, -1},
-    {"PGCompany.Profile.ProfileNew.ProfileBackDisabler"sv, "method"sv, "与东世三与丞丒三东"sv, "internal void 与东世三与丞丒三东(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }"sv, ""sv, 10, -1},
+    {"PGCompany.Profile.ProfileNew.ProfileBackDisabler"sv, "method"sv, "与丟上丒丕丝世不丞"sv, "internal void 与丟上丒丕丝世不丞(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }"sv, ""sv, 10, -1},
 }};
 }

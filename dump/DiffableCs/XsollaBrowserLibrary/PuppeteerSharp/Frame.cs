@@ -10,10 +10,10 @@ internal class Frame : IFrame
 		public Frame <>4__this; //Field offset: 0x20
 		private ConfiguredTaskAwaiter<ExecutionContext> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -33,7 +33,7 @@ internal class Frame : IFrame
 	[CompilerGenerated]
 	private string <LoaderId>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private readonly List<String> <LifecycleEvents>k__BackingField; //Field offset: 0x50
+	private readonly List<string> <LifecycleEvents>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private string <NavigationURL>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
@@ -45,7 +45,7 @@ internal class Frame : IFrame
 	[CompilerGenerated]
 	private bool <HasStartedLoading>k__BackingField; //Field offset: 0x78
 
-	public override List<IFrame> ChildFrames
+	public List<IFrame> ChildFrames
 	{
 		 get { } //Length: 193
 	}
@@ -53,7 +53,7 @@ internal class Frame : IFrame
 	internal CDPSession Client
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -67,18 +67,18 @@ internal class Frame : IFrame
 	internal FrameManager FrameManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool HasStartedLoading
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	public internal override string Id
+	public string Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -86,29 +86,29 @@ internal class Frame : IFrame
 		internal set { } //Length: 13
 	}
 
-	public override bool IsOopFrame
+	public bool IsOopFrame
 	{
 		 get { } //Length: 34
 	}
 
-	internal List<String> LifecycleEvents
+	internal List<string> LifecycleEvents
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string LoaderId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal DOMWorld MainWorld
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -116,16 +116,16 @@ internal class Frame : IFrame
 	private string Name
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private string NavigationURL
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public private override IFrame ParentFrame
+	public IFrame ParentFrame
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -136,12 +136,12 @@ internal class Frame : IFrame
 	internal DOMWorld SecondaryWorld
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private override string Url
+	public string Url
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -155,9 +155,9 @@ internal class Frame : IFrame
 
 	internal void Detach() { }
 
-	public override Task<T> EvaluateExpressionAsync(string script) { }
+	public Task<T> EvaluateExpressionAsync(string script) { }
 
-	public override List<IFrame> get_ChildFrames() { }
+	public List<IFrame> get_ChildFrames() { }
 
 	[CompilerGenerated]
 	internal CDPSession get_Client() { }
@@ -169,12 +169,12 @@ internal class Frame : IFrame
 	internal bool get_HasStartedLoading() { }
 
 	[CompilerGenerated]
-	public override string get_Id() { }
+	public string get_Id() { }
 
-	public override bool get_IsOopFrame() { }
+	public bool get_IsOopFrame() { }
 
 	[CompilerGenerated]
-	internal List<String> get_LifecycleEvents() { }
+	internal List<string> get_LifecycleEvents() { }
 
 	[CompilerGenerated]
 	internal string get_LoaderId() { }
@@ -183,18 +183,18 @@ internal class Frame : IFrame
 	internal DOMWorld get_MainWorld() { }
 
 	[CompilerGenerated]
-	public override IFrame get_ParentFrame() { }
+	public IFrame get_ParentFrame() { }
 
 	[CompilerGenerated]
 	internal DOMWorld get_SecondaryWorld() { }
 
 	[CompilerGenerated]
-	public override string get_Url() { }
+	public string get_Url() { }
 
 	[AsyncStateMachine(typeof(<GetExecutionContextAsync>d__65))]
-	public override Task<IExecutionContext> GetExecutionContextAsync() { }
+	public Task<IExecutionContext> GetExecutionContextAsync() { }
 
-	public override Task<IResponse> GoToAsync(string url, NavigationOptions options) { }
+	public Task<IResponse> GoToAsync(string url, NavigationOptions options) { }
 
 	internal void Navigated(FramePayload framePayload) { }
 
@@ -243,6 +243,6 @@ internal class Frame : IFrame
 
 	internal void UpdateClient(CDPSession client) { }
 
-	public override Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options, Object[] args) { }
+	public Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options, object[] args) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.StyleSheets.Syntax;
 
-internal enum ExpressionMultiplierType : int
+internal enum ExpressionMultiplierType
 {
 	None = 0,
 	ZeroOrMore = 1,

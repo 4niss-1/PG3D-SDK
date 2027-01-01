@@ -32,7 +32,7 @@ internal class UnresolvedOrders
 
 	internal bool HasOrders
 	{
-		internal get { } //Length: 67
+		 get { } //Length: 67
 	}
 
 	internal UnresolvedOrders(int retryMax) { }

@@ -1,11 +1,11 @@
 namespace Newtonsoft.Json.Serialization;
 
-public sealed class SerializationCallback : MulticastDelegate
+public delegate SerializationCallback
 {
 
-	public SerializationCallback(object object, IntPtr method) { }
+	public SerializationCallback(object object, nint method) { }
 
 	[NullableContext(1)]
-	public override void Invoke(object o, StreamingContext context) { }
+	public virtual void Invoke(object o, StreamingContext context) { }
 
 }

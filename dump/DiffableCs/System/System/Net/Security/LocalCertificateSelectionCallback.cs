@@ -1,10 +1,10 @@
 namespace System.Net.Security;
 
-public sealed class LocalCertificateSelectionCallback : MulticastDelegate
+public delegate LocalCertificateSelectionCallback
 {
 
-	public LocalCertificateSelectionCallback(object object, IntPtr method) { }
+	public LocalCertificateSelectionCallback(object object, nint method) { }
 
-	public override X509Certificate Invoke(object sender, string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, String[] acceptableIssuers) { }
+	public virtual X509Certificate Invoke(object sender, string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, string[] acceptableIssuers) { }
 
 }

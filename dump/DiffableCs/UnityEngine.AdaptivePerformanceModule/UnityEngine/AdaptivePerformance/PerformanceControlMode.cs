@@ -1,6 +1,6 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public enum PerformanceControlMode : int
+public enum PerformanceControlMode
 {
 	Automatic = 0,
 	Manual = 1,

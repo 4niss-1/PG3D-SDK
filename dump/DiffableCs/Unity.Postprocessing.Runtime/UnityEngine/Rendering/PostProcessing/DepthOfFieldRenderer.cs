@@ -1,9 +1,9 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class DepthOfFieldRenderer : PostProcessEffectRenderer<DepthOfField>
+internal sealed class DepthOfFieldRenderer
 {
-	private enum Pass : int
+	private enum Pass
 	{
 		CoCCalculation = 0,
 		CoCTemporalFilter = 1,
@@ -21,7 +21,7 @@ internal sealed class DepthOfFieldRenderer : PostProcessEffectRenderer<DepthOfFi
 	private const int k_NumCoCHistoryTextures; //Field offset: 0x0
 	private const float k_FilmHeight; //Field offset: 0x0
 	private readonly RenderTexture[][] m_CoCHistoryTextures; //Field offset: 0x20
-	private Int32[] m_HistoryPingPong; //Field offset: 0x28
+	private int[] m_HistoryPingPong; //Field offset: 0x28
 
 	public DepthOfFieldRenderer() { }
 
@@ -29,11 +29,11 @@ internal sealed class DepthOfFieldRenderer : PostProcessEffectRenderer<DepthOfFi
 
 	private RenderTexture CheckHistory(int eye, int id, PostProcessRenderContext context, RenderTextureFormat format) { }
 
-	public virtual DepthTextureMode GetCameraFlags() { }
+	public override DepthTextureMode GetCameraFlags() { }
 
-	public virtual void Release() { }
+	public override void Release() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 	private RenderTextureFormat SelectFormat(RenderTextureFormat primary, RenderTextureFormat secondary) { }
 

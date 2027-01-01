@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum VRTextureUsage : int
+public enum VRTextureUsage
 {
 	None = 0,
 	OneEye = 1,

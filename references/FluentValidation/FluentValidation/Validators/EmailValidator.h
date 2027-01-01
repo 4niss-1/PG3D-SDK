@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"FluentValidation.Validators.EmailValidator"sv, "field"sv, "_regex"sv, "private static readonly Regex _regex; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"FluentValidation.Validators.EmailValidator"sv, "method"sv, "EmailValidator"sv, "private static EmailValidator() { }"sv, ""sv, 8, -1},
     {"FluentValidation.Validators.EmailValidator"sv, "method"sv, "CreateRegEx"sv, "private static Regex CreateRegEx() { }"sv, ""sv, 10, -1},
-    {"FluentValidation.Validators.EmailValidator"sv, "method"sv, "IsValid"sv, "protected virtual bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 12, -1},
+    {"FluentValidation.Validators.EmailValidator"sv, "method"sv, "IsValid"sv, "protected override bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 12, -1},
 }};
 }

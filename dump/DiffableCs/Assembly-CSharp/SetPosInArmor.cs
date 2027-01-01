@@ -3,20 +3,20 @@
 public class SetPosInArmor : MonoBehaviour
 {
 	public GameObject[] visibilityChilds; //Field offset: 0x20
-	private Transform 且专专丅与丒丛七业; //Field offset: 0x28
-	private ScaleArmor 万不上万丑丒业三丝; //Field offset: 0x30
-	private Transform 丟丞世专上丆七丑丟; //Field offset: 0x38
-	private SkinName 丈丅丙丑丈且上丌丒; //Field offset: 0x40
+	private Transform 丏丌丑丞专且万下丒; //Field offset: 0x28
+	private ScaleArmor 丕业丆丞丗丄丁丑七; //Field offset: 0x30
+	private Transform 与且七丒上下丂丁七; //Field offset: 0x38
+	private SkinName 东下与上万与丞丅与; //Field offset: 0x40
 
-	private SkinName 万不丅东丅丈丝七东
-	{
-		private get { } //Length: 167
-	}
-
-	public Transform 业丅丌丝东丕丈丗丙
+	public Transform 一上丛丆丅丈业丁丐
 	{
 		 get { } //Length: 5
 		 set { } //Length: 112
+	}
+
+	private SkinName 与丆丒与丌下丙丁东
+	{
+		 get { } //Length: 167
 	}
 
 	public SetPosInArmor() { }
@@ -25,12 +25,12 @@ public class SetPosInArmor : MonoBehaviour
 
 	public Transform get_Target() { }
 
-	public void set_Target(Transform 丒丂丐丘丂三丅丐丕) { }
+	public void set_Target(Transform 丁丗世下七丒丑丏丒) { }
 
 	public void SetPosition() { }
 
-	private SkinName 七七丁世丏一专三丕() { }
+	private SkinName 三东且丏东丈丝七一() { }
 
-	internal void 丏丗七丘丒上七上丄() { }
+	internal void 专丑且与丌世世一丅() { }
 
 }

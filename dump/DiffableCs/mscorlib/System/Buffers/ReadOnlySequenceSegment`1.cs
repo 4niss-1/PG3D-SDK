@@ -1,6 +1,6 @@
 namespace System.Buffers;
 
-public abstract class ReadOnlySequenceSegment
+public abstract class ReadOnlySequenceSegment`1
 {
 	[CompilerGenerated]
 	private ReadOnlyMemory<T> <Memory>k__BackingField; //Field offset: 0x0

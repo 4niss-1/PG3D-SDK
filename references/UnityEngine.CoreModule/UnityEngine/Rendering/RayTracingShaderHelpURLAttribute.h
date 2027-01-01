@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/RayTracingShaderHelpURLAttribute.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "RayTracingShaderHelpURLAttribute"sv, "internal class RayTracingShaderHelpURLAttribute : HelpURLAttribute"sv, "[MovedFrom(\"UnityEngine.Experimental.Rendering\")] [NativeHeader(\"Runtime/Graphics/ShaderScriptBindings.h\")] [NativeHeader(\"Runtime/Graphics/RayTracing/RayTracingAccelerationStructure.h\")] [NativeHeader(\"Runtime/Shaders/RayTracing/RayTracingShader.h\")]"sv, 7, -1},
-    {"UnityEngine.Rendering.RayTracingShaderHelpURLAttribute"sv, "property"sv, "URL"sv, "public virtual string URL"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.RayTracingShaderHelpURLAttribute"sv, "property"sv, "URL"sv, "public override string URL"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.RayTracingShaderHelpURLAttribute.URL"sv, "accessor"sv, "get"sv, "get { } //Length: 153"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.RayTracingShaderHelpURLAttribute"sv, "method"sv, "RayTracingShaderHelpURLAttribute"sv, "public RayTracingShaderHelpURLAttribute() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.RayTracingShaderHelpURLAttribute"sv, "method"sv, "get_URL"sv, "public virtual string get_URL() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.RayTracingShaderHelpURLAttribute"sv, "method"sv, "get_URL"sv, "public override string get_URL() { }"sv, ""sv, 17, -1},
 }};
 }

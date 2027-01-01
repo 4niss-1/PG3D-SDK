@@ -19,7 +19,7 @@ internal class VisualTreeBindingsUpdater : BaseVisualTreeHierarchyTrackerUpdater
 	private HashSet<VisualElement> m_ElementsToBind; //Field offset: 0x60
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Dictionary<Object, Object> <temporaryObjectCache>k__BackingField; //Field offset: 0x68
+	private Dictionary<object, object> <temporaryObjectCache>k__BackingField; //Field offset: 0x68
 	private List<IBinding> updatedBindings; //Field offset: 0x70
 
 	public static bool disableBindingsThrottling
@@ -28,12 +28,12 @@ internal class VisualTreeBindingsUpdater : BaseVisualTreeHierarchyTrackerUpdater
 		 get { } //Length: 79
 	}
 
-	public virtual ProfilerMarker profilerMarker
+	public override ProfilerMarker profilerMarker
 	{
 		 get { } //Length: 79
 	}
 
-	public Dictionary<Object, Object> temporaryObjectCache
+	public Dictionary<object, object> temporaryObjectCache
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,23 +45,23 @@ internal class VisualTreeBindingsUpdater : BaseVisualTreeHierarchyTrackerUpdater
 
 	private long CurrentTime() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	public static bool get_disableBindingsThrottling() { }
 
-	public virtual ProfilerMarker get_profilerMarker() { }
+	public override ProfilerMarker get_profilerMarker() { }
 
 	[CompilerGenerated]
-	public Dictionary<Object, Object> get_temporaryObjectCache() { }
+	public Dictionary<object, object> get_temporaryObjectCache() { }
 
 	public static IBinding GetAdditionalBinding(VisualElement ve) { }
 
 	private IBinding GetBindingObjectFromElement(VisualElement ve) { }
 
-	protected virtual void OnHierarchyChange(VisualElement ve, HierarchyChangeType type) { }
+	protected override void OnHierarchyChange(VisualElement ve, HierarchyChangeType type) { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
 	public void PerformTrackingOperations() { }
 
@@ -75,7 +75,7 @@ internal class VisualTreeBindingsUpdater : BaseVisualTreeHierarchyTrackerUpdater
 
 	private void StopTrackingRecursive(VisualElement ve) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 	private void UpdateBindings() { }
 

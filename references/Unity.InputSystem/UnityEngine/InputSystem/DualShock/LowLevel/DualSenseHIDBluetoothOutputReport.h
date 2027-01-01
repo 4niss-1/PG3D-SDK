@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/DualShock/LowLevel/DualSenseHIDBluetoothOutputReport.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.InputSystem.DualShock.LowLevel"sv, "struct"sv, "DualSenseHIDBluetoothOutputReport"sv, "internal struct DualSenseHIDBluetoothOutputReport : IInputDeviceCommandInfo"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "struct"sv, "<rawData>e__FixedBuffer"sv, "internal struct <rawData>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "struct"sv, "<rawData>e__FixedBuffer"sv, "public struct <rawData>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport.<rawData>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "field"sv, "kSize"sv, "internal const int kSize; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "field"sv, "baseCommand"sv, "public InputDeviceCommand baseCommand; //Field offset: 0x0"sv, ""sv, 14, 0},
@@ -21,10 +21,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "field"sv, "crc32"sv, "public uint crc32; //Field offset: 0x52"sv, ""sv, 21, 82},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "property"sv, "Type"sv, "public static FourCC Type"sv, ""sv, 23, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 25, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 28, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 28, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 30, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "method"sv, "Create"sv, "public static DualSenseHIDBluetoothOutputReport Create(DualSenseHIDOutputReportPayload payload, byte outputSequenceId, int outputReportSize) { }"sv, ""sv, 33, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "method"sv, "get_Type"sv, "public static FourCC get_Type() { }"sv, ""sv, 35, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 37, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDBluetoothOutputReport"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 37, -1},
 }};
 }

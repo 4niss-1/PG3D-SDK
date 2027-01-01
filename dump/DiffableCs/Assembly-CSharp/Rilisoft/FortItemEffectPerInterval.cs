@@ -3,67 +3,67 @@ namespace Rilisoft;
 public abstract class FortItemEffectPerInterval : FortItemEffectHandler
 {
 	[CompilerGenerated]
-	private sealed class 世丝万丛丌东丘丈丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丘丏丛不丌三三丆 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FortItemEffectPerInterval <>4__this; //Field offset: 0x20
 		private WaitForSecondsRealtime <waitForRealSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世丝万丛丌东丘丈丆(int <>1__state) { }
+		public 丏丘丏丛不丌三三丆(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	protected 丛丝上丂世丁丒万丝 上丟七丒东丁丙三上; //Field offset: 0x30
+	protected 丌业丘业丌丐丏丙东 丈丁丒万丑丟丄丟丞; //Field offset: 0x30
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	protected float TimeLeft; //Field offset: 0x38
 
-	protected abstract long 丅丁丅一且丗丁丆丁
+	protected abstract long 世东七丑丟丕万上与
 	{
 		 get { } //Length: 0
 	}
 
 	protected FortItemEffectPerInterval() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Remove() { }
+	public override void Remove() { }
 
-	protected abstract bool 丅万丆三下一三丆丞(int 丑丈丂丏丅丛丗与世) { }
+	protected override void 丅丞与业世七丂万丂() { }
 
-	protected abstract long 专且业丆丙丙丒丒丙() { }
+	protected abstract bool 丘丐丙与丆丁世丞丟(int 万丅且不丐世业下一) { }
 
-	protected virtual void 丘丅业丅不丑丟丗丟() { }
+	protected abstract long 东上丕丛万丆下业世() { }
 
-	[IteratorStateMachine(typeof(世丝万丛丌东丘丈丆))]
-	private IEnumerator 东丅丐丄丞丛且丏丅() { }
+	[IteratorStateMachine(typeof(丏丘丏丛不丌三三丆))]
+	private IEnumerator 丝三丑丕与业专世丗() { }
 
 }

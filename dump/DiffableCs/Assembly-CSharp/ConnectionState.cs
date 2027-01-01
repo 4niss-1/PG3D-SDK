@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum ConnectionState : int
+public enum ConnectionState
 {
 	Disconnected = 0,
 	Connecting = 1,

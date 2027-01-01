@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"ClanWarV2ViewPanel"sv, "field"sv, "_holder"sv, "private GameObject _holder; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ClanWarV2ViewPanel"sv, "field"sv, "_clanWarV2TaskView"sv, "private ClanWarV2TaskView _clanWarV2TaskView; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"ClanWarV2ViewPanel"sv, "method"sv, "ClanWarV2ViewPanel"sv, "public ClanWarV2ViewPanel() { }"sv, ""sv, 10, -1},
-    {"ClanWarV2ViewPanel"sv, "method"sv, "丟丙丏专三万丗丙丏"sv, "internal void 丟丙丏专三万丗丙丏(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }"sv, ""sv, 12, -1},
+    {"ClanWarV2ViewPanel"sv, "method"sv, "丙七丒丕上世且丕丌"sv, "internal void 丙七丒丕上世且丕丌(丞三专三且专丙世东 世丝丐丌丄三不丌丁) { }"sv, ""sv, 12, -1},
 }};
 }

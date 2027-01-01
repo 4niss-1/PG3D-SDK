@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_9afeb1a46218e8b42112 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/CastHelper`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "struct"sv, "CastHelper"sv, "internal struct CastHelper"sv, ""sv, 3, -1},
-    {"UnityEngine.CastHelper"sv, "field"sv, "t"sv, "public T t; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.CastHelper"sv, "field"sv, "onePointerFurtherThanT"sv, "public IntPtr onePointerFurtherThanT; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine"sv, "struct"sv, "CastHelper`1"sv, "internal struct CastHelper`1"sv, ""sv, 3, -1},
+    {"UnityEngine.CastHelper`1"sv, "field"sv, "t"sv, "public T t; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.CastHelper`1"sv, "field"sv, "onePointerFurtherThanT"sv, "public nint onePointerFurtherThanT; //Field offset: 0x0"sv, ""sv, 6, 0},
 }};
 }

@@ -34,7 +34,7 @@ public sealed class Gizmos
 	[NativeThrows]
 	public static void DrawMesh(Mesh mesh, int submeshIndex, Vector3 position, Quaternion rotation, Vector3 scale) { }
 
-	private static void DrawMesh_Injected(IntPtr mesh, int submeshIndex, in Vector3 position, in Quaternion rotation, in Vector3 scale) { }
+	private static void DrawMesh_Injected(nint mesh, int submeshIndex, in Vector3 position, in Quaternion rotation, in Vector3 scale) { }
 
 	[NativeThrows]
 	public static void DrawSphere(Vector3 center, float radius) { }
@@ -51,7 +51,7 @@ public sealed class Gizmos
 
 	public static void DrawWireMesh(Mesh mesh, Vector3 position, Quaternion rotation, Vector3 scale) { }
 
-	private static void DrawWireMesh_Injected(IntPtr mesh, int submeshIndex, in Vector3 position, in Quaternion rotation, in Vector3 scale) { }
+	private static void DrawWireMesh_Injected(nint mesh, int submeshIndex, in Vector3 position, in Quaternion rotation, in Vector3 scale) { }
 
 	[NativeThrows]
 	public static void DrawWireSphere(Vector3 center, float radius) { }

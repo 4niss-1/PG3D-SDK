@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Drive;
 
-public abstract class AbstractClientRequest : JavaObjectWrapper
+public abstract class AbstractClientRequest`1 : JavaObjectWrapper
 {
 
 	public AbstractClientRequest`1(AndroidJavaObject javaObject) { }

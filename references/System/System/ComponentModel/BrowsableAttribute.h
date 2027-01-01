@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.ComponentModel.BrowsableAttribute.Browsable"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
     {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "BrowsableAttribute"sv, "private static BrowsableAttribute() { }"sv, ""sv, 18, -1},
     {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "BrowsableAttribute"sv, "public BrowsableAttribute(bool browsable) { }"sv, ""sv, 20, -1},
-    {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "get_Browsable"sv, "public bool get_Browsable() { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 27, -1},
-    {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 29, -1},
+    {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 27, -1},
+    {"System.ComponentModel.BrowsableAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 29, -1},
 }};
 }

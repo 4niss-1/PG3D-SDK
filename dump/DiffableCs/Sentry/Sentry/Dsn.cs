@@ -25,11 +25,11 @@ internal sealed class Dsn
 	private Uri ApiBaseUri
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[Nullable(2)]
-	public internal string OrgId
+	public string OrgId
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -89,6 +89,6 @@ internal sealed class Dsn
 	[NullableContext(2)]
 	internal void set_OrgId(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

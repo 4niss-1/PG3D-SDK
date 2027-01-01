@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.SocialPlatforms.ILeaderboard"sv, "property"sv, "loading"sv, "public bool loading"sv, ""sv, 7, -1},
     {"UnityEngine.SocialPlatforms.ILeaderboard.loading"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
     {"UnityEngine.SocialPlatforms.ILeaderboard"sv, "method"sv, "get_loading"sv, "public bool get_loading() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.SocialPlatforms.ILeaderboard"sv, "method"sv, "LoadScores"sv, "public void LoadScores(Action<Boolean> callback) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.SocialPlatforms.ILeaderboard"sv, "method"sv, "LoadScores"sv, "public void LoadScores(Action<bool> callback) { }"sv, ""sv, 14, -1},
 }};
 }

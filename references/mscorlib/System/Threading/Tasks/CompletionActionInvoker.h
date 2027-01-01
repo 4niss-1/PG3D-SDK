@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Threading.Tasks.CompletionActionInvoker"sv, "field"sv, "m_action"sv, "private readonly ITaskCompletionAction m_action; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Threading.Tasks.CompletionActionInvoker"sv, "field"sv, "m_completingTask"sv, "private readonly Task m_completingTask; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Threading.Tasks.CompletionActionInvoker"sv, "method"sv, "CompletionActionInvoker"sv, "internal CompletionActionInvoker(ITaskCompletionAction action, Task completingTask) { }"sv, ""sv, 8, -1},
-    {"System.Threading.Tasks.CompletionActionInvoker"sv, "method"sv, "MarkAborted"sv, "public override void MarkAborted(ThreadAbortException e) { }"sv, ""sv, 10, -1},
-    {"System.Threading.Tasks.CompletionActionInvoker"sv, "method"sv, "System.Threading.IThreadPoolWorkItem.ExecuteWorkItem"sv, "private override void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }"sv, ""sv, 12, -1},
+    {"System.Threading.Tasks.CompletionActionInvoker"sv, "method"sv, "MarkAborted"sv, "public void MarkAborted(ThreadAbortException e) { }"sv, ""sv, 10, -1},
+    {"System.Threading.Tasks.CompletionActionInvoker"sv, "method"sv, "System.Threading.IThreadPoolWorkItem.ExecuteWorkItem"sv, "private void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }"sv, ""sv, 12, -1},
 }};
 }

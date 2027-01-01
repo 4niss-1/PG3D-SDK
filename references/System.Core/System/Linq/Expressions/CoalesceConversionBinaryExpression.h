@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "CoalesceConversionBinaryExpression"sv, "internal sealed class CoalesceConversionBinaryExpression : BinaryExpression"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "field"sv, "_conversion"sv, "private readonly LambdaExpression _conversion; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "property"sv, "NodeType"sv, "public virtual ExpressionType NodeType"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "property"sv, "NodeType"sv, "public sealed override ExpressionType NodeType"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.CoalesceConversionBinaryExpression.NodeType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "property"sv, "Type"sv, "public virtual Type Type"sv, ""sv, 12, -1},
+    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "property"sv, "Type"sv, "public sealed override Type Type"sv, ""sv, 12, -1},
     {"System.Linq.Expressions.CoalesceConversionBinaryExpression.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 14, -1},
     {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "method"sv, "CoalesceConversionBinaryExpression"sv, "internal CoalesceConversionBinaryExpression(Expression left, Expression right, LambdaExpression conversion) { }"sv, ""sv, 17, -1},
-    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "method"sv, "get_NodeType"sv, "public virtual ExpressionType get_NodeType() { }"sv, ""sv, 19, -1},
-    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "method"sv, "get_Type"sv, "public virtual Type get_Type() { }"sv, ""sv, 21, -1},
-    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "method"sv, "GetConversion"sv, "internal virtual LambdaExpression GetConversion() { }"sv, ""sv, 23, -1},
+    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "method"sv, "get_NodeType"sv, "public sealed override ExpressionType get_NodeType() { }"sv, ""sv, 19, -1},
+    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "method"sv, "get_Type"sv, "public sealed override Type get_Type() { }"sv, ""sv, 21, -1},
+    {"System.Linq.Expressions.CoalesceConversionBinaryExpression"sv, "method"sv, "GetConversion"sv, "internal override LambdaExpression GetConversion() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncParticleCollisionTrigger : AsyncTriggerBase<GameObject>
+public sealed class AsyncParticleCollisionTrigger
 {
 
 	public AsyncParticleCollisionTrigger() { }

@@ -16,7 +16,7 @@ public struct ValueTaskAwaiter : ICriticalNotifyCompletion
 
 	}
 
-	internal static readonly Action<Object> s_invokeActionDelegate; //Field offset: 0x0
+	internal static readonly Action<object> s_invokeActionDelegate; //Field offset: 0x0
 	private readonly ValueTask _value; //Field offset: 0x0
 
 	public bool IsCompleted
@@ -33,6 +33,6 @@ public struct ValueTaskAwaiter : ICriticalNotifyCompletion
 	[StackTraceHidden]
 	public void GetResult() { }
 
-	public override void UnsafeOnCompleted(Action continuation) { }
+	public void UnsafeOnCompleted(Action continuation) { }
 
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.TextCore.Text;
 
 [DebuggerDisplay("Item count = {m_Count}")]
-internal struct TextProcessingStack
+internal struct TextProcessingStack`1
 {
 	private const int k_DefaultCapacity; //Field offset: 0x0
 	public T[] itemStack; //Field offset: 0x0

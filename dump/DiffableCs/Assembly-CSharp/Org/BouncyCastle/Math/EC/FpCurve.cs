@@ -7,17 +7,17 @@ public class FpCurve : AbstractFpCurve
 	protected readonly BigInteger m_r; //Field offset: 0x58
 	protected readonly FpPoint m_infinity; //Field offset: 0x60
 
-	public virtual int FieldSize
+	public override int FieldSize
 	{
 		 get { } //Length: 29
 	}
 
-	public virtual ECPoint Infinity
+	public override ECPoint Infinity
 	{
 		 get { } //Length: 5
 	}
 
-	public override BigInteger Q
+	public virtual BigInteger Q
 	{
 		 get { } //Length: 5
 	}
@@ -30,22 +30,22 @@ public class FpCurve : AbstractFpCurve
 
 	protected FpCurve(BigInteger q, BigInteger r, ECFieldElement a, ECFieldElement b, BigInteger order, BigInteger cofactor) { }
 
-	protected virtual ECCurve CloneCurve() { }
+	protected override ECCurve CloneCurve() { }
 
-	protected private virtual ECPoint CreateRawPoint(ECFieldElement x, ECFieldElement y, bool withCompression) { }
+	protected internal override ECPoint CreateRawPoint(ECFieldElement x, ECFieldElement y, bool withCompression) { }
 
-	protected private virtual ECPoint CreateRawPoint(ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
+	protected internal override ECPoint CreateRawPoint(ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
 
-	public virtual ECFieldElement FromBigInteger(BigInteger x) { }
+	public override ECFieldElement FromBigInteger(BigInteger x) { }
 
-	public virtual int get_FieldSize() { }
+	public override int get_FieldSize() { }
 
-	public virtual ECPoint get_Infinity() { }
+	public override ECPoint get_Infinity() { }
 
-	public override BigInteger get_Q() { }
+	public virtual BigInteger get_Q() { }
 
-	public virtual ECPoint ImportPoint(ECPoint p) { }
+	public override ECPoint ImportPoint(ECPoint p) { }
 
-	public virtual bool SupportsCoordinateSystem(int coord) { }
+	public override bool SupportsCoordinateSystem(int coord) { }
 
 }

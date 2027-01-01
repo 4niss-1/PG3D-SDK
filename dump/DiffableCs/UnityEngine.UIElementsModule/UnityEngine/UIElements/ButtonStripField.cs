@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
-internal class ButtonStripField : BaseField<Int32>
+internal class ButtonStripField
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<ButtonStripField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,7 +11,7 @@ internal class ButtonStripField : BaseField<Int32>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<Int32>
+	public class UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -24,6 +24,6 @@ internal class ButtonStripField : BaseField<Int32>
 
 	private void RefreshButtonsState() { }
 
-	public virtual void SetValueWithoutNotify(int newValue) { }
+	public override void SetValueWithoutNotify(int newValue) { }
 
 }

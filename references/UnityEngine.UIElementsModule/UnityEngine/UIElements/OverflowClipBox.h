@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0987d1ee2390a5047361 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/OverflowClipBox.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "OverflowClipBox"sv, "public enum OverflowClipBox : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "OverflowClipBox"sv, "public enum OverflowClipBox"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.OverflowClipBox"sv, "enum_value"sv, "PaddingBox"sv, "PaddingBox = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.OverflowClipBox"sv, "enum_value"sv, "ContentBox"sv, "ContentBox = 1,"sv, ""sv, 6, -1},
 }};

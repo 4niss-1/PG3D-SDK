@@ -37,9 +37,9 @@ public struct NamedValue : IEquatable<NamedValue>
 
 	public NamedValue ConvertTo(TypeCode type) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(NamedValue other) { }
+	public bool Equals(NamedValue other) { }
 
 	public static NamedValue From(string name, TValue value) { }
 
@@ -53,7 +53,7 @@ public struct NamedValue : IEquatable<NamedValue>
 	[IsReadOnly]
 	public PrimitiveValue get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(NamedValue left, NamedValue right) { }
 
@@ -71,6 +71,6 @@ public struct NamedValue : IEquatable<NamedValue>
 	[CompilerGenerated]
 	public void set_value(PrimitiveValue value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

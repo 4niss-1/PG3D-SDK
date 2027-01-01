@@ -1,7 +1,7 @@
 namespace PuppeteerSharp;
 
 [JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {ResourceType::Unknown (-1)})]
-internal enum ResourceType : int
+internal enum ResourceType
 {
 	Unknown = -1,
 	Document = 0,

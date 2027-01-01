@@ -6,6 +6,6 @@ internal class MethodBinaryExpression : SimpleBinaryExpression
 
 	internal MethodBinaryExpression(ExpressionType nodeType, Expression left, Expression right, Type type, MethodInfo method) { }
 
-	internal virtual MethodInfo GetMethod() { }
+	internal override MethodInfo GetMethod() { }
 
 }

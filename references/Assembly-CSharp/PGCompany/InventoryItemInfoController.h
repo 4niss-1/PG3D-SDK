@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.InventoryItemInfoController"sv, "field"sv, "moduleChestInfo"sv, "private InventoryItemModuleChestInfo moduleChestInfo; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PGCompany.InventoryItemInfoController"sv, "field"sv, "moduleInfo"sv, "internal InventoryItemModuleInfo moduleInfo; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PGCompany.InventoryItemInfoController"sv, "method"sv, "InventoryItemInfoController"sv, "public InventoryItemInfoController() { }"sv, ""sv, 12, -1},
-    {"PGCompany.InventoryItemInfoController"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }"sv, ""sv, 14, -1},
-    {"PGCompany.InventoryItemInfoController"sv, "method"sv, "业与丙万丝上东世丌"sv, "internal void 业与丙万丝上东世丌() { }"sv, ""sv, 16, -1},
+    {"PGCompany.InventoryItemInfoController"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }"sv, ""sv, 14, -1},
+    {"PGCompany.InventoryItemInfoController"sv, "method"sv, "丞丝三专专丐丁丗丁"sv, "internal void 丞丝三专专丐丁丗丁() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace System.Net;
 
 [Flags]
-internal enum FtpMethodFlags : int
+internal enum FtpMethodFlags
 {
 	None = 0,
 	IsDownload = 1,

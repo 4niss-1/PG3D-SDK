@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DollSounds.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DollSounds"sv, "internal sealed class DollSounds : PGBehaviour"sv, ""sv, 3, -1},
-    {"DollSounds"sv, "field"sv, "丅且丁一丗下丟丈丏"sv, "private AudioSource 丅且丁一丗下丟丈丏; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"DollSounds"sv, "field"sv, "丁丒一丆七与丒丗丏"sv, "private AudioSource 丁丒一丆七与丒丗丏; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"DollSounds"sv, "method"sv, "DollSounds"sv, "public DollSounds() { }"sv, ""sv, 7, -1},
     {"DollSounds"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"DollSounds"sv, "method"sv, "OnRunEnd"sv, "public void OnRunEnd() { }"sv, ""sv, 11, -1},

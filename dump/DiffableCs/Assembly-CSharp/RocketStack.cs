@@ -2,9 +2,9 @@
 
 internal sealed class RocketStack : MonoBehaviour
 {
-	internal static RocketStack 业丈丌丄丗丄丆丏专; //Field offset: 0x0
-	private List<GameObject> 丐丐丒丈丌丄三丂丅; //Field offset: 0x20
-	private float 丛且丕与东一专丆丄; //Field offset: 0x28
+	internal static RocketStack 丒丙不丌不专与丕七; //Field offset: 0x0
+	private List<GameObject> 丘丂丐丕丄三下不一; //Field offset: 0x20
+	private float 下下丅丌丁丗丆与丝; //Field offset: 0x28
 	public Transform mytranform; //Field offset: 0x30
 
 	public RocketStack() { }
@@ -13,8 +13,8 @@ internal sealed class RocketStack : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal GameObject 丄丐丗丗丅上丆丑上() { }
+	internal void 丈与专丌上丅上上丙(GameObject 不专丑丒上专丝三丆) { }
 
-	internal void 丒丛丒丟丂世丙丑丘(GameObject 丙下丐丑上东丆丈丑) { }
+	internal GameObject 下丛丞三丁下丌丕专() { }
 
 }

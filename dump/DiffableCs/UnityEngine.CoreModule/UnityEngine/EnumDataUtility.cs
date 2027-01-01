@@ -7,11 +7,11 @@ internal static class EnumDataUtility
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<FieldInfo, Int32> <>9__2_5; //Field offset: 0x8
-		public static Func<FieldInfo, String> <>9__2_1; //Field offset: 0x10
+		public static Func<FieldInfo, int> <>9__2_5; //Field offset: 0x8
+		public static Func<FieldInfo, string> <>9__2_1; //Field offset: 0x10
 		public static Func<FieldInfo, Enum> <>9__2_2; //Field offset: 0x18
-		public static Func<Enum, Int32> <>9__2_3; //Field offset: 0x20
-		public static Func<Enum, Int32> <>9__2_4; //Field offset: 0x28
+		public static Func<Enum, int> <>9__2_3; //Field offset: 0x20
+		public static Func<Enum, int> <>9__2_4; //Field offset: 0x28
 
 		private static <>c() { }
 
@@ -32,7 +32,7 @@ internal static class EnumDataUtility
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
-		public Func<String, String> nicifyName; //Field offset: 0x10
+		public Func<string, string> nicifyName; //Field offset: 0x10
 
 		public <>c__DisplayClass2_0() { }
 
@@ -43,19 +43,19 @@ internal static class EnumDataUtility
 	[CompilerGenerated]
 	private struct <>c__DisplayClass8_0
 	{
-		public Func<String, String> nicifyName; //Field offset: 0x0
+		public Func<string, string> nicifyName; //Field offset: 0x0
 		public FieldInfo field; //Field offset: 0x8
 
 	}
 
-	internal enum CachedType : int
+	public enum CachedType
 	{
 		ExcludeObsolete = 0,
 		IncludeObsoleteExceptErrors = 1,
 		IncludeAllObsolete = 2,
 	}
 
-	private static readonly Dictionary<ValueTuple`2<CachedType, Type>, EnumData> s_EnumData; //Field offset: 0x0
+	private static readonly Dictionary<ValueTuple<CachedType, Type>, EnumData> s_EnumData; //Field offset: 0x0
 
 	private static EnumDataUtility() { }
 
@@ -64,11 +64,11 @@ internal static class EnumDataUtility
 
 	private static bool CheckObsoleteAddition(FieldInfo field, CachedType cachedType) { }
 
-	private static string EnumNameFromEnumField(FieldInfo field, Func<String, String> nicifyName) { }
+	private static string EnumNameFromEnumField(FieldInfo field, Func<string, string> nicifyName) { }
 
 	private static string EnumTooltipFromEnumField(FieldInfo field) { }
 
-	public static EnumData GetCachedEnumData(Type enumType, CachedType cachedType = 1, Func<String, String> nicifyName = null) { }
+	public static EnumData GetCachedEnumData(Type enumType, CachedType cachedType = 1, Func<string, string> nicifyName = null) { }
 
 	public static void HandleInspectorOrderAttribute(Type enumType, ref EnumData enumData) { }
 

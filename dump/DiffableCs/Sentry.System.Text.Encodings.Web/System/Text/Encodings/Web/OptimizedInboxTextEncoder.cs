@@ -6,7 +6,7 @@ internal sealed class OptimizedInboxTextEncoder
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <AsBytes>e__FixedBuffer
+		public struct <AsBytes>e__FixedBuffer
 		{
 			public byte FixedElementField; //Field offset: 0x0
 
@@ -23,7 +23,7 @@ internal sealed class OptimizedInboxTextEncoder
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <Data>e__FixedBuffer
+		public struct <Data>e__FixedBuffer
 		{
 			public ulong FixedElementField; //Field offset: 0x0
 
@@ -46,22 +46,22 @@ internal sealed class OptimizedInboxTextEncoder
 
 	private void _AssertThisNotNull() { }
 
-	internal OptimizedInboxTextEncoder(ScalarEscaperBase scalarEscaper, in AllowedBmpCodePointsBitmap allowedCodePointsBmp, bool forbidHtmlSensitiveCharacters = true, ReadOnlySpan<Char> extraCharactersToEscape = null) { }
+	internal OptimizedInboxTextEncoder(ScalarEscaperBase scalarEscaper, in AllowedBmpCodePointsBitmap allowedCodePointsBmp, bool forbidHtmlSensitiveCharacters = true, ReadOnlySpan<char> extraCharactersToEscape = null) { }
 
-	public OperationStatus Encode(ReadOnlySpan<Char> source, Span<Char> destination, out int charsConsumed, out int charsWritten, bool isFinalBlock) { }
+	public OperationStatus Encode(ReadOnlySpan<char> source, Span<char> destination, out int charsConsumed, out int charsWritten, bool isFinalBlock) { }
 
-	public OperationStatus EncodeUtf8(ReadOnlySpan<Byte> source, Span<Byte> destination, out int bytesConsumed, out int bytesWritten, bool isFinalBlock) { }
+	public OperationStatus EncodeUtf8(ReadOnlySpan<byte> source, Span<byte> destination, out int bytesConsumed, out int bytesWritten, bool isFinalBlock) { }
 
 	[Obsolete("FindFirstCharacterToEncode has been deprecated. It should only be used by the TextEncoder adapter.")]
-	public int FindFirstCharacterToEncode(Char* text, int textLength) { }
+	public int FindFirstCharacterToEncode(char* text, int textLength) { }
 
-	public int GetIndexOfFirstByteToEncode(ReadOnlySpan<Byte> data) { }
+	public int GetIndexOfFirstByteToEncode(ReadOnlySpan<byte> data) { }
 
-	public int GetIndexOfFirstCharToEncode(ReadOnlySpan<Char> data) { }
+	public int GetIndexOfFirstCharToEncode(ReadOnlySpan<char> data) { }
 
 	public bool IsScalarValueAllowed(Rune value) { }
 
 	[Obsolete("TryEncodeUnicodeScalar has been deprecated. It should only be used by the TextEncoder adapter.")]
-	public bool TryEncodeUnicodeScalar(int unicodeScalar, Char* buffer, int bufferLength, out int numberOfCharactersWritten) { }
+	public bool TryEncodeUnicodeScalar(int unicodeScalar, char* buffer, int bufferLength, out int numberOfCharactersWritten) { }
 
 }

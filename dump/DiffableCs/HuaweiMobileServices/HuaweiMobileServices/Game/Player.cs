@@ -3,57 +3,57 @@ namespace HuaweiMobileServices.Game;
 public class Player : JavaObjectWrapper
 {
 
-	public override string AccessToken
+	public virtual string AccessToken
 	{
 		 get { } //Length: 87
 	}
 
-	public override string DisplayName
+	public virtual string DisplayName
 	{
 		 get { } //Length: 87
 	}
 
-	public override string HiResImageUri
+	public virtual string HiResImageUri
 	{
 		 get { } //Length: 87
 	}
 
-	public override string IconImageUri
+	public virtual string IconImageUri
 	{
 		 get { } //Length: 87
 	}
 
-	public override int Level
+	public virtual int Level
 	{
 		 get { } //Length: 103
 	}
 
-	public override string OpenId
+	public virtual string OpenId
 	{
 		 get { } //Length: 87
 	}
 
-	public override string OpenIdSign
+	public virtual string OpenIdSign
 	{
 		 get { } //Length: 87
 	}
 
-	public override string PlayerId
+	public virtual string PlayerId
 	{
 		 get { } //Length: 87
 	}
 
-	public override string PlayerSign
+	public virtual string PlayerSign
 	{
 		 get { } //Length: 87
 	}
 
-	public override string SignTs
+	public virtual string SignTs
 	{
 		 get { } //Length: 87
 	}
 
-	public override string UnionId
+	public virtual string UnionId
 	{
 		 get { } //Length: 87
 	}
@@ -62,30 +62,30 @@ public class Player : JavaObjectWrapper
 
 	public Player(string json, AuthHuaweiId authHuaweiId) { }
 
-	public override string get_AccessToken() { }
+	public virtual string get_AccessToken() { }
 
-	public override string get_DisplayName() { }
+	public virtual string get_DisplayName() { }
 
-	public override string get_HiResImageUri() { }
+	public virtual string get_HiResImageUri() { }
 
-	public override string get_IconImageUri() { }
+	public virtual string get_IconImageUri() { }
 
-	public override int get_Level() { }
+	public virtual int get_Level() { }
 
-	public override string get_OpenId() { }
+	public virtual string get_OpenId() { }
 
-	public override string get_OpenIdSign() { }
+	public virtual string get_OpenIdSign() { }
 
-	public override string get_PlayerId() { }
+	public virtual string get_PlayerId() { }
 
-	public override string get_PlayerSign() { }
+	public virtual string get_PlayerSign() { }
 
-	public override string get_SignTs() { }
+	public virtual string get_SignTs() { }
 
-	public override string get_UnionId() { }
+	public virtual string get_UnionId() { }
 
-	public override bool HasHiResImage() { }
+	public virtual bool HasHiResImage() { }
 
-	public override bool HasIconImage() { }
+	public virtual bool HasIconImage() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_93d6031fb44f568a5de1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Profiling/ProfilerCategoryColor.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"Unity.Profiling"sv, "enum"sv, "ProfilerCategoryColor"sv, "public enum ProfilerCategoryColor : ushort"sv, ""sv, 3, -1},
+    {"Unity.Profiling"sv, "enum"sv, "ProfilerCategoryColor"sv, "public enum ProfilerCategoryColor"sv, ""sv, 3, -1},
     {"Unity.Profiling.ProfilerCategoryColor"sv, "enum_value"sv, "Render"sv, "Render = 0,"sv, ""sv, 5, -1},
     {"Unity.Profiling.ProfilerCategoryColor"sv, "enum_value"sv, "Scripts"sv, "Scripts = 1,"sv, ""sv, 6, -1},
     {"Unity.Profiling.ProfilerCategoryColor"sv, "enum_value"sv, "BurstJobs"sv, "BurstJobs = 2,"sv, ""sv, 7, -1},

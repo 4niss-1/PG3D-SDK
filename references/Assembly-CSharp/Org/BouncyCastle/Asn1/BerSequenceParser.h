@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "BerSequenceParser"sv, "public class BerSequenceParser : Asn1SequenceParser, IAsn1Convertible"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.BerSequenceParser"sv, "field"sv, "_parser"sv, "private readonly Asn1StreamParser _parser; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Asn1.BerSequenceParser"sv, "method"sv, "BerSequenceParser"sv, "internal BerSequenceParser(Asn1StreamParser parser) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Asn1.BerSequenceParser"sv, "method"sv, "ReadObject"sv, "public override IAsn1Convertible ReadObject() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Asn1.BerSequenceParser"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Asn1.BerSequenceParser"sv, "method"sv, "ReadObject"sv, "public IAsn1Convertible ReadObject() { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Asn1.BerSequenceParser"sv, "method"sv, "ToAsn1Object"sv, "public Asn1Object ToAsn1Object() { }"sv, ""sv, 11, -1},
 }};
 }

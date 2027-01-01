@@ -10,10 +10,10 @@ public struct BatchMeshID : IEquatable<BatchMeshID>
 
 	private static BatchMeshID() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(BatchMeshID other) { }
+	public bool Equals(BatchMeshID other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

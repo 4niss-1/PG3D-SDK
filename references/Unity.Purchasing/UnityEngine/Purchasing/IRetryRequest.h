@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/IRetryRequest.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing"sv, "interface"sv, "IRetryRequest"sv, "internal interface IRetryRequest"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"UnityEngine.Purchasing.IRetryRequest"sv, "method"sv, "Invoke"sv, "public Task<Boolean> Invoke() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.IRetryRequest"sv, "method"sv, "Retry"sv, "public Task<Boolean> Retry(IRetryableRequestFailureDescription requestFailureDescription) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.IRetryRequest"sv, "method"sv, "Invoke"sv, "public Task<bool> Invoke() { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.IRetryRequest"sv, "method"sv, "Retry"sv, "public Task<bool> Retry(IRetryableRequestFailureDescription requestFailureDescription) { }"sv, ""sv, 9, -1},
 }};
 }

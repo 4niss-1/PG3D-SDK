@@ -24,6 +24,6 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Org.BouncyCastle.Asn1.Asn1EncodableVector"sv, "method"sv, "get_Count"sv, "public int get_Count() { }"sv, ""sv, 35, -1},
     {"Org.BouncyCastle.Asn1.Asn1EncodableVector"sv, "method"sv, "get_Item"sv, "public Asn1Encodable get_Item(int index) { }"sv, ""sv, 37, -1},
     {"Org.BouncyCastle.Asn1.Asn1EncodableVector"sv, "method"sv, "get_Size"sv, "public int get_Size() { }"sv, ""sv, 39, -1},
-    {"Org.BouncyCastle.Asn1.Asn1EncodableVector"sv, "method"sv, "GetEnumerator"sv, "public override IEnumerator GetEnumerator() { }"sv, ""sv, 41, -1},
+    {"Org.BouncyCastle.Asn1.Asn1EncodableVector"sv, "method"sv, "GetEnumerator"sv, "public IEnumerator GetEnumerator() { }"sv, ""sv, 41, -1},
 }};
 }

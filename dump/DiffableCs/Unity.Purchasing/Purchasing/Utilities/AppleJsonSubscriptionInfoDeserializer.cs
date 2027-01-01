@@ -9,10 +9,10 @@ internal class AppleJsonSubscriptionInfoDeserializer
 
 	internal IAppleSubscriptionInfo AppleSubscriptionInfoResponseToSubscriptionInfo(AppleSubscriptionInfoResponse response) { }
 
-	internal AppleSubscriptionInfoResponse DeserializeAppleSubscriptionInfoResponse(Dictionary<String, Object> data) { }
+	internal AppleSubscriptionInfoResponse DeserializeAppleSubscriptionInfoResponse(Dictionary<string, object> data) { }
 
-	private Nullable<AppleOfferInfoResponse> GetIntroductoryOffer(Dictionary<String, Object> data) { }
+	private Nullable<AppleOfferInfoResponse> GetIntroductoryOffer(Dictionary<string, object> data) { }
 
-	private List<AppleOfferInfoResponse> GetPromotionalOffers(Dictionary<String, Object> data) { }
+	private List<AppleOfferInfoResponse> GetPromotionalOffers(Dictionary<string, object> data) { }
 
 }

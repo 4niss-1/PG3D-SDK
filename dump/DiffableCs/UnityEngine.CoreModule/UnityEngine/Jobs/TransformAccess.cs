@@ -3,7 +3,7 @@ namespace UnityEngine.Jobs;
 [NativeHeader("Runtime/Transform/ScriptBindings/TransformAccess.bindings.h")]
 public struct TransformAccess
 {
-	private IntPtr hierarchy; //Field offset: 0x0
+	private nint hierarchy; //Field offset: 0x0
 	private int index; //Field offset: 0x8
 
 	public bool isValid

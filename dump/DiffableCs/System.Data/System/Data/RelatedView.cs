@@ -5,20 +5,20 @@ internal sealed class RelatedView : DataView, IFilter
 	private readonly Nullable<DataKey> _parentKey; //Field offset: 0xD0
 	private readonly DataKey _childKey; //Field offset: 0xE0
 	private readonly DataRowView _parentRowView; //Field offset: 0xE8
-	private readonly Object[] _filterValues; //Field offset: 0xF0
+	private readonly object[] _filterValues; //Field offset: 0xF0
 
-	public RelatedView(DataColumn[] columns, Object[] values) { }
+	public RelatedView(DataColumn[] columns, object[] values) { }
 
 	public RelatedView(DataRowView parentRowView, DataKey parentKey, DataColumn[] childKeyColumns) { }
 
-	public virtual DataRowView AddNew() { }
+	public override DataRowView AddNew() { }
 
-	internal virtual IFilter GetFilter() { }
+	internal override IFilter GetFilter() { }
 
-	private Object[] GetParentValues() { }
+	private object[] GetParentValues() { }
 
-	public override bool Invoke(DataRow row, DataRowVersion version) { }
+	public bool Invoke(DataRow row, DataRowVersion version) { }
 
-	internal virtual void SetIndex(string newSort, DataViewRowState newRowStates, IFilter newRowFilter) { }
+	internal override void SetIndex(string newSort, DataViewRowState newRowStates, IFilter newRowFilter) { }
 
 }

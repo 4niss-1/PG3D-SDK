@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Drive/DriveCredential.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {"HuaweiMobileServices.Drive"sv, "class"sv, "DriveCredential"sv, "public class DriveCredential : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Drive.DriveCredential"sv, "interface"sv, "AccessMethod"sv, "internal interface AccessMethod"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Drive.DriveCredential"sv, "interface"sv, "AccessMethod"sv, "public interface AccessMethod"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Drive.DriveCredential.AccessMethod"sv, "method"sv, "refreshToken"sv, "public string refreshToken() { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Drive.DriveCredential"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.Drive.DriveCredential"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 12, -1},
     {"HuaweiMobileServices.Drive.DriveCredential.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 15, -1},
     {"HuaweiMobileServices.Drive.DriveCredential.Builder"sv, "method"sv, "Builder"sv, "public Builder(string unionID, AccessMethod refreshToken) { }"sv, ""sv, 17, -1},
     {"HuaweiMobileServices.Drive.DriveCredential.Builder"sv, "method"sv, "Build"sv, "public DriveCredential Build() { }"sv, ""sv, 19, -1},

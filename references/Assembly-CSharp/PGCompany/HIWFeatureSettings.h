@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/HIWFeatureSettings.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
     {"PGCompany"sv, "class"sv, "HIWFeatureSettings"sv, "public class HIWFeatureSettings : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"HIWFeature\", menuName = \"Rilisoft/SO/HIW Feature\")]"sv, 4, -1},
-    {"PGCompany.HIWFeatureSettings"sv, "class"sv, "Item"sv, "internal class Item"sv, ""sv, 6, -1},
+    {"PGCompany.HIWFeatureSettings"sv, "class"sv, "Item"sv, "public class Item"sv, ""sv, 6, -1},
     {"PGCompany.HIWFeatureSettings.Item"sv, "field"sv, "image"sv, "public Texture image; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"PGCompany.HIWFeatureSettings.Item"sv, "field"sv, "imageAlpha"sv, "public Texture imageAlpha; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"PGCompany.HIWFeatureSettings.Item"sv, "field"sv, "textKey"sv, "public string textKey; //Field offset: 0x20"sv, ""sv, 10, 32},
@@ -29,6 +29,6 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"PGCompany.HIWFeatureSettings"sv, "field"sv, "descriptionKey"sv, "public string descriptionKey; //Field offset: 0xA8"sv, ""sv, 30, 168},
     {"PGCompany.HIWFeatureSettings"sv, "field"sv, "ruleFx"sv, "public GameObject ruleFx; //Field offset: 0xB0"sv, ""sv, 31, 176},
     {"PGCompany.HIWFeatureSettings"sv, "method"sv, "HIWFeatureSettings"sv, "public HIWFeatureSettings() { }"sv, ""sv, 33, -1},
-    {"PGCompany.HIWFeatureSettings"sv, "method"sv, "丛世丗丑丅丌丞丈世"sv, "public static bool 丛世丗丑丅丌丞丈世(Item 一丌万丈丝丗不丕丞) { }"sv, ""sv, 35, -1},
+    {"PGCompany.HIWFeatureSettings"sv, "method"sv, "丞丒丑丟丕东丂丒丁"sv, "public static bool 丞丒丑丟丕东丂丒丁(Item 专丘丑丙丘三专丟专) { }"sv, ""sv, 35, -1},
 }};
 }

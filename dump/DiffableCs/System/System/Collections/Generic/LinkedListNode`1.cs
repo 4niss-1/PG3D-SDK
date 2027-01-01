@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-public sealed class LinkedListNode
+public sealed class LinkedListNode`1
 {
 	internal LinkedList<T> list; //Field offset: 0x0
 	internal LinkedListNode<T> next; //Field offset: 0x0

@@ -9,6 +9,6 @@ internal sealed class LikeNode : BinaryNode
 
 	internal string AnalyzePattern(string pat) { }
 
-	internal virtual object Eval(DataRow row, DataRowVersion version) { }
+	internal override object Eval(DataRow row, DataRowVersion version) { }
 
 }

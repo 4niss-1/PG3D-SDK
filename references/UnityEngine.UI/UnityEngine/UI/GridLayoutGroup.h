@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/GridLayoutGroup.cs"sv;
 inline constexpr std::array<Declaration, 55> declarations{{
     {"UnityEngine.UI"sv, "class"sv, "GridLayoutGroup"sv, "public class GridLayoutGroup : LayoutGroup"sv, "[AddComponentMenu(\"Layout/Grid Layout Group\", 152)]"sv, 4, -1},
-    {"UnityEngine.UI.GridLayoutGroup"sv, "enum"sv, "Axis"sv, "internal enum Axis : int"sv, ""sv, 6, -1},
+    {"UnityEngine.UI.GridLayoutGroup"sv, "enum"sv, "Axis"sv, "public enum Axis"sv, ""sv, 6, -1},
     {"UnityEngine.UI.GridLayoutGroup.Axis"sv, "enum_value"sv, "Horizontal"sv, "Horizontal = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.UI.GridLayoutGroup.Axis"sv, "enum_value"sv, "Vertical"sv, "Vertical = 1,"sv, ""sv, 9, -1},
-    {"UnityEngine.UI.GridLayoutGroup"sv, "enum"sv, "Constraint"sv, "internal enum Constraint : int"sv, ""sv, 12, -1},
+    {"UnityEngine.UI.GridLayoutGroup"sv, "enum"sv, "Constraint"sv, "public enum Constraint"sv, ""sv, 12, -1},
     {"UnityEngine.UI.GridLayoutGroup.Constraint"sv, "enum_value"sv, "Flexible"sv, "Flexible = 0,"sv, ""sv, 14, -1},
     {"UnityEngine.UI.GridLayoutGroup.Constraint"sv, "enum_value"sv, "FixedColumnCount"sv, "FixedColumnCount = 1,"sv, ""sv, 15, -1},
     {"UnityEngine.UI.GridLayoutGroup.Constraint"sv, "enum_value"sv, "FixedRowCount"sv, "FixedRowCount = 2,"sv, ""sv, 16, -1},
-    {"UnityEngine.UI.GridLayoutGroup"sv, "enum"sv, "Corner"sv, "internal enum Corner : int"sv, ""sv, 19, -1},
+    {"UnityEngine.UI.GridLayoutGroup"sv, "enum"sv, "Corner"sv, "public enum Corner"sv, ""sv, 19, -1},
     {"UnityEngine.UI.GridLayoutGroup.Corner"sv, "enum_value"sv, "UpperLeft"sv, "UpperLeft = 0,"sv, ""sv, 21, -1},
     {"UnityEngine.UI.GridLayoutGroup.Corner"sv, "enum_value"sv, "UpperRight"sv, "UpperRight = 1,"sv, ""sv, 22, -1},
     {"UnityEngine.UI.GridLayoutGroup.Corner"sv, "enum_value"sv, "LowerLeft"sv, "LowerLeft = 2,"sv, ""sv, 23, -1},
@@ -46,8 +46,8 @@ inline constexpr std::array<Declaration, 55> declarations{{
     {"UnityEngine.UI.GridLayoutGroup.startCorner"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 72, -1},
     {"UnityEngine.UI.GridLayoutGroup.startCorner"sv, "accessor"sv, "set"sv, "set { } //Length: 75"sv, ""sv, 73, -1},
     {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "GridLayoutGroup"sv, "protected GridLayoutGroup() { }"sv, ""sv, 76, -1},
-    {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "CalculateLayoutInputHorizontal"sv, "public virtual void CalculateLayoutInputHorizontal() { }"sv, ""sv, 78, -1},
-    {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "CalculateLayoutInputVertical"sv, "public virtual void CalculateLayoutInputVertical() { }"sv, ""sv, 80, -1},
+    {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "CalculateLayoutInputHorizontal"sv, "public override void CalculateLayoutInputHorizontal() { }"sv, ""sv, 78, -1},
+    {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "CalculateLayoutInputVertical"sv, "public override void CalculateLayoutInputVertical() { }"sv, ""sv, 80, -1},
     {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "get_cellSize"sv, "public Vector2 get_cellSize() { }"sv, ""sv, 82, -1},
     {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "get_constraint"sv, "public Constraint get_constraint() { }"sv, ""sv, 84, -1},
     {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "get_constraintCount"sv, "public int get_constraintCount() { }"sv, ""sv, 86, -1},
@@ -61,7 +61,7 @@ inline constexpr std::array<Declaration, 55> declarations{{
     {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "set_startAxis"sv, "public void set_startAxis(Axis value) { }"sv, ""sv, 102, -1},
     {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "set_startCorner"sv, "public void set_startCorner(Corner value) { }"sv, ""sv, 104, -1},
     {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "SetCellsAlongAxis"sv, "private void SetCellsAlongAxis(int axis) { }"sv, ""sv, 106, -1},
-    {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "SetLayoutHorizontal"sv, "public virtual void SetLayoutHorizontal() { }"sv, ""sv, 108, -1},
-    {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "SetLayoutVertical"sv, "public virtual void SetLayoutVertical() { }"sv, ""sv, 110, -1},
+    {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "SetLayoutHorizontal"sv, "public override void SetLayoutHorizontal() { }"sv, ""sv, 108, -1},
+    {"UnityEngine.UI.GridLayoutGroup"sv, "method"sv, "SetLayoutVertical"sv, "public override void SetLayoutVertical() { }"sv, ""sv, 110, -1},
 }};
 }

@@ -9,9 +9,9 @@ public class WebRequestConfig
 	[CompilerGenerated]
 	private DownloadHandler <DownloadHandler>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private Dictionary<String, String> <QueryParams>k__BackingField; //Field offset: 0x28
+	private Dictionary<string, string> <QueryParams>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x30
+	private Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	private object <Data>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
@@ -45,7 +45,7 @@ public class WebRequestConfig
 		 set { } //Length: 13
 	}
 
-	public Dictionary<String, String> Headers
+	public Dictionary<string, string> Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -69,7 +69,7 @@ public class WebRequestConfig
 		 set { } //Length: 4
 	}
 
-	public Dictionary<String, String> QueryParams
+	public Dictionary<string, string> QueryParams
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -105,7 +105,7 @@ public class WebRequestConfig
 	public string get_EndPoint() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, String> get_Headers() { }
+	public Dictionary<string, string> get_Headers() { }
 
 	[CompilerGenerated]
 	public string get_JsonString() { }
@@ -114,7 +114,7 @@ public class WebRequestConfig
 	public int get_MaxRequestAttempts() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, String> get_QueryParams() { }
+	public Dictionary<string, string> get_QueryParams() { }
 
 	[CompilerGenerated]
 	public WebRequestType get_RequestType() { }
@@ -132,7 +132,7 @@ public class WebRequestConfig
 	public void set_EndPoint(string value) { }
 
 	[CompilerGenerated]
-	public void set_Headers(Dictionary<String, String> value) { }
+	public void set_Headers(Dictionary<string, string> value) { }
 
 	[CompilerGenerated]
 	public void set_JsonString(string value) { }
@@ -141,7 +141,7 @@ public class WebRequestConfig
 	public void set_MaxRequestAttempts(int value) { }
 
 	[CompilerGenerated]
-	public void set_QueryParams(Dictionary<String, String> value) { }
+	public void set_QueryParams(Dictionary<string, string> value) { }
 
 	[CompilerGenerated]
 	public void set_RequestType(WebRequestType value) { }

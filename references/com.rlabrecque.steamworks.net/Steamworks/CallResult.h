@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Steamworks"sv, "class"sv, "CallResult"sv, "public abstract class CallResult"sv, ""sv, 3, -1},
     {"Steamworks.CallResult"sv, "method"sv, "CallResult"sv, "protected CallResult() { }"sv, ""sv, 6, -1},
     {"Steamworks.CallResult"sv, "method"sv, "GetCallbackType"sv, "internal abstract Type GetCallbackType() { }"sv, ""sv, 8, -1},
-    {"Steamworks.CallResult"sv, "method"sv, "OnRunCallResult"sv, "internal abstract void OnRunCallResult(IntPtr pvParam, bool bFailed, ulong hSteamAPICall) { }"sv, ""sv, 10, -1},
+    {"Steamworks.CallResult"sv, "method"sv, "OnRunCallResult"sv, "internal abstract void OnRunCallResult(nint pvParam, bool bFailed, ulong hSteamAPICall) { }"sv, ""sv, 10, -1},
     {"Steamworks.CallResult"sv, "method"sv, "SetUnregistered"sv, "internal abstract void SetUnregistered() { }"sv, ""sv, 12, -1},
 }};
 }

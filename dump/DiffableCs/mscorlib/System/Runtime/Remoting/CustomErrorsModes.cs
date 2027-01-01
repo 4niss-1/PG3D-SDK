@@ -1,7 +1,7 @@
 namespace System.Runtime.Remoting;
 
 [ComVisible(True)]
-public enum CustomErrorsModes : int
+public enum CustomErrorsModes
 {
 	On = 0,
 	Off = 1,

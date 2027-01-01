@@ -1,20 +1,20 @@
 namespace UnityEngine.InputSystem.Processors;
 
 [DesignTimeVisible(False)]
-internal class CompensateRotationProcessor : InputProcessor<Quaternion>
+internal class CompensateRotationProcessor
 {
 
-	public virtual CachingPolicy cachingPolicy
+	public override CachingPolicy cachingPolicy
 	{
 		 get { } //Length: 6
 	}
 
 	public CompensateRotationProcessor() { }
 
-	public virtual CachingPolicy get_cachingPolicy() { }
+	public override CachingPolicy get_cachingPolicy() { }
 
-	public virtual Quaternion Process(Quaternion value, InputControl control) { }
+	public override Quaternion Process(Quaternion value, InputControl control) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

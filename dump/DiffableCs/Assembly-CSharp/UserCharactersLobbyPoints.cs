@@ -2,7 +2,7 @@
 
 public class UserCharactersLobbyPoints : MonoBehaviour
 {
-	internal static UserCharactersLobbyPoints 下专专丆丞下东丂万; //Field offset: 0x0
+	internal static UserCharactersLobbyPoints 丞丙丞丈东丝丛丅专; //Field offset: 0x0
 	[SerializeField]
 	private List<Transform> _points; //Field offset: 0x20
 	[SerializeField]
@@ -12,8 +12,8 @@ public class UserCharactersLobbyPoints : MonoBehaviour
 
 	private void Awake() { }
 
-	internal GameObject 丆与丗丂丟丕丂专丘(int 一丞专万专东丑业丘) { }
+	internal Transform 丌丞丘丏丛丘丝丅丗(int 上丄丑丞丈丞丆丙专) { }
 
-	internal Transform 东业东丑丂丘万一丛(int 一丞专万专东丑业丘) { }
+	internal GameObject 丏丗丌丟万丆不丝东(int 上丄丑丞丈丞丆丙专) { }
 
 }

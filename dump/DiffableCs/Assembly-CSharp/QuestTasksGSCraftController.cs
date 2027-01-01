@@ -12,18 +12,18 @@ public class QuestTasksGSCraftController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丑丈丕专丄业一下上() { }
+		internal void 丙七丅丄万丆七丙丏() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丏丏丐东丝七丄丄
+	private sealed class 丘丕万丟丞丁三丁下
 	{
-		public 丈丌丗丟万丄丐丛丗 lobbyItem; //Field offset: 0x10
+		public 业丘丕一丂万与丑下 lobbyItem; //Field offset: 0x10
 
-		public 丈丏丏丐东丝七丄丄() { }
+		public 丘丕万丟丞丁三丁下() { }
 
-		internal bool 丑丂与上丕丑丑且一(丈丌丗丟万丄丐丛丗 i) { }
+		internal bool 丕上业丑下丟丆丟且(业丘丕一丂万与丑下 i) { }
 
 	}
 
@@ -34,17 +34,17 @@ public class QuestTasksGSCraftController : MonoBehaviour
 	public UILabel[] itemNames; //Field offset: 0x40
 	public UISprite[] arrows; //Field offset: 0x48
 	public UISprite chooseButtonArrow; //Field offset: 0x50
-	private string 专丛丝下丈丝世丟丁; //Field offset: 0x58
-	private String[] 丏不七丏不丅丛丅丕; //Field offset: 0x60
-	private string 万业丞上丆丘与下丝; //Field offset: 0x68
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x70
+	private string 丗丄丐不不丛丁丏丙; //Field offset: 0x58
+	private string[] 一东丐不丕丏东丒丐; //Field offset: 0x60
+	private string 丛丏万丟丂七且丂丅; //Field offset: 0x68
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x70
 
-	private UIBasicSprite[] 丁丕东丟丙丂业万专
+	private UIBasicSprite[] 丐万丙不下丑丐业丄
 	{
-		private get { } //Length: 280
+		 get { } //Length: 280
 	}
 
-	public string 丙下业丆业下世上与
+	public string 专世万下业丝丐东丁
 	{
 		 get { } //Length: 5
 	}
@@ -67,23 +67,23 @@ public class QuestTasksGSCraftController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void Show(string 与丏丑专丑东一一丑, String[] 丄丕且三世不丛丛丘) { }
+	public void Show(string 丁下七世丑三下一业, string[] 丞三万丘专丆丈丈丈) { }
 
-	public void ShowNoVariants(string 与丏丑专丑东一一丑, string 丞丑三丗丞丌丘丘丟) { }
+	public void ShowNoVariants(string 丁下七世丑三下一业, string 丈丝丌下下万丄丑丌) { }
 
-	public void ShowNoVariants(string 与丏丑专丑东一一丑) { }
+	public void ShowNoVariants(string 丁下七世丑三下一业) { }
+
+	private 业丘丕一丂万与丑下 万丈专丝丑丈丈丙万() { }
+
+	private void 不万三世丘丛丟不上() { }
 
 	[CompilerGenerated]
-	private bool 丂丁下丁七丐万丘丞(丈丌丗丟万丄丐丛丗 一丌万丈丝丗不丕丞) { }
+	private bool 丏丈丑万东上丘丘丈(业丘丕一丂万与丑下 专丘丑丙丘三专丟专) { }
 
-	private 丈丌丗丟万丄丐丛丗 七丝不下下丅上丝业() { }
+	private UIBasicSprite[] 丙丞东丝丁丆世丕丄() { }
 
-	private UIBasicSprite[] 丗丁丑且丂丒丟与丕() { }
+	private void 丛世丟万丆丒丗丗七() { }
 
-	private void 业与丙万丝上东世丌() { }
-
-	private void 丛丂丁丞万与丑与业() { }
-
-	private void 东下不与丌丛世丗下() { }
+	private void 丞丝三专专丐丁丗丁() { }
 
 }

@@ -13,9 +13,9 @@ public abstract class GetMemberBinder : DynamicMetaObjectBinder
 		 get { } //Length: 5
 	}
 
-	internal virtual bool IsStandardBinder
+	internal sealed override bool IsStandardBinder
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public string Name
@@ -24,14 +24,14 @@ public abstract class GetMemberBinder : DynamicMetaObjectBinder
 		 get { } //Length: 5
 	}
 
-	public virtual Type ReturnType
+	public sealed override Type ReturnType
 	{
 		 get { } //Length: 50
 	}
 
 	protected GetMemberBinder(string name, bool ignoreCase) { }
 
-	public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
+	public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
 
 	public DynamicMetaObject FallbackGetMember(DynamicMetaObject target) { }
 
@@ -40,11 +40,11 @@ public abstract class GetMemberBinder : DynamicMetaObjectBinder
 	[CompilerGenerated]
 	public bool get_IgnoreCase() { }
 
-	internal virtual bool get_IsStandardBinder() { }
+	internal sealed override bool get_IsStandardBinder() { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
 
-	public virtual Type get_ReturnType() { }
+	public sealed override Type get_ReturnType() { }
 
 }

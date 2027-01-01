@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ExitGames.Client.Photon.SocketTcp"sv, "field"sv, "sock"sv, "private Socket sock; //Field offset: 0x40"sv, ""sv, 5, 64},
     {"ExitGames.Client.Photon.SocketTcp"sv, "field"sv, "syncer"sv, "private readonly object syncer; //Field offset: 0x48"sv, ""sv, 6, 72},
     {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "SocketTcp"sv, "public SocketTcp(PeerBase npeer) { }"sv, ""sv, 8, -1},
-    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Connect"sv, "public virtual bool Connect() { }"sv, ""sv, 10, -1},
-    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Disconnect"sv, "public virtual bool Disconnect() { }"sv, ""sv, 12, -1},
-    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 14, -1},
+    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Connect"sv, "public override bool Connect() { }"sv, ""sv, 10, -1},
+    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Disconnect"sv, "public override bool Disconnect() { }"sv, ""sv, 12, -1},
+    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 14, -1},
     {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "DnsAndConnect"sv, "public void DnsAndConnect() { }"sv, ""sv, 16, -1},
-    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Receive"sv, "public virtual PhotonSocketError Receive(out Byte[] data) { }"sv, ""sv, 18, -1},
+    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Receive"sv, "public override PhotonSocketError Receive(out byte[] data) { }"sv, ""sv, 18, -1},
     {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "ReceiveLoop"sv, "public void ReceiveLoop() { }"sv, ""sv, 20, -1},
-    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Send"sv, "public virtual PhotonSocketError Send(Byte[] data, int length) { }"sv, ""sv, 22, -1},
+    {"ExitGames.Client.Photon.SocketTcp"sv, "method"sv, "Send"sv, "public override PhotonSocketError Send(byte[] data, int length) { }"sv, ""sv, 22, -1},
 }};
 }

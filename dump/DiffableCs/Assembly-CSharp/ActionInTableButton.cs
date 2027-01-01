@@ -6,13 +6,13 @@ public sealed class ActionInTableButton : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<GameObject, Boolean> <>9__49_0; //Field offset: 0x8
+		public static Action<GameObject, bool> <>9__49_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 业东丐上且万丑丕丐(GameObject frame, bool active) { }
+		internal void 丛丐一丅丒丙丄世丐(GameObject frame, bool active) { }
 
 	}
 
@@ -25,20 +25,20 @@ public sealed class ActionInTableButton : MonoBehaviour
 	public GameObject check; //Field offset: 0x40
 	public UILabel namesPlayers; //Field offset: 0x48
 	public Vector3 defaultNameLabelPos; //Field offset: 0x50
-	private int 丛世丞东丙丟丐丗七; //Field offset: 0x5C
+	private int 丑丅丛一且丁一专丞; //Field offset: 0x5C
 	public UILabel scorePlayers; //Field offset: 0x60
 	public UILabel countKillsPlayers; //Field offset: 0x68
 	public UILabel countDeathPlayers; //Field offset: 0x70
 	public UILabel placeLabel; //Field offset: 0x78
-	private Vector3 不丟七七丛东丝丛七; //Field offset: 0x80
-	private Vector3 上丁一丙丘丌丏丒不; //Field offset: 0x8C
-	private Vector3 丛丛不东丐丝一丝三; //Field offset: 0x98
+	private Vector3 世七丞丁丗丑业丁丅; //Field offset: 0x80
+	private Vector3 丐三万丕丞丙丗七丒; //Field offset: 0x8C
+	private Vector3 且丒丈下丐丌丝万丌; //Field offset: 0x98
 	public UILabel distanceScore; //Field offset: 0xA8
 	public UILabel timeScore; //Field offset: 0xB0
 	public UITexture clanTexture; //Field offset: 0xB8
 	public string pixelbookID; //Field offset: 0xC0
 	public string nickPlayer; //Field offset: 0xC8
-	internal bool 丞丅下东专世丌丑上; //Field offset: 0xD0
+	internal bool 丏丑丝三且世丑与丌; //Field offset: 0xD0
 	[SerializeField]
 	internal NetworkStartTableNGUIController networkStartTableNGUIController; //Field offset: 0xD8
 	public bool isMine; //Field offset: 0xE0
@@ -54,7 +54,7 @@ public sealed class ActionInTableButton : MonoBehaviour
 	public GameObject[] tournamentFrames; //Field offset: 0x120
 	[SerializeField]
 	private UITexture _avatarTexture; //Field offset: 0x128
-	private readonly 业丘且丘上丞专专丄 丆丅丄丂七与丏万丑; //Field offset: 0x130
+	private readonly 丘丆丏丘丌东丟丆丛 东万三丞丌与世丒丒; //Field offset: 0x130
 	[Space(10)]
 	public MeshRenderer playerPreviewRenderer; //Field offset: 0x138
 	public UITexture revengeCheckmark; //Field offset: 0x140
@@ -63,8 +63,8 @@ public sealed class ActionInTableButton : MonoBehaviour
 	public bool initialized; //Field offset: 0x158
 	[SerializeField]
 	private UIButton reportButton; //Field offset: 0x160
-	private bool 丁丛七下东下丙丆丁; //Field offset: 0x168
-	private bool 丕丞丅丁丕丙且丅丛; //Field offset: 0x169
+	private bool 上不七丟丆丏丁丒三; //Field offset: 0x168
+	private bool 丘丗丌且下丒丌丟丘; //Field offset: 0x169
 
 	public ActionInTableButton() { }
 
@@ -74,9 +74,9 @@ public sealed class ActionInTableButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetPlace(int 丅东下七世丛丞万七) { }
+	public void SetPlace(int 万七丆丛丅世且万不) { }
 
-	public void ShowPlaceAndPlus(bool 丒丂丐丘丂三丅丐丕) { }
+	public void ShowPlaceAndPlus(bool 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
@@ -84,18 +84,18 @@ public sealed class ActionInTableButton : MonoBehaviour
 
 	public void UpdateAddState() { }
 
-	public void UpdateState(bool 世丙丑丆丅丌万丟下, bool 丘丑丕上丅且丞丘丌 = false, bool 丆业丘与万下专万丗 = false, int 专七不七丄丂丛丄丞 = 0, string 不专丆万丅丂丌三丏 = "", string 丛丗丁丙丈一业一丈 = "", string 丘丗丕丌七丂丑丂与 = "", string 万丂丅丈世丏业丌东 = "", int 世与不七丅丑丌与丞 = 1, Texture 三丐丞下丒下与丑丒 = null, string 丑丛丐一丛不丒丅下 = "", bool 专丘丘与丆下三下业 = false, Texture 万丈丈东丄丒世专世 = null, bool 万丘与一丛丆世丒下 = false, bool 丅一丒丛万三丝上丁 = false, bool 且与丄世万专丕万丅 = false, 丁丄丆丙丑下上丈三 东丝世与丌丂万下丅 = 0, bool 丒与世丟一东上丗东 = false, bool 丒丐丈丕丁丈与丁丌 = false, int 东丟三与丛丝丒三丁 = 0) { }
+	public void UpdateState(bool 丗丗七丕万丗丄丞丂, bool 三丟上丌上专丝丗不 = false, bool 下丐丞丗一丛且丑丈 = false, int 丛丅丕丝丞丑一丈丛 = 0, string 丌与丈下丝丗业丆丂 = "", string 丐世丑丈一东丗业七 = "", string 丏丛丌丆丛丟丗丅丌 = "", string 丘上丏一万丆且丐世 = "", int 丆且万一丛丛丏一丞 = 1, Texture 东且丐丆不丞丗丁丕 = null, string 下业丗丂丈三丅丆丁 = "", bool 七且丛业丝丏丑丘丒 = false, Texture 世丈丟丞丗上与丐丗 = null, bool 丝丑上丄上三丗万下 = false, bool 万丌丗东丑丙丅丒丂 = false, bool 业七丐丒丘丘丝丕丂 = false, 丅丈丏业专丑丕业丙 丄下下世专东丈丂丗 = 0, bool 丑业七丆不丝东世业 = false, bool 一丈丂七丘丌丗丗万 = false, int 与业专丝丟丅丆丆丘 = 0) { }
 
-	private void 丅业丂上七丁东丞世(string 丝丑七丌万丁丆七丏) { }
+	private void 丄丙一与下丛丝下业(bool 一丈丂七丘丌丗丗万, int 丛丅丕丝丞丑一丈丛) { }
 
-	private bool 丐丙丐七丑上丙丐丙() { }
+	private bool 丏专丞丝上丞业专丕() { }
 
-	private void 丒丙丝上世丟丙丏丑() { }
+	private void 专一丞且丏世世丗丝(string 专业丙东丑七万且丕) { }
 
-	private void 且丒东不专丗世业一(bool 丒丐丈丕丁丈与丁丌, int 专七不七丄丂丛丄丞) { }
+	private void 丗不专业丑丝世丏丅(Texture 世丈丟丞丗上与丐丗) { }
 
-	private void 东丑丒丕丏丟丑丌丆() { }
+	private void 世业丁丝丝丒业丝丈() { }
 
-	private void 丞丞丑丙七丘丌丌丐(Texture 万丈丈东丄丒世专世) { }
+	private void 丝丐丙丆丁业丗丟世() { }
 
 }

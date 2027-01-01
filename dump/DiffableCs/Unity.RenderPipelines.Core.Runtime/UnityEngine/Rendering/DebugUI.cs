@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public class DebugUI
 {
-	internal class BitField : EnumField<Enum>
+	public class BitField
 	{
 		private Type m_EnumType; //Field offset: 0x78
 
@@ -20,14 +20,14 @@ public class DebugUI
 
 	}
 
-	internal class BoolField : Field<Boolean>
+	public class BoolField
 	{
 
 		public BoolField() { }
 
 	}
 
-	internal class Button : Widget
+	public class Button : Widget
 	{
 		[CompilerGenerated]
 		private Action <action>k__BackingField; //Field offset: 0x50
@@ -50,14 +50,14 @@ public class DebugUI
 
 	}
 
-	internal class CameraSelector : ObjectPopupField
+	public class CameraSelector : ObjectPopupField
 	{
 		private Camera[] m_CamerasArray; //Field offset: 0x70
 		private List<Camera> m_Cameras; //Field offset: 0x78
 
 		private IEnumerable<Camera> cameras
 		{
-			private get { } //Length: 434
+			 get { } //Length: 434
 		}
 
 		public CameraSelector() { }
@@ -69,7 +69,7 @@ public class DebugUI
 
 	}
 
-	internal class ColorField : Field<Color>
+	public class ColorField
 	{
 		public bool hdr; //Field offset: 0x68
 		public bool showAlpha; //Field offset: 0x69
@@ -80,17 +80,17 @@ public class DebugUI
 
 		public ColorField() { }
 
-		public virtual Color ValidateValue(Color value) { }
+		public override Color ValidateValue(Color value) { }
 
 	}
 
-	internal class Container : Widget, IContainer
+	public class Container : Widget, IContainer
 	{
 		private const string k_IDToken; //Field offset: 0x0
 		[CompilerGenerated]
 		private ObservableList<Widget> <children>k__BackingField; //Field offset: 0x50
 
-		public private override ObservableList<Widget> children
+		public ObservableList<Widget> children
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -100,10 +100,10 @@ public class DebugUI
 
 		internal bool hideDisplayName
 		{
-			internal get { } //Length: 94
+			 get { } //Length: 94
 		}
 
-		public internal virtual Panel panel
+		public override Panel panel
 		{
 			 get { } //Length: 5
 			internal set { } //Length: 214
@@ -115,35 +115,35 @@ public class DebugUI
 
 		public Container(string displayName, ObservableList<Widget> children) { }
 
-		internal virtual void GenerateQueryPath() { }
+		internal override void GenerateQueryPath() { }
 
 		[CompilerGenerated]
-		public override ObservableList<Widget> get_children() { }
+		public ObservableList<Widget> get_children() { }
 
 		internal bool get_hideDisplayName() { }
 
-		public virtual Panel get_panel() { }
+		public override Panel get_panel() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
-		protected override void OnItemAdded(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
+		protected virtual void OnItemAdded(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
 
-		protected override void OnItemRemoved(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
+		protected virtual void OnItemRemoved(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
 
 		[CompilerGenerated]
 		private void set_children(ObservableList<Widget> value) { }
 
-		internal virtual void set_panel(Panel value) { }
+		internal override void set_panel(Panel value) { }
 
 	}
 
-	internal class EnumField : EnumField<Int32>
+	public class EnumField
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<GUIContent, String> <>9__17_0; //Field offset: 0x8
+			public static Func<GUIContent, string> <>9__17_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -153,12 +153,12 @@ public class DebugUI
 
 		}
 
-		internal Int32[] quickSeparators; //Field offset: 0x78
-		private Int32[] m_Indexes; //Field offset: 0x80
+		internal int[] quickSeparators; //Field offset: 0x78
+		private int[] m_Indexes; //Field offset: 0x80
 		[CompilerGenerated]
-		private Func<Int32> <getIndex>k__BackingField; //Field offset: 0x88
+		private Func<int> <getIndex>k__BackingField; //Field offset: 0x88
 		[CompilerGenerated]
-		private Action<Int32> <setIndex>k__BackingField; //Field offset: 0x90
+		private Action<int> <setIndex>k__BackingField; //Field offset: 0x90
 
 		public Type autoEnum
 		{
@@ -171,7 +171,7 @@ public class DebugUI
 			 set { } //Length: 40
 		}
 
-		public Func<Int32> getIndex
+		public Func<int> getIndex
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -179,12 +179,12 @@ public class DebugUI
 			 set { } //Length: 19
 		}
 
-		internal Int32[] indexes
+		internal int[] indexes
 		{
-			internal get { } //Length: 134
+			 get { } //Length: 134
 		}
 
-		public Action<Int32> setIndex
+		public Action<int> setIndex
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -197,12 +197,12 @@ public class DebugUI
 		public int get_currentIndex() { }
 
 		[CompilerGenerated]
-		public Func<Int32> get_getIndex() { }
+		public Func<int> get_getIndex() { }
 
-		internal Int32[] get_indexes() { }
+		internal int[] get_indexes() { }
 
 		[CompilerGenerated]
-		public Action<Int32> get_setIndex() { }
+		public Action<int> get_setIndex() { }
 
 		internal void InitQuickSeparators() { }
 
@@ -211,22 +211,22 @@ public class DebugUI
 		public void set_currentIndex(int value) { }
 
 		[CompilerGenerated]
-		public void set_getIndex(Func<Int32> value) { }
+		public void set_getIndex(Func<int> value) { }
 
 		[CompilerGenerated]
-		public void set_setIndex(Action<Int32> value) { }
+		public void set_setIndex(Action<int> value) { }
 
-		public virtual void SetValue(int value) { }
+		public override void SetValue(int value) { }
 
 	}
 
-	internal abstract class EnumField : Field<T>
+	public abstract class EnumField`1
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c<T> <>9; //Field offset: 0x0
-			public static Func<FieldInfo, Boolean> <>9__6_0; //Field offset: 0x0
+			public static Func<FieldInfo, bool> <>9__6_0; //Field offset: 0x0
 
 			private static <>c() { }
 
@@ -237,10 +237,10 @@ public class DebugUI
 		}
 
 		private static Regex s_NicifyRegEx; //Field offset: 0x0
-		private Int32[] m_EnumValues; //Field offset: 0x0
+		private int[] m_EnumValues; //Field offset: 0x0
 		public GUIContent[] enumNames; //Field offset: 0x0
 
-		public Int32[] enumValues
+		public int[] enumValues
 		{
 			 get { } //Length: 5
 			 set { } //Length: 363
@@ -252,19 +252,19 @@ public class DebugUI
 
 		protected void AutoFillFromType(Type enumType) { }
 
-		public Int32[] get_enumValues() { }
+		public int[] get_enumValues() { }
 
-		public void set_enumValues(Int32[] value) { }
+		public void set_enumValues(int[] value) { }
 
 	}
 
-	internal abstract class Field : Widget, IValueField
+	public abstract class Field`1 : Widget, IValueField
 	{
 		[CompilerGenerated]
 		private Func<T> <getter>k__BackingField; //Field offset: 0x0
 		[CompilerGenerated]
 		private Action<T> <setter>k__BackingField; //Field offset: 0x0
-		public Action<Field`1<T>, T> onValueChanged; //Field offset: 0x0
+		public Action<Field<T>, T> onValueChanged; //Field offset: 0x0
 
 		public Func<T> getter
 		{
@@ -298,20 +298,20 @@ public class DebugUI
 		[CompilerGenerated]
 		public void set_setter(Action<T> value) { }
 
-		public override void SetValue(object value) { }
+		public void SetValue(object value) { }
 
-		public override void SetValue(T value) { }
+		public virtual void SetValue(T value) { }
 
-		private override object UnityEngine.Rendering.DebugUI.IValueField.GetValue() { }
+		private object UnityEngine.Rendering.DebugUI.IValueField.GetValue() { }
 
-		private override object UnityEngine.Rendering.DebugUI.IValueField.ValidateValue(object value) { }
+		private object UnityEngine.Rendering.DebugUI.IValueField.ValidateValue(object value) { }
 
-		public override T ValidateValue(T value) { }
+		public virtual T ValidateValue(T value) { }
 
 	}
 
 	[Flags]
-	internal enum Flags : int
+	public enum Flags
 	{
 		None = 0,
 		EditorOnly = 2,
@@ -320,23 +320,23 @@ public class DebugUI
 		FrequentlyUsed = 16,
 	}
 
-	internal class FloatField : Field<Single>
+	public class FloatField
 	{
-		public Func<Single> min; //Field offset: 0x68
-		public Func<Single> max; //Field offset: 0x70
+		public Func<float> min; //Field offset: 0x68
+		public Func<float> max; //Field offset: 0x70
 		public float incStep; //Field offset: 0x78
 		public float incStepMult; //Field offset: 0x7C
 		public int decimals; //Field offset: 0x80
 
 		public FloatField() { }
 
-		public virtual float ValidateValue(float value) { }
+		public override float ValidateValue(float value) { }
 
 	}
 
-	internal class Foldout : Container, IValueField
+	public class Foldout : Container, IValueField
 	{
-		internal struct ContextMenuItem
+		public struct ContextMenuItem
 		{
 			public string displayName; //Field offset: 0x0
 			public Action action; //Field offset: 0x8
@@ -350,17 +350,17 @@ public class DebugUI
 		[CompilerGenerated]
 		private string <documentationUrl>k__BackingField; //Field offset: 0x68
 		private bool m_Dirty; //Field offset: 0x70
-		private String[] m_ColumnLabels; //Field offset: 0x78
-		private String[] m_ColumnTooltips; //Field offset: 0x80
+		private string[] m_ColumnLabels; //Field offset: 0x78
+		private string[] m_ColumnTooltips; //Field offset: 0x80
 		private List<GUIContent> m_RowContents; //Field offset: 0x88
 
-		public String[] columnLabels
+		public string[] columnLabels
 		{
 			 get { } //Length: 5
 			 set { } //Length: 32
 		}
 
-		public String[] columnTooltips
+		public string[] columnTooltips
 		{
 			 get { } //Length: 8
 			 set { } //Length: 35
@@ -389,16 +389,16 @@ public class DebugUI
 
 		internal List<GUIContent> rowContents
 		{
-			internal get { } //Length: 692
+			 get { } //Length: 692
 		}
 
-		public Foldout(string displayName, ObservableList<Widget> children, String[] columnLabels = null, String[] columnTooltips = null) { }
+		public Foldout(string displayName, ObservableList<Widget> children, string[] columnLabels = null, string[] columnTooltips = null) { }
 
 		public Foldout() { }
 
-		public String[] get_columnLabels() { }
+		public string[] get_columnLabels() { }
 
-		public String[] get_columnTooltips() { }
+		public string[] get_columnTooltips() { }
 
 		[CompilerGenerated]
 		public string get_documentationUrl() { }
@@ -412,9 +412,9 @@ public class DebugUI
 
 		public bool GetValue() { }
 
-		public void set_columnLabels(String[] value) { }
+		public void set_columnLabels(string[] value) { }
 
-		public void set_columnTooltips(String[] value) { }
+		public void set_columnTooltips(string[] value) { }
 
 		[CompilerGenerated]
 		public void set_documentationUrl(string value) { }
@@ -422,34 +422,34 @@ public class DebugUI
 		[CompilerGenerated]
 		public void set_opened(bool value) { }
 
-		public override void SetValue(object value) { }
+		public void SetValue(object value) { }
 
 		public void SetValue(bool value) { }
 
-		private override object UnityEngine.Rendering.DebugUI.IValueField.GetValue() { }
+		private object UnityEngine.Rendering.DebugUI.IValueField.GetValue() { }
 
-		public override object ValidateValue(object value) { }
+		public object ValidateValue(object value) { }
 
 	}
 
-	internal class HBox : Container
+	public class HBox : Container
 	{
 
 		public HBox() { }
 
 	}
 
-	internal class HistoryBoolField : BoolField
+	public class HistoryBoolField : BoolField
 	{
 		[CompilerGenerated]
-		private Func<Boolean>[] <historyGetter>k__BackingField; //Field offset: 0x68
+		private Func<bool>[] <historyGetter>k__BackingField; //Field offset: 0x68
 
 		public int historyDepth
 		{
 			 get { } //Length: 14
 		}
 
-		public Func<Boolean>[] historyGetter
+		public Func<bool>[] historyGetter
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -462,26 +462,26 @@ public class DebugUI
 		public int get_historyDepth() { }
 
 		[CompilerGenerated]
-		public Func<Boolean>[] get_historyGetter() { }
+		public Func<bool>[] get_historyGetter() { }
 
 		public bool GetHistoryValue(int historyIndex) { }
 
 		[CompilerGenerated]
-		public void set_historyGetter(Func<Boolean>[] value) { }
+		public void set_historyGetter(Func<bool>[] value) { }
 
 	}
 
-	internal class HistoryEnumField : EnumField
+	public class HistoryEnumField : EnumField
 	{
 		[CompilerGenerated]
-		private Func<Int32>[] <historyIndexGetter>k__BackingField; //Field offset: 0x98
+		private Func<int>[] <historyIndexGetter>k__BackingField; //Field offset: 0x98
 
 		public int historyDepth
 		{
 			 get { } //Length: 17
 		}
 
-		public Func<Int32>[] historyIndexGetter
+		public Func<int>[] historyIndexGetter
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -494,16 +494,16 @@ public class DebugUI
 		public int get_historyDepth() { }
 
 		[CompilerGenerated]
-		public Func<Int32>[] get_historyIndexGetter() { }
+		public Func<int>[] get_historyIndexGetter() { }
 
 		public int GetHistoryValue(int historyIndex) { }
 
 		[CompilerGenerated]
-		public void set_historyIndexGetter(Func<Int32>[] value) { }
+		public void set_historyIndexGetter(Func<int>[] value) { }
 
 	}
 
-	internal interface IContainer
+	public interface IContainer
 	{
 
 		public ObservableList<Widget> children
@@ -532,20 +532,20 @@ public class DebugUI
 
 	}
 
-	internal class IntField : Field<Int32>
+	public class IntField
 	{
-		public Func<Int32> min; //Field offset: 0x68
-		public Func<Int32> max; //Field offset: 0x70
+		public Func<int> min; //Field offset: 0x68
+		public Func<int> max; //Field offset: 0x70
 		public int incStep; //Field offset: 0x78
 		public int intStepMult; //Field offset: 0x7C
 
 		public IntField() { }
 
-		public virtual int ValidateValue(int value) { }
+		public override int ValidateValue(int value) { }
 
 	}
 
-	internal interface IValueField
+	public interface IValueField
 	{
 
 		public object GetValue() { }
@@ -557,20 +557,20 @@ public class DebugUI
 	}
 
 	[Obsolete("Mask field is not longer supported. Please use a BitField or implement your own Widget. #from(6000.2)")]
-	internal class MaskField : EnumField<UInt32>
+	public class MaskField
 	{
 
 		public MaskField() { }
 
-		public void Fill(String[] names) { }
+		public void Fill(string[] names) { }
 
-		public virtual void SetValue(uint value) { }
+		public override void SetValue(uint value) { }
 
 	}
 
-	internal class MessageBox : Widget
+	public class MessageBox : Widget
 	{
-		internal enum Style : int
+		public enum Style
 		{
 			Info = 0,
 			Warning = 1,
@@ -578,7 +578,7 @@ public class DebugUI
 		}
 
 		public Style style; //Field offset: 0x50
-		public Func<String> messageCallback; //Field offset: 0x58
+		public Func<string> messageCallback; //Field offset: 0x58
 
 		public string message
 		{
@@ -591,7 +591,7 @@ public class DebugUI
 
 	}
 
-	internal class ObjectField : Field<Object>
+	public class ObjectField
 	{
 		public Type type; //Field offset: 0x68
 
@@ -599,7 +599,7 @@ public class DebugUI
 
 	}
 
-	internal class ObjectListField : Field<Object[]>
+	public class ObjectListField
 	{
 		public Type type; //Field offset: 0x68
 
@@ -607,12 +607,12 @@ public class DebugUI
 
 	}
 
-	internal class ObjectPopupField : Field<Object>
+	public class ObjectPopupField
 	{
 		[CompilerGenerated]
-		private Func<IEnumerable`1<Object>> <getObjects>k__BackingField; //Field offset: 0x68
+		private Func<IEnumerable<Object>> <getObjects>k__BackingField; //Field offset: 0x68
 
-		public Func<IEnumerable`1<Object>> getObjects
+		public Func<IEnumerable<Object>> getObjects
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -623,14 +623,14 @@ public class DebugUI
 		public ObjectPopupField() { }
 
 		[CompilerGenerated]
-		public Func<IEnumerable`1<Object>> get_getObjects() { }
+		public Func<IEnumerable<Object>> get_getObjects() { }
 
 		[CompilerGenerated]
-		public void set_getObjects(Func<IEnumerable`1<Object>> value) { }
+		public void set_getObjects(Func<IEnumerable<Object>> value) { }
 
 	}
 
-	internal class Panel : IContainer, IComparable<Panel>
+	public class Panel : IContainer, IComparable<Panel>
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -668,7 +668,7 @@ public class DebugUI
 			 remove { } //Length: 172
 		}
 
-		public private override ObservableList<Widget> children
+		public ObservableList<Widget> children
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -676,7 +676,7 @@ public class DebugUI
 			private set { } //Length: 13
 		}
 
-		public override string displayName
+		public string displayName
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -720,7 +720,7 @@ public class DebugUI
 			 get { } //Length: 8
 		}
 
-		public override string queryPath
+		public string queryPath
 		{
 			 get { } //Length: 5
 		}
@@ -731,10 +731,10 @@ public class DebugUI
 		public void add_onSetDirty(Action<Panel> value) { }
 
 		[CompilerGenerated]
-		public override ObservableList<Widget> get_children() { }
+		public ObservableList<Widget> get_children() { }
 
 		[CompilerGenerated]
-		public override string get_displayName() { }
+		public string get_displayName() { }
 
 		public bool get_editorForceUpdate() { }
 
@@ -750,13 +750,13 @@ public class DebugUI
 
 		public bool get_isRuntimeOnly() { }
 
-		public override string get_queryPath() { }
+		public string get_queryPath() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
-		protected override void OnItemAdded(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
+		protected virtual void OnItemAdded(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
 
-		protected override void OnItemRemoved(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
+		protected virtual void OnItemRemoved(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
 
 		[CompilerGenerated]
 		public void remove_onSetDirty(Action<Panel> value) { }
@@ -765,7 +765,7 @@ public class DebugUI
 		private void set_children(ObservableList<Widget> value) { }
 
 		[CompilerGenerated]
-		public override void set_displayName(string value) { }
+		public void set_displayName(string value) { }
 
 		[CompilerGenerated]
 		public void set_flags(Flags value) { }
@@ -775,11 +775,11 @@ public class DebugUI
 
 		public void SetDirty() { }
 
-		private override int System.IComparable<UnityEngine.Rendering.DebugUI.Panel>.CompareTo(Panel other) { }
+		private int System.IComparable<UnityEngine.Rendering.DebugUI.Panel>.CompareTo(Panel other) { }
 
 	}
 
-	internal class ProgressBarValue : Value
+	public class ProgressBarValue : Value
 	{
 		public float min; //Field offset: 0x68
 		public float max; //Field offset: 0x6C
@@ -789,11 +789,11 @@ public class DebugUI
 		[CompilerGenerated]
 		internal static float <FormatString>g__Remap01|2_0(float v, float x0, float y0) { }
 
-		public virtual string FormatString(object value) { }
+		public override string FormatString(object value) { }
 
 	}
 
-	internal class RenderingLayerField : Field<RenderingLayerMask>, IContainer
+	public class RenderingLayerField : IContainer
 	{
 		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
@@ -810,20 +810,20 @@ public class DebugUI
 		}
 
 		private static readonly NameAndTooltip s_RenderingLayerColors; //Field offset: 0x0
-		private String[] m_RenderingLayersNames; //Field offset: 0x68
+		private string[] m_RenderingLayersNames; //Field offset: 0x68
 		private int m_DefinedRenderingLayersCount; //Field offset: 0x70
 		private ObservableList<Widget> m_RenderingLayersColors; //Field offset: 0x78
 		[CompilerGenerated]
-		private Func<Int32, Vector4> <getRenderingLayerColor>k__BackingField; //Field offset: 0x80
+		private Func<int, Vector4> <getRenderingLayerColor>k__BackingField; //Field offset: 0x80
 		[CompilerGenerated]
-		private Action<Vector4, Int32> <setRenderingLayerColor>k__BackingField; //Field offset: 0x88
+		private Action<Vector4, int> <setRenderingLayerColor>k__BackingField; //Field offset: 0x88
 
-		public override ObservableList<Widget> children
+		public ObservableList<Widget> children
 		{
 			 get { } //Length: 101
 		}
 
-		public Func<Int32, Vector4> getRenderingLayerColor
+		public Func<int, Vector4> getRenderingLayerColor
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -833,15 +833,15 @@ public class DebugUI
 
 		private int maxRenderingLayerCount
 		{
-			private get { } //Length: 64
+			 get { } //Length: 64
 		}
 
-		public String[] renderingLayersNames
+		public string[] renderingLayersNames
 		{
 			 get { } //Length: 101
 		}
 
-		public Action<Vector4, Int32> setRenderingLayerColor
+		public Action<Vector4, int> setRenderingLayerColor
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -853,37 +853,37 @@ public class DebugUI
 
 		public RenderingLayerField() { }
 
-		internal virtual void GenerateQueryPath() { }
+		internal override void GenerateQueryPath() { }
 
-		public override ObservableList<Widget> get_children() { }
+		public ObservableList<Widget> get_children() { }
 
 		[CompilerGenerated]
-		public Func<Int32, Vector4> get_getRenderingLayerColor() { }
+		public Func<int, Vector4> get_getRenderingLayerColor() { }
 
 		private int get_maxRenderingLayerCount() { }
 
-		public String[] get_renderingLayersNames() { }
+		public string[] get_renderingLayersNames() { }
 
 		[CompilerGenerated]
-		public Action<Vector4, Int32> get_setRenderingLayerColor() { }
+		public Action<Vector4, int> get_setRenderingLayerColor() { }
 
 		private void Resize() { }
 
 		[CompilerGenerated]
-		public void set_getRenderingLayerColor(Func<Int32, Vector4> value) { }
+		public void set_getRenderingLayerColor(Func<int, Vector4> value) { }
 
 		[CompilerGenerated]
-		public void set_setRenderingLayerColor(Action<Vector4, Int32> value) { }
+		public void set_setRenderingLayerColor(Action<Vector4, int> value) { }
 
 	}
 
-	internal class RuntimeDebugShadersMessageBox : MessageBox
+	public class RuntimeDebugShadersMessageBox : MessageBox
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<Boolean> <>9__0_0; //Field offset: 0x8
+			public static Func<bool> <>9__0_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -898,9 +898,9 @@ public class DebugUI
 
 	}
 
-	internal class Table : Container
+	public class Table : Container
 	{
-		internal class Row : Foldout
+		public class Row : Foldout
 		{
 
 			public Row() { }
@@ -909,9 +909,9 @@ public class DebugUI
 
 		private static GUIStyle columnHeaderStyle; //Field offset: 0x0
 		public bool isReadOnly; //Field offset: 0x58
-		private Boolean[] m_Header; //Field offset: 0x60
+		private bool[] m_Header; //Field offset: 0x60
 
-		public Boolean[] VisibleColumns
+		public bool[] VisibleColumns
 		{
 			 get { } //Length: 653
 		}
@@ -920,39 +920,39 @@ public class DebugUI
 
 		public Table() { }
 
-		public Boolean[] get_VisibleColumns() { }
+		public bool[] get_VisibleColumns() { }
 
 		public bool GetColumnVisibility(int index) { }
 
-		protected virtual void OnItemAdded(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
+		protected override void OnItemAdded(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
 
-		protected virtual void OnItemRemoved(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
+		protected override void OnItemRemoved(ObservableList<Widget> sender, ListChangedEventArgs<Widget> e) { }
 
 		public void SetColumnVisibility(int index, bool visible) { }
 
 	}
 
-	internal class UIntField : Field<UInt32>
+	public class UIntField
 	{
-		public Func<UInt32> min; //Field offset: 0x68
-		public Func<UInt32> max; //Field offset: 0x70
+		public Func<uint> min; //Field offset: 0x68
+		public Func<uint> max; //Field offset: 0x70
 		public uint incStep; //Field offset: 0x78
 		public uint intStepMult; //Field offset: 0x7C
 
 		public UIntField() { }
 
-		public virtual uint ValidateValue(uint value) { }
+		public override uint ValidateValue(uint value) { }
 
 	}
 
-	internal class Value : Widget
+	public class Value : Widget
 	{
 		[CompilerGenerated]
-		private Func<Object> <getter>k__BackingField; //Field offset: 0x50
+		private Func<object> <getter>k__BackingField; //Field offset: 0x50
 		public float refreshRate; //Field offset: 0x58
 		public string formatString; //Field offset: 0x60
 
-		public Func<Object> getter
+		public Func<object> getter
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -962,19 +962,19 @@ public class DebugUI
 
 		public Value() { }
 
-		public override string FormatString(object value) { }
+		public virtual string FormatString(object value) { }
 
 		[CompilerGenerated]
-		public Func<Object> get_getter() { }
+		public Func<object> get_getter() { }
 
-		public override object GetValue() { }
+		public virtual object GetValue() { }
 
 		[CompilerGenerated]
-		public void set_getter(Func<Object> value) { }
+		public void set_getter(Func<object> value) { }
 
 	}
 
-	internal class ValueTuple : Widget
+	public class ValueTuple : Widget
 	{
 		public Value[] values; //Field offset: 0x50
 		public int pinnedElementIndex; //Field offset: 0x58
@@ -997,14 +997,14 @@ public class DebugUI
 
 	}
 
-	internal class VBox : Container
+	public class VBox : Container
 	{
 
 		public VBox() { }
 
 	}
 
-	internal class Vector2Field : Field<Vector2>
+	public class Vector2Field
 	{
 		public float incStep; //Field offset: 0x68
 		public float incStepMult; //Field offset: 0x6C
@@ -1014,7 +1014,7 @@ public class DebugUI
 
 	}
 
-	internal class Vector3Field : Field<Vector3>
+	public class Vector3Field
 	{
 		public float incStep; //Field offset: 0x68
 		public float incStepMult; //Field offset: 0x6C
@@ -1024,7 +1024,7 @@ public class DebugUI
 
 	}
 
-	internal class Vector4Field : Field<Vector4>
+	public class Vector4Field
 	{
 		public float incStep; //Field offset: 0x68
 		public float incStepMult; //Field offset: 0x6C
@@ -1034,9 +1034,9 @@ public class DebugUI
 
 	}
 
-	internal abstract class Widget
+	public abstract class Widget
 	{
-		internal struct NameAndTooltip
+		public struct NameAndTooltip
 		{
 			public string name; //Field offset: 0x0
 			public string tooltip; //Field offset: 0x8
@@ -1055,9 +1055,9 @@ public class DebugUI
 		private string <tooltip>k__BackingField; //Field offset: 0x38
 		[CompilerGenerated]
 		private string <queryPath>k__BackingField; //Field offset: 0x40
-		public Func<Boolean> isHiddenCallback; //Field offset: 0x48
+		public Func<bool> isHiddenCallback; //Field offset: 0x48
 
-		public override string displayName
+		public string displayName
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -1106,19 +1106,19 @@ public class DebugUI
 			 set { } //Length: 4
 		}
 
-		public internal override Panel panel
+		public virtual Panel panel
 		{
 			 get { } //Length: 5
 			internal set { } //Length: 13
 		}
 
-		public internal override IContainer parent
+		public virtual IContainer parent
 		{
 			 get { } //Length: 5
 			internal set { } //Length: 13
 		}
 
-		public private override string queryPath
+		public string queryPath
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -1136,10 +1136,10 @@ public class DebugUI
 
 		protected Widget() { }
 
-		internal override void GenerateQueryPath() { }
+		internal virtual void GenerateQueryPath() { }
 
 		[CompilerGenerated]
-		public override string get_displayName() { }
+		public string get_displayName() { }
 
 		[CompilerGenerated]
 		public Flags get_flags() { }
@@ -1155,20 +1155,20 @@ public class DebugUI
 		[CompilerGenerated]
 		public int get_order() { }
 
-		public override Panel get_panel() { }
+		public virtual Panel get_panel() { }
 
-		public override IContainer get_parent() { }
+		public virtual IContainer get_parent() { }
 
 		[CompilerGenerated]
-		public override string get_queryPath() { }
+		public string get_queryPath() { }
 
 		[CompilerGenerated]
 		public string get_tooltip() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		[CompilerGenerated]
-		public override void set_displayName(string value) { }
+		public void set_displayName(string value) { }
 
 		[CompilerGenerated]
 		public void set_flags(Flags value) { }
@@ -1178,9 +1178,9 @@ public class DebugUI
 		[CompilerGenerated]
 		public void set_order(int value) { }
 
-		internal override void set_panel(Panel value) { }
+		internal virtual void set_panel(Panel value) { }
 
-		internal override void set_parent(IContainer value) { }
+		internal virtual void set_parent(IContainer value) { }
 
 		[CompilerGenerated]
 		private void set_queryPath(string value) { }

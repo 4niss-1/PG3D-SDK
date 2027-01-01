@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_e8de824d259269c71df7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudDB/CloudDBZoneSnapshot`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"HuaweiMobileServices.CloudDB"sv, "class"sv, "CloudDBZoneSnapshot"sv, "public class CloudDBZoneSnapshot : CloudDBZoneSnapshot"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneSnapshot"sv, "method"sv, "CloudDBZoneSnapshot`1"sv, "public CloudDBZoneSnapshot`1(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneSnapshot"sv, "method"sv, "GetDeletedObjects"sv, "public CloudDBZoneObjectList<T> GetDeletedObjects() { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneSnapshot"sv, "method"sv, "GetSnapshotObjects"sv, "public CloudDBZoneObjectList<T> GetSnapshotObjects() { }"sv, ""sv, 10, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneSnapshot"sv, "method"sv, "GetUpsertedObjects"sv, "public CloudDBZoneObjectList<T> GetUpsertedObjects() { }"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.CloudDB"sv, "class"sv, "CloudDBZoneSnapshot`1"sv, "public class CloudDBZoneSnapshot`1 : CloudDBZoneSnapshot"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneSnapshot`1"sv, "method"sv, "CloudDBZoneSnapshot`1"sv, "public CloudDBZoneSnapshot`1(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneSnapshot`1"sv, "method"sv, "GetDeletedObjects"sv, "public CloudDBZoneObjectList<T> GetDeletedObjects() { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneSnapshot`1"sv, "method"sv, "GetSnapshotObjects"sv, "public CloudDBZoneObjectList<T> GetSnapshotObjects() { }"sv, ""sv, 10, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneSnapshot`1"sv, "method"sv, "GetUpsertedObjects"sv, "public CloudDBZoneObjectList<T> GetUpsertedObjects() { }"sv, ""sv, 12, -1},
 }};
 }

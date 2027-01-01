@@ -1,7 +1,7 @@
 namespace Mono;
 
 [Flags]
-internal enum CertificateImportFlags : int
+internal enum CertificateImportFlags
 {
 	None = 0,
 	DisableNativeBackend = 1,

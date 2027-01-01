@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EGCResults : int
+public enum EGCResults
 {
 	k_EGCResultOK = 0,
 	k_EGCResultNoMessage = 1,

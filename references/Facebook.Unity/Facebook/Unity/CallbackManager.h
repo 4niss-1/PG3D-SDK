@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/CallbackManager.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Facebook.Unity"sv, "class"sv, "CallbackManager"sv, "internal class CallbackManager"sv, ""sv, 3, -1},
-    {"Facebook.Unity.CallbackManager"sv, "field"sv, "facebookDelegates"sv, "private IDictionary<String, Object> facebookDelegates; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Facebook.Unity.CallbackManager"sv, "field"sv, "facebookDelegates"sv, "private IDictionary<string, object> facebookDelegates; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Facebook.Unity.CallbackManager"sv, "field"sv, "nextAsyncId"sv, "private int nextAsyncId; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Facebook.Unity.CallbackManager"sv, "method"sv, "CallbackManager"sv, "public CallbackManager() { }"sv, ""sv, 8, -1},
     {"Facebook.Unity.CallbackManager"sv, "method"sv, "AddFacebookDelegate"sv, "public string AddFacebookDelegate(FacebookDelegate<T> callback) { }"sv, ""sv, 10, -1},

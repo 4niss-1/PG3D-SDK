@@ -5,9 +5,9 @@ internal class AppRequestResult : ResultBase, IAppRequestResult, IResult
 	[CompilerGenerated]
 	private string <RequestID>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private IEnumerable<String> <To>k__BackingField; //Field offset: 0x58
+	private IEnumerable<string> <To>k__BackingField; //Field offset: 0x58
 
-	public private override string RequestID
+	public string RequestID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ internal class AppRequestResult : ResultBase, IAppRequestResult, IResult
 		private set { } //Length: 13
 	}
 
-	public private override IEnumerable<String> To
+	public IEnumerable<string> To
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,17 +26,17 @@ internal class AppRequestResult : ResultBase, IAppRequestResult, IResult
 	public AppRequestResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override string get_RequestID() { }
+	public string get_RequestID() { }
 
 	[CompilerGenerated]
-	public override IEnumerable<String> get_To() { }
+	public IEnumerable<string> get_To() { }
 
 	[CompilerGenerated]
 	private void set_RequestID(string value) { }
 
 	[CompilerGenerated]
-	private void set_To(IEnumerable<String> value) { }
+	private void set_To(IEnumerable<string> value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

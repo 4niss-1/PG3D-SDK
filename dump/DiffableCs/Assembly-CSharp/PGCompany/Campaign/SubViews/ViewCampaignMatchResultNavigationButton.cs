@@ -1,55 +1,55 @@
 namespace PGCompany.Campaign.SubViews;
 
-internal class ViewCampaignMatchResultNavigationButton : ViewComponent<东丄丕上丅丁丘丘丛>
+internal class ViewCampaignMatchResultNavigationButton
 {
 	[CompilerGenerated]
-	private sealed class 丛丌东丝专且丌且丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞上七七不与丞且世 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ViewCampaignMatchResultNavigationButton <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛丌东丝专且丌且丘(int <>1__state) { }
+		public 丞上七七不与丞且世(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[SerializeField]
-	private 丟万丐一一三三丌业 _direction; //Field offset: 0x30
+	private 丄世丕下丒丄丑丅丙 _direction; //Field offset: 0x30
 
 	public ViewCampaignMatchResultNavigationButton() { }
 
 	public void U_Click() { }
 
-	[IteratorStateMachine(typeof(丛丌东丝专且丌且丘))]
-	private IEnumerator 丌万下丙与且下丝丂() { }
+	[IteratorStateMachine(typeof(丞上七七不与丞且世))]
+	private IEnumerator 丌丟丐丛丛丕不与与() { }
 
-	protected virtual void 不万丐业丄丘丁不丝() { }
+	protected override void 且丄丞丑不下与丄三() { }
 
 }

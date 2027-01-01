@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Text.Json.Serialization.Converters"sv, "class"sv, "MemoryConverterFactory"sv, "internal sealed class MemoryConverterFactory : JsonConverterFactory"sv, "[RequiresDynamicCode(\"JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.\")]"sv, 4, -1},
     {"System.Text.Json.Serialization.Converters.MemoryConverterFactory"sv, "method"sv, "MemoryConverterFactory"sv, "public MemoryConverterFactory() { }"sv, ""sv, 7, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverterFactory"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type typeToConvert) { }"sv, ""sv, 9, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverterFactory"sv, "method"sv, "CreateConverter"sv, "public virtual JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverterFactory"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type typeToConvert) { }"sv, ""sv, 9, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverterFactory"sv, "method"sv, "CreateConverter"sv, "public override JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }"sv, ""sv, 11, -1},
 }};
 }

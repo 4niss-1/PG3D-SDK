@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class LinkedPool
+internal class LinkedPool`1
 {
 	private readonly Func<T> m_CreateFunc; //Field offset: 0x0
 	private readonly Action<T> m_ResetAction; //Field offset: 0x0
@@ -10,7 +10,7 @@ internal class LinkedPool
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private int <Count>k__BackingField; //Field offset: 0x0
 
-	public private int Count
+	public int Count
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

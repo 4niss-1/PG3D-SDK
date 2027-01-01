@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7217d13a193407f1704f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/WhitespaceHandling.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Xml"sv, "enum"sv, "WhitespaceHandling"sv, "public enum WhitespaceHandling : int"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "WhitespaceHandling"sv, "public enum WhitespaceHandling"sv, ""sv, 3, -1},
     {"System.Xml.WhitespaceHandling"sv, "enum_value"sv, "All"sv, "All = 0,"sv, ""sv, 5, -1},
     {"System.Xml.WhitespaceHandling"sv, "enum_value"sv, "Significant"sv, "Significant = 1,"sv, ""sv, 6, -1},
     {"System.Xml.WhitespaceHandling"sv, "enum_value"sv, "None"sv, "None = 2,"sv, ""sv, 7, -1},

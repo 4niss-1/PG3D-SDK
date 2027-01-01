@@ -20,8 +20,8 @@ internal class LifeCycleIntegration : ISdkIntegration
 
 	}
 
-	private static readonly Dictionary<String, String> ForegroundData; //Field offset: 0x0
-	private static readonly Dictionary<String, String> BackgroundData; //Field offset: 0x8
+	private static readonly Dictionary<string, string> ForegroundData; //Field offset: 0x0
+	private static readonly Dictionary<string, string> BackgroundData; //Field offset: 0x8
 	[Nullable(2)]
 	private IHub _hub; //Field offset: 0x10
 	private SentryUnityOptions _options; //Field offset: 0x18
@@ -34,6 +34,6 @@ internal class LifeCycleIntegration : ISdkIntegration
 
 	private void OnQuitting() { }
 
-	public override void Register(IHub hub, SentryOptions sentryOptions) { }
+	public void Register(IHub hub, SentryOptions sentryOptions) { }
 
 }

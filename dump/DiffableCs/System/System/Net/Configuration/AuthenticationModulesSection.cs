@@ -8,7 +8,7 @@ public sealed class AuthenticationModulesSection : ConfigurationSection
 		 get { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -17,10 +17,10 @@ public sealed class AuthenticationModulesSection : ConfigurationSection
 
 	public AuthenticationModuleElementCollection get_AuthenticationModules() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
-	protected virtual void InitializeDefault() { }
+	protected override void InitializeDefault() { }
 
-	protected virtual void PostDeserialize() { }
+	protected override void PostDeserialize() { }
 
 }

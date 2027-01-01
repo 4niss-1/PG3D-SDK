@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_47c8a0b96276f8bfbee6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Photon/StatusCode.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"ExitGames.Client.Photon"sv, "enum"sv, "StatusCode"sv, "public enum StatusCode : int"sv, ""sv, 3, -1},
+    {"ExitGames.Client.Photon"sv, "enum"sv, "StatusCode"sv, "public enum StatusCode"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.StatusCode"sv, "enum_value"sv, "Connect"sv, "Connect = 1024,"sv, ""sv, 5, -1},
     {"ExitGames.Client.Photon.StatusCode"sv, "enum_value"sv, "Disconnect"sv, "Disconnect = 1025,"sv, ""sv, 6, -1},
     {"ExitGames.Client.Photon.StatusCode"sv, "enum_value"sv, "Exception"sv, "Exception = 1026,"sv, ""sv, 7, -1},

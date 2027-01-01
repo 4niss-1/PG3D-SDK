@@ -5,40 +5,40 @@ namespace Unity.Collections;
 [DefaultMember("Item")]
 [NativeContainer]
 [NativeContainerSupportsMinMaxWriteRestriction]
-public struct NativeSlice : IEnumerable<T>, IEnumerable, IEquatable<NativeSlice`1<T>>
+public struct NativeSlice`1 : IEnumerable<T>, IEnumerable, IEquatable<NativeSlice<T>>
 {
 	[ExcludeFromDocs]
-	internal struct Enumerator : IEnumerator<T>, IEnumerator, IDisposable
+	public struct Enumerator : IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private NativeSlice<T> m_Array; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 222
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 249
+			 get { } //Length: 249
 		}
 
-		public Enumerator(ref NativeSlice<T>& array) { }
+		public Enumerator(ref NativeSlice<T> array) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
 	[NativeDisableUnsafePtrRestriction]
-	internal Byte* m_Buffer; //Field offset: 0x0
+	internal byte* m_Buffer; //Field offset: 0x0
 	internal int m_Stride; //Field offset: 0x0
 	internal int m_Length; //Field offset: 0x0
 
@@ -68,9 +68,9 @@ public struct NativeSlice : IEnumerable<T>, IEnumerable, IEquatable<NativeSlice`
 	[WriteAccessRequired]
 	public void CopyFrom(NativeSlice<T> slice) { }
 
-	public override bool Equals(NativeSlice<T> other) { }
+	public bool Equals(NativeSlice<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public T get_Item(int index) { }
 
@@ -80,15 +80,15 @@ public struct NativeSlice : IEnumerable<T>, IEnumerable, IEquatable<NativeSlice`
 
 	public Enumerator<T> GetEnumerator() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static NativeSlice<T> op_Implicit(NativeArray<T> array) { }
 
 	[WriteAccessRequired]
 	public void set_Item(int index, T value) { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

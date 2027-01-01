@@ -11,7 +11,7 @@ public class WarningHeaderValue : ICloneable
 	[CompilerGenerated]
 	private string <Text>k__BackingField; //Field offset: 0x38
 
-	public private string Agent
+	public string Agent
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ public class WarningHeaderValue : ICloneable
 		private set { } //Length: 13
 	}
 
-	public private int Code
+	public int Code
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -27,7 +27,7 @@ public class WarningHeaderValue : ICloneable
 		private set { } //Length: 4
 	}
 
-	public private Nullable<DateTimeOffset> Date
+	public Nullable<DateTimeOffset> Date
 	{
 		[CompilerGenerated]
 		 get { } //Length: 21
@@ -35,7 +35,7 @@ public class WarningHeaderValue : ICloneable
 		private set { } //Length: 474
 	}
 
-	public private string Text
+	public string Text
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ public class WarningHeaderValue : ICloneable
 
 	private WarningHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_Agent() { }
@@ -59,7 +59,7 @@ public class WarningHeaderValue : ICloneable
 	[CompilerGenerated]
 	public string get_Text() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static bool IsCodeValid(int code) { }
 
@@ -75,11 +75,11 @@ public class WarningHeaderValue : ICloneable
 	[CompilerGenerated]
 	private void set_Text(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<WarningHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<WarningHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out WarningHeaderValue parsedValue, out Token t) { }
 

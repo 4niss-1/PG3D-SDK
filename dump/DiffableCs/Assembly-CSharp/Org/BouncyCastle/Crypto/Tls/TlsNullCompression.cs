@@ -5,8 +5,8 @@ public class TlsNullCompression : TlsCompression
 
 	public TlsNullCompression() { }
 
-	public override Stream Compress(Stream output) { }
+	public virtual Stream Compress(Stream output) { }
 
-	public override Stream Decompress(Stream output) { }
+	public virtual Stream Decompress(Stream output) { }
 
 }

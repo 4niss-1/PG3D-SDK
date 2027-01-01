@@ -3,27 +3,27 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public class ResourceRequest : AsyncOperation
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static ResourceRequest ConvertToManaged(IntPtr ptr) { }
+		public static ResourceRequest ConvertToManaged(nint ptr) { }
 
 	}
 
 	internal string m_Path; //Field offset: 0x20
 	internal Type m_Type; //Field offset: 0x28
 
-	public object asset
+	public Object asset
 	{
 		 get { } //Length: 20
 	}
 
 	public ResourceRequest() { }
 
-	protected ResourceRequest(IntPtr ptr) { }
+	protected ResourceRequest(nint ptr) { }
 
-	public object get_asset() { }
+	public Object get_asset() { }
 
-	protected override object GetResult() { }
+	protected virtual Object GetResult() { }
 
 }

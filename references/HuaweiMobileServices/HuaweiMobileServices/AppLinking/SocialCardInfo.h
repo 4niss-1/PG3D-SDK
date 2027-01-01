@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/AppLinking/SocialCardInfo.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"HuaweiMobileServices.AppLinking"sv, "class"sv, "SocialCardInfo"sv, "public class SocialCardInfo : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.AppLinking.SocialCardInfo"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.AppLinking.SocialCardInfo"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.AppLinking.SocialCardInfo.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.AppLinking.SocialCardInfo.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.AppLinking.SocialCardInfo.Builder"sv, "method"sv, "Build"sv, "public SocialCardInfo Build() { }"sv, ""sv, 12, -1},

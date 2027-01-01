@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal abstract class DragEventsProcessor
 {
-	public enum DragState : int
+	internal enum DragState
 	{
 		None = 0,
 		CanStartDrag = 1,
@@ -20,19 +20,19 @@ internal abstract class DragEventsProcessor
 		 get { } //Length: 39
 	}
 
-	internal override bool isEditorContext
+	internal virtual bool isEditorContext
 	{
-		internal get { } //Length: 199
+		 get { } //Length: 199
 	}
 
-	protected override bool supportsDragEvents
+	protected virtual bool supportsDragEvents
 	{
 		 get { } //Length: 3
 	}
 
 	private bool useDragEvents
 	{
-		private get { } //Length: 81
+		 get { } //Length: 81
 	}
 
 	internal DragEventsProcessor(VisualElement target) { }
@@ -45,15 +45,15 @@ internal abstract class DragEventsProcessor
 
 	protected IDragAndDrop get_dragAndDrop() { }
 
-	internal override bool get_isEditorContext() { }
+	internal virtual bool get_isEditorContext() { }
 
-	protected override bool get_supportsDragEvents() { }
+	protected virtual bool get_supportsDragEvents() { }
 
 	private bool get_useDragEvents() { }
 
 	private DragEventsProcessor GetDropTarget(Vector2 position) { }
 
-	protected private abstract void OnDrop(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal abstract void OnDrop(Vector3 pointerPosition, EventModifiers modifiers) { }
 
 	private void OnGeometryChanged(GeometryChangedEvent evt) { }
 
@@ -75,12 +75,12 @@ internal abstract class DragEventsProcessor
 
 	private void RegisterCallbacksFromTarget(AttachToPanelEvent evt) { }
 
-	protected private abstract StartDragArgs StartDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal abstract StartDragArgs StartDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
 
 	private void UnregisterCallbacksFromTarget(DetachFromPanelEvent evt) { }
 
 	internal void UnregisterCallbacksFromTarget(bool unregisterPanelEvents = false) { }
 
-	protected private abstract void UpdateDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal abstract void UpdateDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
 
 }

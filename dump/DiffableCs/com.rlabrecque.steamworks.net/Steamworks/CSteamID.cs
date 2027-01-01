@@ -41,15 +41,15 @@ public struct CSteamID : IEquatable<CSteamID>, IComparable<CSteamID>
 
 	public void Clear() { }
 
-	public override int CompareTo(CSteamID other) { }
+	public int CompareTo(CSteamID other) { }
 
 	public void CreateBlankAnonLogon(EUniverse eUniverse) { }
 
 	public void CreateBlankAnonUserLogon(EUniverse eUniverse) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(CSteamID other) { }
+	public bool Equals(CSteamID other) { }
 
 	public AccountID_t GetAccountID() { }
 
@@ -57,7 +57,7 @@ public struct CSteamID : IEquatable<CSteamID>, IComparable<CSteamID>
 
 	public EUniverse GetEUniverse() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public uint GetUnAccountInstance() { }
 
@@ -85,6 +85,6 @@ public struct CSteamID : IEquatable<CSteamID>, IComparable<CSteamID>
 
 	public void SetEUniverse(EUniverse other) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

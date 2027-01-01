@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public enum VisitReturnCode : int
+public enum VisitReturnCode
 {
 	Ok = 0,
 	NullContainer = 1,

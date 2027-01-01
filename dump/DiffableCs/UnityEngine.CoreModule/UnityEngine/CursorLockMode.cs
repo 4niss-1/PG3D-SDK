@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum CursorLockMode : int
+public enum CursorLockMode
 {
 	None = 0,
 	Locked = 1,

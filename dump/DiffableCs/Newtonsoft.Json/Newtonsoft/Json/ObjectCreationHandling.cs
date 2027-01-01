@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-public enum ObjectCreationHandling : int
+public enum ObjectCreationHandling
 {
 	Auto = 0,
 	Reuse = 1,

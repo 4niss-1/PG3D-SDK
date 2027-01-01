@@ -7,7 +7,7 @@ public class PhotonPeer
 	public const bool DebugBuild; //Field offset: 0x0
 	public static bool AsyncKeyExchange; //Field offset: 0x0
 	public static int OutgoingStreamBufferSize; //Field offset: 0x4
-	protected private byte ClientSdkId; //Field offset: 0x10
+	protected internal byte ClientSdkId; //Field offset: 0x10
 	private string clientVersion; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -59,13 +59,13 @@ public class PhotonPeer
 	private readonly object SendOutgoingLockObject; //Field offset: 0xA8
 	private readonly object DispatchLockObject; //Field offset: 0xB0
 	private readonly object EnqueueLock; //Field offset: 0xB8
-	protected private Byte[] PayloadEncryptionSecret; //Field offset: 0xC0
+	protected internal byte[] PayloadEncryptionSecret; //Field offset: 0xC0
 	internal Encryptor encryptor; //Field offset: 0xC8
 	internal Decryptor decryptor; //Field offset: 0xD0
 
-	protected private byte ClientSdkIdShifted
+	protected internal byte ClientSdkIdShifted
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	public string ClientVersion
@@ -108,7 +108,7 @@ public class PhotonPeer
 		 set { } //Length: 7
 	}
 
-	public override bool IsSimulationEnabled
+	public virtual bool IsSimulationEnabled
 	{
 		 get { } //Length: 44
 		 set { } //Length: 214
@@ -132,7 +132,7 @@ public class PhotonPeer
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public IntegerMillisecondsDelegate LocalMsTimestampDelegate
@@ -197,7 +197,7 @@ public class PhotonPeer
 		 get { } //Length: 107
 	}
 
-	public internal Type SocketImplementation
+	public Type SocketImplementation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -221,7 +221,7 @@ public class PhotonPeer
 		 set { } //Length: 90
 	}
 
-	public internal TrafficStatsGameLevel TrafficStatsGameLevel
+	public TrafficStatsGameLevel TrafficStatsGameLevel
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -229,7 +229,7 @@ public class PhotonPeer
 		internal set { } //Length: 13
 	}
 
-	public internal TrafficStats TrafficStatsIncoming
+	public TrafficStats TrafficStatsIncoming
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -237,7 +237,7 @@ public class PhotonPeer
 		internal set { } //Length: 13
 	}
 
-	public internal TrafficStats TrafficStatsOutgoing
+	public TrafficStats TrafficStatsOutgoing
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -267,21 +267,21 @@ public class PhotonPeer
 	[CompilerGenerated]
 	private bool <EstablishEncryption>b__154_0() { }
 
-	public override bool Connect(string serverAddress, string applicationName, object custom) { }
+	public virtual bool Connect(string serverAddress, string applicationName, object custom) { }
 
-	public override bool Connect(string serverAddress, string applicationName) { }
+	public virtual bool Connect(string serverAddress, string applicationName) { }
 
 	private void CreatePeerBase() { }
 
-	public override void Disconnect() { }
+	public virtual void Disconnect() { }
 
-	public override bool DispatchIncomingCommands() { }
+	public virtual bool DispatchIncomingCommands() { }
 
 	public bool EstablishEncryption() { }
 
-	public override void FetchServerTimestamp() { }
+	public virtual void FetchServerTimestamp() { }
 
-	protected private byte get_ClientSdkIdShifted() { }
+	protected internal byte get_ClientSdkIdShifted() { }
 
 	public string get_ClientVersion() { }
 
@@ -299,7 +299,7 @@ public class PhotonPeer
 	[CompilerGenerated]
 	public bool get_IsSendingOnlyAcks() { }
 
-	public override bool get_IsSimulationEnabled() { }
+	public virtual bool get_IsSimulationEnabled() { }
 
 	public int get_LastSendOutgoingTime() { }
 
@@ -355,30 +355,30 @@ public class PhotonPeer
 
 	public ConnectionProtocol get_UsedProtocol() { }
 
-	public bool InitDatagramEncryption(Byte[] encryptionSecret, Byte[] hmacSecret) { }
+	public bool InitDatagramEncryption(byte[] encryptionSecret, byte[] hmacSecret) { }
 
 	internal void InitializeTrafficStats() { }
 
-	public void InitPayloadEncryption(Byte[] secret) { }
+	public void InitPayloadEncryption(byte[] secret) { }
 
-	public override bool OpCustom(byte customOpCode, Dictionary<Byte, Object> customOpParameters, bool sendReliable) { }
+	public virtual bool OpCustom(byte customOpCode, Dictionary<byte, object> customOpParameters, bool sendReliable) { }
 
-	public override bool OpCustom(byte customOpCode, Dictionary<Byte, Object> customOpParameters, bool sendReliable, byte channelId) { }
+	public virtual bool OpCustom(byte customOpCode, Dictionary<byte, object> customOpParameters, bool sendReliable, byte channelId) { }
 
-	public override bool OpCustom(byte customOpCode, Dictionary<Byte, Object> customOpParameters, bool sendReliable, byte channelId, bool encrypt) { }
+	public virtual bool OpCustom(byte customOpCode, Dictionary<byte, object> customOpParameters, bool sendReliable, byte channelId, bool encrypt) { }
 
 	public static bool RegisterType(Type customType, byte code, SerializeStreamMethod serializeMethod, DeserializeStreamMethod constructor) { }
 
-	public override bool SendAcksOnly() { }
+	public virtual bool SendAcksOnly() { }
 
-	public override bool SendOutgoingCommands() { }
+	public virtual bool SendOutgoingCommands() { }
 
 	public void set_CrcEnabled(bool value) { }
 
 	[CompilerGenerated]
 	public void set_IsSendingOnlyAcks(bool value) { }
 
-	public override void set_IsSimulationEnabled(bool value) { }
+	public virtual void set_IsSimulationEnabled(bool value) { }
 
 	[CompilerGenerated]
 	public void set_LimitOfUnreliableCommands(int value) { }
@@ -407,7 +407,7 @@ public class PhotonPeer
 	[CompilerGenerated]
 	public void set_TransportProtocol(ConnectionProtocol value) { }
 
-	public override void StopThread() { }
+	public virtual void StopThread() { }
 
 	public void TrafficStatsReset() { }
 

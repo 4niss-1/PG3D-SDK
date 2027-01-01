@@ -7,14 +7,14 @@ public class Poly1305KeyGenerator : CipherKeyGenerator
 
 	public Poly1305KeyGenerator() { }
 
-	public static void CheckKey(Byte[] key) { }
+	public static void CheckKey(byte[] key) { }
 
 	private static void CheckMask(byte b, byte mask) { }
 
-	public static void Clamp(Byte[] key) { }
+	public static void Clamp(byte[] key) { }
 
-	protected virtual Byte[] engineGenerateKey() { }
+	protected override byte[] engineGenerateKey() { }
 
-	protected virtual void engineInit(KeyGenerationParameters param) { }
+	protected override void engineInit(KeyGenerationParameters param) { }
 
 }

@@ -3,45 +3,45 @@ namespace Rilisoft;
 internal sealed class LobbyCraftSpeedUpButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙三丄下丂下丟丕世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丗丞丆东与七丁丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LobbyCraftSpeedUpButton <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丙三丄下丂下丟丕世(int <>1__state) { }
+		public 一丗丞丆东与七丁丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static LobbyCraftSpeedUpButton 下专专丆丞下东丂万; //Field offset: 0x0
+	internal static LobbyCraftSpeedUpButton 丞丙丞丈东丝丛丅专; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _container; //Field offset: 0x20
 	[SerializeField]
@@ -61,9 +61,9 @@ internal sealed class LobbyCraftSpeedUpButton : MonoBehaviour
 	[SerializeField]
 	private GameObject _objInternetDisabled; //Field offset: 0x60
 
-	private UIBasicSprite 世丕丁七丞丑丗丐丒
+	private UIBasicSprite 丛丟东世丈三不上丘
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public LobbyCraftSpeedUpButton() { }
@@ -74,21 +74,21 @@ internal sealed class LobbyCraftSpeedUpButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丙三丄下丂下丟丕世))]
-	internal IEnumerator 一丄七丞上丛业丈不() { }
+	private void 一丁世且丒丞一世三(业丘丕一丂万与丑下 丛且丈丕丅上下世不) { }
 
-	private void 丁世七丒世丁丘丕东() { }
+	private UIBasicSprite 丄丈上万丞世万丄丘() { }
 
-	private void 三丙丞三且专三丗丘() { }
+	private void 丆万与丅丘丈丞丟三() { }
 
-	private void 上丞丈丛丈丙与丈丛() { }
+	private void 三东专世丟丄丌丝下(业丘丕一丂万与丑下 丛且丈丕丅上下世不) { }
 
-	private UIBasicSprite 下专丆丙丟丑丈丁且() { }
+	[IteratorStateMachine(typeof(一丗丞丆东与七丁丒))]
+	internal IEnumerator 丗丗专世丘下丐丘东() { }
 
-	private void 世丂一与世丗丑丞万(丈丌丗丟万丄丐丛丗 丅丆丏丄七丂丑世七) { }
+	private void 丙丄丁万不丈丏不丞() { }
 
-	private void 丘丐丄丏不丈七丁丝() { }
+	private void 东丛丂丆业丞丂丗丛() { }
 
-	private void 丝不丕与丕丒丑一丝(丈丌丗丟万丄丐丛丗 丅丆丏丄七丂丑世七) { }
+	private void 丝一丛不上丕丝丑东() { }
 
 }

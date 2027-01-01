@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/OperationCanceledExc
 inline constexpr std::array<Declaration, 14> declarations{{
     {"System"sv, "class"sv, "OperationCanceledException"sv, "public class OperationCanceledException : SystemException"sv, ""sv, 3, -1},
     {"System.OperationCanceledException"sv, "field"sv, "_cancellationToken"sv, "private CancellationToken _cancellationToken; //Field offset: 0x90"sv, ""sv, 5, 144},
-    {"System.OperationCanceledException"sv, "property"sv, "CancellationToken"sv, "public private CancellationToken CancellationToken"sv, ""sv, 7, -1},
+    {"System.OperationCanceledException"sv, "property"sv, "CancellationToken"sv, "public CancellationToken CancellationToken"sv, ""sv, 7, -1},
     {"System.OperationCanceledException.CancellationToken"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 9, -1},
     {"System.OperationCanceledException.CancellationToken"sv, "accessor"sv, "set"sv, "private set { } //Length: 21"sv, ""sv, 10, -1},
     {"System.OperationCanceledException"sv, "method"sv, "OperationCanceledException"sv, "public OperationCanceledException() { }"sv, ""sv, 13, -1},

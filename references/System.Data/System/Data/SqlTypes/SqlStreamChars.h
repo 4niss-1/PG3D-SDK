@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Data.SqlTypes.SqlStreamChars.Position"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
     {"System.Data.SqlTypes.SqlStreamChars"sv, "method"sv, "get_Length"sv, "public abstract long get_Length() { }"sv, ""sv, 16, -1},
     {"System.Data.SqlTypes.SqlStreamChars"sv, "method"sv, "get_Position"sv, "public abstract long get_Position() { }"sv, ""sv, 18, -1},
-    {"System.Data.SqlTypes.SqlStreamChars"sv, "method"sv, "Read"sv, "public abstract int Read(Char[] buffer, int offset, int count) { }"sv, ""sv, 20, -1},
+    {"System.Data.SqlTypes.SqlStreamChars"sv, "method"sv, "Read"sv, "public abstract int Read(char[] buffer, int offset, int count) { }"sv, ""sv, 20, -1},
     {"System.Data.SqlTypes.SqlStreamChars"sv, "method"sv, "Seek"sv, "public abstract long Seek(long offset, SeekOrigin origin) { }"sv, ""sv, 22, -1},
 }};
 }

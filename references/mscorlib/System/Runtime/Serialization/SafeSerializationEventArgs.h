@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Serializatio
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Serialization"sv, "class"sv, "SafeSerializationEventArgs"sv, "public sealed class SafeSerializationEventArgs : EventArgs"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.SafeSerializationEventArgs"sv, "field"sv, "m_streamingContext"sv, "private StreamingContext m_streamingContext; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Runtime.Serialization.SafeSerializationEventArgs"sv, "field"sv, "m_serializedStates"sv, "private List<Object> m_serializedStates; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"System.Runtime.Serialization.SafeSerializationEventArgs"sv, "property"sv, "SerializedStates"sv, "internal IList<Object> SerializedStates"sv, ""sv, 8, -1},
-    {"System.Runtime.Serialization.SafeSerializationEventArgs.SerializedStates"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"System.Runtime.Serialization.SafeSerializationEventArgs"sv, "field"sv, "m_serializedStates"sv, "private List<object> m_serializedStates; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"System.Runtime.Serialization.SafeSerializationEventArgs"sv, "property"sv, "SerializedStates"sv, "internal IList<object> SerializedStates"sv, ""sv, 8, -1},
+    {"System.Runtime.Serialization.SafeSerializationEventArgs.SerializedStates"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"System.Runtime.Serialization.SafeSerializationEventArgs"sv, "method"sv, "SafeSerializationEventArgs"sv, "internal SafeSerializationEventArgs(StreamingContext streamingContext) { }"sv, ""sv, 13, -1},
-    {"System.Runtime.Serialization.SafeSerializationEventArgs"sv, "method"sv, "get_SerializedStates"sv, "internal IList<Object> get_SerializedStates() { }"sv, ""sv, 15, -1},
+    {"System.Runtime.Serialization.SafeSerializationEventArgs"sv, "method"sv, "get_SerializedStates"sv, "internal IList<object> get_SerializedStates() { }"sv, ""sv, 15, -1},
 }};
 }

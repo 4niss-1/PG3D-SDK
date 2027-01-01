@@ -3,51 +3,51 @@ namespace Rilisoft;
 public class AchievementsGUIController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且不万丈与业丌丈业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一东丐东丑丝丌不一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public AchievementsGUIController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 且不万丈与业丌丈业(int <>1__state) { }
+		public 一东丐东丑丝丌不一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丟七丏丏不上丄丅丛
 	{
-		public 丛丒与不丝丟与不万 ach; //Field offset: 0x10
+		public 业下与丐下丛三丙七 ach; //Field offset: 0x10
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丟七丏丏不上丄丅丛() { }
 
-		internal bool 丏丝丕丞丗七下丌下(AchievementView v) { }
+		internal bool 丂一丏一专一上业丟(AchievementView v) { }
 
 	}
 
@@ -60,7 +60,7 @@ public class AchievementsGUIController : MonoBehaviour
 	[SerializeField]
 	private AchievementView _viewPrefab; //Field offset: 0x38
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private List<AchievementView> _views; //Field offset: 0x40
 
 	public AchievementsGUIController() { }
@@ -69,17 +69,17 @@ public class AchievementsGUIController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丆东丈业丅丗业丏丅(AchievementView 丅丆丏丄七丂丑世七) { }
+	private void 一丙世丙业丁丛丄丘() { }
 
-	[IteratorStateMachine(typeof(且不万丈与业丌丈业))]
-	private IEnumerator 丈丕丛不丗丌丗丝上() { }
+	private void 上一丄七丂不丅且丆(AchievementView 丛且丈丕丅上下世不) { }
 
-	private AchievementView 丌丂丛业一且丐丞三(丛丒与不丝丟与不万 专丟丆丒专丆丅且丆) { }
+	private void 不三万一丙东不丙不(int 一一丛与丝丝丅丞丏, 业下与丐下丛三丙七 一下万丏不丟丁与世) { }
 
-	private void 丑万丒万丄万上世丅(int 丈万一丗丕专丌丌丑, 丛丒与不丝丟与不万 专丟丆丒专丆丅且丆) { }
+	private void 不与东丟丅专丌丏丁(int 一一丛与丝丝丅丞丏, 业下与丐下丛三丙七 一下万丏不丟丁与世) { }
 
-	private void 丑且丒丟丂东且丒丙(int 丈万一丗丕专丌丌丑, 丛丒与不丝丟与不万 专丟丆丒专丆丅且丆) { }
+	private AchievementView 丐不世且一丝丙丏上(业下与丐下丛三丙七 一下万丏不丟丁与世) { }
 
-	private void 丟丐丛丈丌不丂三一() { }
+	[IteratorStateMachine(typeof(一东丐东丑丝丌不一))]
+	private IEnumerator 丘丛丛丘丒专三丐丒() { }
 
 }

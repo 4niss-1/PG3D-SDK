@@ -7,10 +7,10 @@ internal static class JsonSerializer
 {
 	[CompilerGenerated]
 	private static readonly bool <IsReflectionEnabledByDefault>k__BackingField; //Field offset: 0x0
-	private static readonly Byte[] s_idPropertyName; //Field offset: 0x8
-	private static readonly Byte[] s_refPropertyName; //Field offset: 0x10
-	private static readonly Byte[] s_typePropertyName; //Field offset: 0x18
-	private static readonly Byte[] s_valuesPropertyName; //Field offset: 0x20
+	private static readonly byte[] s_idPropertyName; //Field offset: 0x8
+	private static readonly byte[] s_refPropertyName; //Field offset: 0x10
+	private static readonly byte[] s_typePropertyName; //Field offset: 0x18
+	private static readonly byte[] s_valuesPropertyName; //Field offset: 0x20
 	internal static readonly JsonEncodedText s_metadataId; //Field offset: 0x28
 	internal static readonly JsonEncodedText s_metadataRef; //Field offset: 0x38
 	internal static readonly JsonEncodedText s_metadataType; //Field offset: 0x48
@@ -27,7 +27,7 @@ internal static class JsonSerializer
 	[CompilerGenerated]
 	public static bool get_IsReflectionEnabledByDefault() { }
 
-	internal static MetadataPropertyName GetMetadataPropertyName(ReadOnlySpan<Byte> propertyName, PolymorphicTypeResolver resolver) { }
+	internal static MetadataPropertyName GetMetadataPropertyName(ReadOnlySpan<byte> propertyName, PolymorphicTypeResolver resolver) { }
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
@@ -53,13 +53,13 @@ internal static class JsonSerializer
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
-	public static Byte[] SerializeToUtf8Bytes(TValue value, JsonSerializerOptions options = null) { }
+	public static byte[] SerializeToUtf8Bytes(TValue value, JsonSerializerOptions options = null) { }
 
 	internal static bool TryGetReferenceForValue(object currentValue, ref WriteStack state, Utf8JsonWriter writer) { }
 
 	internal static T UnboxOnWrite(object value) { }
 
-	private static Byte[] WriteBytes(in TValue value, JsonTypeInfo<TValue> jsonTypeInfo) { }
+	private static byte[] WriteBytes(in TValue value, JsonTypeInfo<TValue> jsonTypeInfo) { }
 
 	internal static MetadataPropertyName WriteMetadataForCollection(JsonConverter jsonConverter, ref WriteStack state, Utf8JsonWriter writer) { }
 

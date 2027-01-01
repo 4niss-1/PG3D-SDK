@@ -4,12 +4,12 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public class AssetBundleCreateRequest : AsyncOperation
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static AssetBundleCreateRequest ConvertToManaged(IntPtr ptr) { }
+		public static AssetBundleCreateRequest ConvertToManaged(nint ptr) { }
 
-		public static IntPtr ConvertToNative(AssetBundleCreateRequest assetBundleCreateRequest) { }
+		public static nint ConvertToNative(AssetBundleCreateRequest assetBundleCreateRequest) { }
 
 	}
 
@@ -20,11 +20,11 @@ public class AssetBundleCreateRequest : AsyncOperation
 		 get { } //Length: 132
 	}
 
-	private AssetBundleCreateRequest(IntPtr ptr) { }
+	private AssetBundleCreateRequest(nint ptr) { }
 
 	[NativeMethod("GetAssetBundleBlocking")]
 	public AssetBundle get_assetBundle() { }
 
-	private static IntPtr get_assetBundle_Injected(IntPtr _unity_self) { }
+	private static nint get_assetBundle_Injected(nint _unity_self) { }
 
 }

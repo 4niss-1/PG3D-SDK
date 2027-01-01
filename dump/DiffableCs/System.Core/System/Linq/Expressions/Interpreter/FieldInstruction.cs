@@ -6,6 +6,6 @@ internal abstract class FieldInstruction : Instruction
 
 	public FieldInstruction(FieldInfo field) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

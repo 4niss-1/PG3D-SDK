@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b0070cf497d0f1dfa1df {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/JsonNodeConverter.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "JsonNodeConverter"sv, "internal sealed class JsonNodeConverter : JsonConverter<JsonNode>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "JsonNodeConverter"sv, "internal sealed class JsonNodeConverter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.JsonNodeConverter"sv, "field"sv, "s_nodeConverter"sv, "private static JsonNodeConverter s_nodeConverter; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Text.Json.Serialization.Converters.JsonNodeConverter"sv, "field"sv, "s_arrayConverter"sv, "private static JsonArrayConverter s_arrayConverter; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Text.Json.Serialization.Converters.JsonNodeConverter"sv, "field"sv, "s_objectConverter"sv, "private static JsonObjectConverter s_objectConverter; //Field offset: 0x10"sv, ""sv, 7, 16},
@@ -27,6 +27,6 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"System.Text.Json.Serialization.Converters.JsonNodeConverter"sv, "method"sv, "get_Instance"sv, "public static JsonNodeConverter get_Instance() { }"sv, ""sv, 36, -1},
     {"System.Text.Json.Serialization.Converters.JsonNodeConverter"sv, "method"sv, "get_ObjectConverter"sv, "public static JsonObjectConverter get_ObjectConverter() { }"sv, ""sv, 38, -1},
     {"System.Text.Json.Serialization.Converters.JsonNodeConverter"sv, "method"sv, "get_ValueConverter"sv, "public static JsonValueConverter get_ValueConverter() { }"sv, ""sv, 40, -1},
-    {"System.Text.Json.Serialization.Converters.JsonNodeConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, JsonNode value, JsonSerializerOptions options) { }"sv, ""sv, 42, -1},
+    {"System.Text.Json.Serialization.Converters.JsonNodeConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, JsonNode value, JsonSerializerOptions options) { }"sv, ""sv, 42, -1},
 }};
 }

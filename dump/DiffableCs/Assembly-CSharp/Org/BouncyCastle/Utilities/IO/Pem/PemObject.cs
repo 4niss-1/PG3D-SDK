@@ -4,9 +4,9 @@ public class PemObject : PemObjectGenerator
 {
 	private string type; //Field offset: 0x10
 	private IList headers; //Field offset: 0x18
-	private Byte[] content; //Field offset: 0x20
+	private byte[] content; //Field offset: 0x20
 
-	public Byte[] Content
+	public byte[] Content
 	{
 		 get { } //Length: 5
 	}
@@ -21,13 +21,13 @@ public class PemObject : PemObjectGenerator
 		 get { } //Length: 5
 	}
 
-	public PemObject(string type, Byte[] content) { }
+	public PemObject(string type, byte[] content) { }
 
-	public PemObject(string type, IList headers, Byte[] content) { }
+	public PemObject(string type, IList headers, byte[] content) { }
 
-	public override PemObject Generate() { }
+	public PemObject Generate() { }
 
-	public Byte[] get_Content() { }
+	public byte[] get_Content() { }
 
 	public IList get_Headers() { }
 

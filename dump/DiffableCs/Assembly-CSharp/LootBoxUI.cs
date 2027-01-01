@@ -3,23 +3,23 @@
 internal class LootBoxUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丛丁丒专不下丅业丒; //Field offset: 0x50
+	private Action 丆与丑下且丅丅丌丝; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丕专丟不七丒丙上丞; //Field offset: 0x58
+	private Action 上三与三七丑东不不; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 万下丟七丆丆丒不丘; //Field offset: 0x60
+	private Action 万上丂丕丕世丁业丈; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action 丟丌丌世丈东丅三丕; //Field offset: 0x68
+	private Action 业世丞丘丘世业丞万; //Field offset: 0x68
 	[CompilerGenerated]
-	private Action 丘丆世丆丛丌业丆七; //Field offset: 0x70
+	private Action 丏七丞世丏丂丟丏丆; //Field offset: 0x70
 	[CompilerGenerated]
-	private Action 丈世丈丒丛丏一不丛; //Field offset: 0x78
+	private Action 万上万丌丂丝丅业丂; //Field offset: 0x78
 	[CompilerGenerated]
-	private Action 上下丗丑丙丒七七丝; //Field offset: 0x80
+	private Action 上丈丂世丂丂七下且; //Field offset: 0x80
 	[CompilerGenerated]
-	private Action 一丛与专丘丛下丈丟; //Field offset: 0x88
-	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x90
-	private 丌七三丘丁上丞丅丄 丏一丙丌下丑丆专与; //Field offset: 0x98
+	private Action 丝世一万世丝七丅丞; //Field offset: 0x88
+	protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x90
+	private 丗丘专业丞丗丅丕与 丒丁丕丑丗丄与世丞; //Field offset: 0x98
 	[SerializeField]
 	internal GuiApplyersGroup guiApplyersGroup; //Field offset: 0xA0
 	[SerializeField]
@@ -36,9 +36,33 @@ internal class LootBoxUI : PGBehaviour
 	internal LootBoxRewardsView rewardsView_Default; //Field offset: 0xD0
 	[SerializeField]
 	internal LootBoxRewardsView rewardsView_Roulette; //Field offset: 0xD8
-	internal LootBoxRewardsView 丛丛丗丟丕丁丌与一; //Field offset: 0xE0
+	internal LootBoxRewardsView 世丅丞丐下丁一且丂; //Field offset: 0xE0
 
-	public event Action 一丛与专丘丛下丈丟
+	public event Action 丆与丑下且丅丅丌丝
+	{
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
+	}
+
+	public event Action 万上丂丕丕世丁业丈
+	{
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
+	}
+
+	public event Action 万上万丌丂丝丅业丂
+	{
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
+	}
+
+	public event Action 上丈丂世丂丂七下且
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -46,7 +70,7 @@ internal class LootBoxUI : PGBehaviour
 		 remove { } //Length: 162
 	}
 
-	public event Action 万下丟七丆丆丒不丘
+	public event Action 上三与三七丑东不不
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -54,7 +78,7 @@ internal class LootBoxUI : PGBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 丈世丈丒丛丏一不丛
+	public event Action 丏七丞世丏丂丟丏丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -62,7 +86,15 @@ internal class LootBoxUI : PGBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 上下丗丑丙丒七七丝
+	public event Action 业世丞丘丘世业丞万
+	{
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
+	}
+
+	public event Action 丝世一万世丝七丅丞
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -70,49 +102,17 @@ internal class LootBoxUI : PGBehaviour
 		 remove { } //Length: 162
 	}
 
-	public event Action 丕专丟不七丒丙上丞
+	internal bool 丆下丁丌七丏丒上丌
 	{
-		[CompilerGenerated]
-		 add { } //Length: 158
-		[CompilerGenerated]
-		 remove { } //Length: 158
+		 get { } //Length: 134
 	}
 
-	public event Action 丘丆世丆丛丌业丆七
+	internal 下丈丐丘丏七一七东 万丕不丏丕丝万与丟
 	{
-		[CompilerGenerated]
-		 add { } //Length: 158
-		[CompilerGenerated]
-		 remove { } //Length: 158
+		 get { } //Length: 144
 	}
 
-	public event Action 丛丁丒专不下丅业丒
-	{
-		[CompilerGenerated]
-		 add { } //Length: 158
-		[CompilerGenerated]
-		 remove { } //Length: 158
-	}
-
-	public event Action 丟丌丌世丈东丅三丕
-	{
-		[CompilerGenerated]
-		 add { } //Length: 158
-		[CompilerGenerated]
-		 remove { } //Length: 158
-	}
-
-	internal 不丛一丆丘专丕七丛 丌丌丈丒丆丈丛丝业
-	{
-		internal get { } //Length: 144
-	}
-
-	internal bool 丑专丒丝东丈下丞业
-	{
-		internal get { } //Length: 134
-	}
-
-	public 丌七三丘丁上丞丅丄 丞七万下丟东三丞七
+	public 丗丘专业丞丗丅丕与 万东丘丝三丄业丛丌
 	{
 		 get { } //Length: 8
 	}
@@ -120,107 +120,107 @@ internal class LootBoxUI : PGBehaviour
 	public LootBoxUI() { }
 
 	[CompilerGenerated]
-	public void add_onAnimationFinish(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onAnimationFinish(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_onAnimationStart(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onAnimationStart(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_onBackPressed(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onBackPressed(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_onChestOpen(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onChestOpen(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_onCollectRewards(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onCollectRewards(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_onCurrentViewSetup(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onCurrentViewSetup(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_onPresentationEnd(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onPresentationEnd(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_onPresentationStart(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onPresentationStart(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void CollectRewards() { }
+	public virtual void CollectRewards() { }
 
-	public 丌七三丘丁上丞丅丄 get_ChestProvider() { }
+	public 丗丘专业丞丗丅丕与 get_ChestProvider() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void OpenChest() { }
-
-	[CompilerGenerated]
-	public void remove_onAnimationFinish(Action 丒丂丐丘丂三丅丐丕) { }
+	public virtual void OpenChest() { }
 
 	[CompilerGenerated]
-	public void remove_onAnimationStart(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onAnimationFinish(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void remove_onBackPressed(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onAnimationStart(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void remove_onChestOpen(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onBackPressed(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void remove_onCollectRewards(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onChestOpen(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void remove_onCurrentViewSetup(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onCollectRewards(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void remove_onPresentationEnd(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onCurrentViewSetup(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void remove_onPresentationStart(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onPresentationEnd(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void U_Back() { }
+	[CompilerGenerated]
+	public void remove_onPresentationStart(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void U_HideDropHistory() { }
+	public virtual void U_Back() { }
 
-	public override void U_ShowDropHistory() { }
+	public virtual void U_HideDropHistory() { }
+
+	public virtual void U_ShowDropHistory() { }
 
 	public void U_ShowProgressRoad() { }
 
-	protected override void 一丗东丗丟丘丂七与(LootBoxPresentationView 丗丌丐丄丑丁丝东万) { }
+	protected virtual void 一丅且丞丒丒一丛下() { }
 
-	protected override void 七业三且丛三丝丕丏() { }
+	protected void 丂丐上七专不丘专丕() { }
 
-	internal 不丛一丆丘专丕七丛 丆丆丙世七丅丁丙丁() { }
+	protected void 丅世丁丌丁丑丄丝且() { }
 
-	protected override void 丆丏丗丈三专丂上三() { }
+	internal 下丈丐丘丏七一七东 丅丛专一丘丂丅丆丏() { }
 
-	protected override void 上丆不丌业业丑与丒() { }
+	internal virtual void 丅丞与业世七丂万丂(丗丘专业丞丗丅丕与 丌丑丈丁丁一丕七下) { }
 
-	protected override void 丌一丕丗且东丕下专(LootBoxPresentationView 丗丌丐丄丑丁丝东万) { }
+	internal virtual void 丆业丆丛且丄东丛丑() { }
 
-	internal override void 丌不丁丏丂丟不丌下() { }
+	protected virtual void 丈七一万丌业上业丑() { }
 
-	private void 丐丕丌丅上三丁丏三(丌七三丘丁上丞丅丄 业丄丞丙丐业丕下世) { }
+	protected virtual void 丈丌七一丁业上丟丐() { }
 
-	protected override void 丒丂世丟三万丝丂东() { }
+	internal bool 三丂丐丄一七丝丂丆() { }
 
-	protected void 专丒丏丌一丈万丏丁() { }
+	protected virtual void 三业万丝下上不丐丙() { }
 
-	internal bool 且丌且丏东上一上丗() { }
+	private void 下丁丑丕丒丅丕世业() { }
 
-	protected override LootBoxRewardsView 且丑东丗且三专业东() { }
+	private void 下七丂丏万丐丛与丈(丗丘专业丞丗丅丕与 丌丑丈丁丁一丕七下) { }
 
-	internal override void 丘丅业丅不丑丟丗丟(丌七三丘丁上丞丅丄 业丄丞丙丐业丕下世) { }
+	protected virtual void 丐丑丝一丐丆不丟丌(LootBoxPresentationView 万且丝下下丄丞七且) { }
 
-	private void 丘丐一丅丁丂万专丙() { }
+	protected virtual void 丒丁东万丄万丑且丆() { }
 
-	protected override void 丘丞丝业丅丂丗且丘() { }
+	protected virtual void 丒丛丄丙万丁丕丗丌() { }
 
-	protected void 东上东丛丈丒一东丐() { }
+	protected virtual void 且丟丛丄三丌七丛丟() { }
 
-	protected override void 东不丌丂丏下丈丆不() { }
+	protected virtual LootBoxRewardsView 丛丒丄丙丐丈丁丗下() { }
 
-	protected override void 丟与丏丟万丄专丙与() { }
+	protected virtual void 东三七丁丒丑丕丗丅(LootBoxPresentationView 万且丝下下丄丞七且) { }
 
 }

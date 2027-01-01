@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering.UI.UIFoldout"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.UI.UIFoldout"sv, "method"sv, "SetState"sv, "public void SetState(bool state) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.UI.UIFoldout"sv, "method"sv, "SetState"sv, "public void SetState(bool state, bool rebuildLayout) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.UI.UIFoldout"sv, "method"sv, "Start"sv, "protected virtual void Start() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.UI.UIFoldout"sv, "method"sv, "Start"sv, "protected override void Start() { }"sv, ""sv, 18, -1},
 }};
 }

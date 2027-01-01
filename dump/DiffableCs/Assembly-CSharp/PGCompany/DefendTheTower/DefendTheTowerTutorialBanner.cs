@@ -1,30 +1,30 @@
 namespace PGCompany.DefendTheTower;
 
-internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 
 	public DefendTheTowerTutorialBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	internal static void 上业丌丑丁丅丟不丐() { }
+	internal static void 丏下专丑丑专三丘丌() { }
 
-	internal static void 丙丄丟且丁丙丂丄丆() { }
+	internal static void 且丙丏一丂丘东丂丙() { }
 
 }

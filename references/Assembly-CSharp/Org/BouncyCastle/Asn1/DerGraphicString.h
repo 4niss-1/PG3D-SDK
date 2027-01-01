@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn1/DerGraphicString.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "DerGraphicString"sv, "public class DerGraphicString : DerStringBase"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "field"sv, "mString"sv, "private readonly Byte[] mString; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "DerGraphicString"sv, "public DerGraphicString(Byte[] encoding) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "Asn1Equals"sv, "protected virtual bool Asn1Equals(Asn1Object asn1Object) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "Asn1GetHashCode"sv, "protected virtual int Asn1GetHashCode() { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "field"sv, "mString"sv, "private readonly byte[] mString; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "DerGraphicString"sv, "public DerGraphicString(byte[] encoding) { }"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "Asn1Equals"sv, "protected override bool Asn1Equals(Asn1Object asn1Object) { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "Asn1GetHashCode"sv, "protected override int Asn1GetHashCode() { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "GetInstance"sv, "public static DerGraphicString GetInstance(object obj) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "GetInstance"sv, "public static DerGraphicString GetInstance(Asn1TaggedObject obj, bool isExplicit) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "GetOctets"sv, "public Byte[] GetOctets() { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "GetString"sv, "public virtual string GetString() { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "GetOctets"sv, "public byte[] GetOctets() { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Asn1.DerGraphicString"sv, "method"sv, "GetString"sv, "public override string GetString() { }"sv, ""sv, 21, -1},
 }};
 }

@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.IO.Compression"sv, "struct"sv, "BrotliDecoder"sv, "public struct BrotliDecoder : IDisposable"sv, ""sv, 3, -1},
     {"System.IO.Compression.BrotliDecoder"sv, "field"sv, "_state"sv, "private SafeBrotliDecoderHandle _state; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.IO.Compression.BrotliDecoder"sv, "field"sv, "_disposed"sv, "private bool _disposed; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "Decompress"sv, "public OperationStatus Decompress(ReadOnlySpan<Byte> source, Span<Byte> destination, out int bytesConsumed, out int bytesWritten) { }"sv, ""sv, 8, -1},
-    {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 10, -1},
+    {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "Decompress"sv, "public OperationStatus Decompress(ReadOnlySpan<byte> source, Span<byte> destination, out int bytesConsumed, out int bytesWritten) { }"sv, ""sv, 8, -1},
+    {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 10, -1},
     {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "EnsureInitialized"sv, "internal void EnsureInitialized() { }"sv, ""sv, 12, -1},
     {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "EnsureNotDisposed"sv, "private void EnsureNotDisposed() { }"sv, ""sv, 14, -1},
     {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "InitializeDecoder"sv, "internal void InitializeDecoder() { }"sv, ""sv, 16, -1},
-    {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "TryDecompress"sv, "public static bool TryDecompress(ReadOnlySpan<Byte> source, Span<Byte> destination, out int bytesWritten) { }"sv, ""sv, 18, -1},
+    {"System.IO.Compression.BrotliDecoder"sv, "method"sv, "TryDecompress"sv, "public static bool TryDecompress(ReadOnlySpan<byte> source, Span<byte> destination, out int bytesWritten) { }"sv, ""sv, 18, -1},
 }};
 }

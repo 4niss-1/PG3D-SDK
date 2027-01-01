@@ -1,7 +1,7 @@
 namespace System;
 
 [NonVersionable]
-public struct Nullable
+public struct Nullable`1
 {
 	private readonly bool hasValue; //Field offset: 0x0
 	internal T value; //Field offset: 0x0
@@ -22,14 +22,14 @@ public struct Nullable
 
 	private static object Box(Nullable<T> o) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[NonVersionable]
 	public bool get_HasValue() { }
 
 	public T get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[NonVersionable]
 	public T GetValueOrDefault() { }
@@ -37,7 +37,7 @@ public struct Nullable
 	[NonVersionable]
 	public T GetValueOrDefault(T defaultValue) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static Nullable<T> Unbox(object o) { }
 

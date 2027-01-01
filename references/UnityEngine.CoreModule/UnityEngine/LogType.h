@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_83d3adcf2a3e39c7bb44 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LogType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "LogType"sv, "public enum LogType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "LogType"sv, "public enum LogType"sv, ""sv, 3, -1},
     {"UnityEngine.LogType"sv, "enum_value"sv, "Error"sv, "Error = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.LogType"sv, "enum_value"sv, "Assert"sv, "Assert = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.LogType"sv, "enum_value"sv, "Warning"sv, "Warning = 2,"sv, ""sv, 7, -1},

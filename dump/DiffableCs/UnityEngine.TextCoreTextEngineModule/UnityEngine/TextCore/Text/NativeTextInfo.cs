@@ -4,7 +4,7 @@ namespace UnityEngine.TextCore.Text;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 internal struct NativeTextInfo
 {
-	private IntPtr m_MeshInfosPtr; //Field offset: 0x0
+	private nint m_MeshInfosPtr; //Field offset: 0x0
 	public int meshInfoCount; //Field offset: 0x8
 	public int totalWidth; //Field offset: 0xC
 	public int totalHeight; //Field offset: 0x10

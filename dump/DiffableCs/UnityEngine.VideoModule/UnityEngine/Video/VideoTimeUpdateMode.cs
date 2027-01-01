@@ -1,7 +1,7 @@
 namespace UnityEngine.Video;
 
 [RequiredByNativeCode]
-public enum VideoTimeUpdateMode : int
+public enum VideoTimeUpdateMode
 {
 	DSPTime = 0,
 	GameTime = 1,

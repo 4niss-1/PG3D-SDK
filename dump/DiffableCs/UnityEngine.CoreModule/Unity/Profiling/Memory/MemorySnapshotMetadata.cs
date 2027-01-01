@@ -7,12 +7,12 @@ public class MemorySnapshotMetadata
 	private string <Description>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Byte[] <Data>k__BackingField; //Field offset: 0x18
+	private byte[] <Data>k__BackingField; //Field offset: 0x18
 
-	internal Byte[] Data
+	internal byte[] Data
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string Description
@@ -26,7 +26,7 @@ public class MemorySnapshotMetadata
 	public MemorySnapshotMetadata() { }
 
 	[CompilerGenerated]
-	internal Byte[] get_Data() { }
+	internal byte[] get_Data() { }
 
 	[CompilerGenerated]
 	public string get_Description() { }

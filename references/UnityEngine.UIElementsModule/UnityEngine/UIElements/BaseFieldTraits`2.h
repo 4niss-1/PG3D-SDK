@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_3eea2af8301c8e60b5eb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/BaseFieldTraits`2.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "BaseFieldTraits"sv, "public class BaseFieldTraits : UxmlTraits<TValueType>"sv, "[Obsolete(\"BaseFieldTraits<TValueType, TValueUxmlAttributeType> is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 4, -1},
-    {"UnityEngine.UIElements.BaseFieldTraits"sv, "field"sv, "m_Value"sv, "private TValueUxmlAttributeType m_Value; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.UIElements.BaseFieldTraits"sv, "method"sv, "BaseFieldTraits`2"sv, "public BaseFieldTraits`2() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.BaseFieldTraits"sv, "method"sv, "Init"sv, "public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "BaseFieldTraits`2"sv, "public class BaseFieldTraits`2"sv, "[Obsolete(\"BaseFieldTraits<TValueType, TValueUxmlAttributeType> is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 4, -1},
+    {"UnityEngine.UIElements.BaseFieldTraits`2"sv, "field"sv, "m_Value"sv, "private TValueUxmlAttributeType m_Value; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.UIElements.BaseFieldTraits`2"sv, "method"sv, "BaseFieldTraits`2"sv, "public BaseFieldTraits`2() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.BaseFieldTraits`2"sv, "method"sv, "Init"sv, "public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 10, -1},
 }};
 }

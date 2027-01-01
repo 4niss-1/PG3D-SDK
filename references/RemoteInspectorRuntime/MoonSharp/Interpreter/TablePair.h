@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"MoonSharp.Interpreter.TablePair"sv, "field"sv, "s_NilNode"sv, "private static TablePair s_NilNode; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"MoonSharp.Interpreter.TablePair"sv, "field"sv, "key"sv, "private DynValue key; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"MoonSharp.Interpreter.TablePair"sv, "field"sv, "value"sv, "private DynValue value; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"MoonSharp.Interpreter.TablePair"sv, "property"sv, "Key"sv, "public private DynValue Key"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.TablePair"sv, "property"sv, "Key"sv, "public DynValue Key"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.TablePair.Key"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 11, -1},
     {"MoonSharp.Interpreter.TablePair.Key"sv, "accessor"sv, "set"sv, "private set { } //Length: 55"sv, ""sv, 12, -1},
     {"MoonSharp.Interpreter.TablePair"sv, "property"sv, "Nil"sv, "public static TablePair Nil"sv, ""sv, 15, -1},

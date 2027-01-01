@@ -1,18 +1,18 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal class BufferPool : RenderGraphResourcePool<GraphicsBuffer>
+internal class BufferPool
 {
 
 	public BufferPool() { }
 
-	protected virtual string GetResourceName(in GraphicsBuffer res) { }
+	protected override string GetResourceName(in GraphicsBuffer res) { }
 
-	protected virtual long GetResourceSize(in GraphicsBuffer res) { }
+	protected override long GetResourceSize(in GraphicsBuffer res) { }
 
-	protected virtual string GetResourceTypeName() { }
+	protected override string GetResourceTypeName() { }
 
-	protected virtual int GetSortIndex(GraphicsBuffer res) { }
+	protected override int GetSortIndex(GraphicsBuffer res) { }
 
-	protected virtual void ReleaseInternalResource(GraphicsBuffer res) { }
+	protected override void ReleaseInternalResource(GraphicsBuffer res) { }
 
 }

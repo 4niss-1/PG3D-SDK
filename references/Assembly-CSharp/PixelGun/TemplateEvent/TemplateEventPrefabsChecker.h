@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PixelGun/TemplateEve
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PixelGun.TemplateEvent"sv, "class"sv, "TemplateEventPrefabsChecker"sv, "internal sealed class TemplateEventPrefabsChecker : MonoBehaviour"sv, ""sv, 3, -1},
     {"PixelGun.TemplateEvent.TemplateEventPrefabsChecker"sv, "method"sv, "TemplateEventPrefabsChecker"sv, "public TemplateEventPrefabsChecker() { }"sv, ""sv, 6, -1},
-    {"PixelGun.TemplateEvent.TemplateEventPrefabsChecker"sv, "method"sv, "专业丐丌专世丕且专"sv, "internal Dictionary<Int32, GameObject> 专业丐丌专世丕且专(Dictionary<Int32, GameObject> 且丘丈丈世业丌且丏) { }"sv, ""sv, 8, -1},
+    {"PixelGun.TemplateEvent.TemplateEventPrefabsChecker"sv, "method"sv, "下三丗丝丆丂丝丛丂"sv, "internal Dictionary<int, GameObject> 下三丗丝丆丂丝丛丂(Dictionary<int, GameObject> 业丄丆丁丂丑丛三世) { }"sv, ""sv, 8, -1},
 }};
 }

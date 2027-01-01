@@ -84,8 +84,8 @@ public class X509CertificateStructure : Asn1Encodable
 
 	public static X509CertificateStructure GetInstance(object obj) { }
 
-	public Byte[] GetSignatureOctets() { }
+	public byte[] GetSignatureOctets() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

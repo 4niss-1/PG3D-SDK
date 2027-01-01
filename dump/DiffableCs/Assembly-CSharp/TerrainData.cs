@@ -25,14 +25,14 @@ public class TerrainData : ScriptableObject
 	public Material previewTerrainMaterialMid; //Field offset: 0x90
 	public float playerHeightUpdateThreshold; //Field offset: 0x98
 	[HideInInspector]
-	public Byte[] heights; //Field offset: 0xA0
+	public byte[] heights; //Field offset: 0xA0
 
 	public TerrainData() { }
 
 	private void OnEnable() { }
 
-	private void 不丆丙万与丅丗丈丁() { }
+	private Texture2D 七丙万丟丟丅丌东丟(Texture2D 丅七一丙丐丌丛丞世) { }
 
-	private Texture2D 东丅丅与丑世丞丒丌(Texture2D 三三东丁丛丛东万上) { }
+	private void 三丏丙世丁丘丈下丒() { }
 
 }

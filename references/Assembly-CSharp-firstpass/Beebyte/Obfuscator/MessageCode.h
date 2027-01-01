@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_934e0c35676768ce5b93 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/Beebyte/Obfuscator/MessageCode.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Beebyte.Obfuscator"sv, "enum"sv, "MessageCode"sv, "public enum MessageCode : int"sv, ""sv, 3, -1},
+    {"Beebyte.Obfuscator"sv, "enum"sv, "MessageCode"sv, "public enum MessageCode"sv, ""sv, 3, -1},
     {"Beebyte.Obfuscator.MessageCode"sv, "enum_value"sv, "UnityReflectionMethodNotFound"sv, "UnityReflectionMethodNotFound = 0,"sv, ""sv, 5, -1},
 }};
 }

@@ -10,7 +10,7 @@ public class KeyValuePairList
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public KeyValuePairList() { }

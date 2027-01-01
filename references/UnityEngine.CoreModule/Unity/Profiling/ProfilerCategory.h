@@ -27,6 +27,6 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"Unity.Profiling.ProfilerCategory"sv, "method"sv, "get_Render"sv, "public static ProfilerCategory get_Render() { }"sv, ""sv, 42, -1},
     {"Unity.Profiling.ProfilerCategory"sv, "method"sv, "get_Scripts"sv, "public static ProfilerCategory get_Scripts() { }"sv, ""sv, 44, -1},
     {"Unity.Profiling.ProfilerCategory"sv, "method"sv, "op_Implicit"sv, "public static ushort op_Implicit(ProfilerCategory category) { }"sv, ""sv, 46, -1},
-    {"Unity.Profiling.ProfilerCategory"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 48, -1},
+    {"Unity.Profiling.ProfilerCategory"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 48, -1},
 }};
 }

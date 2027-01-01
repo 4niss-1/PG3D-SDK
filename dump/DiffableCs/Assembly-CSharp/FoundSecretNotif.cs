@@ -3,41 +3,41 @@
 internal sealed class FoundSecretNotif : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七七丌专丑丌上丑丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丒丈丒丂丆七丝丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float s; //Field offset: 0x20
 		public FoundSecretNotif <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七七丌专丑丌上丑丄(int <>1__state) { }
+		public 与丒丈丒丂丆七丝丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -52,7 +52,7 @@ internal sealed class FoundSecretNotif : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(七七丌专丑丌上丑丄))]
-	private IEnumerator 丞丆丑丁丆一丛丗丕(float 丛万下三丐且专丂丆) { }
+	[IteratorStateMachine(typeof(与丒丈丒丂丆七丝丏))]
+	private IEnumerator 不下丒丏万丅丟丕且(float 世丙丂丟丂丂丌七专) { }
 
 }

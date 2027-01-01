@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_dec79eedf051a1924fd6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Transport/TransportTaskScheduler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"PuppeteerSharp.Transport"sv, "class"sv, "TransportTaskScheduler"sv, "internal sealed class TransportTaskScheduler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Transport.TransportTaskScheduler"sv, "method"sv, "TransportTaskScheduler"sv, "public TransportTaskScheduler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"PuppeteerSharp.Transport.TransportTaskScheduler"sv, "method"sv, "Invoke"sv, "public override void Invoke(Func<CancellationToken, Task> taskFactory, CancellationToken cancellationToken) { }"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.Transport"sv, "property"sv, "TransportTaskScheduler"sv, "internal delegate TransportTaskScheduler"sv, ""sv, 3, -1},
+    {"PuppeteerSharp.Transport.TransportTaskScheduler"sv, "method"sv, "TransportTaskScheduler"sv, "public TransportTaskScheduler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"PuppeteerSharp.Transport.TransportTaskScheduler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Func<CancellationToken, Task> taskFactory, CancellationToken cancellationToken) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -3,15 +3,15 @@ namespace UnityEngine.Localization.SmartFormat.Extensions;
 public class XElementFormatter : FormatterBase
 {
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 231
 	}
 
 	public XElementFormatter() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
 }

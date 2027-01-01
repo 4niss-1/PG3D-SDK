@@ -15,51 +15,51 @@ public abstract class ResourceProviderBase : IResourceProvider, IInitializableOb
 
 	}
 
-	private class BaseInitAsyncOp : AsyncOperationBase<Boolean>
+	private class BaseInitAsyncOp
 	{
-		private Func<Boolean> m_CallBack; //Field offset: 0x98
+		private Func<bool> m_CallBack; //Field offset: 0x98
 
 		public BaseInitAsyncOp() { }
 
-		protected virtual void Execute() { }
+		protected override void Execute() { }
 
-		public void Init(Func<Boolean> callback) { }
+		public void Init(Func<bool> callback) { }
 
-		protected virtual bool InvokeWaitForCompletion() { }
+		protected override bool InvokeWaitForCompletion() { }
 
 	}
 
 	protected string m_ProviderId; //Field offset: 0x10
 	protected ProviderBehaviourFlags m_BehaviourFlags; //Field offset: 0x18
 
-	public override string ProviderId
+	public virtual string ProviderId
 	{
 		 get { } //Length: 93
 	}
 
-	private override ProviderBehaviourFlags UnityEngine.ResourceManagement.ResourceProviders.IResourceProvider.BehaviourFlags
+	private ProviderBehaviourFlags UnityEngine.ResourceManagement.ResourceProviders.IResourceProvider.BehaviourFlags
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	protected ResourceProviderBase() { }
 
-	public override bool CanProvide(Type t, IResourceLocation location) { }
+	public virtual bool CanProvide(Type t, IResourceLocation location) { }
 
-	public override string get_ProviderId() { }
+	public virtual string get_ProviderId() { }
 
-	public override Type GetDefaultType(IResourceLocation location) { }
+	public virtual Type GetDefaultType(IResourceLocation location) { }
 
-	public override bool Initialize(string id, string data) { }
+	public virtual bool Initialize(string id, string data) { }
 
-	public override AsyncOperationHandle<Boolean> InitializeAsync(ResourceManager rm, string id, string data) { }
+	public virtual AsyncOperationHandle<bool> InitializeAsync(ResourceManager rm, string id, string data) { }
 
 	public abstract void Provide(ProvideHandle provideHandle) { }
 
-	public override void Release(IResourceLocation location, object obj) { }
+	public virtual void Release(IResourceLocation location, object obj) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private override ProviderBehaviourFlags UnityEngine.ResourceManagement.ResourceProviders.IResourceProvider.get_BehaviourFlags() { }
+	private ProviderBehaviourFlags UnityEngine.ResourceManagement.ResourceProviders.IResourceProvider.get_BehaviourFlags() { }
 
 }

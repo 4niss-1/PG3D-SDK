@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1fcdfbb55d8b6e5a2ea3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamNetworkingGetConfigValueResult.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamNetworkingGetConfigValueResult"sv, "public enum ESteamNetworkingGetConfigValueResult : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamNetworkingGetConfigValueResult"sv, "public enum ESteamNetworkingGetConfigValueResult"sv, ""sv, 3, -1},
     {"Steamworks.ESteamNetworkingGetConfigValueResult"sv, "enum_value"sv, "k_ESteamNetworkingGetConfigValue_BadValue"sv, "k_ESteamNetworkingGetConfigValue_BadValue = -1,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamNetworkingGetConfigValueResult"sv, "enum_value"sv, "k_ESteamNetworkingGetConfigValue_BadScopeObj"sv, "k_ESteamNetworkingGetConfigValue_BadScopeObj = -2,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamNetworkingGetConfigValueResult"sv, "enum_value"sv, "k_ESteamNetworkingGetConfigValue_BufferTooSmall"sv, "k_ESteamNetworkingGetConfigValue_BufferTooSmall = -3,"sv, ""sv, 7, -1},

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Mes
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "RemotingSurrogate"sv, "internal class RemotingSurrogate : ISerializationSurrogate"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Messaging.RemotingSurrogate"sv, "method"sv, "RemotingSurrogate"sv, "public RemotingSurrogate() { }"sv, ""sv, 6, -1},
-    {"System.Runtime.Remoting.Messaging.RemotingSurrogate"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(object obj, SerializationInfo si, StreamingContext sc) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.Remoting.Messaging.RemotingSurrogate"sv, "method"sv, "SetObjectData"sv, "public override object SetObjectData(object obj, SerializationInfo si, StreamingContext sc, ISurrogateSelector selector) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.Remoting.Messaging.RemotingSurrogate"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(object obj, SerializationInfo si, StreamingContext sc) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.Remoting.Messaging.RemotingSurrogate"sv, "method"sv, "SetObjectData"sv, "public virtual object SetObjectData(object obj, SerializationInfo si, StreamingContext sc, ISurrogateSelector selector) { }"sv, ""sv, 10, -1},
 }};
 }

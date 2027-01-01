@@ -3,10 +3,10 @@ namespace UnityEngine.Purchasing;
 internal interface IFirebaseAnalyticsClient
 {
 
-	public Task<String> FetchAppIdAsync() { }
+	public Task<string> FetchAppIdAsync() { }
 
-	public Task<String> FetchAppInstanceIdAsync() { }
+	public Task<string> FetchAppInstanceIdAsync() { }
 
-	public Task<ValueTuple`2<String, Boolean>> FetchSessionIdAsync() { }
+	public Task<ValueTuple<string, bool>> FetchSessionIdAsync() { }
 
 }

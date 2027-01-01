@@ -18,7 +18,7 @@ public sealed class FileInfo : FileSystemInfo
 		 get { } //Length: 246
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 5
 	}
@@ -35,7 +35,7 @@ public sealed class FileInfo : FileSystemInfo
 
 	public StreamWriter CreateText() { }
 
-	public virtual void Delete() { }
+	public override void Delete() { }
 
 	public DirectoryInfo get_Directory() { }
 
@@ -43,6 +43,6 @@ public sealed class FileInfo : FileSystemInfo
 
 	public long get_Length() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
 }

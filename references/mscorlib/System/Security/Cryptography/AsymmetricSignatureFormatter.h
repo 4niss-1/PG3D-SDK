@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "mscorlib/System/Security/Cryptograph
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "AsymmetricSignatureFormatter"sv, "public abstract class AsymmetricSignatureFormatter"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.AsymmetricSignatureFormatter"sv, "method"sv, "AsymmetricSignatureFormatter"sv, "protected AsymmetricSignatureFormatter() { }"sv, ""sv, 7, -1},
-    {"System.Security.Cryptography.AsymmetricSignatureFormatter"sv, "method"sv, "CreateSignature"sv, "public override Byte[] CreateSignature(HashAlgorithm hash) { }"sv, ""sv, 9, -1},
-    {"System.Security.Cryptography.AsymmetricSignatureFormatter"sv, "method"sv, "CreateSignature"sv, "public abstract Byte[] CreateSignature(Byte[] rgbHash) { }"sv, ""sv, 11, -1},
+    {"System.Security.Cryptography.AsymmetricSignatureFormatter"sv, "method"sv, "CreateSignature"sv, "public virtual byte[] CreateSignature(HashAlgorithm hash) { }"sv, ""sv, 9, -1},
+    {"System.Security.Cryptography.AsymmetricSignatureFormatter"sv, "method"sv, "CreateSignature"sv, "public abstract byte[] CreateSignature(byte[] rgbHash) { }"sv, ""sv, 11, -1},
     {"System.Security.Cryptography.AsymmetricSignatureFormatter"sv, "method"sv, "SetHashAlgorithm"sv, "public abstract void SetHashAlgorithm(string strName) { }"sv, ""sv, 13, -1},
     {"System.Security.Cryptography.AsymmetricSignatureFormatter"sv, "method"sv, "SetKey"sv, "public abstract void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 15, -1},
 }};

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_baa8c66089deb8a8eff5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/DataObjectMethodType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.ComponentModel"sv, "enum"sv, "DataObjectMethodType"sv, "public enum DataObjectMethodType : int"sv, ""sv, 3, -1},
+    {"System.ComponentModel"sv, "enum"sv, "DataObjectMethodType"sv, "public enum DataObjectMethodType"sv, ""sv, 3, -1},
     {"System.ComponentModel.DataObjectMethodType"sv, "enum_value"sv, "Fill"sv, "Fill = 0,"sv, ""sv, 5, -1},
     {"System.ComponentModel.DataObjectMethodType"sv, "enum_value"sv, "Select"sv, "Select = 1,"sv, ""sv, 6, -1},
     {"System.ComponentModel.DataObjectMethodType"sv, "enum_value"sv, "Update"sv, "Update = 2,"sv, ""sv, 7, -1},

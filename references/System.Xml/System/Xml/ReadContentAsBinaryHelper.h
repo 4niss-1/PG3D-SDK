@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/ReadContentAsBinaryHelper.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Xml"sv, "class"sv, "ReadContentAsBinaryHelper"sv, "internal class ReadContentAsBinaryHelper"sv, ""sv, 3, -1},
-    {"System.Xml.ReadContentAsBinaryHelper"sv, "enum"sv, "State"sv, "private enum State : int"sv, ""sv, 5, -1},
+    {"System.Xml.ReadContentAsBinaryHelper"sv, "enum"sv, "State"sv, "private enum State"sv, ""sv, 5, -1},
     {"System.Xml.ReadContentAsBinaryHelper.State"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"System.Xml.ReadContentAsBinaryHelper.State"sv, "enum_value"sv, "InReadContent"sv, "InReadContent = 1,"sv, ""sv, 8, -1},
     {"System.Xml.ReadContentAsBinaryHelper.State"sv, "enum_value"sv, "InReadElementContent"sv, "InReadElementContent = 2,"sv, ""sv, 9, -1},

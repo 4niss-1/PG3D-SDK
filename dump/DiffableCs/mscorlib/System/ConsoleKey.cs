@@ -1,6 +1,6 @@
 namespace System;
 
-public enum ConsoleKey : int
+public enum ConsoleKey
 {
 	Backspace = 8,
 	Tab = 9,

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_7d4a9574dfdbb17ea089 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/FSteamNetworkingSocketsDebugOutput.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "class"sv, "FSteamNetworkingSocketsDebugOutput"sv, "public sealed class FSteamNetworkingSocketsDebugOutput : MulticastDelegate"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
-    {"Steamworks.FSteamNetworkingSocketsDebugOutput"sv, "method"sv, "FSteamNetworkingSocketsDebugOutput"sv, "public FSteamNetworkingSocketsDebugOutput(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"Steamworks.FSteamNetworkingSocketsDebugOutput"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(ESteamNetworkingSocketsDebugOutputType nType, StringBuilder pszMsg, AsyncCallback callback, object object) { }"sv, ""sv, 9, -1},
-    {"Steamworks.FSteamNetworkingSocketsDebugOutput"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 11, -1},
-    {"Steamworks.FSteamNetworkingSocketsDebugOutput"sv, "method"sv, "Invoke"sv, "public override void Invoke(ESteamNetworkingSocketsDebugOutputType nType, StringBuilder pszMsg) { }"sv, ""sv, 13, -1},
+    {"Steamworks"sv, "property"sv, "FSteamNetworkingSocketsDebugOutput"sv, "public delegate FSteamNetworkingSocketsDebugOutput"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
+    {"Steamworks.FSteamNetworkingSocketsDebugOutput"sv, "method"sv, "FSteamNetworkingSocketsDebugOutput"sv, "public FSteamNetworkingSocketsDebugOutput(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"Steamworks.FSteamNetworkingSocketsDebugOutput"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(ESteamNetworkingSocketsDebugOutputType nType, StringBuilder pszMsg, AsyncCallback callback, object object) { }"sv, ""sv, 9, -1},
+    {"Steamworks.FSteamNetworkingSocketsDebugOutput"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 11, -1},
+    {"Steamworks.FSteamNetworkingSocketsDebugOutput"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(ESteamNetworkingSocketsDebugOutputType nType, StringBuilder pszMsg) { }"sv, ""sv, 13, -1},
 }};
 }

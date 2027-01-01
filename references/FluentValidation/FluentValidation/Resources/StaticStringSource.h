@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"FluentValidation.Resources"sv, "class"sv, "StaticStringSource"sv, "public class StaticStringSource : IStringSource"sv, ""sv, 3, -1},
     {"FluentValidation.Resources.StaticStringSource"sv, "field"sv, "_message"sv, "private readonly string _message; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"FluentValidation.Resources.StaticStringSource"sv, "method"sv, "StaticStringSource"sv, "public StaticStringSource(string message) { }"sv, ""sv, 7, -1},
-    {"FluentValidation.Resources.StaticStringSource"sv, "method"sv, "GetString"sv, "public override string GetString(ICommonContext context) { }"sv, ""sv, 9, -1},
+    {"FluentValidation.Resources.StaticStringSource"sv, "method"sv, "GetString"sv, "public string GetString(ICommonContext context) { }"sv, ""sv, 9, -1},
 }};
 }

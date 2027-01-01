@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EItemPreviewType : int
+public enum EItemPreviewType
 {
 	k_EItemPreviewType_Image = 0,
 	k_EItemPreviewType_YouTubeVideo = 1,

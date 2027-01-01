@@ -17,7 +17,7 @@ internal class ProbeVolumeGlobalSettings : IRenderPipelineGraphicsSettings
 		 set { } //Length: 102
 	}
 
-	public override int version
+	public int version
 	{
 		 get { } //Length: 4
 	}
@@ -26,7 +26,7 @@ internal class ProbeVolumeGlobalSettings : IRenderPipelineGraphicsSettings
 
 	public bool get_probeVolumeDisableStreamingAssets() { }
 
-	public override int get_version() { }
+	public int get_version() { }
 
 	public void set_probeVolumeDisableStreamingAssets(bool value) { }
 

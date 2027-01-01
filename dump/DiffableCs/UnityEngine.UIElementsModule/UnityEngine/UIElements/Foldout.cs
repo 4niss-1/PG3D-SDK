@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
-public class Foldout : BindableElement, INotifyValueChanged<Boolean>
+public class Foldout : BindableElement, INotifyValueChanged<bool>
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Foldout, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,14 +11,14 @@ public class Foldout : BindableElement, INotifyValueChanged<Boolean>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlStringAttributeDescription m_Text; //Field offset: 0x90
 		private UxmlBoolAttributeDescription m_Value; //Field offset: 0x98
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -41,12 +41,12 @@ public class Foldout : BindableElement, INotifyValueChanged<Boolean>
 	private bool m_Value; //Field offset: 0x2E8
 	private KeyboardNavigationManipulator m_NavigationManipulator; //Field offset: 0x2F0
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual bool focusable
+	public override bool focusable
 	{
 		 get { } //Length: 5
 		 set { } //Length: 75
@@ -62,7 +62,7 @@ public class Foldout : BindableElement, INotifyValueChanged<Boolean>
 	internal Toggle toggle
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[CreateProperty]
@@ -73,7 +73,7 @@ public class Foldout : BindableElement, INotifyValueChanged<Boolean>
 	}
 
 	[CreateProperty]
-	public override bool value
+	public bool value
 	{
 		 get { } //Length: 8
 		 set { } //Length: 405
@@ -84,15 +84,15 @@ public class Foldout : BindableElement, INotifyValueChanged<Boolean>
 	public Foldout() { }
 
 	[CompilerGenerated]
-	private void <.ctor>b__39_0(ChangeEvent<Boolean> evt) { }
+	private void <.ctor>b__39_0(ChangeEvent<bool> evt) { }
 
 	private bool Apply(KeyboardNavigationOperation op) { }
 
 	private void Apply(KeyboardNavigationOperation op, EventBase sourceEvent) { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
-	public virtual bool get_focusable() { }
+	public override bool get_focusable() { }
 
 	public string get_text() { }
 
@@ -101,20 +101,20 @@ public class Foldout : BindableElement, INotifyValueChanged<Boolean>
 
 	public bool get_toggleOnLabelClick() { }
 
-	public override bool get_value() { }
+	public bool get_value() { }
 
 	private void OnAttachToPanel(AttachToPanelEvent evt) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
-	public virtual void set_focusable(bool value) { }
+	public override void set_focusable(bool value) { }
 
 	public void set_text(string value) { }
 
 	public void set_toggleOnLabelClick(bool value) { }
 
-	public override void set_value(bool value) { }
+	public void set_value(bool value) { }
 
-	public override void SetValueWithoutNotify(bool newValue) { }
+	public void SetValueWithoutNotify(bool newValue) { }
 
 }

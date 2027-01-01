@@ -2,7 +2,7 @@ namespace System.Collections.Generic;
 
 [DebuggerDisplay("Count = {Count}")]
 [DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, ICollection, IReadOnlyCollection<T>, ISerializable, IDeserializationCallback
+public class SortedSet`1 : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, ICollection, IReadOnlyCollection<T>, ISerializable, IDeserializationCallback
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass52_0
@@ -21,7 +21,7 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 	private sealed class <>c__DisplayClass53_0
 	{
 		public int index; //Field offset: 0x0
-		public Object[] objects; //Field offset: 0x0
+		public object[] objects; //Field offset: 0x0
 
 		public <>c__DisplayClass53_0() { }
 
@@ -29,7 +29,7 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 
 	}
 
-	internal struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator, ISerializable, IDeserializationCallback
+	public struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator, ISerializable, IDeserializationCallback
 	{
 		private static readonly Node<T> s_dummyNode; //Field offset: 0x0
 		private SortedSet<T> _tree; //Field offset: 0x0
@@ -38,19 +38,19 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 		private Node<T> _current; //Field offset: 0x0
 		private bool _reverse; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
-			 get { } //Length: 89
+			 get { } //Length: 59
 		}
 
 		internal bool NotStartedOrEnded
 		{
-			internal get { } //Length: 9
+			 get { } //Length: 9
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 164
+			 get { } //Length: 164
 		}
 
 		private static Enumerator() { }
@@ -59,29 +59,29 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 
 		internal Enumerator(SortedSet<T> set, bool reverse) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
 		internal bool get_NotStartedOrEnded() { }
 
 		private void Initialize() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
 		internal void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+		private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-		private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+		private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	}
 
-	public sealed class Node
+	internal sealed class Node
 	{
 		[CompilerGenerated]
 		private T <Item>k__BackingField; //Field offset: 0x0
@@ -123,9 +123,9 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 		public T Item
 		{
 			[CompilerGenerated]
-			 get { } //Length: 11
+			 get { } //Length: 5
 			[CompilerGenerated]
-			 set { } //Length: 18
+			 set { } //Length: 5
 		}
 
 		public Node<T> Left
@@ -212,7 +212,7 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 
 	}
 
-	public sealed class TreeSubSet : SortedSet<T>, ISerializable, IDeserializationCallback
+	internal sealed class TreeSubSet : ISerializable, IDeserializationCallback
 	{
 		[CompilerGenerated]
 		private sealed class <>c__DisplayClass9_0
@@ -231,14 +231,14 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 		private bool _lBoundActive; //Field offset: 0x0
 		private bool _uBoundActive; //Field offset: 0x0
 
-		internal virtual T MaxInternal
+		internal override T MaxInternal
 		{
-			internal get { } //Length: 338
+			 get { } //Length: 202
 		}
 
-		internal virtual T MinInternal
+		internal override T MinInternal
 		{
-			internal get { } //Length: 338
+			 get { } //Length: 202
 		}
 
 		public TreeSubSet(SortedSet<T> Underlying, T Min, T Max, bool lowerBoundActive, bool upperBoundActive) { }
@@ -246,37 +246,37 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 		[CompilerGenerated]
 		private bool <VersionCheckImpl>b__20_0(Node<T> n) { }
 
-		internal virtual bool AddIfNotPresent(T item) { }
+		internal override bool AddIfNotPresent(T item) { }
 
-		internal virtual bool BreadthFirstTreeWalk(TreeWalkPredicate<T> action) { }
+		internal override bool BreadthFirstTreeWalk(TreeWalkPredicate<T> action) { }
 
-		public virtual void Clear() { }
+		public override void Clear() { }
 
-		public virtual bool Contains(T item) { }
+		public override bool Contains(T item) { }
 
-		internal virtual bool DoRemove(T item) { }
+		internal override bool DoRemove(T item) { }
 
-		internal virtual Node<T> FindNode(T item) { }
+		internal override Node<T> FindNode(T item) { }
 
-		internal virtual T get_MaxInternal() { }
+		internal override T get_MaxInternal() { }
 
-		internal virtual T get_MinInternal() { }
+		internal override T get_MinInternal() { }
 
-		protected virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+		protected override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-		public virtual SortedSet<T> GetViewBetween(T lowerValue, T upperValue) { }
+		public override SortedSet<T> GetViewBetween(T lowerValue, T upperValue) { }
 
-		internal virtual bool InOrderTreeWalk(TreeWalkPredicate<T> action) { }
+		internal override bool InOrderTreeWalk(TreeWalkPredicate<T> action) { }
 
-		internal virtual bool IsWithinRange(T item) { }
+		internal override bool IsWithinRange(T item) { }
 
-		protected virtual void OnDeserialization(object sender) { }
+		protected override void OnDeserialization(object sender) { }
 
-		private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+		private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-		private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+		private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-		internal virtual void VersionCheck() { }
+		internal override void VersionCheck() { }
 
 		private void VersionCheckImpl() { }
 
@@ -294,44 +294,44 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 		 get { } //Length: 5
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 37
 	}
 
 	public T Max
 	{
-		 get { } //Length: 48
+		 get { } //Length: 20
 	}
 
-	internal override T MaxInternal
+	internal virtual T MaxInternal
 	{
-		internal get { } //Length: 50
+		 get { } //Length: 37
 	}
 
 	public T Min
 	{
-		 get { } //Length: 48
+		 get { } //Length: 20
 	}
 
-	internal override T MinInternal
+	internal virtual T MinInternal
 	{
-		internal get { } //Length: 50
+		 get { } //Length: 37
 	}
 
-	private override bool System.Collections.Generic.ICollection<T>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<T>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public SortedSet`1() { }
@@ -342,92 +342,92 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 
 	protected SortedSet`1(SerializationInfo info, StreamingContext context) { }
 
-	public override bool Add(T item) { }
+	public bool Add(T item) { }
 
 	private void AddAllElements(IEnumerable<T> collection) { }
 
-	internal override bool AddIfNotPresent(T item) { }
+	internal virtual bool AddIfNotPresent(T item) { }
 
-	internal override bool BreadthFirstTreeWalk(TreeWalkPredicate<T> action) { }
+	internal virtual bool BreadthFirstTreeWalk(TreeWalkPredicate<T> action) { }
 
-	public override void Clear() { }
+	public virtual void Clear() { }
 
 	private static Node<T> ConstructRootFromSortedArray(T[] arr, int startIndex, int endIndex, Node<T> redNode) { }
 
-	public override bool Contains(T item) { }
+	public virtual bool Contains(T item) { }
 
 	private bool ContainsAllElements(IEnumerable<T> collection) { }
 
-	public override void CopyTo(T[] array, int index) { }
+	public void CopyTo(T[] array, int index) { }
 
 	public void CopyTo(T[] array, int index, int count) { }
 
-	internal override bool DoRemove(T item) { }
+	internal virtual bool DoRemove(T item) { }
 
-	internal override Node<T> FindNode(T item) { }
+	internal virtual Node<T> FindNode(T item) { }
 
 	internal Node<T> FindRange(T from, T to, bool lowerBoundActive, bool upperBoundActive) { }
 
 	public IComparer<T> get_Comparer() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	public T get_Max() { }
 
-	internal override T get_MaxInternal() { }
+	internal virtual T get_MaxInternal() { }
 
 	public T get_Min() { }
 
-	internal override T get_MinInternal() { }
+	internal virtual T get_MinInternal() { }
 
 	public Enumerator<T> GetEnumerator() { }
 
-	protected override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	protected virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public override SortedSet<T> GetViewBetween(T lowerValue, T upperValue) { }
+	public virtual SortedSet<T> GetViewBetween(T lowerValue, T upperValue) { }
 
 	private bool HasEqualComparer(SortedSet<T> other) { }
 
-	internal override bool InOrderTreeWalk(TreeWalkPredicate<T> action) { }
+	internal virtual bool InOrderTreeWalk(TreeWalkPredicate<T> action) { }
 
 	private void InsertionBalance(Node<T> current, ref Node<T> parent, Node<T> grandParent, Node<T> greatGrandParent) { }
 
-	public override bool IsSupersetOf(IEnumerable<T> other) { }
+	public bool IsSupersetOf(IEnumerable<T> other) { }
 
-	internal override bool IsWithinRange(T item) { }
+	internal virtual bool IsWithinRange(T item) { }
 
 	private static int Log2(int value) { }
 
-	protected override void OnDeserialization(object sender) { }
+	protected virtual void OnDeserialization(object sender) { }
 
-	public override bool Remove(T item) { }
+	public bool Remove(T item) { }
 
 	private void ReplaceChildOrRoot(Node<T> parent, Node<T> child, Node<T> newChild) { }
 
 	private void ReplaceNode(Node<T> match, Node<T> parentOfMatch, Node<T> successor, Node<T> parentOfSuccessor) { }
 
-	private override void System.Collections.Generic.ICollection<T>.Add(T item) { }
+	private void System.Collections.Generic.ICollection<T>.Add(T item) { }
 
-	private override bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public override void UnionWith(IEnumerable<T> other) { }
+	public void UnionWith(IEnumerable<T> other) { }
 
 	internal void UpdateVersion() { }
 
-	internal override void VersionCheck() { }
+	internal virtual void VersionCheck() { }
 
 }

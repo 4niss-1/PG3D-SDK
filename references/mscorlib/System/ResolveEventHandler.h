@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_45ffe3ea66f3eae12b61 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ResolveEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "class"sv, "ResolveEventHandler"sv, "public sealed class ResolveEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.ResolveEventHandler"sv, "method"sv, "ResolveEventHandler"sv, "public ResolveEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.ResolveEventHandler"sv, "method"sv, "Invoke"sv, "public override Assembly Invoke(object sender, ResolveEventArgs args) { }"sv, ""sv, 8, -1},
+    {"System"sv, "property"sv, "ResolveEventHandler"sv, "public delegate ResolveEventHandler"sv, ""sv, 3, -1},
+    {"System.ResolveEventHandler"sv, "method"sv, "ResolveEventHandler"sv, "public ResolveEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.ResolveEventHandler"sv, "method"sv, "Invoke"sv, "public virtual Assembly Invoke(object sender, ResolveEventArgs args) { }"sv, ""sv, 8, -1},
 }};
 }

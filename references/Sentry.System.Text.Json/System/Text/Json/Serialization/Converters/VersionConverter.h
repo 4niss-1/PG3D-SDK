@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_d5f6bcb5a6c486a288a9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/VersionConverter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "VersionConverter"sv, "internal sealed class VersionConverter : JsonPrimitiveConverter<Version>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "VersionConverter"sv, "internal sealed class VersionConverter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.VersionConverter"sv, "method"sv, "VersionConverter"sv, "public VersionConverter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.VersionConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, Version value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.VersionConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, Version value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.VersionConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, Version value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.VersionConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, Version value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
 }};
 }

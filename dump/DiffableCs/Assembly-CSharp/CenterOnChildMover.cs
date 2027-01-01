@@ -3,40 +3,40 @@
 internal sealed class CenterOnChildMover : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘丙世丞一丘下与业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丟一与与丏丝世丂 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CenterOnChildMover <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘丙世丞一丘下与业(int <>1__state) { }
+		public 丄丟一与与丏丝世丂(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -54,8 +54,8 @@ internal sealed class CenterOnChildMover : PGBehaviour
 	private List<UIRect> rectsToUpdate; //Field offset: 0x78
 	[SerializeField]
 	private float moveTimer; //Field offset: 0x80
-	private float 丐丂专上丙丒上丄丏; //Field offset: 0x84
-	private Coroutine 丁丙丞三丐丙丕一上; //Field offset: 0x88
+	private float 丁丝丈丗与丝丛业与; //Field offset: 0x84
+	private Coroutine 丗丞丞三专下丂丅丐; //Field offset: 0x88
 
 	public CenterOnChildMover() { }
 
@@ -63,13 +63,13 @@ internal sealed class CenterOnChildMover : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丘丙世丞一丘下与业))]
-	private IEnumerator 万丑与东丙丏一丞万() { }
+	internal void 丅丞与业世七丂万丂() { }
 
-	private void 丐与一丏丄万七上丁() { }
+	private void 丕业世与世七一丝丑() { }
 
-	internal void 丘丅业丅不丑丟丗丟() { }
+	private void 东丁业丒万丑业丏丐(GameObject 丏专丝丆丁一丗下丆) { }
 
-	private void 业丒丕上丈丐与下丝(GameObject 不世丁且丝三一不丈) { }
+	[IteratorStateMachine(typeof(丄丟一与与丏丝世丂))]
+	private IEnumerator 东且与丟丌丌丂不丘() { }
 
 }

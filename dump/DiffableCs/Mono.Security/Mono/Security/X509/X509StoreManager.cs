@@ -16,7 +16,7 @@ public sealed class X509StoreManager
 
 	internal static string CurrentUserPath
 	{
-		internal get { } //Length: 288
+		 get { } //Length: 288
 	}
 
 	public static X509Stores LocalMachine
@@ -26,17 +26,17 @@ public sealed class X509StoreManager
 
 	internal static string LocalMachinePath
 	{
-		internal get { } //Length: 301
+		 get { } //Length: 301
 	}
 
 	internal static string NewCurrentUserPath
 	{
-		internal get { } //Length: 301
+		 get { } //Length: 301
 	}
 
 	internal static string NewLocalMachinePath
 	{
-		internal get { } //Length: 301
+		 get { } //Length: 301
 	}
 
 	public static X509CertificateCollection TrustedRootCertificates

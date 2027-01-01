@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Serialization"sv, "class"sv, "TypeLoadExceptionHolder"sv, "internal class TypeLoadExceptionHolder"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.TypeLoadExceptionHolder"sv, "field"sv, "m_typeName"sv, "private string m_typeName; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Serialization.TypeLoadExceptionHolder"sv, "property"sv, "TypeName"sv, "internal string TypeName"sv, ""sv, 7, -1},
-    {"System.Runtime.Serialization.TypeLoadExceptionHolder.TypeName"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
+    {"System.Runtime.Serialization.TypeLoadExceptionHolder.TypeName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.Runtime.Serialization.TypeLoadExceptionHolder"sv, "method"sv, "TypeLoadExceptionHolder"sv, "internal TypeLoadExceptionHolder(string typeName) { }"sv, ""sv, 12, -1},
     {"System.Runtime.Serialization.TypeLoadExceptionHolder"sv, "method"sv, "get_TypeName"sv, "internal string get_TypeName() { }"sv, ""sv, 14, -1},
 }};

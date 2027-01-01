@@ -39,17 +39,17 @@ internal sealed class ConfrontationEventUpdateBanner : BannerWindowWithBack
 	private ScrollViewHelper scrollViewHelper; //Field offset: 0x210
 	[SerializeField]
 	private ItemListUI itemListUi; //Field offset: 0x218
-	protected IDisposable 丁丙专丙三丛丞丟丕; //Field offset: 0x220
+	protected IDisposable 丆丂丐丈丏与丄下与; //Field offset: 0x220
 
 	public ConfrontationEventUpdateBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_GiveRewards() { }
 
@@ -57,16 +57,16 @@ internal sealed class ConfrontationEventUpdateBanner : BannerWindowWithBack
 
 	public void U_ShowReward() { }
 
-	private void 一丏专丆且上七一丂() { }
+	private void 丅丆丁不丝丘丏丆丆() { }
 
-	private void 七丕不七丝丘丒万丝() { }
+	private void 丆丈丗三丁丐下业丝() { }
 
-	private void 丈丗丕与业七世丙丕() { }
+	private void 万丅丐丛上丁三世丙() { }
 
-	private void 丌丈丈丕丟丛业专丞() { }
+	private void 与丅上东上丏丝上丐() { }
 
-	private void 丘不丕一三与丙丅丝() { }
+	private void 且丐丘且丒丅丂丙世() { }
 
-	private void 丟丂下丈专上下且丆() { }
+	private void 丟丐丑丌丛丄丑不万() { }
 
 }

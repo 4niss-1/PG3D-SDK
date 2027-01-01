@@ -3,7 +3,7 @@ namespace System.Text.Json.Serialization.Metadata;
 [EditorBrowsable(EditorBrowsableState::Never (1))]
 [Nullable(0)]
 [NullableContext(2)]
-internal sealed class JsonCollectionInfoValues
+internal sealed class JsonCollectionInfoValues`1
 {
 	[CompilerGenerated]
 	private readonly Func<TCollection> <ObjectCreator>k__BackingField; //Field offset: 0x0

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 65> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.Converter"sv, "field"sv, "primitiveTypeEnumLength"sv, "private static int primitiveTypeEnumLength; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Runtime.Serialization.Formatters.Binary.Converter"sv, "field"sv, "typeA"sv, "private static Type[] typeA; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Runtime.Serialization.Formatters.Binary.Converter"sv, "field"sv, "arrayTypeA"sv, "private static Type[] arrayTypeA; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"System.Runtime.Serialization.Formatters.Binary.Converter"sv, "field"sv, "valueA"sv, "private static String[] valueA; //Field offset: 0x18"sv, ""sv, 8, 24},
+    {"System.Runtime.Serialization.Formatters.Binary.Converter"sv, "field"sv, "valueA"sv, "private static string[] valueA; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"System.Runtime.Serialization.Formatters.Binary.Converter"sv, "field"sv, "typeCodeA"sv, "private static TypeCode[] typeCodeA; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"System.Runtime.Serialization.Formatters.Binary.Converter"sv, "field"sv, "codeA"sv, "private static InternalPrimitiveTypeE[] codeA; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"System.Runtime.Serialization.Formatters.Binary.Converter"sv, "field"sv, "typeofISerializable"sv, "internal static Type typeofISerializable; //Field offset: 0x30"sv, ""sv, 11, 48},

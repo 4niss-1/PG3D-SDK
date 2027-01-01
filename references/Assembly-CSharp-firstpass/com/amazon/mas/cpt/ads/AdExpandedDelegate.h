@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_f468ce7453dea48e4a44 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/com/amazon/mas/cpt/ads/AdExpandedDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"com.amazon.mas.cpt.ads"sv, "class"sv, "AdExpandedDelegate"sv, "public sealed class AdExpandedDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"com.amazon.mas.cpt.ads.AdExpandedDelegate"sv, "method"sv, "AdExpandedDelegate"sv, "public AdExpandedDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"com.amazon.mas.cpt.ads.AdExpandedDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(Ad adObject, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"com.amazon.mas.cpt.ads.AdExpandedDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"com.amazon.mas.cpt.ads.AdExpandedDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(Ad adObject) { }"sv, ""sv, 12, -1},
+    {"com.amazon.mas.cpt.ads"sv, "property"sv, "AdExpandedDelegate"sv, "public delegate AdExpandedDelegate"sv, ""sv, 3, -1},
+    {"com.amazon.mas.cpt.ads.AdExpandedDelegate"sv, "method"sv, "AdExpandedDelegate"sv, "public AdExpandedDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"com.amazon.mas.cpt.ads.AdExpandedDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(Ad adObject, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"com.amazon.mas.cpt.ads.AdExpandedDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"com.amazon.mas.cpt.ads.AdExpandedDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Ad adObject) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -13,7 +13,7 @@ public class WorldDocumentRaycaster : BaseRaycaster
 		 set { } //Length: 13
 	}
 
-	public virtual Camera eventCamera
+	public override Camera eventCamera
 	{
 		 get { } //Length: 5
 	}
@@ -24,11 +24,11 @@ public class WorldDocumentRaycaster : BaseRaycaster
 
 	public Camera get_camera() { }
 
-	public virtual Camera get_eventCamera() { }
+	public override Camera get_eventCamera() { }
 
-	protected override bool GetWorldRay(PointerEventData eventData, out Ray worldRay, out float maxDistance, out int layerMask) { }
+	protected virtual bool GetWorldRay(PointerEventData eventData, out Ray worldRay, out float maxDistance, out int layerMask) { }
 
-	public virtual void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
+	public override void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
 
 	public void set_camera(Camera value) { }
 

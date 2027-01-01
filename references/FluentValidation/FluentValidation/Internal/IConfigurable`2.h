@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0ba394695123278f42c2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/Internal/IConfigurable`2.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"FluentValidation.Internal"sv, "interface"sv, "IConfigurable"sv, "public interface IConfigurable"sv, ""sv, 3, -1},
-    {"FluentValidation.Internal.IConfigurable"sv, "method"sv, "Configure"sv, "public TNext Configure(Action<TConfiguration> configurator) { }"sv, ""sv, 6, -1},
+    {"FluentValidation.Internal"sv, "interface"sv, "IConfigurable`2"sv, "public interface IConfigurable`2"sv, ""sv, 3, -1},
+    {"FluentValidation.Internal.IConfigurable`2"sv, "method"sv, "Configure"sv, "public TNext Configure(Action<TConfiguration> configurator) { }"sv, ""sv, 6, -1},
 }};
 }

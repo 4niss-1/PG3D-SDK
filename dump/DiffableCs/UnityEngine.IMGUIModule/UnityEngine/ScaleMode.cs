@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ScaleMode : int
+public enum ScaleMode
 {
 	StretchToFill = 0,
 	ScaleAndCrop = 1,

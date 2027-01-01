@@ -3,7 +3,7 @@ namespace System.Runtime.InteropServices;
 public class ExternalException : SystemException
 {
 
-	public override int ErrorCode
+	public virtual int ErrorCode
 	{
 		 get { } //Length: 4
 	}
@@ -18,8 +18,8 @@ public class ExternalException : SystemException
 
 	protected ExternalException(SerializationInfo info, StreamingContext context) { }
 
-	public override int get_ErrorCode() { }
+	public virtual int get_ErrorCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

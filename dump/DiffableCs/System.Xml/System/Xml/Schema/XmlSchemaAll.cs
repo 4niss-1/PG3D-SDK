@@ -4,23 +4,23 @@ public class XmlSchemaAll : XmlSchemaGroupBase
 {
 	private XmlSchemaObjectCollection items; //Field offset: 0x78
 
-	internal virtual bool IsEmpty
+	internal override bool IsEmpty
 	{
-		internal get { } //Length: 60
+		 get { } //Length: 60
 	}
 
 	[XmlElement("element", typeof(XmlSchemaElement))]
-	public virtual XmlSchemaObjectCollection Items
+	public override XmlSchemaObjectCollection Items
 	{
 		 get { } //Length: 5
 	}
 
 	public XmlSchemaAll() { }
 
-	internal virtual bool get_IsEmpty() { }
+	internal override bool get_IsEmpty() { }
 
-	public virtual XmlSchemaObjectCollection get_Items() { }
+	public override XmlSchemaObjectCollection get_Items() { }
 
-	internal virtual void SetItems(XmlSchemaObjectCollection newItems) { }
+	internal override void SetItems(XmlSchemaObjectCollection newItems) { }
 
 }

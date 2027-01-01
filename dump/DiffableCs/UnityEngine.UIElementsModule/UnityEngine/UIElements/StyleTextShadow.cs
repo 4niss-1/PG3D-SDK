@@ -7,13 +7,13 @@ public struct StyleTextShadow : IStyleValue<TextShadow>, IEquatable<StyleTextSha
 	[SerializeField]
 	private TextShadow m_Value; //Field offset: 0x4
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 5
 		 set { } //Length: 3
 	}
 
-	public override TextShadow value
+	public TextShadow value
 	{
 		 get { } //Length: 75
 		 set { } //Length: 30
@@ -25,15 +25,15 @@ public struct StyleTextShadow : IStyleValue<TextShadow>, IEquatable<StyleTextSha
 
 	internal StyleTextShadow(TextShadow v, StyleKeyword keyword) { }
 
-	public override bool Equals(StyleTextShadow other) { }
+	public bool Equals(StyleTextShadow other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override TextShadow get_value() { }
+	public TextShadow get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleTextShadow lhs, StyleTextShadow rhs) { }
 
@@ -41,10 +41,10 @@ public struct StyleTextShadow : IStyleValue<TextShadow>, IEquatable<StyleTextSha
 
 	public static StyleTextShadow op_Implicit(TextShadow v) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(TextShadow value) { }
+	public void set_value(TextShadow value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

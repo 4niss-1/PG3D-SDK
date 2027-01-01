@@ -2,14 +2,14 @@
 
 public class StateHolder : MonoBehaviour
 {
-	internal class ControlGUIState
+	public class ControlGUIState
 	{
 		public string name; //Field offset: 0x10
-		public 丏三丛七三与东不丕 state; //Field offset: 0x18
+		public 丗丟下丆丙世丘不专 state; //Field offset: 0x18
 		public UIBasicSprite[] sprites; //Field offset: 0x20
 		public Color[] colors; //Field offset: 0x28
 		public GameObject[] go; //Field offset: 0x30
-		public Boolean[] active; //Field offset: 0x38
+		public bool[] active; //Field offset: 0x38
 		public GameObject masked; //Field offset: 0x40
 		public int maskedIdx; //Field offset: 0x48
 
@@ -17,7 +17,7 @@ public class StateHolder : MonoBehaviour
 
 	}
 
-	internal enum 丏三丛七三与东不丕 : int
+	public enum 丗丟下丆丙世丘不专
 	{
 		active = 0,
 		pressed = 1,
@@ -29,10 +29,10 @@ public class StateHolder : MonoBehaviour
 
 	public ControlGUIState[] states; //Field offset: 0x20
 	public Action<ControlGUIState> OnStateSet; //Field offset: 0x28
-	private 丏三丛七三与东不丕 丑专丄丏丆丞三丄且; //Field offset: 0x30
-	public 丏三丛七三与东不丕 currentState; //Field offset: 0x34
+	private 丗丟下丆丙世丘不专 不丟丅七丄丈三丞上; //Field offset: 0x30
+	public 丗丟下丆丙世丘不专 currentState; //Field offset: 0x34
 
-	public 丏三丛七三与东不丕 且专丆丑与丂丟不与
+	public 丗丟下丆丙世丘不专 下上丞丐专三丁三丕
 	{
 		 get { } //Length: 4
 		 set { } //Length: 134
@@ -40,10 +40,10 @@ public class StateHolder : MonoBehaviour
 
 	public StateHolder() { }
 
-	public 丏三丛七三与东不丕 get_state() { }
+	public 丗丟下丆丙世丘不专 get_state() { }
 
-	public void set_state(丏三丛七三与东不丕 丒丂丐丘丂三丅丐丕) { }
+	public void set_state(丗丟下丆丙世丘不专 丁丗世下七丒丑丏丒) { }
 
-	private void 万下丈丈丈丕丒七与(ControlGUIState 且专丆丑与丂丟不与) { }
+	private void 专上丌丕与七东丞七(ControlGUIState 下上丞丐专三丁三丕) { }
 
 }

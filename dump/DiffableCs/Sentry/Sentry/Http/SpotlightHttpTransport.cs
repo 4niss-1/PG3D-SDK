@@ -26,10 +26,10 @@ internal class SpotlightHttpTransport : HttpTransport
 		private ConfiguredTaskAwaiter<HttpResponseMessage> <>u__1; //Field offset: 0x58
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -41,9 +41,9 @@ internal class SpotlightHttpTransport : HttpTransport
 
 	public SpotlightHttpTransport(ITransport inner, SentryOptions options, HttpClient httpClient, Uri spotlightUrl, ISystemClock clock) { }
 
-	protected private virtual HttpRequestMessage CreateRequest(Envelope envelope) { }
+	protected internal override HttpRequestMessage CreateRequest(Envelope envelope) { }
 
 	[AsyncStateMachine(typeof(<SendEnvelopeAsync>d__7))]
-	public virtual Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
+	public override Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
 
 }

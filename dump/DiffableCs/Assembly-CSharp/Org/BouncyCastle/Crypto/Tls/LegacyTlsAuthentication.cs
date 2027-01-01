@@ -8,8 +8,8 @@ public class LegacyTlsAuthentication : TlsAuthentication
 
 	public LegacyTlsAuthentication(Uri targetUri, ICertificateVerifyer verifyer, IClientCredentialsProvider prov) { }
 
-	public override TlsCredentials GetClientCredentials(TlsContext context, CertificateRequest certificateRequest) { }
+	public virtual TlsCredentials GetClientCredentials(TlsContext context, CertificateRequest certificateRequest) { }
 
-	public override void NotifyServerCertificate(Certificate serverCertificate) { }
+	public virtual void NotifyServerCertificate(Certificate serverCertificate) { }
 
 }

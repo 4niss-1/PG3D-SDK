@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f971e67a2b5b02586771 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/ErrorType.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
-    {"Xsolla.Core"sv, "enum"sv, "ErrorType"sv, "public enum ErrorType : int"sv, ""sv, 3, -1},
+    {"Xsolla.Core"sv, "enum"sv, "ErrorType"sv, "public enum ErrorType"sv, ""sv, 3, -1},
     {"Xsolla.Core.ErrorType"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Core.ErrorType"sv, "enum_value"sv, "UnknownError"sv, "UnknownError = 1,"sv, ""sv, 6, -1},
     {"Xsolla.Core.ErrorType"sv, "enum_value"sv, "NetworkError"sv, "NetworkError = 2,"sv, ""sv, 7, -1},

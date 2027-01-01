@@ -42,7 +42,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"Sentry.Unity.Integrations.StartupTracingIntegration"sv, "method"sv, "BeforeSceneLoad"sv, "public static void BeforeSceneLoad() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]"sv, 69, -1},
     {"Sentry.Unity.Integrations.StartupTracingIntegration"sv, "method"sv, "BeforeSplashScreen"sv, "public static void BeforeSplashScreen() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSplashScreen (3))]"sv, 72, -1},
     {"Sentry.Unity.Integrations.StartupTracingIntegration"sv, "method"sv, "IsStartupTracingAllowed"sv, "internal static bool IsStartupTracingAllowed() { }"sv, ""sv, 74, -1},
-    {"Sentry.Unity.Integrations.StartupTracingIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 76, -1},
+    {"Sentry.Unity.Integrations.StartupTracingIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 76, -1},
     {"Sentry.Unity.Integrations.StartupTracingIntegration"sv, "method"sv, "StartTracing"sv, "public static void StartTracing() { }"sv, ""sv, 78, -1},
 }};
 }

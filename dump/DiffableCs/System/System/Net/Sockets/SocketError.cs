@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum SocketError : int
+public enum SocketError
 {
 	Success = 0,
 	SocketError = -1,

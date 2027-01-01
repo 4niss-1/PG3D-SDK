@@ -42,6 +42,6 @@ public class RegexMatchTimeoutException : TimeoutException, ISerializable
 	[CompilerGenerated]
 	public string get_Pattern() { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

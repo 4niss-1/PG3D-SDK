@@ -11,10 +11,10 @@ public struct SteamNetConnectionInfo_t
 	public SteamNetworkingPOPID m_idPOPRelay; //Field offset: 0x38
 	public ESteamNetworkingConnectionState m_eState; //Field offset: 0x3C
 	public int m_eEndReason; //Field offset: 0x40
-	private Byte[] m_szEndDebug_; //Field offset: 0x48
-	private Byte[] m_szConnectionDescription_; //Field offset: 0x50
+	private byte[] m_szEndDebug_; //Field offset: 0x48
+	private byte[] m_szConnectionDescription_; //Field offset: 0x50
 	public int m_nFlags; //Field offset: 0x58
-	public UInt32[] reserved; //Field offset: 0x60
+	public uint[] reserved; //Field offset: 0x60
 
 	public string m_szConnectionDescription
 	{

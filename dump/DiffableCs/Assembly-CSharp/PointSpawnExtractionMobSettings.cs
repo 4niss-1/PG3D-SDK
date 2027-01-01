@@ -7,6 +7,6 @@ internal sealed class PointSpawnExtractionMobSettings : BasePointSpawnExtraction
 
 	public PointSpawnExtractionMobSettings() { }
 
-	internal virtual String[] 一丏丞丂三世下世三() { }
+	internal override string[] 万与丐上专丝专丗丌() { }
 
 }

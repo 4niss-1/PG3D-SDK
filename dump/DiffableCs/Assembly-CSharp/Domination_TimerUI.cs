@@ -8,10 +8,10 @@ internal sealed class Domination_TimerUI : MonoBehaviour
 	private Domination_PointCircleUI[] myPointCircles; //Field offset: 0x28
 	[SerializeField]
 	private UITable indicatorContainer; //Field offset: 0x30
-	private bool 丞丆与丁丅万七与丘; //Field offset: 0x38
-	private DominationController 与下丏万丑不下丏丂; //Field offset: 0x40
-	private bool 世与东丕万丟且不丁; //Field offset: 0x48
-	private Domination_PointCircleUI 东世丈万业下下丙丐; //Field offset: 0x50
+	private bool 丈丈丘丘七丄丞丏世; //Field offset: 0x38
+	private DominationController 丑丝业且丙丗丞丏七; //Field offset: 0x40
+	private bool 下丅丝一丕丁下丄丗; //Field offset: 0x48
+	private Domination_PointCircleUI 丘丝不丞七丏东丕七; //Field offset: 0x50
 
 	public Domination_TimerUI() { }
 
@@ -23,14 +23,14 @@ internal sealed class Domination_TimerUI : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁丑且丅上丅丝下丌() { }
+	private void 三丑不七丗丙丛世丄() { }
 
-	private void 丁丑且丅上丅丝下丌(int 世丟下丝万丆丂且与, bool 丗丛专与丕丏丒丝万 = false) { }
+	internal void 丑不丘丄丒丑丒丗下(DominationPoint 业上丘丏丕不下上丆) { }
 
-	private void 丁丘世丅丑万丂七丐() { }
+	private void 丘一且丗上丞上丗丛() { }
 
-	internal void 三丄丅丘与不一丟丈(DominationPoint 丟上下不一业东万上) { }
+	private void 丞东丟业丈丕丁东丕() { }
 
-	private void 丝丕丄丂丑业丑丟世() { }
+	private void 丞东丟业丈丕丁东丕(int 丘丙丝与专丆东丞丘, bool 东丕丏一丈丁丂不不 = false) { }
 
 }

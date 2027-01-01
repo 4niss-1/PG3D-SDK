@@ -1,6 +1,6 @@
 namespace GoogleMobileAds.Common;
 
-public class GlobalExceptionHandler : RcsClient<ExceptionReport>
+public class GlobalExceptionHandler
 {
 	private static GlobalExceptionHandler _instance; //Field offset: 0x0
 
@@ -23,7 +23,7 @@ public class GlobalExceptionHandler : RcsClient<ExceptionReport>
 
 	public void ReportTrappedException(Exception e, string name = null) { }
 
-	protected virtual void SendBatch(List<ExceptionReport> batch) { }
+	protected override void SendBatch(List<ExceptionReport> batch) { }
 
 	private string Sha256Hash(string rawData) { }
 

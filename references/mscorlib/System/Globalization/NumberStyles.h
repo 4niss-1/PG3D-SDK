@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_60d6242d3daddd77ea3c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/NumberStyles.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"System.Globalization"sv, "enum"sv, "NumberStyles"sv, "public enum NumberStyles : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Globalization"sv, "enum"sv, "NumberStyles"sv, "public enum NumberStyles"sv, "[Flags]"sv, 4, -1},
     {"System.Globalization.NumberStyles"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Globalization.NumberStyles"sv, "enum_value"sv, "AllowLeadingWhite"sv, "AllowLeadingWhite = 1,"sv, ""sv, 7, -1},
     {"System.Globalization.NumberStyles"sv, "enum_value"sv, "AllowTrailingWhite"sv, "AllowTrailingWhite = 2,"sv, ""sv, 8, -1},

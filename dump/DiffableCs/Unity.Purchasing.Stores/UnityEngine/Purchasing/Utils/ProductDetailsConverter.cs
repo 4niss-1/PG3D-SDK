@@ -10,7 +10,7 @@ internal class ProductDetailsConverter : IProductDetailsConverter
 
 	internal static ProductDescription BuildProductDescription(AndroidJavaObject productDetails, ProductType productType = 3) { }
 
-	public override List<ProductDescription> ConvertOnQueryProductDetailsResponse(IEnumerable<AndroidJavaObject> productDetails, IReadOnlyCollection<ProductDefinition> productDefinitions) { }
+	public List<ProductDescription> ConvertOnQueryProductDetailsResponse(IEnumerable<AndroidJavaObject> productDetails, IReadOnlyCollection<ProductDefinition> productDefinitions) { }
 
 	public ProductDescription ConvertToProductDescription(AndroidJavaObject productDetails, ProductType productType) { }
 

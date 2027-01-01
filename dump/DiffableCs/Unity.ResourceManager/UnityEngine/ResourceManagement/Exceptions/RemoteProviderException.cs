@@ -5,7 +5,7 @@ public class RemoteProviderException : ProviderException
 	[CompilerGenerated]
 	private readonly UnityWebRequestResult <WebRequestResult>k__BackingField; //Field offset: 0x98
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 20
 	}
@@ -18,11 +18,11 @@ public class RemoteProviderException : ProviderException
 
 	public RemoteProviderException(string message, IResourceLocation location = null, UnityWebRequestResult uwrResult = null, Exception innerException = null) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 	[CompilerGenerated]
 	public UnityWebRequestResult get_WebRequestResult() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum CollisionDetectionMode : int
+public enum CollisionDetectionMode
 {
 	Discrete = 0,
 	Continuous = 1,

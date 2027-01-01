@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.TagHandle"sv, "field"sv, "_tagIndex"sv, "private uint _tagIndex; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.TagHandle"sv, "method"sv, "TagToString"sv, "private static string TagToString(uint tagIndex) { }"sv, ""sv, 9, -1},
     {"UnityEngine.TagHandle"sv, "method"sv, "TagToString_Injected"sv, "private static void TagToString_Injected(uint tagIndex, out ManagedSpanWrapper ret) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.TagHandle"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.TagHandle"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 13, -1},
 }};
 }

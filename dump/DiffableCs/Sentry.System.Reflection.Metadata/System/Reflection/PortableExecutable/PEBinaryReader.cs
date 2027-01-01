@@ -24,7 +24,7 @@ internal struct PEBinaryReader
 
 	public byte ReadByte() { }
 
-	public Byte[] ReadBytes(int count) { }
+	public byte[] ReadBytes(int count) { }
 
 	public short ReadInt16() { }
 

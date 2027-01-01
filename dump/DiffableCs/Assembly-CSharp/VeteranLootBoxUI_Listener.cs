@@ -2,7 +2,7 @@
 
 internal sealed class VeteranLootBoxUI_Listener : LootBoxUI_Listener
 {
-	public enum 丁丄丈丑丈世七丏三 : int
+	internal enum 且丕丗丏一丝丄丟丛
 	{
 		None = 0,
 		CanOpen = 1,
@@ -26,26 +26,26 @@ internal sealed class VeteranLootBoxUI_Listener : LootBoxUI_Listener
 	private GameObject State_Unavailable; //Field offset: 0x100
 	[SerializeField]
 	private float universalWindowShowDelay; //Field offset: 0x108
-	private 丁丄丈丑丈世七丏三 下业丂专丁丑丒丄丛; //Field offset: 0x10C
+	private 且丕丗丏一丝丄丟丛 丈万三丅万下万丆丁; //Field offset: 0x10C
 
 	public VeteranLootBoxUI_Listener() { }
 
-	private void 一一上万七下丝万下() { }
+	private 且丕丗丏一丝丄丟丛 丅三且业且丛丝七丝() { }
 
-	private 丁丄丈丑丈世七丏三 丅丘丟丈丈丌与丏东() { }
+	protected override void 丈不丅七七丒不一专() { }
 
-	protected virtual void 丐丌丌丘丂上万业丏() { }
+	protected override void 三丏七不丝丛丙东七() { }
 
-	private void 世丑丗丛万丐丒丑万() { }
+	private void 下丙世丏万丙丒且丄() { }
 
-	private void 丘丏一丌上丛丄丄东() { }
+	private void 与丂丏世丗丂丗丏丄() { }
 
-	protected virtual void 丘丟万丘丕丏丛世世() { }
+	protected override void 丐丛丈万丁丁丐世东() { }
 
-	private void 丛下丟且丛丕业丂丙() { }
+	private void 且下与丘丛丛丙世世() { }
 
-	private void 丛丏三丈丝且丘丑丕() { }
+	private void 丕丏丟七业丗丙丝且() { }
 
-	protected virtual void 丟丅万丞专丟丆丆丌() { }
+	private void 丞丆东丙一丂世一丆() { }
 
 }

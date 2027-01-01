@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"TaskUIImposterModeEnergySliders"sv, "field"sv, "slidersLayout"sv, "private WidgetLayout slidersLayout; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
     {"TaskUIImposterModeEnergySliders"sv, "field"sv, "widgetLayoutConstrained"sv, "private WidgetLayoutConstrained widgetLayoutConstrained; //Field offset: 0x70"sv, "[SerializeField]"sv, 8, 112},
     {"TaskUIImposterModeEnergySliders"sv, "field"sv, "pool"sv, "private MiniPoolMonoBehaviour pool; //Field offset: 0x78"sv, "[SerializeField]"sv, 10, 120},
-    {"TaskUIImposterModeEnergySliders"sv, "field"sv, "丘上世与上丅丘万丈"sv, "private List<ImposterModeEnergySlider> 丘上世与上丅丘万丈; //Field offset: 0x80"sv, ""sv, 11, 128},
-    {"TaskUIImposterModeEnergySliders"sv, "field"sv, "roomLocals"sv, "public List<String> roomLocals; //Field offset: 0x88"sv, ""sv, 12, 136},
+    {"TaskUIImposterModeEnergySliders"sv, "field"sv, "三不丐丕业丂丕一与"sv, "private List<ImposterModeEnergySlider> 三不丐丕业丂丕一与; //Field offset: 0x80"sv, ""sv, 11, 128},
+    {"TaskUIImposterModeEnergySliders"sv, "field"sv, "roomLocals"sv, "public List<string> roomLocals; //Field offset: 0x88"sv, ""sv, 12, 136},
     {"TaskUIImposterModeEnergySliders"sv, "method"sv, "TaskUIImposterModeEnergySliders"sv, "public TaskUIImposterModeEnergySliders() { }"sv, ""sv, 14, -1},
-    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丆东一世丒丅下丆丛"sv, "private void 丆东一世丒丅下丆丛(ImposterModeEnergySlider 下丘丘上一不丄丞丁) { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丑丘丒丂一丘业东丝"sv, "private void 丑丘丒丂一丘业东丝() { }"sv, ""sv, 18, -1},
-    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丙丑丆万丁丂丈下与"sv, "protected virtual void 丙丑丆万丁丂丈下与() { }"sv, ""sv, 20, -1},
-    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丞丂专丞世丛七与丑"sv, "protected virtual void 丞丂专丞世丛七与丑() { }"sv, ""sv, 22, -1},
+    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "三不丛丘丗丐丟业世"sv, "private void 三不丛丘丗丐丟业世() { }"sv, ""sv, 16, -1},
+    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丏七丘七下与丏专丙"sv, "private void 丏七丘七下与丏专丙(ImposterModeEnergySlider 业丞丒丌丗丈丐丆上) { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "丙丟丟丕专丙下丅三"sv, "protected override void 丙丟丟丕专丙下丅三() { }"sv, ""sv, 20, -1},
+    {"TaskUIImposterModeEnergySliders"sv, "method"sv, "业丕丟丁不专一万丟"sv, "protected override void 业丕丟丁不专一万丟() { }"sv, ""sv, 22, -1},
 }};
 }

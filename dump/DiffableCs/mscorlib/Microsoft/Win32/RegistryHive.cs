@@ -1,6 +1,6 @@
 namespace Microsoft.Win32;
 
-public enum RegistryHive : int
+public enum RegistryHive
 {
 	ClassesRoot = -2147483648,
 	CurrentUser = -2147483647,

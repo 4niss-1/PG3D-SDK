@@ -2,7 +2,7 @@ namespace UnityEngine.TextCore.Text;
 
 internal static class MaterialManager
 {
-	private static Dictionary<Int64, Material> s_FallbackMaterials; //Field offset: 0x0
+	private static Dictionary<long, Material> s_FallbackMaterials; //Field offset: 0x0
 
 	private static MaterialManager() { }
 

@@ -25,7 +25,7 @@ internal sealed class StorePromotionLootboxView : StorePromotionView
 	private GameObject multiOpenUI; //Field offset: 0x158
 	[SerializeField]
 	private InventoryItemView _priceMultiUI; //Field offset: 0x160
-	private 丈丑丐丘丘万下丆丈 丅且丝丁丅丑丗丕丆; //Field offset: 0x168
+	private 丞万丌丌丐丂丐世专 不专万丘丞丘世丞世; //Field offset: 0x168
 
 	public StorePromotionLootboxView() { }
 
@@ -33,17 +33,17 @@ internal sealed class StorePromotionLootboxView : StorePromotionView
 
 	private void OnEnable() { }
 
-	public virtual void U_Purchase() { }
+	public override void U_Purchase() { }
+
+	internal override bool 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 一一万丙丞丕下丈丟() { }
+	private void 丏一丐丞丙丐丝一丐() { }
 
-	private void 丄万不一丂世业与七() { }
+	private void 丑丞丂且丗一丝丞一() { }
 
-	private void 丆上丟丗丂丑丄丗丁(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	private void 专丌与世下不世丕丈(专丟七世丞丙丈不丐 丛东不丘丆丘丛丒丑) { }
 
-	internal virtual bool 丒丝专下专丐丛丛专() { }
-
-	private void 丗丒东丆丙丞丏不且(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
+	private void 丝丟七丈专丛上七丁(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
 }

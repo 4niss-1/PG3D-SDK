@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_f11a2944458e73ef9787 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/SocketIO/Events/SocketIOCallback.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.SocketIO.Events"sv, "class"sv, "SocketIOCallback"sv, "public sealed class SocketIOCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.SocketIO.Events.SocketIOCallback"sv, "method"sv, "SocketIOCallback"sv, "public SocketIOCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.SocketIO.Events.SocketIOCallback"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(Socket socket, Packet packet, Object[] args, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.SocketIO.Events.SocketIOCallback"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.SocketIO.Events.SocketIOCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(Socket socket, Packet packet, Object[] args) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.SocketIO.Events"sv, "property"sv, "SocketIOCallback"sv, "public delegate SocketIOCallback"sv, ""sv, 3, -1},
+    {"BestHTTP.SocketIO.Events.SocketIOCallback"sv, "method"sv, "SocketIOCallback"sv, "public SocketIOCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.SocketIO.Events.SocketIOCallback"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(Socket socket, Packet packet, object[] args, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.SocketIO.Events.SocketIOCallback"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.SocketIO.Events.SocketIOCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Socket socket, Packet packet, object[] args) { }"sv, ""sv, 12, -1},
 }};
 }

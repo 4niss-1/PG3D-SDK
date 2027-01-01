@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum InheritanceLevel : int
+public enum InheritanceLevel
 {
 	Inherited = 1,
 	InheritedReadOnly = 2,

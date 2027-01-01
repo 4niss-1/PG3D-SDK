@@ -61,19 +61,19 @@ internal class Panel : BaseVisualElementPanel
 	private AtlasBase m_Atlas; //Field offset: 0x1C8
 	private bool m_ValidatingLayout; //Field offset: 0x1D0
 
-	public virtual AtlasBase atlas
+	public override AtlasBase atlas
 	{
 		 get { } //Length: 10
 		 set { } //Length: 130
 	}
 
-	public virtual ContextType contextType
+	public override ContextType contextType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
 	}
 
-	public virtual EventDispatcher dispatcher
+	public sealed override EventDispatcher dispatcher
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -81,7 +81,7 @@ internal class Panel : BaseVisualElementPanel
 		 set { } //Length: 19
 	}
 
-	public virtual FocusController focusController
+	public sealed override FocusController focusController
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -89,18 +89,18 @@ internal class Panel : BaseVisualElementPanel
 		 set { } //Length: 19
 	}
 
-	public virtual GetViewDataDictionary getViewDataDictionary
+	public override GetViewDataDictionary getViewDataDictionary
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	internal virtual uint hierarchyVersion
+	internal override uint hierarchyVersion
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	public virtual int IMGUIContainersCount
+	public override int IMGUIContainersCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -108,7 +108,7 @@ internal class Panel : BaseVisualElementPanel
 		 set { } //Length: 7
 	}
 
-	public virtual EventInterests IMGUIEventInterests
+	public override EventInterests IMGUIEventInterests
 	{
 		[CompilerGenerated]
 		 get { } //Length: 24
@@ -119,21 +119,21 @@ internal class Panel : BaseVisualElementPanel
 	private static LoadResourceFunction loadResourceFunc
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	internal string name
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 43
+		 get { } //Length: 10
+		 set { } //Length: 43
 	}
 
-	public virtual ScriptableObject ownerObject
+	public override ScriptableObject ownerObject
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public IDebugPanelChangeReceiver panelChangeReceiver
@@ -142,43 +142,43 @@ internal class Panel : BaseVisualElementPanel
 		 set { } //Length: 169
 	}
 
-	internal virtual uint repaintVersion
+	internal override uint repaintVersion
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	public virtual IMGUIContainer rootIMGUIContainer
+	public override IMGUIContainer rootIMGUIContainer
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public virtual SavePersistentViewData saveViewData
+	public override SavePersistentViewData saveViewData
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal virtual IStylePropertyAnimationSystem styleAnimationSystem
+	internal override IStylePropertyAnimationSystem styleAnimationSystem
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 218
+		 get { } //Length: 8
+		 set { } //Length: 218
 	}
 
 	[Obsolete("Use the non-static TimeSinceStartupFunc instead")]
 	internal static TimeMsFunction TimeSinceStartup
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	internal virtual uint version
+	internal override uint version
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	public virtual VisualElement visualTree
+	public sealed override VisualElement visualTree
 	{
 		 get { } //Length: 10
 	}
@@ -190,37 +190,37 @@ internal class Panel : BaseVisualElementPanel
 	[CompilerGenerated]
 	internal static Vector2Int <Pick>g__PixelOf|98_0(Vector2 p) { }
 
-	public virtual void ApplyStyles() { }
+	public override void ApplyStyles() { }
 
 	internal void Blur() { }
 
 	private void CreateMarkers() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	internal void Focus() { }
 
-	public virtual AtlasBase get_atlas() { }
+	public override AtlasBase get_atlas() { }
 
 	[CompilerGenerated]
-	public virtual ContextType get_contextType() { }
+	public override ContextType get_contextType() { }
 
 	[CompilerGenerated]
-	public virtual EventDispatcher get_dispatcher() { }
+	public sealed override EventDispatcher get_dispatcher() { }
 
 	[CompilerGenerated]
-	public virtual FocusController get_focusController() { }
+	public sealed override FocusController get_focusController() { }
 
 	[CompilerGenerated]
-	public virtual GetViewDataDictionary get_getViewDataDictionary() { }
+	public override GetViewDataDictionary get_getViewDataDictionary() { }
 
-	internal virtual uint get_hierarchyVersion() { }
-
-	[CompilerGenerated]
-	public virtual int get_IMGUIContainersCount() { }
+	internal override uint get_hierarchyVersion() { }
 
 	[CompilerGenerated]
-	public virtual EventInterests get_IMGUIEventInterests() { }
+	public override int get_IMGUIContainersCount() { }
+
+	[CompilerGenerated]
+	public override EventInterests get_IMGUIEventInterests() { }
 
 	[CompilerGenerated]
 	private static LoadResourceFunction get_loadResourceFunc() { }
@@ -228,83 +228,83 @@ internal class Panel : BaseVisualElementPanel
 	internal string get_name() { }
 
 	[CompilerGenerated]
-	public virtual ScriptableObject get_ownerObject() { }
+	public override ScriptableObject get_ownerObject() { }
 
 	public IDebugPanelChangeReceiver get_panelChangeReceiver() { }
 
-	internal virtual uint get_repaintVersion() { }
+	internal override uint get_repaintVersion() { }
 
 	[CompilerGenerated]
-	public virtual IMGUIContainer get_rootIMGUIContainer() { }
+	public override IMGUIContainer get_rootIMGUIContainer() { }
 
 	[CompilerGenerated]
-	public virtual SavePersistentViewData get_saveViewData() { }
+	public override SavePersistentViewData get_saveViewData() { }
 
-	internal virtual IStylePropertyAnimationSystem get_styleAnimationSystem() { }
+	internal override IStylePropertyAnimationSystem get_styleAnimationSystem() { }
 
 	[CompilerGenerated]
 	internal static TimeMsFunction get_TimeSinceStartup() { }
 
-	internal virtual uint get_version() { }
+	internal override uint get_version() { }
 
-	public virtual VisualElement get_visualTree() { }
+	public sealed override VisualElement get_visualTree() { }
 
-	internal virtual IVisualTreeUpdater GetUpdater(VisualTreeUpdatePhase phase) { }
+	internal override IVisualTreeUpdater GetUpdater(VisualTreeUpdatePhase phase) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal static object LoadResource(string pathName, Type type, float dpiScaling) { }
+	internal static Object LoadResource(string pathName, Type type, float dpiScaling) { }
 
-	internal virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	internal override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
 	private static VisualElement PerformPick(VisualElement root, Vector2 point, List<VisualElement> picked = null, bool includeIgnoredElement = false) { }
 
-	public virtual VisualElement Pick(Vector2 point, int pointerId) { }
+	public override VisualElement Pick(Vector2 point, int pointerId) { }
 
 	internal static VisualElement PickAll(VisualElement root, Vector2 point, List<VisualElement> picked = null, bool includeIgnoredElement = false) { }
 
-	public virtual VisualElement PickAll(Vector2 point, List<VisualElement> picked) { }
+	public override VisualElement PickAll(Vector2 point, List<VisualElement> picked) { }
 
-	public virtual void Render() { }
+	public override void Render() { }
 
-	public virtual void Repaint(Event e) { }
+	public override void Repaint(Event e) { }
 
-	public virtual void set_atlas(AtlasBase value) { }
-
-	[CompilerGenerated]
-	public virtual void set_dispatcher(EventDispatcher value) { }
+	public override void set_atlas(AtlasBase value) { }
 
 	[CompilerGenerated]
-	public virtual void set_focusController(FocusController value) { }
+	public sealed override void set_dispatcher(EventDispatcher value) { }
 
 	[CompilerGenerated]
-	public virtual void set_IMGUIContainersCount(int value) { }
+	public sealed override void set_focusController(FocusController value) { }
 
 	[CompilerGenerated]
-	public virtual void set_IMGUIEventInterests(EventInterests value) { }
+	public override void set_IMGUIContainersCount(int value) { }
+
+	[CompilerGenerated]
+	public override void set_IMGUIEventInterests(EventInterests value) { }
 
 	internal void set_name(string value) { }
 
 	[CompilerGenerated]
-	protected virtual void set_ownerObject(ScriptableObject value) { }
+	protected override void set_ownerObject(ScriptableObject value) { }
 
 	public void set_panelChangeReceiver(IDebugPanelChangeReceiver value) { }
 
-	internal virtual void set_styleAnimationSystem(IStylePropertyAnimationSystem value) { }
+	internal override void set_styleAnimationSystem(IStylePropertyAnimationSystem value) { }
 
-	internal virtual void SetUpdater(IVisualTreeUpdater updater, VisualTreeUpdatePhase phase) { }
+	internal override void SetUpdater(IVisualTreeUpdater updater, VisualTreeUpdatePhase phase) { }
 
-	public virtual void TickSchedulingUpdaters() { }
+	public override void TickSchedulingUpdaters() { }
 
-	public virtual void UpdateAnimations() { }
+	public override void UpdateAnimations() { }
 
-	public virtual void UpdateBindings() { }
+	public override void UpdateBindings() { }
 
-	public virtual void UpdateDataBinding() { }
+	public override void UpdateDataBinding() { }
 
-	public virtual void UpdateForRepaint() { }
+	public override void UpdateForRepaint() { }
 
 	public void ValidateFocus() { }
 
-	public virtual void ValidateLayout() { }
+	public override void ValidateLayout() { }
 
 }

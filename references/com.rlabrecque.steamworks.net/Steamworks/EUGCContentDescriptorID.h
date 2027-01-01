@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_67e288ef2e5ea011fe8f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EUGCContentDescriptorID.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "EUGCContentDescriptorID"sv, "public enum EUGCContentDescriptorID : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EUGCContentDescriptorID"sv, "public enum EUGCContentDescriptorID"sv, ""sv, 3, -1},
     {"Steamworks.EUGCContentDescriptorID"sv, "enum_value"sv, "k_EUGCContentDescriptor_NudityOrSexualContent"sv, "k_EUGCContentDescriptor_NudityOrSexualContent = 1,"sv, ""sv, 5, -1},
     {"Steamworks.EUGCContentDescriptorID"sv, "enum_value"sv, "k_EUGCContentDescriptor_FrequentViolenceOrGore"sv, "k_EUGCContentDescriptor_FrequentViolenceOrGore = 2,"sv, ""sv, 6, -1},
     {"Steamworks.EUGCContentDescriptorID"sv, "enum_value"sv, "k_EUGCContentDescriptor_AdultOnlySexualContent"sv, "k_EUGCContentDescriptor_AdultOnlySexualContent = 3,"sv, ""sv, 7, -1},

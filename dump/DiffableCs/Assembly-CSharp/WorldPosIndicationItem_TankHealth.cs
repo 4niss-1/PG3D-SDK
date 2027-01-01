@@ -8,16 +8,16 @@ internal sealed class WorldPosIndicationItem_TankHealth : WorldPosIndicationItem
 	private float grayBlinkDelay; //Field offset: 0x80
 	[SerializeField]
 	private float colorBlinkDelay; //Field offset: 0x84
-	private float 不东丁丐且丂丑丁业; //Field offset: 0x88
-	private float 丐不丁与不丑不丕丘; //Field offset: 0x8C
-	private bool 七三丛且上上丈丘世; //Field offset: 0x90
+	private float 业丑丈丒丁丁业一丐; //Field offset: 0x88
+	private float 业丘东丙上丆丞丅丞; //Field offset: 0x8C
+	private bool 丙下丑不丛丕丁上丙; //Field offset: 0x90
 
 	public WorldPosIndicationItem_TankHealth() { }
 
-	internal void 丈丗丈丌丑上丈丒与(Color 东丂丁不下丅丌丌丑, Color 丒丛丘丏丐一不专不, bool 世丕下不丄丁与丅专, bool 丞世丝世上上丕七业) { }
+	internal void 一丄东丞丘上下与三(Color 丐下三专丌业且与丆, Color 丆专丐丆丄丘丄一专, bool 丂万万且专丂万丝丆, bool 丅不三丂且三业且三) { }
 
-	internal void 丒三丈丙丒丄且万世(float 丒丂丐丘丂三丅丐丕) { }
+	internal void 下且与业丙下下业丕(float 丁丗世下七丒丑丏丒) { }
 
-	private void 丝与下丈与丝丛丏丗(Color 专七丆丟七丙上丆丗, Color 丒丛丘丏丐一不专不) { }
+	private void 丘东丞上丆与丐丞丅(Color 专丕业世七一与丙丌, Color 丆专丐丆丄丘丄一专) { }
 
 }

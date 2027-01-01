@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal class NamespaceList
 {
-	internal enum ListType : int
+	public enum ListType
 	{
 		Any = 0,
 		Other = 1,
@@ -32,7 +32,7 @@ internal class NamespaceList
 
 	public NamespaceList(string namespaces, string targetNamespace) { }
 
-	public override bool Allows(string ns) { }
+	public virtual bool Allows(string ns) { }
 
 	public bool Allows(XmlQualifiedName qname) { }
 
@@ -52,7 +52,7 @@ internal class NamespaceList
 
 	private void RemoveNamespace(string tns) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static NamespaceList Union(NamespaceList o1, NamespaceList o2, bool v1Compat) { }
 

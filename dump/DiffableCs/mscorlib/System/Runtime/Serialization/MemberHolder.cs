@@ -7,8 +7,8 @@ internal sealed class MemberHolder
 
 	internal MemberHolder(Type type, StreamingContext ctx) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

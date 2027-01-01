@@ -2,17 +2,17 @@ namespace Mono.Security.Cryptography;
 
 public class MD4Managed : MD4
 {
-	private UInt32[] state; //Field offset: 0x28
-	private Byte[] buffer; //Field offset: 0x30
-	private UInt32[] count; //Field offset: 0x38
-	private UInt32[] x; //Field offset: 0x40
-	private Byte[] digest; //Field offset: 0x48
+	private uint[] state; //Field offset: 0x28
+	private byte[] buffer; //Field offset: 0x30
+	private uint[] count; //Field offset: 0x38
+	private uint[] x; //Field offset: 0x40
+	private byte[] digest; //Field offset: 0x48
 
 	public MD4Managed() { }
 
-	private void Decode(UInt32[] output, Byte[] input, int index) { }
+	private void Decode(uint[] output, byte[] input, int index) { }
 
-	private void Encode(Byte[] output, UInt32[] input) { }
+	private void Encode(byte[] output, uint[] input) { }
 
 	private uint F(uint x, uint y, uint z) { }
 
@@ -24,17 +24,17 @@ public class MD4Managed : MD4
 
 	private uint H(uint x, uint y, uint z) { }
 
-	protected virtual void HashCore(Byte[] array, int ibStart, int cbSize) { }
+	protected override void HashCore(byte[] array, int ibStart, int cbSize) { }
 
-	protected virtual Byte[] HashFinal() { }
+	protected override byte[] HashFinal() { }
 
 	private void HH(ref uint a, uint b, uint c, uint d, uint x, byte s) { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
-	private void MD4Transform(UInt32[] state, Byte[] block, int index) { }
+	private void MD4Transform(uint[] state, byte[] block, int index) { }
 
-	private Byte[] Padding(int nLength) { }
+	private byte[] Padding(int nLength) { }
 
 	private uint ROL(uint x, byte n) { }
 

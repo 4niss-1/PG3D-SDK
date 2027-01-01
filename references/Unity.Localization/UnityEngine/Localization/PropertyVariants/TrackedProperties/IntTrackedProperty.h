@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4d4e024f643effee2aca {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/PropertyVariants/TrackedProperties/IntTrackedProperty.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties"sv, "class"sv, "IntTrackedProperty"sv, "public class IntTrackedProperty : TrackedProperty<Int32>"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties"sv, "class"sv, "IntTrackedProperty"sv, "public class IntTrackedProperty"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.IntTrackedProperty"sv, "method"sv, "IntTrackedProperty"sv, "public IntTrackedProperty() { }"sv, ""sv, 6, -1},
 }};
 }

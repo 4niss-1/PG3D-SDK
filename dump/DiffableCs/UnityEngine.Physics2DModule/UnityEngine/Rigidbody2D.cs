@@ -39,29 +39,29 @@ public sealed class Rigidbody2D : Component
 	[NativeMethod("AddForce")]
 	private void AddForce_Internal(Vector2 force, ForceMode2D mode) { }
 
-	private static void AddForce_Internal_Injected(IntPtr _unity_self, in Vector2 force, ForceMode2D mode) { }
+	private static void AddForce_Internal_Injected(nint _unity_self, in Vector2 force, ForceMode2D mode) { }
 
 	public float get_angularVelocity() { }
 
-	private static float get_angularVelocity_Injected(IntPtr _unity_self) { }
+	private static float get_angularVelocity_Injected(nint _unity_self) { }
 
 	public Vector2 get_linearVelocity() { }
 
-	private static void get_linearVelocity_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_linearVelocity_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public void set_angularVelocity(float value) { }
 
-	private static void set_angularVelocity_Injected(IntPtr _unity_self, float value) { }
+	private static void set_angularVelocity_Injected(nint _unity_self, float value) { }
 
 	[NativeMethod("SetBodyType_Binding")]
 	public void set_bodyType(RigidbodyType2D value) { }
 
-	private static void set_bodyType_Injected(IntPtr _unity_self, RigidbodyType2D value) { }
+	private static void set_bodyType_Injected(nint _unity_self, RigidbodyType2D value) { }
 
 	public void set_isKinematic(bool value) { }
 
 	public void set_linearVelocity(Vector2 value) { }
 
-	private static void set_linearVelocity_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_linearVelocity_Injected(nint _unity_self, in Vector2 value) { }
 
 }

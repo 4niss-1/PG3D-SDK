@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "DerOutputStream"sv, "public class DerOutputStream : FilterStream"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "DerOutputStream"sv, "public DerOutputStream(Stream os) { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteEncoded"sv, "internal void WriteEncoded(int tag, Byte[] bytes) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteEncoded"sv, "internal void WriteEncoded(int tag, byte first, Byte[] bytes) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteEncoded"sv, "internal void WriteEncoded(int tag, Byte[] bytes, int offset, int length) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteEncoded"sv, "internal void WriteEncoded(int flags, int tagNo, Byte[] bytes) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteEncoded"sv, "internal void WriteEncoded(int tag, byte[] bytes) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteEncoded"sv, "internal void WriteEncoded(int tag, byte first, byte[] bytes) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteEncoded"sv, "internal void WriteEncoded(int tag, byte[] bytes, int offset, int length) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteEncoded"sv, "internal void WriteEncoded(int flags, int tagNo, byte[] bytes) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteLength"sv, "private void WriteLength(int length) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteNull"sv, "protected void WriteNull() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteObject"sv, "public override void WriteObject(object obj) { }"sv, "[Obsolete(\"Use version taking an Asn1Encodable arg instead\")]"sv, 21, -1},
-    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteObject"sv, "public override void WriteObject(Asn1Encodable obj) { }"sv, ""sv, 23, -1},
-    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteObject"sv, "public override void WriteObject(Asn1Object obj) { }"sv, ""sv, 25, -1},
+    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteObject"sv, "public virtual void WriteObject(object obj) { }"sv, "[Obsolete(\"Use version taking an Asn1Encodable arg instead\")]"sv, 21, -1},
+    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteObject"sv, "public virtual void WriteObject(Asn1Encodable obj) { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteObject"sv, "public virtual void WriteObject(Asn1Object obj) { }"sv, ""sv, 25, -1},
     {"Org.BouncyCastle.Asn1.DerOutputStream"sv, "method"sv, "WriteTag"sv, "internal void WriteTag(int flags, int tagNo) { }"sv, ""sv, 27, -1},
 }};
 }

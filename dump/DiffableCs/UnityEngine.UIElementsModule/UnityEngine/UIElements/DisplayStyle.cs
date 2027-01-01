@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum DisplayStyle : int
+public enum DisplayStyle
 {
 	Flex = 0,
 	None = 1,

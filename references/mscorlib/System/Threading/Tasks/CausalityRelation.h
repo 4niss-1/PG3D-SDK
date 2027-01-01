@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_72fac871333247d5d002 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/CausalityRelation.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Threading.Tasks"sv, "enum"sv, "CausalityRelation"sv, "internal enum CausalityRelation : int"sv, ""sv, 3, -1},
+    {"System.Threading.Tasks"sv, "enum"sv, "CausalityRelation"sv, "internal enum CausalityRelation"sv, ""sv, 3, -1},
     {"System.Threading.Tasks.CausalityRelation"sv, "enum_value"sv, "AssignDelegate"sv, "AssignDelegate = 0,"sv, ""sv, 5, -1},
     {"System.Threading.Tasks.CausalityRelation"sv, "enum_value"sv, "Join"sv, "Join = 1,"sv, ""sv, 6, -1},
     {"System.Threading.Tasks.CausalityRelation"sv, "enum_value"sv, "Choice"sv, "Choice = 2,"sv, ""sv, 7, -1},

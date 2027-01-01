@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum WriteState : int
+internal enum WriteState
 {
 	Error = 0,
 	Closed = 1,

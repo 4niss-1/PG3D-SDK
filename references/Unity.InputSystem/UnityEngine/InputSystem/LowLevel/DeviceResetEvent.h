@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent"sv, "field"sv, "Type"sv, "public const int Type; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent"sv, "field"sv, "baseEvent"sv, "public InputEvent baseEvent; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent"sv, "field"sv, "hardReset"sv, "public bool hardReset; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 9, -1},
+    {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 11, -1},
     {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent"sv, "method"sv, "Create"sv, "public static DeviceResetEvent Create(int deviceId, bool hardReset = false, double time = -1) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.InputSystem.LowLevel.DeviceResetEvent"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -5,7 +5,7 @@ namespace System.Reflection;
 [ComVisible(True)]
 internal class RuntimeModule : Module
 {
-	internal IntPtr _impl; //Field offset: 0x10
+	internal nint _impl; //Field offset: 0x10
 	internal Assembly assembly; //Field offset: 0x18
 	internal string fqname; //Field offset: 0x20
 	internal string name; //Field offset: 0x28
@@ -13,67 +13,67 @@ internal class RuntimeModule : Module
 	internal bool is_resource; //Field offset: 0x38
 	internal int token; //Field offset: 0x3C
 
-	public virtual Assembly Assembly
+	public override Assembly Assembly
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string FullyQualifiedName
+	public override string FullyQualifiedName
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Guid ModuleVersionId
+	public override Guid ModuleVersionId
 	{
 		 get { } //Length: 48
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string ScopeName
+	public override string ScopeName
 	{
 		 get { } //Length: 5
 	}
 
 	public RuntimeModule() { }
 
-	public virtual Assembly get_Assembly() { }
+	public override Assembly get_Assembly() { }
 
-	public virtual string get_FullyQualifiedName() { }
+	public override string get_FullyQualifiedName() { }
 
-	public virtual Guid get_ModuleVersionId() { }
+	public override Guid get_ModuleVersionId() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual string get_ScopeName() { }
+	public override string get_ScopeName() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	private static void GetGuidInternal(IntPtr module, Byte[] guid) { }
+	private static void GetGuidInternal(nint module, byte[] guid) { }
 
-	internal virtual Guid GetModuleVersionId() { }
+	internal override Guid GetModuleVersionId() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal RuntimeAssembly GetRuntimeAssembly() { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual bool IsResource() { }
+	public override bool IsResource() { }
 
-	internal static IntPtr[] ptrs_from_types(Type[] types) { }
+	internal static nint[] ptrs_from_types(Type[] types) { }
 
 	internal static Exception resolve_token_exception(string name, int metadataToken, ResolveTokenError error, string tokenType) { }
 
-	internal static MemberInfo ResolveMember(Module module, IntPtr monoModule, int metadataToken, Type[] genericTypeArguments, Type[] genericMethodArguments) { }
+	internal static MemberInfo ResolveMember(Module module, nint monoModule, int metadataToken, Type[] genericTypeArguments, Type[] genericMethodArguments) { }
 
-	public virtual MemberInfo ResolveMember(int metadataToken, Type[] genericTypeArguments, Type[] genericMethodArguments) { }
+	public override MemberInfo ResolveMember(int metadataToken, Type[] genericTypeArguments, Type[] genericMethodArguments) { }
 
-	internal static MemberInfo ResolveMemberToken(IntPtr module, int token, IntPtr[] type_args, IntPtr[] method_args, out ResolveTokenError error) { }
+	internal static MemberInfo ResolveMemberToken(nint module, int token, nint[] type_args, nint[] method_args, out ResolveTokenError error) { }
 
 }

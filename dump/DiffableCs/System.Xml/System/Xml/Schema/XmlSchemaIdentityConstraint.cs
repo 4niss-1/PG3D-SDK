@@ -11,8 +11,8 @@ public class XmlSchemaIdentityConstraint : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal CompiledIdentityConstraint CompiledConstraint
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlElement("field", typeof(XmlSchemaXPath))]
@@ -29,10 +29,10 @@ public class XmlSchemaIdentityConstraint : XmlSchemaAnnotated
 	}
 
 	[XmlIgnore]
-	internal virtual string NameAttribute
+	internal override string NameAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
@@ -56,7 +56,7 @@ public class XmlSchemaIdentityConstraint : XmlSchemaAnnotated
 
 	public string get_Name() { }
 
-	internal virtual string get_NameAttribute() { }
+	internal override string get_NameAttribute() { }
 
 	public XmlQualifiedName get_QualifiedName() { }
 
@@ -66,7 +66,7 @@ public class XmlSchemaIdentityConstraint : XmlSchemaAnnotated
 
 	public void set_Name(string value) { }
 
-	internal virtual void set_NameAttribute(string value) { }
+	internal override void set_NameAttribute(string value) { }
 
 	public void set_Selector(XmlSchemaXPath value) { }
 

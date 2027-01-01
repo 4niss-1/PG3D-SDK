@@ -5,11 +5,11 @@ public class StringInfo
 {
 	[OptionalField(VersionAdded = 2)]
 	private string m_str; //Field offset: 0x10
-	private Int32[] m_indexes; //Field offset: 0x18
+	private int[] m_indexes; //Field offset: 0x18
 
-	private Int32[] Indexes
+	private int[] Indexes
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	public int LengthInTextElements
@@ -28,9 +28,9 @@ public class StringInfo
 	public StringInfo(string value) { }
 
 	[ComVisible(False)]
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	private Int32[] get_Indexes() { }
+	private int[] get_Indexes() { }
 
 	public int get_LengthInTextElements() { }
 
@@ -39,7 +39,7 @@ public class StringInfo
 	internal static int GetCurrentTextElementLen(string str, int index, int len, ref UnicodeCategory ucCurrent, ref int currentCharCount) { }
 
 	[ComVisible(False)]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[OnDeserialized]
 	private void OnDeserialized(StreamingContext ctx) { }
@@ -47,7 +47,7 @@ public class StringInfo
 	[OnDeserializing]
 	private void OnDeserializing(StreamingContext ctx) { }
 
-	public static Int32[] ParseCombiningCharacters(string str) { }
+	public static int[] ParseCombiningCharacters(string str) { }
 
 	public void set_String(string value) { }
 

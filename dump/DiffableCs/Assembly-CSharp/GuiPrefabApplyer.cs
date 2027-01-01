@@ -4,23 +4,23 @@ public class GuiPrefabApplyer : GuiApplyer
 {
 	[SerializeField]
 	private bool forceUpdatePrefab; //Field offset: 0x30
-	internal GameObject 丗丐三丆丙三三丆丛; //Field offset: 0x38
-	private string 丞丕丅丆且丆丙丅丟; //Field offset: 0x40
+	internal GameObject 丌丘丌丅丁丂下丂且; //Field offset: 0x38
+	private string 丙丛下丞与丟丐丞丘; //Field offset: 0x40
 
 	public GuiPrefabApplyer() { }
 
-	internal virtual bool 丆丗丛上丝丆丞下丅() { }
+	internal void 下丞丄丄七世丐下丑(GameObject 丒业丕七三一世三一) { }
 
-	internal string 丈一丆丆丁一世丄三() { }
+	protected override void 丌丐一七丛七丞丘东() { }
 
-	internal void 三丘一与丞丅丕丄丄(GameObject 丆丅丐丌丄世丁丟且) { }
+	internal override bool 丏不丛丅丈下专丄丕() { }
 
-	internal GameObject 与下丙丆与且与丆东() { }
+	private void 丏丟上丞丆丘丌一丅() { }
 
-	private void 专丁万丌丆上丏丕丕() { }
+	internal GameObject 丗丕业万丟丁丕丆且() { }
 
-	protected virtual void 且七丗丄丆丆专丐丏() { }
+	private void 且下七丄丝且专丁丘() { }
 
-	private void 丞丑丈丞丐不七与丄() { }
+	internal string 丞丕东丌丗丙丝七且() { }
 
 }

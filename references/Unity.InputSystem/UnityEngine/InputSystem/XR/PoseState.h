@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.InputSystem.XR.PoseState"sv, "field"sv, "rotation"sv, "public Quaternion rotation; //Field offset: 0x14"sv, "[InputControl(displayName = \"Rotation\", noisy = True)]"sv, 14, 20},
     {"UnityEngine.InputSystem.XR.PoseState"sv, "field"sv, "velocity"sv, "public Vector3 velocity; //Field offset: 0x24"sv, "[InputControl(displayName = \"Velocity\", noisy = True)]"sv, 16, 36},
     {"UnityEngine.InputSystem.XR.PoseState"sv, "field"sv, "angularVelocity"sv, "public Vector3 angularVelocity; //Field offset: 0x30"sv, "[InputControl(displayName = \"Angular Velocity\", noisy = True)]"sv, 18, 48},
-    {"UnityEngine.InputSystem.XR.PoseState"sv, "property"sv, "format"sv, "public override FourCC format"sv, ""sv, 20, -1},
+    {"UnityEngine.InputSystem.XR.PoseState"sv, "property"sv, "format"sv, "public FourCC format"sv, ""sv, 20, -1},
     {"UnityEngine.InputSystem.XR.PoseState.format"sv, "accessor"sv, "get"sv, "get { } //Length: 77"sv, ""sv, 22, -1},
     {"UnityEngine.InputSystem.XR.PoseState"sv, "method"sv, "PoseState"sv, "private static PoseState() { }"sv, ""sv, 25, -1},
     {"UnityEngine.InputSystem.XR.PoseState"sv, "method"sv, "PoseState"sv, "public PoseState(bool isTracked, InputTrackingState trackingState, Vector3 position, Quaternion rotation, Vector3 velocity, Vector3 angularVelocity) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.InputSystem.XR.PoseState"sv, "method"sv, "get_format"sv, "public override FourCC get_format() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.InputSystem.XR.PoseState"sv, "method"sv, "get_format"sv, "public FourCC get_format() { }"sv, ""sv, 29, -1},
 }};
 }

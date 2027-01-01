@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/SpinLock.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
     {"System.Threading"sv, "struct"sv, "SpinLock"sv, "public struct SpinLock"sv, "[ComVisible(False)] [DebuggerDisplay(\"IsHeld = {IsHeld}\")] [DebuggerTypeProxy(typeof(SystemThreading_SpinLockDebugView))]"sv, 6, -1},
-    {"System.Threading.SpinLock"sv, "class"sv, "SystemThreading_SpinLockDebugView"sv, "public class SystemThreading_SpinLockDebugView"sv, ""sv, 8, -1},
+    {"System.Threading.SpinLock"sv, "class"sv, "SystemThreading_SpinLockDebugView"sv, "internal class SystemThreading_SpinLockDebugView"sv, ""sv, 8, -1},
     {"System.Threading.SpinLock"sv, "field"sv, "MAXIMUM_WAITERS"sv, "private static int MAXIMUM_WAITERS; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"System.Threading.SpinLock"sv, "field"sv, "m_owner"sv, "private int m_owner; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"System.Threading.SpinLock"sv, "property"sv, "IsHeldByCurrentThread"sv, "public bool IsHeldByCurrentThread"sv, ""sv, 16, -1},

@@ -7,6 +7,6 @@ public class TrackedLayoutGroup : JsonSerializerTrackedObject
 
 	public TrackedLayoutGroup() { }
 
-	protected virtual void PostApplyTrackedProperties() { }
+	protected override void PostApplyTrackedProperties() { }
 
 }

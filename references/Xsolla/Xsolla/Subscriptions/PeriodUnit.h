@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f64be4d72ff9927d144e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Subscriptions/PeriodUnit.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Xsolla.Subscriptions"sv, "enum"sv, "PeriodUnit"sv, "public enum PeriodUnit : int"sv, ""sv, 3, -1},
+    {"Xsolla.Subscriptions"sv, "enum"sv, "PeriodUnit"sv, "public enum PeriodUnit"sv, ""sv, 3, -1},
     {"Xsolla.Subscriptions.PeriodUnit"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Subscriptions.PeriodUnit"sv, "enum_value"sv, "Day"sv, "Day = 1,"sv, ""sv, 6, -1},
     {"Xsolla.Subscriptions.PeriodUnit"sv, "enum_value"sv, "Month"sv, "Month = 2,"sv, ""sv, 7, -1},

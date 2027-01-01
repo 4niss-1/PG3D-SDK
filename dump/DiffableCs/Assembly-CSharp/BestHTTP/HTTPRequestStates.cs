@@ -1,6 +1,6 @@
 namespace BestHTTP;
 
-public enum HTTPRequestStates : int
+public enum HTTPRequestStates
 {
 	Initial = 0,
 	Queued = 1,

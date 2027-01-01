@@ -1,7 +1,7 @@
 namespace System.Globalization;
 
 [Flags]
-public enum DateTimeStyles : int
+public enum DateTimeStyles
 {
 	None = 0,
 	AllowLeadingWhite = 1,

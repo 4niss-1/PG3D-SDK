@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e9125a0971de50b380b4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/InheritanceLevel.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.ComponentModel"sv, "enum"sv, "InheritanceLevel"sv, "public enum InheritanceLevel : int"sv, ""sv, 3, -1},
+    {"System.ComponentModel"sv, "enum"sv, "InheritanceLevel"sv, "public enum InheritanceLevel"sv, ""sv, 3, -1},
     {"System.ComponentModel.InheritanceLevel"sv, "enum_value"sv, "Inherited"sv, "Inherited = 1,"sv, ""sv, 5, -1},
     {"System.ComponentModel.InheritanceLevel"sv, "enum_value"sv, "InheritedReadOnly"sv, "InheritedReadOnly = 2,"sv, ""sv, 6, -1},
     {"System.ComponentModel.InheritanceLevel"sv, "enum_value"sv, "NotInherited"sv, "NotInherited = 3,"sv, ""sv, 7, -1},

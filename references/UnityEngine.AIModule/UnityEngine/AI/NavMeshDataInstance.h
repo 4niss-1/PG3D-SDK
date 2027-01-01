@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.AI"sv, "struct"sv, "NavMeshDataInstance"sv, "public struct NavMeshDataInstance"sv, ""sv, 3, -1},
     {"UnityEngine.AI.NavMeshDataInstance"sv, "field"sv, "<id>k__BackingField"sv, "private int <id>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
     {"UnityEngine.AI.NavMeshDataInstance"sv, "property"sv, "id"sv, "internal int id"sv, ""sv, 9, -1},
-    {"UnityEngine.AI.NavMeshDataInstance.id"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, "[CompilerGenerated] [IsReadOnly]"sv, 13, -1},
-    {"UnityEngine.AI.NavMeshDataInstance.id"sv, "accessor"sv, "set"sv, "internal set { } //Length: 3"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"UnityEngine.AI.NavMeshDataInstance"sv, "property"sv, "owner"sv, "public object owner"sv, ""sv, 18, -1},
+    {"UnityEngine.AI.NavMeshDataInstance.id"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, "[CompilerGenerated] [IsReadOnly]"sv, 13, -1},
+    {"UnityEngine.AI.NavMeshDataInstance.id"sv, "accessor"sv, "set"sv, "set { } //Length: 3"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"UnityEngine.AI.NavMeshDataInstance"sv, "property"sv, "owner"sv, "public Object owner"sv, ""sv, 18, -1},
     {"UnityEngine.AI.NavMeshDataInstance.owner"sv, "accessor"sv, "set"sv, "set { } //Length: 235"sv, ""sv, 20, -1},
     {"UnityEngine.AI.NavMeshDataInstance"sv, "property"sv, "valid"sv, "public bool valid"sv, ""sv, 23, -1},
     {"UnityEngine.AI.NavMeshDataInstance.valid"sv, "accessor"sv, "get"sv, "get { } //Length: 81"sv, ""sv, 25, -1},
@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.AI.NavMeshDataInstance"sv, "method"sv, "get_valid"sv, "public bool get_valid() { }"sv, ""sv, 32, -1},
     {"UnityEngine.AI.NavMeshDataInstance"sv, "method"sv, "Remove"sv, "public void Remove() { }"sv, ""sv, 34, -1},
     {"UnityEngine.AI.NavMeshDataInstance"sv, "method"sv, "set_id"sv, "internal void set_id(int value) { }"sv, "[CompilerGenerated]"sv, 37, -1},
-    {"UnityEngine.AI.NavMeshDataInstance"sv, "method"sv, "set_owner"sv, "public void set_owner(object value) { }"sv, ""sv, 39, -1},
+    {"UnityEngine.AI.NavMeshDataInstance"sv, "method"sv, "set_owner"sv, "public void set_owner(Object value) { }"sv, ""sv, 39, -1},
 }};
 }

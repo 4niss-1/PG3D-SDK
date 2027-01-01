@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering;
 internal class ProbeBrickPool
 {
 	[DebuggerDisplay("Chunk ({x}, {y}, {z})")]
-	internal struct BrickChunkAlloc
+	public struct BrickChunkAlloc
 	{
 		public int x; //Field offset: 0x0
 		public int y; //Field offset: 0x4
@@ -13,7 +13,7 @@ internal class ProbeBrickPool
 
 	}
 
-	internal struct DataLocation
+	public struct DataLocation
 	{
 		internal Texture TexL0_L1rx; //Field offset: 0x0
 		internal Texture TexL1_G_ry; //Field offset: 0x8
@@ -77,7 +77,7 @@ internal class ProbeBrickPool
 	internal int estimatedVMemCost
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}

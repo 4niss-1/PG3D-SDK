@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/TemporalAntialiasing.cs"sv;
 inline constexpr std::array<Declaration, 40> declarations{{
     {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "TemporalAntialiasing"sv, "public sealed class TemporalAntialiasing"sv, "[Preserve]"sv, 4, -1},
-    {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "enum"sv, "Pass"sv, "private enum Pass : int"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "enum"sv, "Pass"sv, "private enum Pass"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing.Pass"sv, "enum_value"sv, "SolverDilate"sv, "SolverDilate = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing.Pass"sv, "enum_value"sv, "SolverNoDilate"sv, "SolverNoDilate = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "field"sv, "k_SampleCount"sv, "private const int k_SampleCount; //Field offset: 0x0"sv, ""sv, 12, 0},
@@ -25,11 +25,11 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "field"sv, "m_ResetHistory"sv, "private bool m_ResetHistory; //Field offset: 0x38"sv, ""sv, 31, 56},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "field"sv, "<sampleIndex>k__BackingField"sv, "private int <sampleIndex>k__BackingField; //Field offset: 0x3C"sv, "[CompilerGenerated]"sv, 33, 60},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "field"sv, "m_HistoryTextures"sv, "private readonly RenderTexture[][] m_HistoryTextures; //Field offset: 0x40"sv, ""sv, 34, 64},
-    {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "field"sv, "m_HistoryPingPong"sv, "private readonly Int32[] m_HistoryPingPong; //Field offset: 0x48"sv, ""sv, 35, 72},
-    {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "property"sv, "jitter"sv, "public private Vector2 jitter"sv, ""sv, 37, -1},
+    {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "field"sv, "m_HistoryPingPong"sv, "private readonly int[] m_HistoryPingPong; //Field offset: 0x48"sv, ""sv, 35, 72},
+    {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "property"sv, "jitter"sv, "public Vector2 jitter"sv, ""sv, 37, -1},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing.jitter"sv, "accessor"sv, "get"sv, "get { } //Length: 19"sv, "[CompilerGenerated]"sv, 40, -1},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing.jitter"sv, "accessor"sv, "set"sv, "private set { } //Length: 5"sv, "[CompilerGenerated]"sv, 42, -1},
-    {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "property"sv, "sampleIndex"sv, "public private int sampleIndex"sv, ""sv, 45, -1},
+    {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "property"sv, "sampleIndex"sv, "public int sampleIndex"sv, ""sv, 45, -1},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing.sampleIndex"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 48, -1},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing.sampleIndex"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 50, -1},
     {"UnityEngine.Rendering.PostProcessing.TemporalAntialiasing"sv, "method"sv, "TemporalAntialiasing"sv, "public TemporalAntialiasing() { }"sv, ""sv, 53, -1},

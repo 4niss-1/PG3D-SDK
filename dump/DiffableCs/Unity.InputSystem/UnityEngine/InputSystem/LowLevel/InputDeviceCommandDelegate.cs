@@ -1,14 +1,14 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public sealed class InputDeviceCommandDelegate : MulticastDelegate
+public delegate InputDeviceCommandDelegate
 {
 
-	public InputDeviceCommandDelegate(object object, IntPtr method) { }
+	public InputDeviceCommandDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(InputDevice device, InputDeviceCommand* command, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(InputDevice device, InputDeviceCommand* command, AsyncCallback callback, object object) { }
 
-	public override Nullable<Int64> EndInvoke(IAsyncResult result) { }
+	public virtual Nullable<long> EndInvoke(IAsyncResult result) { }
 
-	public override Nullable<Int64> Invoke(InputDevice device, InputDeviceCommand* command) { }
+	public virtual Nullable<long> Invoke(InputDevice device, InputDeviceCommand* command) { }
 
 }

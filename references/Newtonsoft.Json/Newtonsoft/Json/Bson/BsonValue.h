@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Newtonsoft.Json.Bson"sv, "class"sv, "BsonValue"sv, "internal class BsonValue : BsonToken"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Bson.BsonValue"sv, "field"sv, "_value"sv, "private readonly object _value; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"Newtonsoft.Json.Bson.BsonValue"sv, "field"sv, "_type"sv, "private readonly BsonType _type; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"Newtonsoft.Json.Bson.BsonValue"sv, "property"sv, "Type"sv, "public virtual BsonType Type"sv, ""sv, 8, -1},
+    {"Newtonsoft.Json.Bson.BsonValue"sv, "property"sv, "Type"sv, "public override BsonType Type"sv, ""sv, 8, -1},
     {"Newtonsoft.Json.Bson.BsonValue.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"Newtonsoft.Json.Bson.BsonValue"sv, "method"sv, "BsonValue"sv, "public BsonValue(object value, BsonType type) { }"sv, ""sv, 13, -1},
-    {"Newtonsoft.Json.Bson.BsonValue"sv, "method"sv, "get_Type"sv, "public virtual BsonType get_Type() { }"sv, ""sv, 15, -1},
+    {"Newtonsoft.Json.Bson.BsonValue"sv, "method"sv, "get_Type"sv, "public override BsonType get_Type() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_99305bf631b6efebb11e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ParticleSystemModule/UnityEngine/ParticleSystemSimulationSpace.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ParticleSystemSimulationSpace"sv, "public enum ParticleSystemSimulationSpace : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ParticleSystemSimulationSpace"sv, "public enum ParticleSystemSimulationSpace"sv, ""sv, 3, -1},
     {"UnityEngine.ParticleSystemSimulationSpace"sv, "enum_value"sv, "Local"sv, "Local = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ParticleSystemSimulationSpace"sv, "enum_value"sv, "World"sv, "World = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ParticleSystemSimulationSpace"sv, "enum_value"sv, "Custom"sv, "Custom = 2,"sv, ""sv, 7, -1},

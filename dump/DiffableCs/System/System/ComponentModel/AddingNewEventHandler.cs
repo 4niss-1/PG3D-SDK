@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class AddingNewEventHandler : MulticastDelegate
+public delegate AddingNewEventHandler
 {
 
-	public AddingNewEventHandler(object object, IntPtr method) { }
+	public AddingNewEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, AddingNewEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, AddingNewEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, AddingNewEventArgs e) { }
+	public virtual void Invoke(object sender, AddingNewEventArgs e) { }
 
 }

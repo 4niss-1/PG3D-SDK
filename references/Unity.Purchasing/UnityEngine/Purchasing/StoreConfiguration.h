@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "StoreConfiguration"sv, "internal class StoreConfiguration"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.StoreConfiguration"sv, "field"sv, "<androidStore>k__BackingField"sv, "private AppStore <androidStore>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
-    {"UnityEngine.Purchasing.StoreConfiguration"sv, "property"sv, "androidStore"sv, "public private AppStore androidStore"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.StoreConfiguration"sv, "property"sv, "androidStore"sv, "public AppStore androidStore"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.StoreConfiguration.androidStore"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 11, -1},
     {"UnityEngine.Purchasing.StoreConfiguration.androidStore"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UnityEngine.Purchasing.StoreConfiguration"sv, "method"sv, "StoreConfiguration"sv, "public StoreConfiguration(AppStore store) { }"sv, ""sv, 16, -1},

@@ -2,7 +2,7 @@ namespace System.Xml;
 
 internal class ByteStack
 {
-	private Byte[] stack; //Field offset: 0x10
+	private byte[] stack; //Field offset: 0x10
 	private int growthRate; //Field offset: 0x18
 	private int top; //Field offset: 0x1C
 	private int size; //Field offset: 0x20

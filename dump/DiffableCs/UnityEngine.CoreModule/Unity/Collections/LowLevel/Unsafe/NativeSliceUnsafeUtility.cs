@@ -4,12 +4,12 @@ namespace Unity.Collections.LowLevel.Unsafe;
 public static class NativeSliceUnsafeUtility
 {
 
-	public static NativeSlice<T> ConvertExistingDataToNativeSlice(Void* dataPointer, int stride, int length) { }
+	public static NativeSlice<T> ConvertExistingDataToNativeSlice(void* dataPointer, int stride, int length) { }
 
 	[Extension]
-	public static Void* GetUnsafePtr(NativeSlice<T> nativeSlice) { }
+	public static void* GetUnsafePtr(NativeSlice<T> nativeSlice) { }
 
 	[Extension]
-	public static Void* GetUnsafeReadOnlyPtr(NativeSlice<T> nativeSlice) { }
+	public static void* GetUnsafeReadOnlyPtr(NativeSlice<T> nativeSlice) { }
 
 }

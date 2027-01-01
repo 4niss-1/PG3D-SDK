@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/System/Diagnostics/Diagnostic
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Diagnostics"sv, "class"sv, "DiagnosticsConfigurationHandler"sv, "public class DiagnosticsConfigurationHandler : IConfigurationSectionHandler"sv, "[Obsolete(\"This class has been deprecated.  http://go.microsoft.com/fwlink/?linkid=14202\")]"sv, 4, -1},
     {"System.Diagnostics.DiagnosticsConfigurationHandler"sv, "method"sv, "DiagnosticsConfigurationHandler"sv, "public DiagnosticsConfigurationHandler() { }"sv, ""sv, 7, -1},
-    {"System.Diagnostics.DiagnosticsConfigurationHandler"sv, "method"sv, "Create"sv, "public override object Create(object parent, object configContext, XmlNode section) { }"sv, ""sv, 9, -1},
+    {"System.Diagnostics.DiagnosticsConfigurationHandler"sv, "method"sv, "Create"sv, "public virtual object Create(object parent, object configContext, XmlNode section) { }"sv, ""sv, 9, -1},
 }};
 }

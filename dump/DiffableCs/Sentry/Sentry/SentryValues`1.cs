@@ -2,7 +2,7 @@ namespace Sentry;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal sealed class SentryValues : ISentryJsonSerializable
+internal sealed class SentryValues`1 : ISentryJsonSerializable
 {
 	[CompilerGenerated]
 	private readonly IEnumerable<T> <Values>k__BackingField; //Field offset: 0x0
@@ -18,6 +18,6 @@ internal sealed class SentryValues : ISentryJsonSerializable
 	[CompilerGenerated]
 	public IEnumerable<T> get_Values() { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

@@ -9,6 +9,6 @@ internal class CmdLogSentReliable : CmdLogItem
 
 	public CmdLogSentReliable(NCommand command, int timeInt, int rtt, int variance, bool triggeredTimeout = false) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -13,7 +13,7 @@ public class XmlMembersMapping : XmlMapping
 
 	internal bool HasWrapperElement
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public int get_Count() { }

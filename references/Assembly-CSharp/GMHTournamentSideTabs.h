@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"GMHTournamentSideTabs"sv, "field"sv, "_trophiesLabel"sv, "private UILabel _trophiesLabel; //Field offset: 0xA8"sv, "[SerializeField]"sv, 24, 168},
     {"GMHTournamentSideTabs"sv, "field"sv, "_trophiesBadge"sv, "private UIKitPriceBadgeApplier _trophiesBadge; //Field offset: 0xB0"sv, "[SerializeField]"sv, 26, 176},
     {"GMHTournamentSideTabs"sv, "method"sv, "GMHTournamentSideTabs"sv, "public GMHTournamentSideTabs() { }"sv, ""sv, 28, -1},
-    {"GMHTournamentSideTabs"sv, "method"sv, "七丄丗丑丐丑丆丁丈"sv, "internal void 七丄丗丑丐丑丆丁丈(bool 万不三万丈东丙丏丗) { }"sv, ""sv, 30, -1},
-    {"GMHTournamentSideTabs"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(业丄丄丝丄不丛与丙 一下一丝丄上丌丝东) { }"sv, ""sv, 32, -1},
+    {"GMHTournamentSideTabs"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(七丐丈丆与丂丐丆一 丙专丈专丕业七七丕) { }"sv, ""sv, 30, -1},
+    {"GMHTournamentSideTabs"sv, "method"sv, "世业丟丙丒世且下丗"sv, "internal void 世业丟丙丒世且下丗(bool 丆下一三世丈丞丆东) { }"sv, ""sv, 32, -1},
 }};
 }

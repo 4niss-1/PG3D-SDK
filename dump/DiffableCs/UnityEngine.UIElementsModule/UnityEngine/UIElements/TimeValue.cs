@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct TimeValue : IEquatable<TimeValue>
 {
-	public class PropertyBag : ContainerPropertyBag<TimeValue>
+	internal class PropertyBag
 	{
-		private class UnitProperty : Property<TimeValue, TimeUnit>
+		private class UnitProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct TimeValue : IEquatable<TimeValue>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct TimeValue : IEquatable<TimeValue>
 			public UnitProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual TimeUnit GetValue(ref TimeValue container) { }
+			public override TimeUnit GetValue(ref TimeValue container) { }
 
-			public virtual void SetValue(ref TimeValue container, TimeUnit value) { }
+			public override void SetValue(ref TimeValue container, TimeUnit value) { }
 
 		}
 
-		private class ValueProperty : Property<TimeValue, Single>
+		private class ValueProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct TimeValue : IEquatable<TimeValue>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,14 +63,14 @@ public struct TimeValue : IEquatable<TimeValue>
 			public ValueProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual float GetValue(ref TimeValue container) { }
+			public override float GetValue(ref TimeValue container) { }
 
-			public virtual void SetValue(ref TimeValue container, float value) { }
+			public override void SetValue(ref TimeValue container, float value) { }
 
 		}
 
@@ -100,15 +100,15 @@ public struct TimeValue : IEquatable<TimeValue>
 
 	public TimeValue(float value, TimeUnit unit) { }
 
-	public override bool Equals(TimeValue other) { }
+	public bool Equals(TimeValue other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public TimeUnit get_unit() { }
 
 	public float get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(TimeValue lhs, TimeValue rhs) { }
 
@@ -120,6 +120,6 @@ public struct TimeValue : IEquatable<TimeValue>
 
 	public void set_value(float value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

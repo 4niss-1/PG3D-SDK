@@ -12,10 +12,10 @@ public class DefaultValueAttribute : Attribute
 
 	public DefaultValueAttribute(string value) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public object get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

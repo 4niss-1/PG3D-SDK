@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.Unity/Sentry/Unity/SentrySdk.cs"sv;
 inline constexpr std::array<Declaration, 70> declarations{{
     {"Sentry.Unity"sv, "class"sv, "SentrySdk"sv, "public static class SentrySdk"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Sentry.Unity.SentrySdk"sv, "enum"sv, "CrashedLastRun"sv, "internal enum CrashedLastRun : int"sv, "[NullableContext(0)]"sv, 8, -1},
+    {"Sentry.Unity.SentrySdk"sv, "enum"sv, "CrashedLastRun"sv, "public enum CrashedLastRun"sv, "[NullableContext(0)]"sv, 8, -1},
     {"Sentry.Unity.SentrySdk.CrashedLastRun"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 10, -1},
     {"Sentry.Unity.SentrySdk.CrashedLastRun"sv, "enum_value"sv, "DidNotCrash"sv, "DidNotCrash = 1,"sv, ""sv, 11, -1},
     {"Sentry.Unity.SentrySdk.CrashedLastRun"sv, "enum_value"sv, "Crashed"sv, "Crashed = 2,"sv, ""sv, 12, -1},
@@ -21,8 +21,8 @@ inline constexpr std::array<Declaration, 70> declarations{{
     {"Sentry.Unity.SentrySdk"sv, "property"sv, "Metrics"sv, "public static SentryMetricEmitter Metrics"sv, ""sv, 30, -1},
     {"Sentry.Unity.SentrySdk.Metrics"sv, "accessor"sv, "get"sv, "get { } //Length: 64"sv, "[DebuggerStepThrough]"sv, 33, -1},
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(Breadcrumb breadcrumb, SentryHint hint = null) { }"sv, "[DebuggerStepThrough]"sv, 37, -1},
-    {"Sentry.Unity.SentrySdk"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(ISystemClock clock, string message, string category = null, string type = null, IDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }"sv, "[DebuggerStepThrough] [EditorBrowsable(EditorBrowsableState::Never (1))] [NullableContext(2)]"sv, 42, -1},
-    {"Sentry.Unity.SentrySdk"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(string message, string category = null, string type = null, IDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }"sv, "[DebuggerStepThrough] [NullableContext(2)]"sv, 46, -1},
+    {"Sentry.Unity.SentrySdk"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(ISystemClock clock, string message, string category = null, string type = null, IDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }"sv, "[DebuggerStepThrough] [EditorBrowsable(EditorBrowsableState::Never (1))] [NullableContext(2)]"sv, 42, -1},
+    {"Sentry.Unity.SentrySdk"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(string message, string category = null, string type = null, IDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }"sv, "[DebuggerStepThrough] [NullableContext(2)]"sv, 46, -1},
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "BindClient"sv, "public static void BindClient(ISentryClient client) { }"sv, "[DebuggerStepThrough]"sv, 49, -1},
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "BindException"sv, "public static void BindException(Exception exception, ISpan span) { }"sv, "[DebuggerStepThrough]"sv, 52, -1},
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "CaptureCheckIn"sv, "public static SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> configureMonitorOptions = null) { }"sv, "[DebuggerStepThrough]"sv, 55, -1},
@@ -74,8 +74,8 @@ inline constexpr std::array<Declaration, 70> declarations{{
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "StartTransaction"sv, "public static ITransactionTracer StartTransaction(string name, string operation, SentryTraceHeader traceHeader) { }"sv, "[DebuggerStepThrough]"sv, 206, -1},
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "StartTransaction"sv, "public static ITransactionTracer StartTransaction(string name, string operation) { }"sv, "[DebuggerStepThrough]"sv, 209, -1},
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "StartTransaction"sv, "public static ITransactionTracer StartTransaction(ITransactionContext context) { }"sv, "[DebuggerStepThrough]"sv, 212, -1},
-    {"Sentry.Unity.SentrySdk"sv, "method"sv, "StartTransaction"sv, "internal static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }"sv, "[DebuggerStepThrough]"sv, 215, -1},
-    {"Sentry.Unity.SentrySdk"sv, "method"sv, "StartTransaction"sv, "public static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext) { }"sv, "[DebuggerStepThrough]"sv, 218, -1},
+    {"Sentry.Unity.SentrySdk"sv, "method"sv, "StartTransaction"sv, "internal static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }"sv, "[DebuggerStepThrough]"sv, 215, -1},
+    {"Sentry.Unity.SentrySdk"sv, "method"sv, "StartTransaction"sv, "public static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext) { }"sv, "[DebuggerStepThrough]"sv, 218, -1},
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "StartTransaction"sv, "public static ITransactionTracer StartTransaction(string name, string operation, string description) { }"sv, "[DebuggerStepThrough]"sv, 221, -1},
     {"Sentry.Unity.SentrySdk"sv, "method"sv, "UnsetTag"sv, "public static void UnsetTag(string key) { }"sv, "[DebuggerStepThrough]"sv, 224, -1},
 }};

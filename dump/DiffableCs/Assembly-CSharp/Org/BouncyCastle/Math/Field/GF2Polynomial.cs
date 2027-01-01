@@ -2,21 +2,21 @@ namespace Org.BouncyCastle.Math.Field;
 
 internal class GF2Polynomial : IPolynomial
 {
-	protected readonly Int32[] exponents; //Field offset: 0x10
+	protected readonly int[] exponents; //Field offset: 0x10
 
-	public override int Degree
+	public virtual int Degree
 	{
 		 get { } //Length: 48
 	}
 
-	internal GF2Polynomial(Int32[] exponents) { }
+	internal GF2Polynomial(int[] exponents) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override int get_Degree() { }
+	public virtual int get_Degree() { }
 
-	public override Int32[] GetExponentsPresent() { }
+	public virtual int[] GetExponentsPresent() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

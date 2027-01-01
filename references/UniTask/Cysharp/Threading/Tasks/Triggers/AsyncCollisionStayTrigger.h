@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c3f8711754333088fdfb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncCollisionStayTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncCollisionStayTrigger"sv, "public sealed class AsyncCollisionStayTrigger : AsyncTriggerBase<Collision>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncCollisionStayTrigger"sv, "public sealed class AsyncCollisionStayTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncCollisionStayTrigger"sv, "method"sv, "AsyncCollisionStayTrigger"sv, "public AsyncCollisionStayTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncCollisionStayTrigger"sv, "method"sv, "GetOnCollisionStayAsyncHandler"sv, "public IAsyncOnCollisionStayHandler GetOnCollisionStayAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncCollisionStayTrigger"sv, "method"sv, "GetOnCollisionStayAsyncHandler"sv, "public IAsyncOnCollisionStayHandler GetOnCollisionStayAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

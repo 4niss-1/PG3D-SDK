@@ -14,19 +14,19 @@ internal class RetryRequest : IRetryRequest
 			[Nullable(0)]
 			public <>c__DisplayClass7_0 <>4__this; //Field offset: 0x28
 			[Nullable(0)]
-			private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x30
+			private TaskAwaiter<bool> <>u__1; //Field offset: 0x30
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		public Func<Task`1<Boolean>> function; //Field offset: 0x10
+		public Func<Task<bool>> function; //Field offset: 0x10
 		[Nullable(0)]
-		public TaskCompletionSource<Boolean> completionSource; //Field offset: 0x18
+		public TaskCompletionSource<bool> completionSource; //Field offset: 0x18
 
 		public <>c__DisplayClass7_0() { }
 
@@ -40,16 +40,16 @@ internal class RetryRequest : IRetryRequest
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public RetryRequest <>4__this; //Field offset: 0x20
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -58,18 +58,18 @@ internal class RetryRequest : IRetryRequest
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public IRetryableRequestFailureDescription requestFailureDescription; //Field offset: 0x20
 		[Nullable(0)]
 		public RetryRequest <>4__this; //Field offset: 0x28
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -78,16 +78,16 @@ internal class RetryRequest : IRetryRequest
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public RetryRequest <>4__this; //Field offset: 0x20
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -101,17 +101,17 @@ internal class RetryRequest : IRetryRequest
 
 	private void FirstTry() { }
 
-	public override Task<Boolean> Invoke() { }
+	public Task<bool> Invoke() { }
 
 	[AsyncStateMachine(typeof(<InvokeFromMainThread>d__8))]
-	private Task<Boolean> InvokeFromMainThread() { }
+	private Task<bool> InvokeFromMainThread() { }
 
 	[AsyncStateMachine(typeof(<Retry>d__10))]
-	public override Task<Boolean> Retry(IRetryableRequestFailureDescription requestFailureDescription) { }
+	public Task<bool> Retry(IRetryableRequestFailureDescription requestFailureDescription) { }
 
 	[AsyncStateMachine(typeof(<RetryFromMainThread>d__11))]
-	private Task<Boolean> RetryFromMainThread() { }
+	private Task<bool> RetryFromMainThread() { }
 
-	public Task<Boolean> RunTaskOnMainThread(Func<Task`1<Boolean>> function) { }
+	public Task<bool> RunTaskOnMainThread(Func<Task<bool>> function) { }
 
 }

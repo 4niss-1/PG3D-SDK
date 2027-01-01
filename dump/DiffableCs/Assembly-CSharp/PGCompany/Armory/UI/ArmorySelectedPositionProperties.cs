@@ -1,17 +1,17 @@
 namespace PGCompany.Armory.UI;
 
-internal class ArmorySelectedPositionProperties : MonoBehaviour, 丟丛一丙丁上丗丛丕<七丛专丕丙且丌业丂>
+internal class ArmorySelectedPositionProperties : MonoBehaviour, 丄丅三丁丆丐专一丌<丟丞且一丞丒业一丕>
 {
 	[SerializeField]
 	private GameObject _container; //Field offset: 0x20
 	[SerializeField]
 	private InventoryItemView _properties; //Field offset: 0x28
-	private List<丟丛一丙丁上丗丛丕<七丛专丕丙且丌业丂>> 丈丈丆丙丘丆与丑万; //Field offset: 0x30
-	private List<业丐丘东一丑下世上> 与丏丆丛丒上且丁七; //Field offset: 0x38
+	private List<丄丅三丁丆丐专一丌<丟丞且一丞丒业一丕>> 世业丑不世丆丑丐专; //Field offset: 0x30
+	private List<且丁丁万丂万丒一丆> 丑一三丈丅丙丄丏丂; //Field offset: 0x38
 	[CompilerGenerated]
-	private 七丛专丕丙且丌业丂 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x40
+	private 丟丞且一丞丒业一丕 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x40
 
-	public private override 七丛专丕丙且丌业丂 业三下丁不丌丏且东
+	public 丟丞且一丞丒业一丕 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,15 +22,15 @@ internal class ArmorySelectedPositionProperties : MonoBehaviour, 丟丛一丙丁
 	public ArmorySelectedPositionProperties() { }
 
 	[CompilerGenerated]
-	public override 七丛专丕丙且丌业丂 get_Context() { }
+	public 丟丞且一丞丒业一丕 get_Context() { }
 
 	private void OnDestroy() { }
 
 	private void OnEnable() { }
 
-	public override void Setup(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }
+	public void Setup(丟丞且一丞丒业一丕 丄上丑丟三下一丟丝) { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(七丛专丕丙且丌业丂 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(丟丞且一丞丒业一丕 丁丗世下七丒丑丏丒) { }
 
 }

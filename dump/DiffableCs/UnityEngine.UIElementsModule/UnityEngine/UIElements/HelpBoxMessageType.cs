@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum HelpBoxMessageType : int
+public enum HelpBoxMessageType
 {
 	None = 0,
 	Info = 1,

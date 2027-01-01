@@ -2,7 +2,7 @@
 
 public class CampaignMobsInWave
 {
-	public List<Int32> mobsPerComplexity; //Field offset: 0x10
+	public List<int> mobsPerComplexity; //Field offset: 0x10
 
 	public CampaignMobsInWave() { }
 

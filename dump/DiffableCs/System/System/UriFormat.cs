@@ -1,6 +1,6 @@
 namespace System;
 
-public enum UriFormat : int
+public enum UriFormat
 {
 	UriEscaped = 1,
 	Unescaped = 2,

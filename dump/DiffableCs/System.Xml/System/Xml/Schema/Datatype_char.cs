@@ -5,17 +5,17 @@ internal class Datatype_char : Datatype_anySimpleType
 	private static readonly Type atomicValueType; //Field offset: 0x0
 	private static readonly Type listValueType; //Field offset: 0x8
 
-	internal virtual Type ListValueType
+	internal override Type ListValueType
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	internal virtual RestrictionFlags ValidRestrictionFlags
+	internal override RestrictionFlags ValidRestrictionFlags
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 78
 	}
@@ -24,16 +24,16 @@ internal class Datatype_char : Datatype_anySimpleType
 
 	public Datatype_char() { }
 
-	internal virtual int Compare(object value1, object value2) { }
+	internal override int Compare(object value1, object value2) { }
 
-	internal virtual Type get_ListValueType() { }
+	internal override Type get_ListValueType() { }
 
-	internal virtual RestrictionFlags get_ValidRestrictionFlags() { }
+	internal override RestrictionFlags get_ValidRestrictionFlags() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	public virtual object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }
+	public override object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }
 
-	internal virtual Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
+	internal override Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
 
 }

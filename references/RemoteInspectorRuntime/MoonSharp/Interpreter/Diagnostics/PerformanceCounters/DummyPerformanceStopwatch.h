@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "field"sv, "m_Result"sv, "private PerformanceResult m_Result; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "method"sv, "DummyPerformanceStopwatch"sv, "private static DummyPerformanceStopwatch() { }"sv, ""sv, 8, -1},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "method"sv, "DummyPerformanceStopwatch"sv, "private DummyPerformanceStopwatch() { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 12, -1},
-    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "method"sv, "GetResult"sv, "public override PerformanceResult GetResult() { }"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "method"sv, "Start"sv, "public override IDisposable Start() { }"sv, ""sv, 16, -1},
+    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "method"sv, "GetResult"sv, "public PerformanceResult GetResult() { }"sv, ""sv, 14, -1},
+    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.DummyPerformanceStopwatch"sv, "method"sv, "Start"sv, "public IDisposable Start() { }"sv, ""sv, 16, -1},
 }};
 }

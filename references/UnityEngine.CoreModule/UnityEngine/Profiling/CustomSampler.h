@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Profiling/CustomSampler.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Profiling"sv, "class"sv, "CustomSampler"sv, "public sealed class CustomSampler : Sampler"sv, "[NativeHeader(\"Runtime/Profiler/ScriptBindings/Sampler.bindings.h\")] [NativeHeader(\"Runtime/Profiler/Marker.h\")] [UsedByNativeCode]"sv, 6, -1},
-    {"UnityEngine.Profiling.CustomSampler"sv, "class"sv, "BindingsMarshaller"sv, "public static class BindingsMarshaller"sv, ""sv, 8, -1},
-    {"UnityEngine.Profiling.CustomSampler.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static IntPtr ConvertToNative(CustomSampler customSampler) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Profiling.CustomSampler"sv, "class"sv, "BindingsMarshaller"sv, "internal static class BindingsMarshaller"sv, ""sv, 8, -1},
+    {"UnityEngine.Profiling.CustomSampler.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static nint ConvertToNative(CustomSampler customSampler) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Profiling.CustomSampler"sv, "field"sv, "s_InvalidCustomSampler"sv, "internal static CustomSampler s_InvalidCustomSampler; //Field offset: 0x0"sv, ""sv, 15, 0},
     {"UnityEngine.Profiling.CustomSampler"sv, "method"sv, "CustomSampler"sv, "private static CustomSampler() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Profiling.CustomSampler"sv, "method"sv, "CustomSampler"sv, "internal CustomSampler() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Profiling.CustomSampler"sv, "method"sv, "CustomSampler"sv, "private CustomSampler(IntPtr ptr) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Profiling.CustomSampler"sv, "method"sv, "CustomSampler"sv, "private CustomSampler(nint ptr) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Profiling.CustomSampler"sv, "method"sv, "Create"sv, "public static CustomSampler Create(string name, bool collectGpuData = false) { }"sv, ""sv, 23, -1},
 }};
 }

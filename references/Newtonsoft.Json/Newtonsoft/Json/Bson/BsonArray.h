@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Bson
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Newtonsoft.Json.Bson"sv, "class"sv, "BsonArray"sv, "internal class BsonArray : BsonToken"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Bson.BsonArray"sv, "field"sv, "_children"sv, "private readonly List<BsonToken> _children; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"Newtonsoft.Json.Bson.BsonArray"sv, "property"sv, "Type"sv, "public virtual BsonType Type"sv, ""sv, 7, -1},
+    {"Newtonsoft.Json.Bson.BsonArray"sv, "property"sv, "Type"sv, "public override BsonType Type"sv, ""sv, 7, -1},
     {"Newtonsoft.Json.Bson.BsonArray.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 9, -1},
     {"Newtonsoft.Json.Bson.BsonArray"sv, "method"sv, "Add"sv, "public void Add(BsonToken token) { }"sv, ""sv, 12, -1},
-    {"Newtonsoft.Json.Bson.BsonArray"sv, "method"sv, "get_Type"sv, "public virtual BsonType get_Type() { }"sv, ""sv, 14, -1},
+    {"Newtonsoft.Json.Bson.BsonArray"sv, "method"sv, "get_Type"sv, "public override BsonType get_Type() { }"sv, ""sv, 14, -1},
 }};
 }

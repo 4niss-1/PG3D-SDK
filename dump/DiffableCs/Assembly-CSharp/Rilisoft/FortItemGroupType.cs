@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum FortItemGroupType : int
+public enum FortItemGroupType
 {
 	None = 0,
 	Offence = 1,

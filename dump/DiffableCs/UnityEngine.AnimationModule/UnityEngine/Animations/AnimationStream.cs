@@ -7,11 +7,11 @@ namespace UnityEngine.Animations;
 public struct AnimationStream
 {
 	private uint m_AnimatorBindingsVersion; //Field offset: 0x0
-	private IntPtr constant; //Field offset: 0x8
-	private IntPtr input; //Field offset: 0x10
-	private IntPtr output; //Field offset: 0x18
-	private IntPtr workspace; //Field offset: 0x20
-	private IntPtr inputStreamAccessor; //Field offset: 0x28
-	private IntPtr animationHandleBinder; //Field offset: 0x30
+	private nint constant; //Field offset: 0x8
+	private nint input; //Field offset: 0x10
+	private nint output; //Field offset: 0x18
+	private nint workspace; //Field offset: 0x20
+	private nint inputStreamAccessor; //Field offset: 0x28
+	private nint animationHandleBinder; //Field offset: 0x30
 
 }

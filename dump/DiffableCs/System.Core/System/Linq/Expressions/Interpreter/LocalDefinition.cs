@@ -22,7 +22,7 @@ internal struct LocalDefinition
 
 	internal LocalDefinition(int localIndex, ParameterExpression parameter) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public int get_Index() { }
@@ -30,6 +30,6 @@ internal struct LocalDefinition
 	[CompilerGenerated]
 	public ParameterExpression get_Parameter() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

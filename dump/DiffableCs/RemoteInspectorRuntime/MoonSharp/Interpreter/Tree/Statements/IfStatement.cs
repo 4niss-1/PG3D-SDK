@@ -19,7 +19,7 @@ internal class IfStatement : Statement
 
 	public IfStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 	private IfBlock CreateElseBlock(ScriptLoadingContext lcontext) { }
 

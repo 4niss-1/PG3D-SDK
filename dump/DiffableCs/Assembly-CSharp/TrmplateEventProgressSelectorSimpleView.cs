@@ -3,7 +3,7 @@
 internal sealed class TrmplateEventProgressSelectorSimpleView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 与七丙七东丂业且下; //Field offset: 0x50
+	private Action 丟丐与丘丝上丘丗上; //Field offset: 0x50
 	[SerializeField]
 	private int firstSkipCount; //Field offset: 0x58
 	[SerializeField]
@@ -16,32 +16,32 @@ internal sealed class TrmplateEventProgressSelectorSimpleView : PGBehaviour
 	private MiniPoolMonoBehaviour dotsPool; //Field offset: 0x78
 	[SerializeField]
 	private WidgetLayout dotsLayout; //Field offset: 0x80
-	private List<SlideDot> 丑不一东丗丙不万七; //Field offset: 0x88
-	protected 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x90
-	private BaseProgressView 七丏丗世丄三丕丅丙; //Field offset: 0x98
-	private int 专丄丛丈丙丘不丌丕; //Field offset: 0xA0
+	private List<SlideDot> 丗丅世下丗丛下丟丟; //Field offset: 0x88
+	protected 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x90
+	private BaseProgressView 丈丒世丈丞上一丁世; //Field offset: 0x98
+	private int 且丈丂业不丛丌不业; //Field offset: 0xA0
 
-	internal event Action 与七丙七东丂业且下
+	internal event Action 丟丐与丘丝上丘丗上
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal BaseProgressView 丅七不业丗与丐万七
+	internal int 丄丝丙丈丌丏丏且业
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 7
 	}
 
-	internal int 上与不七丈丄万丞且
+	internal BaseProgressView 业上丕丞丄世下三丐
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 8
 	}
 
-	internal 一丄与丒丐丌丆万丅 世丙丄丄丈业不丄丄
+	internal 专世世丛丁丘丞丂丐 东丐丄丂七丘丛丝丏
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TrmplateEventProgressSelectorSimpleView() { }
@@ -56,28 +56,28 @@ internal sealed class TrmplateEventProgressSelectorSimpleView : PGBehaviour
 
 	public void SelectPrev() { }
 
-	internal void 一丆丛丞丑世与丂下(BaseProgressView 世丘一丙丈不且且丛) { }
+	private void 丁丌丅丛丌一一丁专(SlideDot 丄丅丘丙丒丅丏丆且) { }
 
-	internal void 一丆丛丞丑世与丂下(int 丄三东丂丘丅丅丄一) { }
+	internal void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	private void 一丒丛万万丈三业一(int 丄三东丂丘丅丅丄一) { }
+	internal void 万丏丂丁丈丏丝丛一(int 丒丐丑万丝丗七丕丑) { }
 
-	internal int 丆业丘且丒丌丂丄三() { }
+	internal void 万丏丂丁丈丏丝丛一(BaseProgressView 万丂丝丆丟专东丝不) { }
 
-	internal BaseProgressView 与丑三丌东丛与七上() { }
-
-	private void 丑万七丅丅万丅专丆() { }
+	internal BaseProgressView 三丄丘丐七下丑丞万() { }
 
 	[CompilerGenerated]
-	internal void 世丅丘丁丈丒与丑丑(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 上七东丝且丕丘丘丑(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private void 丘丁丗业丘三业丑万() { }
 
-	private void 东丞世丝七丗世丁专(SlideDot 丑丅业不世丏丟万下) { }
+	internal 专世世丛丁丘丞丂丐 丙丌丁丐与丄丘丘一() { }
+
+	internal int 东丑丂丆七三丞丞丑() { }
 
 	[CompilerGenerated]
-	internal void 丝丞世业丁与丁万丑(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丝丗丙丂下世一与且(Action 丁丗世下七丒丑丏丒) { }
 
-	internal 一丄与丒丐丌丆万丅 丞丆丝丛丗业丙不丑() { }
+	private void 丟且专丛与丑东丘丄(int 丒丐丑万丝丗七丕丑) { }
 
 }

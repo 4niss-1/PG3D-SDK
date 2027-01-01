@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Jobs/EarlyInitHelpers.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Unity.Jobs"sv, "class"sv, "EarlyInitHelpers"sv, "public class EarlyInitHelpers"sv, ""sv, 3, -1},
-    {"Unity.Jobs.EarlyInitHelpers"sv, "class"sv, "EarlyInitFunction"sv, "internal sealed class EarlyInitFunction : MulticastDelegate"sv, ""sv, 5, -1},
-    {"Unity.Jobs.EarlyInitHelpers.EarlyInitFunction"sv, "method"sv, "EarlyInitFunction"sv, "public EarlyInitFunction(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"Unity.Jobs.EarlyInitHelpers.EarlyInitFunction"sv, "method"sv, "Invoke"sv, "public override void Invoke() { }"sv, ""sv, 10, -1},
+    {"Unity.Jobs.EarlyInitHelpers"sv, "property"sv, "EarlyInitFunction"sv, "public delegate EarlyInitFunction"sv, ""sv, 5, -1},
+    {"Unity.Jobs.EarlyInitHelpers.EarlyInitFunction"sv, "method"sv, "EarlyInitFunction"sv, "public EarlyInitFunction(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"Unity.Jobs.EarlyInitHelpers.EarlyInitFunction"sv, "method"sv, "Invoke"sv, "public virtual void Invoke() { }"sv, ""sv, 10, -1},
     {"Unity.Jobs.EarlyInitHelpers"sv, "field"sv, "s_PendingDelegates"sv, "private static List<EarlyInitFunction> s_PendingDelegates; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"Unity.Jobs.EarlyInitHelpers"sv, "method"sv, "EarlyInitHelpers"sv, "private static EarlyInitHelpers() { }"sv, ""sv, 16, -1},
     {"Unity.Jobs.EarlyInitHelpers"sv, "method"sv, "FlushEarlyInits"sv, "public static void FlushEarlyInits() { }"sv, ""sv, 18, -1},

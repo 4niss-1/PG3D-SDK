@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum AmbientOcclusionQuality : int
+public enum AmbientOcclusionQuality
 {
 	Lowest = 0,
 	Low = 1,

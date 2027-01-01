@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "BrowserQueryProxy"sv, "internal class BrowserQueryProxy : BaseQueueProxy, IBrowserQuery"sv, ""sv, 3, -1},
     {"BrowserQueryProxy"sv, "field"sv, "driver"sv, "private readonly IBrowserQuery driver; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"BrowserQueryProxy"sv, "method"sv, "BrowserQueryProxy"sv, "public BrowserQueryProxy(IBrowserQuery driver, ConcurrentQueue<IBrowserCommand> commands) { }"sv, ""sv, 7, -1},
-    {"BrowserQueryProxy"sv, "method"sv, "RunQuery"sv, "public override IBrowserCommand RunQuery(string script, Action callback = null) { }"sv, ""sv, 9, -1},
+    {"BrowserQueryProxy"sv, "method"sv, "RunQuery"sv, "public IBrowserCommand RunQuery(string script, Action callback = null) { }"sv, ""sv, 9, -1},
 }};
 }

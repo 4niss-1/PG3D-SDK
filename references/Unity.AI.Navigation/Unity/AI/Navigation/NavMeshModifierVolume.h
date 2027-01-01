@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"Unity.AI.Navigation.NavMeshModifierVolume"sv, "field"sv, "m_Size"sv, "private Vector3 m_Size; //Field offset: 0x24"sv, "[SerializeField]"sv, 13, 36},
     {"Unity.AI.Navigation.NavMeshModifierVolume"sv, "field"sv, "m_Center"sv, "private Vector3 m_Center; //Field offset: 0x30"sv, "[SerializeField]"sv, 15, 48},
     {"Unity.AI.Navigation.NavMeshModifierVolume"sv, "field"sv, "m_Area"sv, "private int m_Area; //Field offset: 0x3C"sv, "[SerializeField]"sv, 17, 60},
-    {"Unity.AI.Navigation.NavMeshModifierVolume"sv, "field"sv, "m_AffectedAgents"sv, "private List<Int32> m_AffectedAgents; //Field offset: 0x40"sv, "[SerializeField]"sv, 19, 64},
+    {"Unity.AI.Navigation.NavMeshModifierVolume"sv, "field"sv, "m_AffectedAgents"sv, "private List<int> m_AffectedAgents; //Field offset: 0x40"sv, "[SerializeField]"sv, 19, 64},
     {"Unity.AI.Navigation.NavMeshModifierVolume"sv, "property"sv, "activeModifiers"sv, "public static List<NavMeshModifierVolume> activeModifiers"sv, ""sv, 21, -1},
     {"Unity.AI.Navigation.NavMeshModifierVolume.activeModifiers"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, ""sv, 23, -1},
     {"Unity.AI.Navigation.NavMeshModifierVolume"sv, "property"sv, "area"sv, "public int area"sv, ""sv, 26, -1},

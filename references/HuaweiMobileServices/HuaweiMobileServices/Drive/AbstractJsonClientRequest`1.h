@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c6570b9ca9f4d5fe4fed {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Drive/AbstractJsonClientRequest`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"HuaweiMobileServices.Drive"sv, "class"sv, "AbstractJsonClientRequest"sv, "public abstract class AbstractJsonClientRequest : AbstractClientRequest<T>"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Drive.AbstractJsonClientRequest"sv, "method"sv, "AbstractJsonClientRequest`1"sv, "public AbstractJsonClientRequest`1(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Drive"sv, "class"sv, "AbstractJsonClientRequest`1"sv, "public abstract class AbstractJsonClientRequest`1"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Drive.AbstractJsonClientRequest`1"sv, "method"sv, "AbstractJsonClientRequest`1"sv, "public AbstractJsonClientRequest`1(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
 }};
 }

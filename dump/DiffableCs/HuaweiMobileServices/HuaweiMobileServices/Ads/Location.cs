@@ -23,7 +23,7 @@ public class Location : JavaObjectWrapper
 
 	public int DescribeContents() { }
 
-	public static void DistanceBetween(double startLatitude, double startLongitude, double endLatitude, double endLongitude, Single[] results) { }
+	public static void DistanceBetween(double startLatitude, double startLongitude, double endLatitude, double endLongitude, float[] results) { }
 
 	public float DistanceTo(Location dest) { }
 

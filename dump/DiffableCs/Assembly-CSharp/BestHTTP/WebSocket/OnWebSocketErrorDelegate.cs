@@ -1,14 +1,14 @@
 namespace BestHTTP.WebSocket;
 
-public sealed class OnWebSocketErrorDelegate : MulticastDelegate
+public delegate OnWebSocketErrorDelegate
 {
 
-	public OnWebSocketErrorDelegate(object object, IntPtr method) { }
+	public OnWebSocketErrorDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(WebSocket webSocket, Exception ex, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(WebSocket webSocket, Exception ex, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(WebSocket webSocket, Exception ex) { }
+	public virtual void Invoke(WebSocket webSocket, Exception ex) { }
 
 }

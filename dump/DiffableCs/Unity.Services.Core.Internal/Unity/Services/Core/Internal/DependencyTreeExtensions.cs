@@ -17,6 +17,6 @@ internal static class DependencyTreeExtensions
 	internal static bool IsProvided(DependencyTree tree, int componentTypeHash) { }
 
 	[Extension]
-	internal static string ToJson(DependencyTree tree, ICollection<Int32> order = null) { }
+	internal static string ToJson(DependencyTree tree, ICollection<int> order = null) { }
 
 }

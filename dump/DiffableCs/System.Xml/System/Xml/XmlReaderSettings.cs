@@ -2,7 +2,7 @@ namespace System.Xml;
 
 public sealed class XmlReaderSettings
 {
-	private static Nullable<Boolean> s_enableLegacyXmlSettings; //Field offset: 0x0
+	private static Nullable<bool> s_enableLegacyXmlSettings; //Field offset: 0x0
 	private bool useAsync; //Field offset: 0x10
 	private XmlNameTable nameTable; //Field offset: 0x18
 	private XmlResolver xmlResolver; //Field offset: 0x20
@@ -76,9 +76,9 @@ public sealed class XmlReaderSettings
 	internal bool IsXmlResolverSet
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public int LineNumberOffset
@@ -113,7 +113,7 @@ public sealed class XmlReaderSettings
 
 	internal bool ReadOnly
 	{
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public XmlSchemaSet Schemas

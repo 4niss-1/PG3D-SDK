@@ -2,7 +2,7 @@
 
 internal sealed class ClanWarV2StartView : PGBehaviour
 {
-	internal enum 丝世丁丌丘下丙丁丈 : int
+	public enum 丒丙上丌且丄丁一丆
 	{
 		None = 0,
 		RegistrationsClosed = 1,
@@ -11,7 +11,7 @@ internal sealed class ClanWarV2StartView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private Action 下七丕业东丁丆丕专; //Field offset: 0x50
+	private Action 丂丆丁上一丝下丄丌; //Field offset: 0x50
 	[SerializeField]
 	private List<GameObject> notificationButtons; //Field offset: 0x58
 	[SerializeField]
@@ -26,14 +26,14 @@ internal sealed class ClanWarV2StartView : PGBehaviour
 	private GameObject state_WaitingWar; //Field offset: 0x80
 	[SerializeField]
 	private GameObject state_WarIsStarted; //Field offset: 0x88
-	private 丝世丁丌丘下丙丁丈 丞下东丅丈丅丈不丘; //Field offset: 0x90
+	private 丒丙上丌且丄丁一丆 丁丟丝世丁丈丟丛丗; //Field offset: 0x90
 
-	internal event Action 下七丕业东丁丆丕专
+	internal event Action 丂丆丁上一丝下丄丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public ClanWarV2StartView() { }
@@ -44,14 +44,14 @@ internal sealed class ClanWarV2StartView : PGBehaviour
 
 	public void U_Hide() { }
 
-	internal void 下丘丕万丕丒丁丏三(丝世丁丌丘下丙丁丈 且专丆丑与丂丟不与) { }
+	internal void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal void 不业三丐丙一丏三万(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 与世万丁丞世一丐三(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丘业丒专万丛丟丆丒(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 专万丒东业丐丙丘一(Action 丁丗世下七丒丑丏丒) { }
+
+	internal void 丛丅丅下丆丐丆业丆(丒丙上丌且丄丁一丆 下上丞丐专三丁三丕) { }
 
 }

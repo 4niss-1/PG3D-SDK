@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3ebe49eb8b06c9a7782b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/RenderingPath.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RenderingPath"sv, "public enum RenderingPath : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RenderingPath"sv, "public enum RenderingPath"sv, ""sv, 3, -1},
     {"UnityEngine.RenderingPath"sv, "enum_value"sv, "UsePlayerSettings"sv, "UsePlayerSettings = -1,"sv, ""sv, 5, -1},
     {"UnityEngine.RenderingPath"sv, "enum_value"sv, "VertexLit"sv, "VertexLit = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.RenderingPath"sv, "enum_value"sv, "Forward"sv, "Forward = 1,"sv, ""sv, 7, -1},

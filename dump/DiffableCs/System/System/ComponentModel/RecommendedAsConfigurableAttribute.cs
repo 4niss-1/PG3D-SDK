@@ -20,13 +20,13 @@ public class RecommendedAsConfigurableAttribute : Attribute
 
 	public RecommendedAsConfigurableAttribute(bool recommendedAsConfigurable) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_RecommendedAsConfigurable() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

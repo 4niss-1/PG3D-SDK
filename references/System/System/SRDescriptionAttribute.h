@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System/System/SRDescriptionAttribute
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System"sv, "class"sv, "SRDescriptionAttribute"sv, "internal class SRDescriptionAttribute : DescriptionAttribute"sv, "[AttributeUsage(AttributeTargets::All (32767))]"sv, 4, -1},
     {"System.SRDescriptionAttribute"sv, "field"sv, "isReplaced"sv, "private bool isReplaced; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.SRDescriptionAttribute"sv, "property"sv, "Description"sv, "public virtual string Description"sv, ""sv, 8, -1},
+    {"System.SRDescriptionAttribute"sv, "property"sv, "Description"sv, "public override string Description"sv, ""sv, 8, -1},
     {"System.SRDescriptionAttribute.Description"sv, "accessor"sv, "get"sv, "get { } //Length: 66"sv, ""sv, 10, -1},
     {"System.SRDescriptionAttribute"sv, "method"sv, "SRDescriptionAttribute"sv, "public SRDescriptionAttribute(string description) { }"sv, ""sv, 13, -1},
-    {"System.SRDescriptionAttribute"sv, "method"sv, "get_Description"sv, "public virtual string get_Description() { }"sv, ""sv, 15, -1},
+    {"System.SRDescriptionAttribute"sv, "method"sv, "get_Description"sv, "public override string get_Description() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ParticleSystemModule/UnityEngine/ParticleSystemJobs/ParticleSystemNativeArray4.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.ParticleSystemJobs"sv, "struct"sv, "ParticleSystemNativeArray4"sv, "public struct ParticleSystemNativeArray4"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
-    {"UnityEngine.ParticleSystemJobs.ParticleSystemNativeArray4"sv, "field"sv, "x"sv, "public NativeArray<Single> x; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.ParticleSystemJobs.ParticleSystemNativeArray4"sv, "field"sv, "y"sv, "public NativeArray<Single> y; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"UnityEngine.ParticleSystemJobs.ParticleSystemNativeArray4"sv, "field"sv, "z"sv, "public NativeArray<Single> z; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"UnityEngine.ParticleSystemJobs.ParticleSystemNativeArray4"sv, "field"sv, "w"sv, "public NativeArray<Single> w; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"UnityEngine.ParticleSystemJobs.ParticleSystemNativeArray4"sv, "field"sv, "x"sv, "public NativeArray<float> x; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.ParticleSystemJobs.ParticleSystemNativeArray4"sv, "field"sv, "y"sv, "public NativeArray<float> y; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"UnityEngine.ParticleSystemJobs.ParticleSystemNativeArray4"sv, "field"sv, "z"sv, "public NativeArray<float> z; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"UnityEngine.ParticleSystemJobs.ParticleSystemNativeArray4"sv, "field"sv, "w"sv, "public NativeArray<float> w; //Field offset: 0x30"sv, ""sv, 9, 48},
 }};
 }

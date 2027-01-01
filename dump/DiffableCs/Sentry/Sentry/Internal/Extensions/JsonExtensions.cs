@@ -42,7 +42,7 @@ internal static class JsonExtensions
 	private static class <>O
 	{
 		[Nullable(0)]
-		public static Func<JsonElement, Object> <0>__GetDynamicOrNull; //Field offset: 0x0
+		public static Func<JsonElement, object> <0>__GetDynamicOrNull; //Field offset: 0x0
 
 	}
 
@@ -54,12 +54,12 @@ internal static class JsonExtensions
 	private static JsonSerializerOptions AltSerializerOptions; //Field offset: 0x20
 	private static List<JsonSerializerContext> DefaultSerializerContexts; //Field offset: 0x28
 	private static List<JsonSerializerContext> ReferencePreservingSerializerContexts; //Field offset: 0x30
-	private static List<Func`2<JsonSerializerOptions, JsonSerializerContext>> JsonSerializerContextBuilders; //Field offset: 0x38
+	private static List<Func<JsonSerializerOptions, JsonSerializerContext>> JsonSerializerContextBuilders; //Field offset: 0x38
 
 	internal static bool JsonPreserveReferences
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static JsonExtensions() { }
@@ -72,7 +72,7 @@ internal static class JsonExtensions
 	[CompilerGenerated]
 	[UnconditionalSuppressMessage("Trimming", "IL2026: RequiresUnreferencedCode", Justification = "Non-trimmable code is avoided at runtime")]
 	[UnconditionalSuppressMessage("AOT", "IL3050: RequiresDynamicCode", Justification = "Non-trimmable code is avoided at runtime")]
-	internal static Byte[] <InternalSerializeToUtf8Bytes>g__JitSerializeToUtf8Bytes|42_0(ref <>c__DisplayClass42_0 unnamed_param_0) { }
+	internal static byte[] <InternalSerializeToUtf8Bytes>g__JitSerializeToUtf8Bytes|42_0(ref <>c__DisplayClass42_0 unnamed_param_0) { }
 
 	private static JsonSerializerOptions BuildOptions(bool preserveReferences) { }
 
@@ -83,21 +83,21 @@ internal static class JsonExtensions
 	internal static bool get_JsonPreserveReferences() { }
 
 	[Extension]
-	public static ConcurrentDictionary<String, Object> GetConcurrentDictionaryOrNull(JsonElement json) { }
+	public static ConcurrentDictionary<string, object> GetConcurrentDictionaryOrNull(JsonElement json) { }
 
 	[Extension]
 	[NullableContext(0)]
-	public static Dictionary<String, TValue> GetDictionaryOrNull(JsonElement json, Func<JsonElement, TValue> factory) { }
+	public static Dictionary<string, TValue> GetDictionaryOrNull(JsonElement json, Func<JsonElement, TValue> factory) { }
 
 	[Extension]
-	public static Dictionary<String, Object> GetDictionaryOrNull(JsonElement json) { }
+	public static Dictionary<string, object> GetDictionaryOrNull(JsonElement json) { }
 
 	[Extension]
 	[NullableContext(2)]
 	public static object GetDynamicOrNull(JsonElement json) { }
 
 	[Extension]
-	public static Nullable<Int64> GetHexAsLong(JsonElement json) { }
+	public static Nullable<long> GetHexAsLong(JsonElement json) { }
 
 	[Extension]
 	[NullableContext(2)]
@@ -110,14 +110,14 @@ internal static class JsonExtensions
 	public static Nullable<DateTimeOffset> GetSafeDateTimeOffset(JsonElement json, string propertyName) { }
 
 	[Extension]
-	public static Dictionary<String, String> GetStringDictionaryOrNull(JsonElement json) { }
+	public static Dictionary<string, string> GetStringDictionaryOrNull(JsonElement json) { }
 
 	[Extension]
 	public static string GetStringOrThrow(JsonElement json) { }
 
 	private static void InternalSerialize(Utf8JsonWriter writer, object value, bool preserveReferences = false) { }
 
-	private static Byte[] InternalSerializeToUtf8Bytes(object value) { }
+	private static byte[] InternalSerializeToUtf8Bytes(object value) { }
 
 	internal static void ResetSerializerOptions() { }
 
@@ -132,29 +132,29 @@ internal static class JsonExtensions
 	public static void WriteArrayValue(Utf8JsonWriter writer, IEnumerable<T> arr, IDiagnosticLogger logger) { }
 
 	[Extension]
-	public static void WriteBooleanIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<Boolean> value) { }
+	public static void WriteBooleanIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<bool> value) { }
 
 	[Extension]
-	public static void WriteBooleanIfTrue(Utf8JsonWriter writer, string propertyName, Nullable<Boolean> value) { }
+	public static void WriteBooleanIfTrue(Utf8JsonWriter writer, string propertyName, Nullable<bool> value) { }
 
 	[Extension]
-	public static void WriteDictionary(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair`2<String, TValue>> dic, IDiagnosticLogger logger) { }
+	public static void WriteDictionary(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair<string, TValue>> dic, IDiagnosticLogger logger) { }
 
 	[Extension]
-	public static void WriteDictionary(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair`2<String, Object>> dic, IDiagnosticLogger logger) { }
+	public static void WriteDictionary(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair<string, object>> dic, IDiagnosticLogger logger) { }
 
 	[Extension]
-	public static void WriteDictionaryIfNotEmpty(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair`2<String, TValue>> dic, IDiagnosticLogger logger) { }
+	public static void WriteDictionaryIfNotEmpty(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair<string, TValue>> dic, IDiagnosticLogger logger) { }
 
 	[Extension]
-	public static void WriteDictionaryIfNotEmpty(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair`2<String, Object>> dic, IDiagnosticLogger logger) { }
+	public static void WriteDictionaryIfNotEmpty(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair<string, object>> dic, IDiagnosticLogger logger) { }
 
 	[Extension]
 	[NullableContext(2)]
-	public static void WriteDictionaryValue(Utf8JsonWriter writer, IEnumerable<KeyValuePair`2<String, TValue>> dic, IDiagnosticLogger logger, bool includeNullValues = true) { }
+	public static void WriteDictionaryValue(Utf8JsonWriter writer, IEnumerable<KeyValuePair<string, TValue>> dic, IDiagnosticLogger logger, bool includeNullValues = true) { }
 
 	[Extension]
-	public static void WriteDictionaryValue(Utf8JsonWriter writer, IEnumerable<KeyValuePair`2<String, Object>> dic, IDiagnosticLogger logger, bool includeNullValues = true) { }
+	public static void WriteDictionaryValue(Utf8JsonWriter writer, IEnumerable<KeyValuePair<string, object>> dic, IDiagnosticLogger logger, bool includeNullValues = true) { }
 
 	[Extension]
 	public static void WriteDynamic(Utf8JsonWriter writer, string propertyName, object value, IDiagnosticLogger logger) { }
@@ -167,19 +167,19 @@ internal static class JsonExtensions
 	public static void WriteDynamicValue(Utf8JsonWriter writer, object value, IDiagnosticLogger logger) { }
 
 	[Extension]
-	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<Int16> value) { }
+	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<short> value) { }
 
 	[Extension]
-	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<Int32> value) { }
+	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<int> value) { }
 
 	[Extension]
-	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<Int64> value) { }
+	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<long> value) { }
 
 	[Extension]
-	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<Single> value) { }
+	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<float> value) { }
 
 	[Extension]
-	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<Double> value) { }
+	public static void WriteNumberIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<double> value) { }
 
 	[Extension]
 	public static void WriteSerializable(Utf8JsonWriter writer, string propertyName, ISentryJsonSerializable value, IDiagnosticLogger logger) { }
@@ -194,22 +194,22 @@ internal static class JsonExtensions
 	public static void WriteString(Utf8JsonWriter writer, string propertyName, IEnumeration value) { }
 
 	[Extension]
-	public static void WriteStringArray(Utf8JsonWriter writer, string propertyName, IEnumerable<String> arr) { }
+	public static void WriteStringArray(Utf8JsonWriter writer, string propertyName, IEnumerable<string> arr) { }
 
 	[Extension]
-	public static void WriteStringArrayIfNotEmpty(Utf8JsonWriter writer, string propertyName, IEnumerable<String> arr) { }
+	public static void WriteStringArrayIfNotEmpty(Utf8JsonWriter writer, string propertyName, IEnumerable<string> arr) { }
 
 	[Extension]
-	public static void WriteStringArrayValue(Utf8JsonWriter writer, IEnumerable<String> arr) { }
+	public static void WriteStringArrayValue(Utf8JsonWriter writer, IEnumerable<string> arr) { }
 
 	[Extension]
-	public static void WriteStringDictionary(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair`2<String, String>> dic) { }
+	public static void WriteStringDictionary(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair<string, string>> dic) { }
 
 	[Extension]
-	public static void WriteStringDictionaryIfNotEmpty(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair`2<String, String>> dic) { }
+	public static void WriteStringDictionaryIfNotEmpty(Utf8JsonWriter writer, string propertyName, IEnumerable<KeyValuePair<string, string>> dic) { }
 
 	[Extension]
-	public static void WriteStringDictionaryValue(Utf8JsonWriter writer, IEnumerable<KeyValuePair`2<String, String>> dic) { }
+	public static void WriteStringDictionaryValue(Utf8JsonWriter writer, IEnumerable<KeyValuePair<string, string>> dic) { }
 
 	[Extension]
 	public static void WriteStringIfNotNull(Utf8JsonWriter writer, string propertyName, Nullable<DateTimeOffset> value) { }

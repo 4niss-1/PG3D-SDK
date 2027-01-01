@@ -26,7 +26,7 @@ public static class Interlocked
 	public static long CompareExchange(ref long location1, long value, long comparand) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public static IntPtr CompareExchange(ref IntPtr location1, IntPtr value, IntPtr comparand) { }
+	public static nint CompareExchange(ref nint location1, nint value, nint comparand) { }
 
 	public static double CompareExchange(ref double location1, double value, double comparand) { }
 
@@ -46,7 +46,7 @@ public static class Interlocked
 	public static double Exchange(ref double location1, double value) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public static IntPtr Exchange(ref IntPtr location1, IntPtr value) { }
+	public static nint Exchange(ref nint location1, nint value) { }
 
 	public static long Exchange(ref long location1, long value) { }
 

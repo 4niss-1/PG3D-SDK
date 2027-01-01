@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal enum DebugActionRepeatMode : int
+internal enum DebugActionRepeatMode
 {
 	Never = 0,
 	Delay = 1,

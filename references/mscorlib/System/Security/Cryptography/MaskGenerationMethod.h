@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "mscorlib/System/Security/Cryptograph
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "MaskGenerationMethod"sv, "public abstract class MaskGenerationMethod"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.MaskGenerationMethod"sv, "method"sv, "MaskGenerationMethod"sv, "protected MaskGenerationMethod() { }"sv, ""sv, 7, -1},
-    {"System.Security.Cryptography.MaskGenerationMethod"sv, "method"sv, "GenerateMask"sv, "public abstract Byte[] GenerateMask(Byte[] rgbSeed, int cbReturn) { }"sv, "[ComVisible(True)]"sv, 10, -1},
+    {"System.Security.Cryptography.MaskGenerationMethod"sv, "method"sv, "GenerateMask"sv, "public abstract byte[] GenerateMask(byte[] rgbSeed, int cbReturn) { }"sv, "[ComVisible(True)]"sv, 10, -1},
 }};
 }

@@ -11,12 +11,12 @@ public class DsaPrivateKeyParameters : DsaKeyParameters
 
 	public DsaPrivateKeyParameters(BigInteger x, DsaParameters parameters) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(DsaPrivateKeyParameters other) { }
 
 	public BigInteger get_X() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

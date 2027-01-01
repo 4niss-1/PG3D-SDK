@@ -4,7 +4,7 @@ namespace PGCompany;
 public class ArmorSkinSettings : ScriptableObject
 {
 	[SerializeField]
-	private List<String> _armorIds; //Field offset: 0x18
+	private List<string> _armorIds; //Field offset: 0x18
 	[SerializeField]
 	private string _localizationKey; //Field offset: 0x20
 	[SerializeField]
@@ -16,7 +16,7 @@ public class ArmorSkinSettings : ScriptableObject
 	[SerializeField]
 	private float _scaleShop; //Field offset: 0x48
 
-	public List<String> ArmorIds
+	public List<string> ArmorIds
 	{
 		 get { } //Length: 5
 	}
@@ -28,12 +28,12 @@ public class ArmorSkinSettings : ScriptableObject
 
 	internal bool IsFromAvatarSet
 	{
-		internal get { } //Length: 84
+		 get { } //Length: 84
 	}
 
 	internal int LevelOpen
 	{
-		internal get { } //Length: 84
+		 get { } //Length: 84
 	}
 
 	public string LocalizationKey
@@ -48,32 +48,32 @@ public class ArmorSkinSettings : ScriptableObject
 
 	internal Vector3 PositionShop
 	{
-		internal get { } //Length: 19
+		 get { } //Length: 19
 	}
 
-	internal 丘东丏不丟七丌一一 Price
+	internal 丕万丑丗丏丟万东丟 Price
 	{
-		internal get { } //Length: 84
+		 get { } //Length: 84
 	}
 
 	internal Vector3 RotationShop
 	{
-		internal get { } //Length: 19
+		 get { } //Length: 19
 	}
 
 	internal float ScaleShop
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	internal int SkinIndex
 	{
-		internal get { } //Length: 199
+		 get { } //Length: 199
 	}
 
 	public ArmorSkinSettings() { }
 
-	public List<String> get_ArmorIds() { }
+	public List<string> get_ArmorIds() { }
 
 	public bool get_IsFree() { }
 
@@ -87,7 +87,7 @@ public class ArmorSkinSettings : ScriptableObject
 
 	internal Vector3 get_PositionShop() { }
 
-	internal 丘东丏不丟七丌一一 get_Price() { }
+	internal 丕万丑丗丏丟万东丟 get_Price() { }
 
 	internal Vector3 get_RotationShop() { }
 
@@ -95,8 +95,8 @@ public class ArmorSkinSettings : ScriptableObject
 
 	internal int get_SkinIndex() { }
 
-	public int 上丙丆一一上丙丐丝() { }
+	public List<int> 丆丆东专一专且专世() { }
 
-	public List<Int32> 专丅东丈下丘丏丆丄() { }
+	public int 三且丒丙丘一丁专专() { }
 
 }

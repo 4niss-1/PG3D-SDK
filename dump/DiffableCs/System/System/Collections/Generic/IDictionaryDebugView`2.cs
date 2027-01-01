@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal sealed class IDictionaryDebugView
+internal sealed class IDictionaryDebugView`2
 {
 
 }

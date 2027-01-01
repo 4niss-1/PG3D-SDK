@@ -13,7 +13,7 @@ public class FBSDKEventBindingManager
 		 set { } //Length: 13
 	}
 
-	public FBSDKEventBindingManager(List<Object> listDict) { }
+	public FBSDKEventBindingManager(List<object> listDict) { }
 
 	[CompilerGenerated]
 	public List<FBSDKEventBinding> get_eventBindings() { }

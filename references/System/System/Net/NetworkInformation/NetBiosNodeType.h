@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_072db3dd61b659249bf8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/NetworkInformation/NetBiosNodeType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Net.NetworkInformation"sv, "enum"sv, "NetBiosNodeType"sv, "public enum NetBiosNodeType : int"sv, ""sv, 3, -1},
+    {"System.Net.NetworkInformation"sv, "enum"sv, "NetBiosNodeType"sv, "public enum NetBiosNodeType"sv, ""sv, 3, -1},
     {"System.Net.NetworkInformation.NetBiosNodeType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.Net.NetworkInformation.NetBiosNodeType"sv, "enum_value"sv, "Broadcast"sv, "Broadcast = 1,"sv, ""sv, 6, -1},
     {"System.Net.NetworkInformation.NetBiosNodeType"sv, "enum_value"sv, "Peer2Peer"sv, "Peer2Peer = 2,"sv, ""sv, 7, -1},

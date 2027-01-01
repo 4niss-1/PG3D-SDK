@@ -12,45 +12,45 @@ internal sealed class WeaponChargeShield : PGBehaviour
 
 		public <>c() { }
 
-		internal int 丒业不一丞万专丆东(RaycastHit hit, RaycastHit raycastHit) { }
+		internal int 东与丕丂丄丟丏丛丈(RaycastHit hit, RaycastHit raycastHit) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丕丄丝丄丂丅丌三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丁下东丙下丌丐三 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public WeaponChargeShield <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂丕丄丝丄丂丅丌三(int <>1__state) { }
+		public 世丁下东丙下丌丐三(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -65,17 +65,17 @@ internal sealed class WeaponChargeShield : PGBehaviour
 	private float protectParticleShowTime; //Field offset: 0x68
 	[SerializeField]
 	private GameObject destroyParticlesObj; //Field offset: 0x70
-	private GameObject 世与与丒丕丑万万世; //Field offset: 0x78
-	internal WeaponSounds 三丞丂丆三业专丂丈; //Field offset: 0x80
+	private GameObject 丕下且丅与七丙下丞; //Field offset: 0x78
+	internal WeaponSounds 丁三丞丂丞与丝丞丝; //Field offset: 0x80
 	[CompilerGenerated]
-	private bool <上丂丕丗三丆万丛丗>k__BackingField; //Field offset: 0x88
+	private bool <丅专丏专下丈下丙丄>k__BackingField; //Field offset: 0x88
 	public float speedMultiplier; //Field offset: 0x8C
-	private Coroutine 丈丞上一丘丞丐丞丐; //Field offset: 0x90
+	private Coroutine 七丄丂丛丛丈丙东丈; //Field offset: 0x90
 
-	internal bool 丐丞不不丙世丐丅丌
+	internal bool 丌丒丂下丞丝东丂丟
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -88,27 +88,27 @@ internal sealed class WeaponChargeShield : PGBehaviour
 
 	private void Update() { }
 
-	internal void 丁丈业业丕世一丞丟() { }
+	internal void 一丑一丁丙丛丁上丏() { }
 
-	private bool 丁世三丄七万业丑七() { }
+	internal void 七丅世丁丟丆丄世丛() { }
 
-	internal void 丂业丗万丈东丅东下() { }
+	[IteratorStateMachine(typeof(世丁下东丙下丌丐三))]
+	private IEnumerator 七丙不丟丅丝丆丆丆() { }
 
-	private void 七丅七不三丘丈丆丝() { }
-
-	[CompilerGenerated]
-	internal bool 丅丙丕东丈且丛且丄() { }
-
-	internal bool 万万丑专丁业丟丑丟(Collider 业丝上丏万丂丙丒上) { }
-
-	private bool 万万丑专丁业丟丑丟(Vector3 丅丝丒且东一丐丟丐) { }
-
-	[IteratorStateMachine(typeof(丂丕丄丝丄丂丅丌三))]
-	private IEnumerator 下上丄丗业业丒世丏() { }
+	private void 丐丆丒万与三三丛丕() { }
 
 	[CompilerGenerated]
-	private void 丝下丌与东七丐丟丁(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 东丑上专专丂万丄专(bool 丁丗世下七丒丑丏丒) { }
 
-	internal static bool 丞业万三与专业丆上(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万, Collider 业丝上丏万丂丙丒上, Vector3 丈丁丑丐丛丘丆一东, float 丟丄丒万专丙且丄丙 = 0, string 丕丘专丝万丟丂丐丟 = "") { }
+	[CompilerGenerated]
+	internal bool 东且万丗下上丌丑三() { }
+
+	internal bool 丝丒万丛丅丒一丕三(Collider 业业丐丆专丁东丆三) { }
+
+	private bool 丝丒万丛丅丒一丕三(Vector3 丞丏丐丆业万丙丌丑) { }
+
+	private bool 丞不丐丁丕不不丘上() { }
+
+	internal static bool 丞丙丟三与丄丞丆七(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑, Collider 业业丐丆专丁东丆三, Vector3 三万专丕丁丄丞丑一, float 下丝七丗业丁丒三一 = 0, string 东与丑三丅丘业世东 = "") { }
 
 }

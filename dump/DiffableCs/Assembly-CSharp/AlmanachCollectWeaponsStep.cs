@@ -14,7 +14,7 @@ internal class AlmanachCollectWeaponsStep
 
 	internal bool IsCompleted
 	{
-		internal get { } //Length: 28
+		 get { } //Length: 28
 	}
 
 	public AlmanachCollectWeaponsStep() { }
@@ -23,6 +23,6 @@ internal class AlmanachCollectWeaponsStep
 
 	internal bool get_IsCompleted() { }
 
-	public void set_collectedCount(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_collectedCount(int 丁丗世下七丒丑丏丒) { }
 
 }

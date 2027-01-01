@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncDrawGizmosTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncDrawGizmosTrigger
 {
 
 	public AsyncDrawGizmosTrigger() { }

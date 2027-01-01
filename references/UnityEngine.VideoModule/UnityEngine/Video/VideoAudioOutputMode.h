@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5cb2b8348fb3e60c5ce1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VideoModule/UnityEngine/Video/VideoAudioOutputMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Video"sv, "enum"sv, "VideoAudioOutputMode"sv, "public enum VideoAudioOutputMode : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"UnityEngine.Video"sv, "enum"sv, "VideoAudioOutputMode"sv, "public enum VideoAudioOutputMode"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Video.VideoAudioOutputMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Video.VideoAudioOutputMode"sv, "enum_value"sv, "AudioSource"sv, "AudioSource = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Video.VideoAudioOutputMode"sv, "enum_value"sv, "Direct"sv, "Direct = 2,"sv, ""sv, 8, -1},

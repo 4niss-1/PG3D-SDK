@@ -30,7 +30,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Settings.SmartSettings"sv, "method"sv, "get_ConvertCharacterStringLiterals"sv, "public bool get_ConvertCharacterStringLiterals() { }"sv, ""sv, 44, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.SmartSettings"sv, "method"sv, "get_FormatErrorAction"sv, "public ErrorAction get_FormatErrorAction() { }"sv, ""sv, 46, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.SmartSettings"sv, "method"sv, "get_ParseErrorAction"sv, "public ErrorAction get_ParseErrorAction() { }"sv, ""sv, 48, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Settings.SmartSettings"sv, "method"sv, "GetCaseSensitivityComparer"sv, "internal IEqualityComparer<String> GetCaseSensitivityComparer() { }"sv, ""sv, 50, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Settings.SmartSettings"sv, "method"sv, "GetCaseSensitivityComparer"sv, "internal IEqualityComparer<string> GetCaseSensitivityComparer() { }"sv, ""sv, 50, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.SmartSettings"sv, "method"sv, "GetCaseSensitivityComparison"sv, "internal StringComparison GetCaseSensitivityComparison() { }"sv, ""sv, 52, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.SmartSettings"sv, "method"sv, "set_CaseSensitivity"sv, "public void set_CaseSensitivity(CaseSensitivityType value) { }"sv, ""sv, 54, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.SmartSettings"sv, "method"sv, "set_ConvertCharacterStringLiterals"sv, "public void set_ConvertCharacterStringLiterals(bool value) { }"sv, ""sv, 56, -1},

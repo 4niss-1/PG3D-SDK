@@ -5,13 +5,13 @@ internal class AppCheckInternal : IDisposable
 	private HandleRef swigCPtr; //Field offset: 0x10
 	protected bool swigCMemOwn; //Field offset: 0x20
 
-	internal AppCheckInternal(IntPtr cPtr, bool cMemoryOwn) { }
+	internal AppCheckInternal(nint cPtr, bool cMemoryOwn) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public Task<AppCheckTokenInternal> GetAppCheckTokenAsync(bool forceRefresh) { }
 

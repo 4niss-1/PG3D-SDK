@@ -87,18 +87,18 @@ public static class TextShaderUtilities
 
 	internal static Shader ShaderRef_MobileBitmap
 	{
-		internal get { } //Length: 279
+		 get { } //Length: 279
 	}
 
 	internal static Shader ShaderRef_MobileSDF
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 235
+		 get { } //Length: 235
 	}
 
 	internal static Shader ShaderRef_Sprite
 	{
-		internal get { } //Length: 442
+		 get { } //Length: 442
 	}
 
 	private static TextShaderUtilities() { }

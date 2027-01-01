@@ -39,7 +39,7 @@ public sealed class SmtpNetworkElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -70,13 +70,13 @@ public sealed class SmtpNetworkElement : ConfigurationElement
 
 	public int get_Port() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public string get_TargetName() { }
 
 	public string get_UserName() { }
 
-	protected virtual void PostDeserialize() { }
+	protected override void PostDeserialize() { }
 
 	public void set_ClientDomain(string value) { }
 

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Messaging/MethodReturnDictionary.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "MethodReturnDictionary"sv, "internal class MethodReturnDictionary : MessageDictionary"sv, ""sv, 3, -1},
-    {"System.Runtime.Remoting.Messaging.MethodReturnDictionary"sv, "field"sv, "InternalReturnKeys"sv, "public static String[] InternalReturnKeys; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Runtime.Remoting.Messaging.MethodReturnDictionary"sv, "field"sv, "InternalExceptionKeys"sv, "public static String[] InternalExceptionKeys; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Runtime.Remoting.Messaging.MethodReturnDictionary"sv, "field"sv, "InternalReturnKeys"sv, "public static string[] InternalReturnKeys; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Runtime.Remoting.Messaging.MethodReturnDictionary"sv, "field"sv, "InternalExceptionKeys"sv, "public static string[] InternalExceptionKeys; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Runtime.Remoting.Messaging.MethodReturnDictionary"sv, "method"sv, "MethodReturnDictionary"sv, "private static MethodReturnDictionary() { }"sv, ""sv, 8, -1},
     {"System.Runtime.Remoting.Messaging.MethodReturnDictionary"sv, "method"sv, "MethodReturnDictionary"sv, "public MethodReturnDictionary(IMethodReturnMessage message) { }"sv, ""sv, 10, -1},
 }};

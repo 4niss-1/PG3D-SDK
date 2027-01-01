@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1e3b1f51b8c8bd11720a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "websocket-sharp/WebSocketSharp/Net/AuthenticationSchemes.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"WebSocketSharp.Net"sv, "enum"sv, "AuthenticationSchemes"sv, "public enum AuthenticationSchemes : int"sv, ""sv, 3, -1},
+    {"WebSocketSharp.Net"sv, "enum"sv, "AuthenticationSchemes"sv, "public enum AuthenticationSchemes"sv, ""sv, 3, -1},
     {"WebSocketSharp.Net.AuthenticationSchemes"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"WebSocketSharp.Net.AuthenticationSchemes"sv, "enum_value"sv, "Digest"sv, "Digest = 1,"sv, ""sv, 6, -1},
     {"WebSocketSharp.Net.AuthenticationSchemes"sv, "enum_value"sv, "Basic"sv, "Basic = 8,"sv, ""sv, 7, -1},

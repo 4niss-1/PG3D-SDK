@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::ChangePanel (12))]
-public abstract class PanelChangedEventBase : EventBase<T>
+public abstract class PanelChangedEventBase`1
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -10,7 +10,7 @@ public abstract class PanelChangedEventBase : EventBase<T>
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private IPanel <destinationPanel>k__BackingField; //Field offset: 0x0
 
-	public private IPanel destinationPanel
+	public IPanel destinationPanel
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,7 +18,7 @@ public abstract class PanelChangedEventBase : EventBase<T>
 		private set { } //Length: 13
 	}
 
-	public private IPanel originPanel
+	public IPanel originPanel
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,7 +36,7 @@ public abstract class PanelChangedEventBase : EventBase<T>
 
 	public static T GetPooled(IPanel originPanel, IPanel destinationPanel) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

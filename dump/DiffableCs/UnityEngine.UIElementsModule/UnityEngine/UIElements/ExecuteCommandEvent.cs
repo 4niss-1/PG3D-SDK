@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class ExecuteCommandEvent : CommandEventBase<ExecuteCommandEvent>
+public class ExecuteCommandEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

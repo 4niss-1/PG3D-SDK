@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ApplicationMemoryUsage : int
+public enum ApplicationMemoryUsage
 {
 	Unknown = 0,
 	Low = 1,

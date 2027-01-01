@@ -6,61 +6,61 @@ internal sealed class VIPNotificationController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Boolean> <>9__11_0; //Field offset: 0x8
+		public static Func<bool> <>9__11_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄不东丒业东丒世丌() { }
+		internal bool 丞丗丒三丘丐丄业上() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丟丈丗世丅三丒丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丛丟专丙上丗万下 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public VIPNotificationController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专丟丈丗世丅三丒丟(int <>1__state) { }
+		public 万丛丟专丙上丗万下(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const string 与万丛与丝丄东丌丏; //Field offset: 0x0
-	private const string 与东丟万七丒丂丁且; //Field offset: 0x0
-	private const string 东丆东且丁丘丏丟一; //Field offset: 0x0
-	private const string 丂与七与丝丏东丗三; //Field offset: 0x0
-	internal const int 丁丌丆丕丟且下不不; //Field offset: 0x0
-	private static Texture 丄与世丘世东东丁且; //Field offset: 0x0
-	private static AudioClip 上丟丅万业丛万丞上; //Field offset: 0x8
+	private const string 且上丏丟万丛丆丒丏; //Field offset: 0x0
+	private const string 专且万丑与专丛丗上; //Field offset: 0x0
+	private const string 丗业丛丝且丑丏上丘; //Field offset: 0x0
+	private const string 七业三丄一丞丘东丁; //Field offset: 0x0
+	internal const int 业丕丟丞且万万丒且; //Field offset: 0x0
+	private static Texture 丞与丌万丄业丑世下; //Field offset: 0x0
+	private static AudioClip 丘丄一业丄三专丛丅; //Field offset: 0x8
 
 	public VIPNotificationController() { }
 
@@ -74,13 +74,13 @@ internal sealed class VIPNotificationController : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(专丟丈丗世丅三丒丟))]
-	private IEnumerator 业世东丏丐丛丒丏丌() { }
+	internal static void 丂不丑且丂业丐丝丂(int 上业与丏业下七丅万) { }
 
-	internal static void 丛丞且丕丅不世丂丏(int 与业业丛丙三丏七丟) { }
+	[IteratorStateMachine(typeof(万丛丟专丙上丗万下))]
+	private IEnumerator 专丈不丆丗丘且与万() { }
 
-	internal static void 东丆上丑丙不丟丒世() { }
+	internal static void 丗与专丑丁丕丝丒丁() { }
 
-	internal static void 丝世世丝丄一下丛丟() { }
+	internal static void 业与丌一丁且丐专且() { }
 
 }

@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class TwoPaneSplitView : VisualElement
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<TwoPaneSplitView, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,7 +11,7 @@ public class TwoPaneSplitView : VisualElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlIntAttributeDescription m_FixedPaneIndex; //Field offset: 0x88
 		private UxmlIntAttributeDescription m_FixedPaneInitialDimension; //Field offset: 0x90
@@ -19,7 +19,7 @@ public class TwoPaneSplitView : VisualElement
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -55,14 +55,14 @@ public class TwoPaneSplitView : VisualElement
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal TwoPaneSplitViewResizer m_Resizer; //Field offset: 0x320
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 10
 	}
 
 	internal VisualElement dragLine
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public VisualElement fixedPane
@@ -72,9 +72,9 @@ public class TwoPaneSplitView : VisualElement
 
 	internal float fixedPaneDimension
 	{
-		internal get { } //Length: 52
+		 get { } //Length: 52
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal set { } //Length: 27
+		 set { } //Length: 27
 	}
 
 	[CreateProperty]
@@ -111,7 +111,7 @@ public class TwoPaneSplitView : VisualElement
 
 	public void CollapseChild(int index) { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 	internal VisualElement get_dragLine() { }
 
@@ -129,13 +129,13 @@ public class TwoPaneSplitView : VisualElement
 
 	private void IdentifyLeftAndRightPane() { }
 
-	internal override void Init(int fixedPaneIndex, float fixedPaneInitialDimension, TwoPaneSplitViewOrientation orientation) { }
+	internal virtual void Init(int fixedPaneIndex, float fixedPaneInitialDimension, TwoPaneSplitViewOrientation orientation) { }
 
 	private void OnPostDisplaySetup(GeometryChangedEvent evt) { }
 
 	private void OnSizeChange(GeometryChangedEvent evt) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
 	private void PostDisplaySetup() { }
 

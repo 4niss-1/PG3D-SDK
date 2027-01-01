@@ -5,9 +5,9 @@ public static class MiniJsonExtensions
 {
 
 	[Extension]
-	public static List<Object> ArrayListFromJson(string json) { }
+	public static List<object> ArrayListFromJson(string json) { }
 
 	[Extension]
-	public static string toJson(Dictionary<String, Object> obj) { }
+	public static string toJson(Dictionary<string, object> obj) { }
 
 }

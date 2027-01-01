@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncParticleSystemStoppedTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncParticleSystemStoppedTrigger
 {
 
 	public AsyncParticleSystemStoppedTrigger() { }

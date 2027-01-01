@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class TextureParameter : VolumeParameter<Texture>
+public class TextureParameter
 {
 	public TextureDimension dimension; //Field offset: 0x20
 
@@ -9,6 +9,6 @@ public class TextureParameter : VolumeParameter<Texture>
 
 	public TextureParameter(Texture value, TextureDimension dimension, bool overrideState = false) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

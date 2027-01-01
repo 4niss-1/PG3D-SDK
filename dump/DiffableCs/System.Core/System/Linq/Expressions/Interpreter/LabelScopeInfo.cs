@@ -8,7 +8,7 @@ internal sealed class LabelScopeInfo
 
 	internal bool CanJumpInto
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal LabelScopeInfo(LabelScopeInfo parent, LabelScopeKind kind) { }

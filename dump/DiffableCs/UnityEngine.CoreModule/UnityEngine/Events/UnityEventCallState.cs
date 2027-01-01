@@ -1,6 +1,6 @@
 namespace UnityEngine.Events;
 
-public enum UnityEventCallState : int
+public enum UnityEventCallState
 {
 	Off = 0,
 	EditorAndRuntime = 1,

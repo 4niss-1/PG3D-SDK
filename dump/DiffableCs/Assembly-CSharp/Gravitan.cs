@@ -3,41 +3,41 @@
 public class Gravitan : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 三七东东世七七丐且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丘业丛丛专专丝与 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Gravitan <>4__this; //Field offset: 0x20
 		public float delay; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 三七东东世七七丐且(int <>1__state) { }
+		public 丙丘业丛丛专专丝与(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -51,16 +51,16 @@ public class Gravitan : MonoBehaviour
 	private float gravityModifier; //Field offset: 0x30
 	[SerializeField]
 	private float delayBeforeAddGravitan; //Field offset: 0x34
-	private bool 丞丐专丗上业三丏丘; //Field offset: 0x38
-	private bool 七丗上丄丅丞丏丕丟; //Field offset: 0x39
+	private bool 三丗三七丟丁丒丂丐; //Field offset: 0x38
+	private bool 丟上丒不丘万丕丙业; //Field offset: 0x39
 
 	public Gravitan() { }
 
-	private void OnTriggerEnter(Collider 专世丅世且三东丟丏) { }
+	private void OnTriggerEnter(Collider 世丈与丂丙丟丁丆专) { }
 
-	private void OnTriggerExit(Collider 专世丅世且三东丟丏) { }
+	private void OnTriggerExit(Collider 世丈与丂丙丟丁丆专) { }
 
-	[IteratorStateMachine(typeof(三七东东世七七丐且))]
-	private IEnumerator 业丏不丘七万专丗丒(float 世专丏丘丌下业与丄) { }
+	[IteratorStateMachine(typeof(丙丘业丛丛专专丝与))]
+	private IEnumerator 一万丘丟不丝七丟丅(float 东丄三丑丁丁丌丏丙) { }
 
 }

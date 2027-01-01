@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VRModule/UnityEngine/XR/XRSettings.cs"sv;
 inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.XR"sv, "class"sv, "XRSettings"sv, "public static class XRSettings"sv, "[NativeConditional(\"ENABLE_VR\")] [NativeHeader(\"Modules/VR/ScriptBindings/XR.bindings.h\")] [NativeHeader(\"Runtime/Interfaces/IVRDevice.h\")] [NativeHeader(\"Modules/VR/VRModule.h\")] [NativeHeader(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 8, -1},
-    {"UnityEngine.XR.XRSettings"sv, "enum"sv, "StereoRenderingMode"sv, "internal enum StereoRenderingMode : int"sv, ""sv, 10, -1},
+    {"UnityEngine.XR.XRSettings"sv, "enum"sv, "StereoRenderingMode"sv, "public enum StereoRenderingMode"sv, ""sv, 10, -1},
     {"UnityEngine.XR.XRSettings.StereoRenderingMode"sv, "enum_value"sv, "MultiPass"sv, "MultiPass = 0,"sv, ""sv, 12, -1},
     {"UnityEngine.XR.XRSettings.StereoRenderingMode"sv, "enum_value"sv, "SinglePass"sv, "SinglePass = 1,"sv, ""sv, 13, -1},
     {"UnityEngine.XR.XRSettings.StereoRenderingMode"sv, "enum_value"sv, "SinglePassInstanced"sv, "SinglePassInstanced = 2,"sv, ""sv, 14, -1},
@@ -29,10 +29,10 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.XR.XRSettings"sv, "property"sv, "renderViewportScale"sv, "public static float renderViewportScale"sv, ""sv, 59, -1},
     {"UnityEngine.XR.XRSettings.renderViewportScale"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 61, -1},
     {"UnityEngine.XR.XRSettings"sv, "property"sv, "renderViewportScaleInternal"sv, "internal static float renderViewportScaleInternal"sv, "[NativeName(\"RenderViewportScale\")] [StaticAccessor(\"GetIVRDeviceScripting()\", StaticAccessorType::ArrowWithDefaultReturnIfNull (3))]"sv, 66, -1},
-    {"UnityEngine.XR.XRSettings.renderViewportScaleInternal"sv, "accessor"sv, "get"sv, "internal get { } //Length: 42"sv, ""sv, 68, -1},
+    {"UnityEngine.XR.XRSettings.renderViewportScaleInternal"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 68, -1},
     {"UnityEngine.XR.XRSettings"sv, "property"sv, "stereoRenderingMode"sv, "public static StereoRenderingMode stereoRenderingMode"sv, "[StaticAccessor(\"GetIVRDeviceScripting()\", StaticAccessorType::ArrowWithDefaultReturnIfNull (3))]"sv, 72, -1},
     {"UnityEngine.XR.XRSettings.stereoRenderingMode"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 74, -1},
-    {"UnityEngine.XR.XRSettings"sv, "property"sv, "supportedDevices"sv, "public static String[] supportedDevices"sv, ""sv, 77, -1},
+    {"UnityEngine.XR.XRSettings"sv, "property"sv, "supportedDevices"sv, "public static string[] supportedDevices"sv, ""sv, 77, -1},
     {"UnityEngine.XR.XRSettings.supportedDevices"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 79, -1},
     {"UnityEngine.XR.XRSettings"sv, "method"sv, "get_enabled"sv, "public static bool get_enabled() { }"sv, "[StaticAccessor(\"GetIVRDeviceScripting()\", StaticAccessorType::ArrowWithDefaultReturnIfNull (3))]"sv, 83, -1},
     {"UnityEngine.XR.XRSettings"sv, "method"sv, "get_eyeTextureDesc"sv, "public static RenderTextureDescriptor get_eyeTextureDesc() { }"sv, ""sv, 85, -1},
@@ -45,6 +45,6 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.XR.XRSettings"sv, "method"sv, "get_renderViewportScale"sv, "public static float get_renderViewportScale() { }"sv, ""sv, 99, -1},
     {"UnityEngine.XR.XRSettings"sv, "method"sv, "get_renderViewportScaleInternal"sv, "internal static float get_renderViewportScaleInternal() { }"sv, ""sv, 101, -1},
     {"UnityEngine.XR.XRSettings"sv, "method"sv, "get_stereoRenderingMode"sv, "public static StereoRenderingMode get_stereoRenderingMode() { }"sv, ""sv, 103, -1},
-    {"UnityEngine.XR.XRSettings"sv, "method"sv, "get_supportedDevices"sv, "public static String[] get_supportedDevices() { }"sv, ""sv, 105, -1},
+    {"UnityEngine.XR.XRSettings"sv, "method"sv, "get_supportedDevices"sv, "public static string[] get_supportedDevices() { }"sv, ""sv, 105, -1},
 }};
 }

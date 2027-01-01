@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/DriveInfoInternal.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System.IO"sv, "class"sv, "DriveInfoInternal"sv, "internal static class DriveInfoInternal"sv, ""sv, 3, -1},
-    {"System.IO.DriveInfoInternal"sv, "method"sv, "GetLogicalDrives"sv, "public static String[] GetLogicalDrives() { }"sv, ""sv, 6, -1},
+    {"System.IO.DriveInfoInternal"sv, "method"sv, "GetLogicalDrives"sv, "public static string[] GetLogicalDrives() { }"sv, ""sv, 6, -1},
 }};
 }

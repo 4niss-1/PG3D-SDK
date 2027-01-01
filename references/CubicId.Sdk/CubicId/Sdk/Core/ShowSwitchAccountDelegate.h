@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_8688748d5525ee4cd0a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/Core/ShowSwitchAccountDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"CubicId.Sdk.Core"sv, "class"sv, "ShowSwitchAccountDelegate"sv, "public sealed class ShowSwitchAccountDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"CubicId.Sdk.Core.ShowSwitchAccountDelegate"sv, "method"sv, "ShowSwitchAccountDelegate"sv, "public ShowSwitchAccountDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"CubicId.Sdk.Core.ShowSwitchAccountDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(UserData localUser, UserData cloudUser, string cloudUserAccessToken, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"CubicId.Sdk.Core.ShowSwitchAccountDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"CubicId.Sdk.Core.ShowSwitchAccountDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(UserData localUser, UserData cloudUser, string cloudUserAccessToken) { }"sv, ""sv, 12, -1},
+    {"CubicId.Sdk.Core"sv, "property"sv, "ShowSwitchAccountDelegate"sv, "public delegate ShowSwitchAccountDelegate"sv, ""sv, 3, -1},
+    {"CubicId.Sdk.Core.ShowSwitchAccountDelegate"sv, "method"sv, "ShowSwitchAccountDelegate"sv, "public ShowSwitchAccountDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"CubicId.Sdk.Core.ShowSwitchAccountDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(UserData localUser, UserData cloudUser, string cloudUserAccessToken, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"CubicId.Sdk.Core.ShowSwitchAccountDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"CubicId.Sdk.Core.ShowSwitchAccountDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(UserData localUser, UserData cloudUser, string cloudUserAccessToken) { }"sv, ""sv, 12, -1},
 }};
 }

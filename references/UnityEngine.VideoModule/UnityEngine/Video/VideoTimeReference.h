@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_435f8b7153004873cc85 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VideoModule/UnityEngine/Video/VideoTimeReference.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Video"sv, "enum"sv, "VideoTimeReference"sv, "public enum VideoTimeReference : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"UnityEngine.Video"sv, "enum"sv, "VideoTimeReference"sv, "public enum VideoTimeReference"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Video.VideoTimeReference"sv, "enum_value"sv, "Freerun"sv, "Freerun = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Video.VideoTimeReference"sv, "enum_value"sv, "InternalTime"sv, "InternalTime = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Video.VideoTimeReference"sv, "enum_value"sv, "ExternalTime"sv, "ExternalTime = 2,"sv, ""sv, 8, -1},

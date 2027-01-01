@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 3> declarations{{
     {"MoonSharp.Interpreter"sv, "class"sv, "InternalErrorException"sv, "internal class InternalErrorException : InterpreterException"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.InternalErrorException"sv, "method"sv, "InternalErrorException"sv, "internal InternalErrorException(string message) { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.InternalErrorException"sv, "method"sv, "InternalErrorException"sv, "internal InternalErrorException(string format, Object[] args) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.InternalErrorException"sv, "method"sv, "InternalErrorException"sv, "internal InternalErrorException(string format, object[] args) { }"sv, ""sv, 8, -1},
 }};
 }

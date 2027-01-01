@@ -10,7 +10,7 @@ internal class MetricsSummary : ISentryJsonSerializable
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<SpanMetric, String> <>9__2_0; //Field offset: 0x8
+		public static Func<SpanMetric, string> <>9__2_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -21,10 +21,10 @@ internal class MetricsSummary : ISentryJsonSerializable
 
 	}
 
-	private readonly IDictionary<String, List`1<SpanMetric>> _measurements; //Field offset: 0x10
+	private readonly IDictionary<string, List<SpanMetric>> _measurements; //Field offset: 0x10
 
 	public MetricsSummary(MetricsSummaryAggregator aggregator) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

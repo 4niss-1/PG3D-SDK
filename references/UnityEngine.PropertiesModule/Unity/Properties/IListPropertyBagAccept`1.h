@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ca9875a22a5a0ed4e53b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/IListPropertyBagAccept`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Unity.Properties"sv, "interface"sv, "IListPropertyBagAccept"sv, "public interface IListPropertyBagAccept"sv, ""sv, 3, -1},
-    {"Unity.Properties.IListPropertyBagAccept"sv, "method"sv, "Accept"sv, "public void Accept(IListPropertyBagVisitor visitor, ref TContainer container) { }"sv, ""sv, 6, -1},
+    {"Unity.Properties"sv, "interface"sv, "IListPropertyBagAccept`1"sv, "public interface IListPropertyBagAccept`1"sv, ""sv, 3, -1},
+    {"Unity.Properties.IListPropertyBagAccept`1"sv, "method"sv, "Accept"sv, "public void Accept(IListPropertyBagVisitor visitor, ref TContainer container) { }"sv, ""sv, 6, -1},
 }};
 }

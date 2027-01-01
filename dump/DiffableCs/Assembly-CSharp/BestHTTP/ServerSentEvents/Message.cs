@@ -11,7 +11,7 @@ public sealed class Message
 	[CompilerGenerated]
 	private TimeSpan <Retry>k__BackingField; //Field offset: 0x28
 
-	public internal string Data
+	public string Data
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ public sealed class Message
 		internal set { } //Length: 13
 	}
 
-	public internal string Event
+	public string Event
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ public sealed class Message
 		internal set { } //Length: 13
 	}
 
-	public internal string Id
+	public string Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public sealed class Message
 		internal set { } //Length: 13
 	}
 
-	public internal TimeSpan Retry
+	public TimeSpan Retry
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -69,6 +69,6 @@ public sealed class Message
 	[CompilerGenerated]
 	internal void set_Retry(TimeSpan value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

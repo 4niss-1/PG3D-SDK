@@ -12,7 +12,7 @@ public static class XsollaOrders
 		public Action<PaymentToken> onSuccess; //Field offset: 0x30
 		public string locale; //Field offset: 0x38
 		public string externalID; //Field offset: 0x40
-		public Nullable<Int32> paymentMethod; //Field offset: 0x48
+		public Nullable<int> paymentMethod; //Field offset: 0x48
 		public object customParameters; //Field offset: 0x50
 		public Action <>9__1; //Field offset: 0x58
 
@@ -34,7 +34,7 @@ public static class XsollaOrders
 		public Action<PaymentToken> onSuccess; //Field offset: 0x30
 		public string locale; //Field offset: 0x38
 		public string externalID; //Field offset: 0x40
-		public Nullable<Int32> paymentMethod; //Field offset: 0x48
+		public Nullable<int> paymentMethod; //Field offset: 0x48
 		public object customParameters; //Field offset: 0x50
 		public Action <>9__1; //Field offset: 0x58
 
@@ -49,16 +49,16 @@ public static class XsollaOrders
 
 	private static string BaseUrl
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	public static void CheckOrderStatus(int orderId, Action<OrderStatus> onSuccess, Action<Error> onError) { }
 
-	public static void CreatePaymentToken(float amount, string currency, string description, Action<PaymentToken> onSuccess, Action<Error> onError, string locale = null, string externalID = null, Nullable<Int32> paymentMethod = null, object customParameters = null) { }
+	public static void CreatePaymentToken(float amount, string currency, string description, Action<PaymentToken> onSuccess, Action<Error> onError, string locale = null, string externalID = null, Nullable<int> paymentMethod = null, object customParameters = null) { }
 
-	public static void CreatePaymentToken(float amount, string currency, PaymentTokenItem[] items, Action<PaymentToken> onSuccess, Action<Error> onError, string locale = null, string externalID = null, Nullable<Int32> paymentMethod = null, object customParameters = null) { }
+	public static void CreatePaymentToken(float amount, string currency, PaymentTokenItem[] items, Action<PaymentToken> onSuccess, Action<Error> onError, string locale = null, string externalID = null, Nullable<int> paymentMethod = null, object customParameters = null) { }
 
-	private static Settings GeneratePaymentTokenSettings(string currency, string locale, string externalID, Nullable<Int32> paymentMethod) { }
+	private static Settings GeneratePaymentTokenSettings(string currency, string locale, string externalID, Nullable<int> paymentMethod) { }
 
 	private static string get_BaseUrl() { }
 

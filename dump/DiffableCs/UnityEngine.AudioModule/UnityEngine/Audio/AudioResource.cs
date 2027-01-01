@@ -1,9 +1,9 @@
 namespace UnityEngine.Audio;
 
 [NativeHeader("Modules/Audio/Public/AudioResource.h")]
-public abstract class AudioResource : object
+public abstract class AudioResource : Object
 {
 
-	protected private AudioResource() { }
+	protected internal AudioResource() { }
 
 }

@@ -2,7 +2,7 @@
 
 public class AlternativeAttackSettings
 {
-	public 丝与七丝丏世丘丝丌 typeAlternativeAttack; //Field offset: 0x10
+	public 专且丌万丁且上丂丏 typeAlternativeAttack; //Field offset: 0x10
 	public float damage; //Field offset: 0x14
 	public float radiusDamageable; //Field offset: 0x18
 	public List<Transform> pointForShoot; //Field offset: 0x20
@@ -32,12 +32,12 @@ public class AlternativeAttackSettings
 
 	internal DisableWithDelay ParticleObject
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal BulletForBot Projectile
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public AlternativeAttackSettings() { }

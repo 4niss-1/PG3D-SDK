@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum KeyboardNavigationOperation : int
+public enum KeyboardNavigationOperation
 {
 	None = 0,
 	SelectAll = 1,

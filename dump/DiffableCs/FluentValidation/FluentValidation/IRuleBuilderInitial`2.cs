@@ -1,6 +1,6 @@
 namespace FluentValidation;
 
-public interface IRuleBuilderInitial : IRuleBuilder<T, TProperty>, IConfigurable<PropertyRule, IRuleBuilderInitial`2<T, TProperty>>
+public interface IRuleBuilderInitial`2 : IRuleBuilder<T, TProperty>, IConfigurable<PropertyRule, IRuleBuilderInitial<T, TProperty>>
 {
 
 }

@@ -5,12 +5,12 @@ namespace Newtonsoft.Json;
 public abstract class JsonConverter
 {
 
-	public override bool CanRead
+	public virtual bool CanRead
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool CanWrite
+	public virtual bool CanWrite
 	{
 		 get { } //Length: 3
 	}
@@ -19,9 +19,9 @@ public abstract class JsonConverter
 
 	public abstract bool CanConvert(Type objectType) { }
 
-	public override bool get_CanRead() { }
+	public virtual bool get_CanRead() { }
 
-	public override bool get_CanWrite() { }
+	public virtual bool get_CanWrite() { }
 
 	public abstract object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
 

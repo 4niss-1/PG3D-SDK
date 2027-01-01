@@ -10,7 +10,7 @@ public class PlanItem
 	public string plan_description; //Field offset: 0x38
 	public Nullable<DateTime> plan_start_date; //Field offset: 0x40
 	public Nullable<DateTime> plan_end_date; //Field offset: 0x50
-	public Nullable<Int32> trial_period; //Field offset: 0x60
+	public Nullable<int> trial_period; //Field offset: 0x60
 	public Period period; //Field offset: 0x68
 	public PlanCharge charge; //Field offset: 0x70
 	public PlanPromotion promotion; //Field offset: 0x78

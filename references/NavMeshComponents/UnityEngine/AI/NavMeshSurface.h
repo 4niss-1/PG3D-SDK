@@ -91,7 +91,7 @@ inline constexpr std::array<Declaration, 129> declarations{{
     {"UnityEngine.AI.NavMeshSurface"sv, "method"sv, "NavMeshSurface"sv, "public NavMeshSurface() { }"sv, ""sv, 165, -1},
     {"UnityEngine.AI.NavMeshSurface"sv, "method"sv, "Abs"sv, "private static Vector3 Abs(Vector3 v) { }"sv, ""sv, 167, -1},
     {"UnityEngine.AI.NavMeshSurface"sv, "method"sv, "AddData"sv, "public void AddData() { }"sv, ""sv, 169, -1},
-    {"UnityEngine.AI.NavMeshSurface"sv, "method"sv, "AppendModifierVolumes"sv, "private void AppendModifierVolumes(ref List<NavMeshBuildSource>& sources) { }"sv, ""sv, 171, -1},
+    {"UnityEngine.AI.NavMeshSurface"sv, "method"sv, "AppendModifierVolumes"sv, "private void AppendModifierVolumes(ref List<NavMeshBuildSource> sources) { }"sv, ""sv, 171, -1},
     {"UnityEngine.AI.NavMeshSurface"sv, "method"sv, "BuildNavMesh"sv, "public void BuildNavMesh() { }"sv, ""sv, 173, -1},
     {"UnityEngine.AI.NavMeshSurface"sv, "method"sv, "CalculateWorldBounds"sv, "private Bounds CalculateWorldBounds(List<NavMeshBuildSource> sources) { }"sv, ""sv, 175, -1},
     {"UnityEngine.AI.NavMeshSurface"sv, "method"sv, "CollectSources"sv, "private List<NavMeshBuildSource> CollectSources() { }"sv, ""sv, 177, -1},

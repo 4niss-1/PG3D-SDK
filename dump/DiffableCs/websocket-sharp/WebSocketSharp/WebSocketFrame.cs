@@ -1,6 +1,6 @@
 namespace WebSocketSharp;
 
-internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
+internal class WebSocketFrame : IEnumerable<byte>, IEnumerable
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10
@@ -11,7 +11,7 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 		public <>c__DisplayClass10() { }
 
-		public void <readPayloadDataAsync>b__f(Byte[] bytes) { }
+		public void <readPayloadDataAsync>b__f(byte[] bytes) { }
 
 	}
 
@@ -54,7 +54,7 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 		public <>c__DisplayClass2() { }
 
-		public Action<String, String, String, String> <dump>b__0() { }
+		public Action<string, string, string, string> <dump>b__0() { }
 
 	}
 
@@ -67,7 +67,7 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 		public <>c__DisplayClass7() { }
 
-		public void <readExtendedPayloadLengthAsync>b__6(Byte[] bytes) { }
+		public void <readExtendedPayloadLengthAsync>b__6(byte[] bytes) { }
 
 	}
 
@@ -78,7 +78,7 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 		public <>c__DisplayClassa() { }
 
-		public void <readHeaderAsync>b__9(Byte[] bytes) { }
+		public void <readHeaderAsync>b__9(byte[] bytes) { }
 
 	}
 
@@ -91,30 +91,30 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 		public <>c__DisplayClassd() { }
 
-		public void <readMaskingKeyAsync>b__c(Byte[] bytes) { }
+		public void <readMaskingKeyAsync>b__c(byte[] bytes) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__18 : IEnumerator<Byte>, IEnumerator, IDisposable
+	private sealed class <GetEnumerator>d__18 : IEnumerator<byte>, IEnumerator, IDisposable
 	{
 		private byte <>2__current; //Field offset: 0x10
 		private int <>1__state; //Field offset: 0x14
 		public WebSocketFrame <>4__this; //Field offset: 0x18
 		public byte <b>5__19; //Field offset: 0x20
-		public Byte[] <>7__wrap1b; //Field offset: 0x28
+		public byte[] <>7__wrap1b; //Field offset: 0x28
 		public int <>7__wrap1c; //Field offset: 0x30
 
-		private override byte System.Collections.Generic.IEnumerator<System.Byte>.Current
+		private byte System.Collections.Generic.IEnumerator<System.Byte>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 7
+			 get { } //Length: 7
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 34
+			 get { } //Length: 34
 		}
 
 		[DebuggerHidden]
@@ -122,26 +122,26 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 		private void <>m__Finally1a() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override byte System.Collections.Generic.IEnumerator<System.Byte>.get_Current() { }
+		private byte System.Collections.Generic.IEnumerator<System.Byte>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static readonly Byte[] EmptyPingBytes; //Field offset: 0x0
-	private Byte[] _extPayloadLength; //Field offset: 0x10
+	internal static readonly byte[] EmptyPingBytes; //Field offset: 0x0
+	private byte[] _extPayloadLength; //Field offset: 0x10
 	private Fin _fin; //Field offset: 0x18
 	private Mask _mask; //Field offset: 0x19
-	private Byte[] _maskingKey; //Field offset: 0x20
+	private byte[] _maskingKey; //Field offset: 0x20
 	private Opcode _opcode; //Field offset: 0x28
 	private PayloadData _payloadData; //Field offset: 0x30
 	private byte _payloadLength; //Field offset: 0x38
@@ -151,12 +151,12 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 	internal int ExtendedPayloadLengthCount
 	{
-		internal get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	internal ulong FullPayloadLength
 	{
-		internal get { } //Length: 366
+		 get { } //Length: 366
 	}
 
 	public bool IsClose
@@ -240,13 +240,13 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 	internal WebSocketFrame(Opcode opcode, PayloadData payloadData, bool mask) { }
 
-	internal WebSocketFrame(Fin fin, Opcode opcode, Byte[] data, bool compressed, bool mask) { }
+	internal WebSocketFrame(Fin fin, Opcode opcode, byte[] data, bool compressed, bool mask) { }
 
 	internal WebSocketFrame(Fin fin, Opcode opcode, PayloadData payloadData, bool compressed, bool mask) { }
 
 	internal static WebSocketFrame CreateCloseFrame(PayloadData payloadData, bool mask) { }
 
-	private static Byte[] createMaskingKey() { }
+	private static byte[] createMaskingKey() { }
 
 	internal static WebSocketFrame CreatePingFrame(bool mask) { }
 
@@ -286,13 +286,13 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 	public Rsv get_Rsv3() { }
 
-	public override IEnumerator<Byte> GetEnumerator() { }
+	public IEnumerator<byte> GetEnumerator() { }
 
 	private static string print(WebSocketFrame frame) { }
 
 	public string PrintToString(bool dumped) { }
 
-	private static WebSocketFrame processHeader(Byte[] header) { }
+	private static WebSocketFrame processHeader(byte[] header) { }
 
 	private static void readExtendedPayloadLengthAsync(Stream stream, WebSocketFrame frame, Action<WebSocketFrame> completed, Action<Exception> error) { }
 
@@ -304,11 +304,11 @@ internal class WebSocketFrame : IEnumerable<Byte>, IEnumerable
 
 	private static void readPayloadDataAsync(Stream stream, WebSocketFrame frame, Action<WebSocketFrame> completed, Action<Exception> error) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public Byte[] ToArray() { }
+	public byte[] ToArray() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal void Unmask() { }
 

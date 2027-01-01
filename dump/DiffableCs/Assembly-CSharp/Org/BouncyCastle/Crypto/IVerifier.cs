@@ -3,8 +3,8 @@ namespace Org.BouncyCastle.Crypto;
 public interface IVerifier
 {
 
-	public bool IsVerified(Byte[] data) { }
+	public bool IsVerified(byte[] data) { }
 
-	public bool IsVerified(Byte[] source, int off, int length) { }
+	public bool IsVerified(byte[] source, int off, int length) { }
 
 }

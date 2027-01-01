@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/AreaBase.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Rilisoft"sv, "class"sv, "AreaBase"sv, "public abstract class AreaBase : MonoBehaviour"sv, "[ExecuteInEditMode] [RequireComponent(typeof(Collider))]"sv, 5, -1},
-    {"Rilisoft.AreaBase"sv, "field"sv, "丂丟丟下丝丟丈丕且"sv, "internal const string 丂丟丟下丝丟丈丕且; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Rilisoft.AreaBase"sv, "field"sv, "专上丒丑东上且一丟"sv, "internal const string 专上丒丑东上且一丟; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"Rilisoft.AreaBase"sv, "field"sv, "丝丘专丝上丄上丌丆"sv, "internal const string 丝丘专丝上丄上丌丆; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Rilisoft.AreaBase"sv, "field"sv, "上丞丟上丂丞且丝不"sv, "internal const string 上丞丟上丂丞且丝不; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Rilisoft.AreaBase"sv, "field"sv, "_description"sv, "private string _description; //Field offset: 0x20"sv, "[SerializeField]"sv, 10, 32},
     {"Rilisoft.AreaBase"sv, "field"sv, "_drawGizmo"sv, "private bool _drawGizmo; //Field offset: 0x28"sv, "[SerializeField]"sv, 12, 40},
     {"Rilisoft.AreaBase"sv, "field"sv, "_gizmoColor"sv, "private Color _gizmoColor; //Field offset: 0x2C"sv, "[SerializeField]"sv, 14, 44},
     {"Rilisoft.AreaBase"sv, "field"sv, "_gizmoOutlineColor"sv, "private Color _gizmoOutlineColor; //Field offset: 0x3C"sv, "[SerializeField]"sv, 16, 60},
-    {"Rilisoft.AreaBase"sv, "field"sv, "丝且丟丑与丏丁丐丝"sv, "private Collider 丝且丟丑与丏丁丐丝; //Field offset: 0x50"sv, ""sv, 17, 80},
-    {"Rilisoft.AreaBase"sv, "field"sv, "_isActive"sv, "private bool _isActive; //Field offset: 0x58"sv, "[SerializeField] [丟世世三下一七丆丄]"sv, 20, 88},
+    {"Rilisoft.AreaBase"sv, "field"sv, "丝业丁丁不专丌专丕"sv, "private Collider 丝业丁丁不专丌专丕; //Field offset: 0x50"sv, ""sv, 17, 80},
+    {"Rilisoft.AreaBase"sv, "field"sv, "_isActive"sv, "private bool _isActive; //Field offset: 0x58"sv, "[SerializeField] [三且丅丄专丈且丂丂]"sv, 20, 88},
     {"Rilisoft.AreaBase"sv, "method"sv, "AreaBase"sv, "protected AreaBase() { }"sv, ""sv, 22, -1},
-    {"Rilisoft.AreaBase"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 24, -1},
-    {"Rilisoft.AreaBase"sv, "method"sv, "CheckIn"sv, "public override void CheckIn(GameObject 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 26, -1},
-    {"Rilisoft.AreaBase"sv, "method"sv, "CheckOut"sv, "public override void CheckOut(GameObject 丘丞丏下且丛丒上丈) { }"sv, ""sv, 28, -1},
+    {"Rilisoft.AreaBase"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 24, -1},
+    {"Rilisoft.AreaBase"sv, "method"sv, "CheckIn"sv, "public virtual void CheckIn(GameObject 下丛丏且丒丕丄丒丕) { }"sv, ""sv, 26, -1},
+    {"Rilisoft.AreaBase"sv, "method"sv, "CheckOut"sv, "public virtual void CheckOut(GameObject 丑丗丛专东丐下专丐) { }"sv, ""sv, 28, -1},
     {"Rilisoft.AreaBase"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 30, -1},
 }};
 }

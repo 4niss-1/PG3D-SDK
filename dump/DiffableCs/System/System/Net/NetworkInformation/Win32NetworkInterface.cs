@@ -11,12 +11,12 @@ internal class Win32NetworkInterface
 	}
 
 	[CompilerGenerated]
-	internal static string <get_FixedInfo>g__GetStringFromMultiByte|5_0(Byte* bytes) { }
+	internal static string <get_FixedInfo>g__GetStringFromMultiByte|5_0(byte* bytes) { }
 
 	public static Win32_FIXED_INFO get_FixedInfo() { }
 
-	private static int GetNetworkParams(IntPtr ptr, ref int size) { }
+	private static int GetNetworkParams(nint ptr, ref int size) { }
 
-	private static int MultiByteToWideChar(uint CodePage, uint dwFlags, Byte* lpMultiByteStr, int cbMultiByte, Char* lpWideCharStr, int cchWideChar) { }
+	private static int MultiByteToWideChar(uint CodePage, uint dwFlags, byte* lpMultiByteStr, int cbMultiByte, char* lpWideCharStr, int cchWideChar) { }
 
 }

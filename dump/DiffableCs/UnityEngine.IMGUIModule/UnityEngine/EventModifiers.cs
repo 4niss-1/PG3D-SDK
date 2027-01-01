@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum EventModifiers : int
+public enum EventModifiers
 {
 	None = 0,
 	Shift = 1,

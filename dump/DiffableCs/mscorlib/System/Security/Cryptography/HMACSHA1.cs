@@ -6,8 +6,8 @@ public class HMACSHA1 : HMAC
 
 	public HMACSHA1() { }
 
-	public HMACSHA1(Byte[] key) { }
+	public HMACSHA1(byte[] key) { }
 
-	public HMACSHA1(Byte[] key, bool useManagedSha1) { }
+	public HMACSHA1(byte[] key, bool useManagedSha1) { }
 
 }

@@ -5,6 +5,6 @@ internal abstract class IgnorIDamageable : PGBehaviour
 
 	protected IgnorIDamageable() { }
 
-	internal abstract bool 丌丑丒丙丑丗丙丘七(Object[] 丑世丄万且丐丈丘丌) { }
+	internal abstract bool 丐东一不万丅丙七下(object[] 丕丅丛七下丙三万三) { }
 
 }

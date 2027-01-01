@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"MoonSharp.Interpreter.Tree.Expressions"sv, "class"sv, "DynamicExprExpression"sv, "internal class DynamicExprExpression : Expression"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.DynamicExprExpression"sv, "field"sv, "m_Exp"sv, "private Expression m_Exp; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MoonSharp.Interpreter.Tree.Expressions.DynamicExprExpression"sv, "method"sv, "DynamicExprExpression"sv, "public DynamicExprExpression(Expression exp, ScriptLoadingContext lcontext) { }"sv, ""sv, 7, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.DynamicExprExpression"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.DynamicExprExpression"sv, "method"sv, "Eval"sv, "public virtual DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 11, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.DynamicExprExpression"sv, "method"sv, "FindDynamic"sv, "public virtual SymbolRef FindDynamic(ScriptExecutionContext context) { }"sv, ""sv, 13, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.DynamicExprExpression"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.DynamicExprExpression"sv, "method"sv, "Eval"sv, "public override DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.DynamicExprExpression"sv, "method"sv, "FindDynamic"sv, "public override SymbolRef FindDynamic(ScriptExecutionContext context) { }"sv, ""sv, 13, -1},
 }};
 }

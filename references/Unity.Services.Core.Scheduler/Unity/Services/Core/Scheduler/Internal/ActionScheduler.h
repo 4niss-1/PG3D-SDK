@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Unity.Services.Core.Scheduler.Internal.ActionScheduler"sv, "field"sv, "m_TimeProvider"sv, "private readonly ITimeProvider m_TimeProvider; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"Unity.Services.Core.Scheduler.Internal.ActionScheduler"sv, "field"sv, "m_Lock"sv, "private readonly object m_Lock; //Field offset: 0x40"sv, ""sv, 7, 64},
     {"Unity.Services.Core.Scheduler.Internal.ActionScheduler"sv, "field"sv, "m_ScheduledActions"sv, "private readonly MinimumBinaryHeap<ScheduledInvocation> m_ScheduledActions; //Field offset: 0x48"sv, ""sv, 8, 72},
-    {"Unity.Services.Core.Scheduler.Internal.ActionScheduler"sv, "field"sv, "m_IdScheduledInvocationMap"sv, "private readonly Dictionary<Int64, ScheduledInvocation> m_IdScheduledInvocationMap; //Field offset: 0x50"sv, ""sv, 9, 80},
+    {"Unity.Services.Core.Scheduler.Internal.ActionScheduler"sv, "field"sv, "m_IdScheduledInvocationMap"sv, "private readonly Dictionary<long, ScheduledInvocation> m_IdScheduledInvocationMap; //Field offset: 0x50"sv, ""sv, 9, 80},
     {"Unity.Services.Core.Scheduler.Internal.ActionScheduler"sv, "field"sv, "m_ExpiredActions"sv, "private readonly List<ScheduledInvocation> m_ExpiredActions; //Field offset: 0x58"sv, ""sv, 10, 88},
     {"Unity.Services.Core.Scheduler.Internal.ActionScheduler"sv, "field"sv, "m_NextId"sv, "private long m_NextId; //Field offset: 0x60"sv, ""sv, 11, 96},
     {"Unity.Services.Core.Scheduler.Internal.ActionScheduler"sv, "method"sv, "ActionScheduler"sv, "public ActionScheduler() { }"sv, ""sv, 13, -1},

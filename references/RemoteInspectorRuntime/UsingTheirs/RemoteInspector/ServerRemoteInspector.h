@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UsingTheirs.RemoteInspector.ServerRemoteInspector"sv, "field"sv, "lastRefreshGameObjectRes"sv, "public RefreshGameObjectRes lastRefreshGameObjectRes; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"UsingTheirs.RemoteInspector.ServerRemoteInspector"sv, "method"sv, "ServerRemoteInspector"sv, "public ServerRemoteInspector() { }"sv, ""sv, 11, -1},
     {"UsingTheirs.RemoteInspector.ServerRemoteInspector"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
-    {"UsingTheirs.RemoteInspector.ServerRemoteInspector"sv, "method"sv, "HandlerConnectionTest"sv, "private int HandlerConnectionTest(string jsonRequest, ref Byte[] outBuf) { }"sv, ""sv, 15, -1},
+    {"UsingTheirs.RemoteInspector.ServerRemoteInspector"sv, "method"sv, "HandlerConnectionTest"sv, "private int HandlerConnectionTest(string jsonRequest, ref byte[] outBuf) { }"sv, ""sv, 15, -1},
     {"UsingTheirs.RemoteInspector.ServerRemoteInspector"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 17, -1},
     {"UsingTheirs.RemoteInspector.ServerRemoteInspector"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
 }};

@@ -57,62 +57,62 @@ public sealed class AudioChorusFilter : Behaviour
 
 	public float get_delay() { }
 
-	private static float get_delay_Injected(IntPtr _unity_self) { }
+	private static float get_delay_Injected(nint _unity_self) { }
 
 	public float get_depth() { }
 
-	private static float get_depth_Injected(IntPtr _unity_self) { }
+	private static float get_depth_Injected(nint _unity_self) { }
 
 	public float get_dryMix() { }
 
-	private static float get_dryMix_Injected(IntPtr _unity_self) { }
+	private static float get_dryMix_Injected(nint _unity_self) { }
 
 	public float get_feedback() { }
 
 	public float get_rate() { }
 
-	private static float get_rate_Injected(IntPtr _unity_self) { }
+	private static float get_rate_Injected(nint _unity_self) { }
 
 	public float get_wetMix1() { }
 
-	private static float get_wetMix1_Injected(IntPtr _unity_self) { }
+	private static float get_wetMix1_Injected(nint _unity_self) { }
 
 	public float get_wetMix2() { }
 
-	private static float get_wetMix2_Injected(IntPtr _unity_self) { }
+	private static float get_wetMix2_Injected(nint _unity_self) { }
 
 	public float get_wetMix3() { }
 
-	private static float get_wetMix3_Injected(IntPtr _unity_self) { }
+	private static float get_wetMix3_Injected(nint _unity_self) { }
 
 	public void set_delay(float value) { }
 
-	private static void set_delay_Injected(IntPtr _unity_self, float value) { }
+	private static void set_delay_Injected(nint _unity_self, float value) { }
 
 	public void set_depth(float value) { }
 
-	private static void set_depth_Injected(IntPtr _unity_self, float value) { }
+	private static void set_depth_Injected(nint _unity_self, float value) { }
 
 	public void set_dryMix(float value) { }
 
-	private static void set_dryMix_Injected(IntPtr _unity_self, float value) { }
+	private static void set_dryMix_Injected(nint _unity_self, float value) { }
 
 	public void set_feedback(float value) { }
 
 	public void set_rate(float value) { }
 
-	private static void set_rate_Injected(IntPtr _unity_self, float value) { }
+	private static void set_rate_Injected(nint _unity_self, float value) { }
 
 	public void set_wetMix1(float value) { }
 
-	private static void set_wetMix1_Injected(IntPtr _unity_self, float value) { }
+	private static void set_wetMix1_Injected(nint _unity_self, float value) { }
 
 	public void set_wetMix2(float value) { }
 
-	private static void set_wetMix2_Injected(IntPtr _unity_self, float value) { }
+	private static void set_wetMix2_Injected(nint _unity_self, float value) { }
 
 	public void set_wetMix3(float value) { }
 
-	private static void set_wetMix3_Injected(IntPtr _unity_self, float value) { }
+	private static void set_wetMix3_Injected(nint _unity_self, float value) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_63d235cbb437e00a3206 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/CipherMode.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Security.Cryptography"sv, "enum"sv, "CipherMode"sv, "public enum CipherMode : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Security.Cryptography"sv, "enum"sv, "CipherMode"sv, "public enum CipherMode"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.CipherMode"sv, "enum_value"sv, "CBC"sv, "CBC = 1,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.CipherMode"sv, "enum_value"sv, "ECB"sv, "ECB = 2,"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.CipherMode"sv, "enum_value"sv, "OFB"sv, "OFB = 3,"sv, ""sv, 8, -1},

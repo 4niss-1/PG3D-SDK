@@ -6,13 +6,13 @@ public struct SteamNetworkingMicroseconds : IEquatable<SteamNetworkingMicrosecon
 
 	public SteamNetworkingMicroseconds(long value) { }
 
-	public override int CompareTo(SteamNetworkingMicroseconds other) { }
+	public int CompareTo(SteamNetworkingMicroseconds other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SteamNetworkingMicroseconds other) { }
+	public bool Equals(SteamNetworkingMicroseconds other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SteamNetworkingMicroseconds x, SteamNetworkingMicroseconds y) { }
 
@@ -22,6 +22,6 @@ public struct SteamNetworkingMicroseconds : IEquatable<SteamNetworkingMicrosecon
 
 	public static bool op_Inequality(SteamNetworkingMicroseconds x, SteamNetworkingMicroseconds y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

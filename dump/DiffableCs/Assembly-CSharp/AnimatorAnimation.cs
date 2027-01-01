@@ -7,10 +7,10 @@ internal sealed class AnimatorAnimation : PGBehaviour
 
 	public AnimatorAnimation() { }
 
-	internal void 丁丁丑丁丒丐丟三丄() { }
+	internal void 下不丅万与丒与丟且() { }
 
-	internal void 且与丞丒丄东丒丘业() { }
+	internal void 与丟下专丟丁丐丏丗() { }
 
-	internal void 业不一与丅丈万丄丏() { }
+	internal void 丏丐丈业丙丙丏丒丗() { }
 
 }

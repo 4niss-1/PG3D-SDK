@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudStorage/ListResult.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "ListResult"sv, "public class ListResult : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudStorage.ListResult"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.CloudStorage.ListResult"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.CloudStorage.ListResult.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.CloudStorage.ListResult.Builder"sv, "method"sv, "Build"sv, "public ListResult Build() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.CloudStorage.ListResult"sv, "property"sv, "DirList"sv, "public IList<StorageReference> DirList"sv, ""sv, 15, -1},

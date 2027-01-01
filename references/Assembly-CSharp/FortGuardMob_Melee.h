@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "FortGuardMob_Melee"sv, "internal class FortGuardMob_Melee : FortGuardMob"sv, ""sv, 3, -1},
     {"FortGuardMob_Melee"sv, "field"sv, "damageAdditionalRadius"sv, "private float damageAdditionalRadius; //Field offset: 0x1D0"sv, "[Header(\"Melee Settings\")] [SerializeField]"sv, 7, 464},
     {"FortGuardMob_Melee"sv, "method"sv, "FortGuardMob_Melee"sv, "public FortGuardMob_Melee() { }"sv, ""sv, 9, -1},
-    {"FortGuardMob_Melee"sv, "method"sv, "IsCanAttackCurrentTarget"sv, "public virtual bool IsCanAttackCurrentTarget() { }"sv, ""sv, 11, -1},
-    {"FortGuardMob_Melee"sv, "method"sv, "Shot"sv, "public virtual void Shot() { }"sv, ""sv, 13, -1},
-    {"FortGuardMob_Melee"sv, "method"sv, "世丄不丌一丒丁业世"sv, "private bool 世丄不丌一丒丁业世() { }"sv, ""sv, 15, -1},
+    {"FortGuardMob_Melee"sv, "method"sv, "IsCanAttackCurrentTarget"sv, "public override bool IsCanAttackCurrentTarget() { }"sv, ""sv, 11, -1},
+    {"FortGuardMob_Melee"sv, "method"sv, "Shot"sv, "public override void Shot() { }"sv, ""sv, 13, -1},
+    {"FortGuardMob_Melee"sv, "method"sv, "丟丏丆丗丌丘不丝七"sv, "private bool 丟丏丆丗丌丘不丝七() { }"sv, ""sv, 15, -1},
 }};
 }

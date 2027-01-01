@@ -2,10 +2,10 @@ namespace PGCompany.Piggy;
 
 internal sealed class PiggyLevelSectionView : PGBehaviour
 {
-	private const string 丏万与丐东万一丒丏; //Field offset: 0x0
-	private const string 万不丝丏丛一丌世丏; //Field offset: 0x0
-	private const string 丏上业丘丞丂三丄丟; //Field offset: 0x0
-	private const string 丅丞丗丞丒丆丘丌丐; //Field offset: 0x0
+	private const string 丈丛丆丄世丝丌上下; //Field offset: 0x0
+	private const string 丈丗世万三丐三丗下; //Field offset: 0x0
+	private const string 丄不丏丌一丒丞世上; //Field offset: 0x0
+	private const string 世专世不丕业七三丈; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _levelLabel; //Field offset: 0x50
 	[SerializeField]
@@ -20,44 +20,44 @@ internal sealed class PiggyLevelSectionView : PGBehaviour
 	private GameObject state_CanCollect; //Field offset: 0x78
 	[SerializeField]
 	private GameObject state_NotCollected; //Field offset: 0x80
-	private bool 与万丛丈丗丛七丑丛; //Field offset: 0x88
-	private GameObject 丄丙万丐万丄一下丌; //Field offset: 0x90
-	private GameObject 七七丑万上丟丆万下; //Field offset: 0x98
-	private GameObject 丌丏丕丆丞东丕业丐; //Field offset: 0xA0
-	private UILabel 与丈一丂上丅丝与专; //Field offset: 0xA8
-	private 丑丏万东丈世丗下丑 下丈丆丄丟七七一一; //Field offset: 0xB0
-	private 一七丒丑东下丙丛丙 丘丆丒丒丐世丞丘丝; //Field offset: 0xB8
+	private bool 东丌丛丞三与丗丒丐; //Field offset: 0x88
+	private GameObject 七丅丛丐丟七东不不; //Field offset: 0x90
+	private GameObject 东东丌丒不丅东丕业; //Field offset: 0x98
+	private GameObject 丟丏丛丂世丗丆业东; //Field offset: 0xA0
+	private UILabel 丂万丟丁上七七丈丑; //Field offset: 0xA8
+	private 不丒丄丕丁丑丝丌丕 世七不丈丕丐丌丑丒; //Field offset: 0xB0
+	private 上专下丗丄丘万丟丆 丏丛丅七东七丏一丞; //Field offset: 0xB8
 
-	private bool 丅丘三丏专丐丕丑丛
+	private bool 丆业丄业丙丐丟七七
 	{
-		private get { } //Length: 67
+		 get { } //Length: 67
 	}
 
-	internal 一七丒丑东下丙丛丙 丞丏丑丈丝专丘丑丐
+	internal 上专下丗丄丘万丟丆 丗下丗丒丕丌万丗丐
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public PiggyLevelSectionView() { }
 
 	public void U_CollectRewards() { }
 
-	private void 丄一不丙东丂丆与丅() { }
+	internal 上专下丗丄丘万丟丆 七专丒丟丕三与丝丈() { }
 
-	private void 丒丛世不世丒丄丆万() { }
+	internal void 丅丞与业世七丂万丂(不丒丄丕丁丑丝丌丕 丄上一万三与三世七, 上专下丗丄丘万丟丆 丒丝丌丂丁丌丌丆丗) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private Transform 专丈丝下丆丅三丙丈(string 与丐丒丒与专上丕东) { }
+	private bool 丆专一丕下丝丏丕与() { }
 
-	private bool 丕丗丑丂丝且丄丈丅() { }
+	private Transform 下丐丕丗专上丙上丘(string 丟丞万且万丁丏不不) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丑丏万东丈世丗下丑 丐不丝东丟七且不业, 一七丒丑东下丙丛丙 丆丝丝一七丞丕与下) { }
+	private void 丏世专丈丐丙不丆下() { }
 
-	private void 东丅丗且丐丏丐丟世(List<丈丛业一业与丅丘三> 丄丑丞丌丟丅与七三) { }
+	private void 且丄一世万七丝下且() { }
 
-	private void 丞丑丏丐业与不上专() { }
+	private void 业丝丕万丟世万不丘() { }
 
-	internal 一七丒丑东下丙丛丙 丟丌丐丌丙七万万七() { }
+	private void 东丙丄丆丗七丘丏丙(List<上丐三与下丕丛丈丘> 不丁世丕丂丄东丒丞) { }
 
 }

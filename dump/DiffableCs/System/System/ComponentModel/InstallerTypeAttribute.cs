@@ -5,7 +5,7 @@ public class InstallerTypeAttribute : Attribute
 {
 	private string _typeName; //Field offset: 0x10
 
-	public override Type InstallerType
+	public virtual Type InstallerType
 	{
 		 get { } //Length: 101
 	}
@@ -14,10 +14,10 @@ public class InstallerTypeAttribute : Attribute
 
 	public InstallerTypeAttribute(string typeName) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override Type get_InstallerType() { }
+	public virtual Type get_InstallerType() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

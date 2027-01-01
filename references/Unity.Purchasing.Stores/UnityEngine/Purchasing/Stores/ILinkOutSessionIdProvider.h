@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Stores/ILinkOutSessionIdProvider.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "interface"sv, "ILinkOutSessionIdProvider"sv, "internal interface ILinkOutSessionIdProvider"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"UnityEngine.Purchasing.Stores.ILinkOutSessionIdProvider"sv, "method"sv, "GetLinkOutSessionId"sv, "public Task<String> GetLinkOutSessionId(IPlayerData playerData, Func<DeviceInfo> deviceInfoFactory) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.Stores.ILinkOutSessionIdProvider"sv, "method"sv, "GetLinkOutSessionId"sv, "public Task<string> GetLinkOutSessionId(IPlayerData playerData, Func<DeviceInfo> deviceInfoFactory) { }"sv, ""sv, 7, -1},
 }};
 }

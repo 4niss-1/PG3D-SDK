@@ -5,13 +5,13 @@ namespace UnityStandardAssets.ImageEffects;
 [RequireComponent(typeof(Camera))]
 public class SunShafts : PostEffectsBase
 {
-	internal enum ShaftsScreenBlendMode : int
+	public enum ShaftsScreenBlendMode
 	{
 		Screen = 0,
 		Add = 1,
 	}
 
-	internal enum SunShaftsResolution : int
+	public enum SunShaftsResolution
 	{
 		Low = 0,
 		Normal = 1,
@@ -35,7 +35,7 @@ public class SunShafts : PostEffectsBase
 
 	public SunShafts() { }
 
-	public virtual bool CheckResources() { }
+	public override bool CheckResources() { }
 
 	private void OnRenderImage(RenderTexture source, RenderTexture destination) { }
 

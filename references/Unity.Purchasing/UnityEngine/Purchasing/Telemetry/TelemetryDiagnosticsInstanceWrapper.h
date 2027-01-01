@@ -19,9 +19,9 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "field"sv, "m_Util"sv, "private IUtil m_Util; //Field offset: 0x20"sv, ""sv, 19, 32},
     {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "field"sv, "m_Queue"sv, "private readonly TelemetryQueue<TelemetryDiagnosticParams> m_Queue; //Field offset: 0x28"sv, ""sv, 20, 40},
     {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "method"sv, "TelemetryDiagnosticsInstanceWrapper"sv, "internal TelemetryDiagnosticsInstanceWrapper(ILogger logger, IUtil util) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "method"sv, "SendDiagnostic"sv, "public override void SendDiagnostic(string diagnosticName, string diagnosticException) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "method"sv, "SendDiagnostic"sv, "public void SendDiagnostic(string diagnosticName, string diagnosticException) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "method"sv, "SendDiagnosticAndCatchExceptions"sv, "private void SendDiagnosticAndCatchExceptions(TelemetryDiagnosticParams diagnosticParams) { }"sv, ""sv, 26, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "method"sv, "SendDiagnosticOnMainThread"sv, "private void SendDiagnosticOnMainThread(TelemetryDiagnosticParams diagnosticParams) { }"sv, ""sv, 28, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "method"sv, "SetDiagnosticsInstance"sv, "public override void SetDiagnosticsInstance(IDiagnostics diagnosticsInstance) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnosticsInstanceWrapper"sv, "method"sv, "SetDiagnosticsInstance"sv, "public void SetDiagnosticsInstance(IDiagnostics diagnosticsInstance) { }"sv, ""sv, 30, -1},
 }};
 }

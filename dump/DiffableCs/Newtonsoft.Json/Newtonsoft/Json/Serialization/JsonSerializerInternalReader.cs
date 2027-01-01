@@ -10,9 +10,9 @@ internal class JsonSerializerInternalReader : JsonSerializerInternalBase
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<JsonProperty, String> <>9__38_0; //Field offset: 0x8
+		public static Func<JsonProperty, string> <>9__38_0; //Field offset: 0x8
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public static Func<JsonProperty, String> <>9__38_2; //Field offset: 0x10
+		public static Func<JsonProperty, string> <>9__38_2; //Field offset: 0x10
 		[Nullable(0)]
 		public static Func<JsonProperty, JsonProperty> <>9__42_0; //Field offset: 0x18
 		[Nullable(0)]
@@ -51,7 +51,7 @@ internal class JsonSerializerInternalReader : JsonSerializerInternalBase
 
 	[Nullable(0)]
 	[NullableContext(2)]
-	public class CreatorPropertyContext
+	internal class CreatorPropertyContext
 	{
 		[Nullable(1)]
 		public readonly string Name; //Field offset: 0x10
@@ -67,7 +67,7 @@ internal class JsonSerializerInternalReader : JsonSerializerInternalBase
 	}
 
 	[NullableContext(0)]
-	public enum PropertyPresence : int
+	internal enum PropertyPresence
 	{
 		None = 0,
 		Null = 1,
@@ -110,7 +110,7 @@ internal class JsonSerializerInternalReader : JsonSerializerInternalBase
 	[NullableContext(2)]
 	private object CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, object existingValue) { }
 
-	private object CreateObjectUsingCreatorWithParameters(JsonReader reader, JsonObjectContract contract, JsonProperty containerProperty, ObjectConstructor<Object> creator, string id) { }
+	private object CreateObjectUsingCreatorWithParameters(JsonReader reader, JsonObjectContract contract, JsonProperty containerProperty, ObjectConstructor<object> creator, string id) { }
 
 	[NullableContext(2)]
 	private object CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, object existingValue) { }

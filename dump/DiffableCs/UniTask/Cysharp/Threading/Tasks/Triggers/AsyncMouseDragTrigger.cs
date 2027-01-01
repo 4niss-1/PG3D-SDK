@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncMouseDragTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncMouseDragTrigger
 {
 
 	public AsyncMouseDragTrigger() { }

@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGTweenerPosition"sv, "field"sv, "fromPosition"sv, "private Vector3 fromPosition; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGTweenerPosition"sv, "field"sv, "toPosition"sv, "private Vector3 toPosition; //Field offset: 0x5C"sv, "[SerializeField]"sv, 8, 92},
     {"PGTweenerPosition"sv, "method"sv, "PGTweenerPosition"sv, "public PGTweenerPosition() { }"sv, ""sv, 10, -1},
-    {"PGTweenerPosition"sv, "method"sv, "上下丞东丆丒丒丄三"sv, "protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 12, -1},
-    {"PGTweenerPosition"sv, "method"sv, "丌七丞丝丝与世上丐"sv, "protected virtual void 丌七丞丝丝与世上丐() { }"sv, ""sv, 14, -1},
-    {"PGTweenerPosition"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 16, -1},
-    {"PGTweenerPosition"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七, bool 丕丟丟下七丁丁丕丈, AnimationCurve 上丑丕丌专丄不丐丕 = null) { }"sv, ""sv, 18, -1},
+    {"PGTweenerPosition"sv, "method"sv, "一丈丘一丛丆且下丄"sv, "protected override void 一丈丘一丛丆且下丄(float 丁丗世下七丒丑丏丒) { }"sv, ""sv, 12, -1},
+    {"PGTweenerPosition"sv, "method"sv, "丂三一世世丝三万丝"sv, "internal void 丂三一世世丝三万丝(Vector3 丑丗丛专东丐下专丐, Vector3 下丛丏且丒丕丄丒丕) { }"sv, ""sv, 14, -1},
+    {"PGTweenerPosition"sv, "method"sv, "丂三一世世丝三万丝"sv, "internal void 丂三一世世丝三万丝(Vector3 丑丗丛专东丐下专丐, Vector3 下丛丏且丒丕丄丒丕, float 不丅七丞与丕丘丙丐, bool 丅丆七上不丙丞不丐, AnimationCurve 丆业且丆三东丘丅世 = null) { }"sv, ""sv, 16, -1},
+    {"PGTweenerPosition"sv, "method"sv, "丞丘丛丛一丁七丒丏"sv, "protected override void 丞丘丛丛一丁七丒丏() { }"sv, ""sv, 18, -1},
 }};
 }

@@ -11,104 +11,104 @@ internal class GraffitiManager : PGBehaviour
 
 		public <>c() { }
 
-		internal void 专万业丛世丛丄丞业(bool <p0>) { }
+		internal void 丁丗与丆万下丞下丝(bool <p0>) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丏东丁丒丏丒丐业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丌丗一丑丞下丂世
+	{
+		public Ray ray; //Field offset: 0x10
+
+		public 与丌丗一丑丞下丂世() { }
+
+		internal int 丒丈丈三丟世丗丕丆(RaycastHit hit1, RaycastHit hit2) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丛丂丟丅丙万丅丕丝 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GraffitiManager <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上丏东丁丒丏丒丐业(int <>1__state) { }
+		public 丛丂丟丅丙万丅丕丝(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丛丞丐丐丝丁业丅
-	{
-		public Ray ray; //Field offset: 0x10
-
-		public 世丛丞丐丐丝丁业丅() { }
-
-		internal int 丘一丆且丆丕丞且一(RaycastHit hit1, RaycastHit hit2) { }
-
-	}
-
+	private static Action<bool> 丐丑丏丑七丛丅与丗; //Field offset: 0x0
+	private const float 丏丐丄业丄上上下专; //Field offset: 0x0
+	private const float 丅专丑丕下不丘上丌; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Boolean> 丄丛丐丅丂世且丂世; //Field offset: 0x0
-	private const float 东不丐丄与丘丄且丌; //Field offset: 0x0
-	private const float 一丗且上专上丁丛上; //Field offset: 0x0
+	private Graffiti <且丙丅丑丏东专东三>k__BackingField; //Field offset: 0x50
+	private Collider 丑丐专丈丅世与丒丏; //Field offset: 0x58
+	private bool 丟丁丞丄丐业丟上丑; //Field offset: 0x60
+	private Coroutine 七丄丟丆丁专一不丆; //Field offset: 0x68
 	[CompilerGenerated]
-	private Graffiti <丌丛七专丒且丏万丅>k__BackingField; //Field offset: 0x50
-	private Collider 丄丑一七丑丙下丟专; //Field offset: 0x58
-	private bool 丈丅丏丄丂丌丏不不; //Field offset: 0x60
-	private Coroutine 世业丆一丘丕丘丘七; //Field offset: 0x68
-	[CompilerGenerated]
-	private float <丕万丆一不七丗丂丈>k__BackingField; //Field offset: 0x70
-	private float 东一丛丏丟不专丞丆; //Field offset: 0x74
+	private float <万业世且丏与专丘丑>k__BackingField; //Field offset: 0x70
+	private float 丁丕与丂丙与业丙不; //Field offset: 0x74
 
-	internal static event Action<Boolean> 丄丛丐丅丂世且丂世
+	internal static event Action<bool> 丐丑丏丑七丛丅与丗
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 257
+		 add { } //Length: 257
 		[CompilerGenerated]
-		internal remove { } //Length: 257
+		 remove { } //Length: 257
 	}
 
-	internal static bool 丂且上与万丅且业专
-	{
-		internal get { } //Length: 422
-	}
-
-	internal bool 丌万丈世丄业丝丂丏
-	{
-		internal get { } //Length: 5
-	}
-
-	internal float 且丞丅业下下世丛丆
+	internal Graffiti 上丅丅丂丞东业万丘
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 6
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	internal bool 与七丗世丈上丏丈丅
+	{
+		 get { } //Length: 5
+	}
+
+	internal float 且三丘下世业专丞丕
+	{
+		[CompilerGenerated]
+		 get { } //Length: 6
 		[CompilerGenerated]
 		private set { } //Length: 6
 	}
 
-	internal Graffiti 世一丟丌专与丁丘三
+	internal static bool 丟丏丑丑七丘世丗丐
 	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
+		 get { } //Length: 422
 	}
 
 	private static GraffitiManager() { }
@@ -119,43 +119,43 @@ internal class GraffitiManager : PGBehaviour
 
 	private void Update() { }
 
-	private void 丁且且丌丑东下丞丒() { }
+	internal bool 丂丈七丑丁丝下丗不() { }
 
 	[CompilerGenerated]
-	internal float 丅三且丒丒且丂丏不() { }
+	internal Graffiti 万丗丙下丞丅且丕丙() { }
 
-	internal void 丆丐七丄丏且世上三(bool 一丁丗丑丏丐丒世世 = true) { }
+	internal bool 丈三与丙业不不丈一() { }
 
-	private bool 下下丌丝丈世丒丅上(Vector3 业丅三丞丈丙东丅丅, Ray 丟丞七丟丒世丄且上, Vector3 丞丐丗与丏丌丘丆丞) { }
-
-	[CompilerGenerated]
-	internal Graffiti 与与不丟东丆丌世丟() { }
-
-	internal bool 丏丆丐七丅丒丒三东() { }
-
-	private bool 丒丙丟不三专丛丞丑(Ray 丏丞东丆下一丐上丙, out RaycastHit 丌东万下丞一丂丐且, float 且丙丈丟丂三丗丈丈) { }
-
-	[IteratorStateMachine(typeof(上丏东丁丒丏丒丐业))]
-	private IEnumerator 且上与且丅专丗一丗() { }
+	private bool 三世世丌丘丐丌丄三(Ray 丒丆万丑丐一丗丁丗, out RaycastHit 且丑丛东与不丈下丝, float 丂丌业上丐三丟万丁) { }
 
 	[CompilerGenerated]
-	internal static void 丕三丄丞丅一丛下丙(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丏丈三业丅丗丄与三(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丕专丂三东万三丘且(float 丐上七与丅丂丝上丒) { }
+	[IteratorStateMachine(typeof(丛丂丟丅丙万丅丕丝))]
+	private IEnumerator 丏丞世不下丒丕丂与() { }
 
-	internal static bool 世不丐丅丄万业下与() { }
+	internal void 丒丛丏不且上丌丕丐(float 丐一丒不丄东丆丏丟) { }
 
-	private void 世专三丅丘七不且丒(Vector3 七万丁丞丒丒丘丛万, Vector3 丞丛丂专丌万专丂丈, Collider 七丛丁丁丐丘丐丒且) { }
-
-	internal bool 丙万上下丗不下丈丒() { }
-
-	[CompilerGenerated]
-	internal static void 丛丅丈丐丏业丙万三(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	private void 专丒丟万丐丗丅不丄(Vector3 丘丘丒下且七下丄丁, Vector3 丄业丗万丈与与丐七, Collider 丞丏三丅丙丁丙丙丙) { }
 
 	[CompilerGenerated]
-	private void 丞下丄下丗丏丑下下(Graffiti 丒丂丐丘丂三丅丐丕) { }
+	private void 丕丅丆丑业与专丕丒(float 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丟业丁丟业三下下丞(float 丒丂丐丘丂三丅丐丕) { }
+	internal static void 世专丛丁丞世丝丅东(Action<bool> 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	private void 丘丈丄丏丗且三东丒(Graffiti 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal float 丘下与丑丙丁丈不七() { }
+
+	private void 丛与世东不丙丁丝三() { }
+
+	internal static bool 丛丙丟一丕三上上丒() { }
+
+	private bool 丟丌丙丙上丑丏丛与(Vector3 与丅丒丐万上丌东丆, Ray 丒丂七丛万专东丟丗, Vector3 丟丂丗世丟一上丏不) { }
+
+	internal void 丟丘且丟下丌且与丞(bool 丐七丙万丙不专丆业 = true) { }
 
 }

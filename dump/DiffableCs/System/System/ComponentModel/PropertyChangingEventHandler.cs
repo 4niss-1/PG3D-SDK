@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class PropertyChangingEventHandler : MulticastDelegate
+public delegate PropertyChangingEventHandler
 {
 
-	public PropertyChangingEventHandler(object object, IntPtr method) { }
+	public PropertyChangingEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, PropertyChangingEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, PropertyChangingEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, PropertyChangingEventArgs e) { }
+	public virtual void Invoke(object sender, PropertyChangingEventArgs e) { }
 
 }

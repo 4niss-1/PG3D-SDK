@@ -10,29 +10,29 @@ internal class TextEditingManipulator
 
 	private bool keyboardCanBeUsed
 	{
-		private get { } //Length: 101
+		 get { } //Length: 101
 	}
 
 	internal TextEditorEventHandler keyboardEditingEventHandler
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 113
+		 get { } //Length: 5
+		 set { } //Length: 113
 	}
 
 	private bool touchScreenCanBeUsed
 	{
-		private get { } //Length: 104
+		 get { } //Length: 104
 	}
 
 	internal TextEditorEventHandler touchScreenEditingEventHandler
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 113
+		 get { } //Length: 5
+		 set { } //Length: 113
 	}
 
 	private bool touchScreenTextFieldChanged
 	{
-		private get { } //Length: 254
+		 get { } //Length: 254
 	}
 
 	public TextEditingManipulator(TextElement textElement) { }

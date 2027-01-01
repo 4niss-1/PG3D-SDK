@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum FocusType : int
+public enum FocusType
 {
 	Native = 0,
 	Keyboard = 1,

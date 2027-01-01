@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_50e01d3f7d903491a0e7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/MeshVertexAttributes.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.XR"sv, "enum"sv, "MeshVertexAttributes"sv, "public enum MeshVertexAttributes : int"sv, "[Flags] [NativeHeader(\"Modules/XR/Subsystems/Meshing/XRMeshBindings.h\")] [UsedByNativeCode]"sv, 6, -1},
+    {"UnityEngine.XR"sv, "enum"sv, "MeshVertexAttributes"sv, "public enum MeshVertexAttributes"sv, "[Flags] [NativeHeader(\"Modules/XR/Subsystems/Meshing/XRMeshBindings.h\")] [UsedByNativeCode]"sv, 6, -1},
     {"UnityEngine.XR.MeshVertexAttributes"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.XR.MeshVertexAttributes"sv, "enum_value"sv, "Normals"sv, "Normals = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.XR.MeshVertexAttributes"sv, "enum_value"sv, "Tangents"sv, "Tangents = 2,"sv, ""sv, 10, -1},

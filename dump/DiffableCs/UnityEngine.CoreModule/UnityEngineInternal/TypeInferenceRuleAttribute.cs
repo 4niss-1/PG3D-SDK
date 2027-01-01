@@ -9,6 +9,6 @@ public class TypeInferenceRuleAttribute : Attribute
 
 	public TypeInferenceRuleAttribute(string rule) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

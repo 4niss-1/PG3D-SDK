@@ -1,13 +1,13 @@
 namespace System.Xml;
 
-internal class SecureStringHasher : IEqualityComparer<String>
+internal class SecureStringHasher : IEqualityComparer<string>
 {
-	private sealed class HashCodeOfStringDelegate : MulticastDelegate
+	private delegate HashCodeOfStringDelegate
 	{
 
-		public HashCodeOfStringDelegate(object object, IntPtr method) { }
+		public HashCodeOfStringDelegate(object object, nint method) { }
 
-		public override int Invoke(string s, int sLen, long additionalEntropy) { }
+		public virtual int Invoke(string s, int sLen, long additionalEntropy) { }
 
 	}
 
@@ -16,9 +16,9 @@ internal class SecureStringHasher : IEqualityComparer<String>
 
 	public SecureStringHasher() { }
 
-	public override bool Equals(string x, string y) { }
+	public bool Equals(string x, string y) { }
 
-	public override int GetHashCode(string key) { }
+	public int GetHashCode(string key) { }
 
 	private static HashCodeOfStringDelegate GetHashCodeDelegate() { }
 

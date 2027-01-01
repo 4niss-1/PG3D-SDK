@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 63> declarations{{
     {"HuaweiMobileServices.Ads.Location"sv, "method"sv, "Convert"sv, "public static double Convert(string coordinate) { }"sv, ""sv, 20, -1},
     {"HuaweiMobileServices.Ads.Location"sv, "method"sv, "Convert"sv, "public static string Convert(double coordinate, int outputType) { }"sv, ""sv, 22, -1},
     {"HuaweiMobileServices.Ads.Location"sv, "method"sv, "DescribeContents"sv, "public int DescribeContents() { }"sv, ""sv, 24, -1},
-    {"HuaweiMobileServices.Ads.Location"sv, "method"sv, "DistanceBetween"sv, "public static void DistanceBetween(double startLatitude, double startLongitude, double endLatitude, double endLongitude, Single[] results) { }"sv, ""sv, 26, -1},
+    {"HuaweiMobileServices.Ads.Location"sv, "method"sv, "DistanceBetween"sv, "public static void DistanceBetween(double startLatitude, double startLongitude, double endLatitude, double endLongitude, float[] results) { }"sv, ""sv, 26, -1},
     {"HuaweiMobileServices.Ads.Location"sv, "method"sv, "DistanceTo"sv, "public float DistanceTo(Location dest) { }"sv, ""sv, 28, -1},
     {"HuaweiMobileServices.Ads.Location"sv, "method"sv, "Equals"sv, "public bool Equals(AndroidJavaObject obj) { }"sv, ""sv, 30, -1},
     {"HuaweiMobileServices.Ads.Location"sv, "method"sv, "GetAccuracy"sv, "public float GetAccuracy() { }"sv, ""sv, 32, -1},

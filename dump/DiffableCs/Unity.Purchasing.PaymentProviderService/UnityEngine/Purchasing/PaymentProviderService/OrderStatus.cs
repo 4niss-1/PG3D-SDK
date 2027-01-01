@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.PaymentProviderService;
 
-internal enum OrderStatus : int
+internal enum OrderStatus
 {
 	Created = 0,
 	Cancelled = 1,

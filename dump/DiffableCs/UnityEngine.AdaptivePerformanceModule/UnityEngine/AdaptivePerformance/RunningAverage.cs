@@ -2,7 +2,7 @@ namespace UnityEngine.AdaptivePerformance;
 
 internal class RunningAverage
 {
-	private Single[] m_Values; //Field offset: 0x10
+	private float[] m_Values; //Field offset: 0x10
 	private int m_NumValues; //Field offset: 0x18
 	private int m_LastIndex; //Field offset: 0x1C
 	private float m_AverageValue; //Field offset: 0x20

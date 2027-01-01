@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/ObjectDisposedExcept
 inline constexpr std::array<Declaration, 13> declarations{{
     {"System"sv, "class"sv, "ObjectDisposedException"sv, "public class ObjectDisposedException : InvalidOperationException"sv, ""sv, 3, -1},
     {"System.ObjectDisposedException"sv, "field"sv, "_objectName"sv, "private string _objectName; //Field offset: 0x90"sv, ""sv, 5, 144},
-    {"System.ObjectDisposedException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 7, -1},
+    {"System.ObjectDisposedException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 7, -1},
     {"System.ObjectDisposedException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 169"sv, ""sv, 9, -1},
     {"System.ObjectDisposedException"sv, "property"sv, "ObjectName"sv, "public string ObjectName"sv, ""sv, 12, -1},
     {"System.ObjectDisposedException.ObjectName"sv, "accessor"sv, "get"sv, "get { } //Length: 36"sv, ""sv, 14, -1},
@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.ObjectDisposedException"sv, "method"sv, "ObjectDisposedException"sv, "public ObjectDisposedException(string objectName) { }"sv, ""sv, 19, -1},
     {"System.ObjectDisposedException"sv, "method"sv, "ObjectDisposedException"sv, "public ObjectDisposedException(string objectName, string message) { }"sv, ""sv, 21, -1},
     {"System.ObjectDisposedException"sv, "method"sv, "ObjectDisposedException"sv, "protected ObjectDisposedException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 23, -1},
-    {"System.ObjectDisposedException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 25, -1},
+    {"System.ObjectDisposedException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 25, -1},
     {"System.ObjectDisposedException"sv, "method"sv, "get_ObjectName"sv, "public string get_ObjectName() { }"sv, ""sv, 27, -1},
-    {"System.ObjectDisposedException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 29, -1},
+    {"System.ObjectDisposedException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 29, -1},
 }};
 }

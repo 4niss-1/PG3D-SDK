@@ -37,7 +37,7 @@ public sealed class WebSocket
 		 set { } //Length: 5
 	}
 
-	public private IExtension[] Extensions
+	public IExtension[] Extensions
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ public sealed class WebSocket
 		private set { } //Length: 13
 	}
 
-	public private HTTPRequest InternalRequest
+	public HTTPRequest InternalRequest
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -60,7 +60,7 @@ public sealed class WebSocket
 
 	public int Latency
 	{
-		 get { } //Length: 196
+		 get { } //Length: 255
 	}
 
 	public int PingFrequency
@@ -79,7 +79,7 @@ public sealed class WebSocket
 		 set { } //Length: 4
 	}
 
-	public private WebSocketStates State
+	public WebSocketStates State
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -95,7 +95,7 @@ public sealed class WebSocket
 	private void <OnInternalRequestUpgraded>b__42_0(WebSocketResponse ws, string msg) { }
 
 	[CompilerGenerated]
-	private void <OnInternalRequestUpgraded>b__42_1(WebSocketResponse ws, Byte[] bin) { }
+	private void <OnInternalRequestUpgraded>b__42_1(WebSocketResponse ws, byte[] bin) { }
 
 	[CompilerGenerated]
 	private void <OnInternalRequestUpgraded>b__42_2(WebSocketResponse ws, ushort code, string msg) { }
@@ -107,7 +107,7 @@ public sealed class WebSocket
 
 	public void Close() { }
 
-	public static Byte[] EncodeCloseData(ushort code, string message) { }
+	public static byte[] EncodeCloseData(ushort code, string message) { }
 
 	public int get_BufferedAmount() { }
 
@@ -133,7 +133,7 @@ public sealed class WebSocket
 	[CompilerGenerated]
 	public WebSocketStates get_State() { }
 
-	private string GetSecKey(Object[] from) { }
+	private string GetSecKey(object[] from) { }
 
 	private void OnInternalRequestCallback(HTTPRequest req, HTTPResponse resp) { }
 
@@ -143,9 +143,9 @@ public sealed class WebSocket
 
 	public void Send(string message) { }
 
-	public void Send(Byte[] buffer) { }
+	public void Send(byte[] buffer) { }
 
-	public void Send(Byte[] buffer, ulong offset, ulong count) { }
+	public void Send(byte[] buffer, ulong offset, ulong count) { }
 
 	public void Send(WebSocketFrame frame) { }
 

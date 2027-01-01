@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal enum StylePropertyId : int
+internal enum StylePropertyId
 {
 	Unknown = 0,
 	Custom = -1,

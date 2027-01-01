@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_01e340b6746f844b3758 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.Physics2DModule/UnityEngine/RigidbodyType2D.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RigidbodyType2D"sv, "public enum RigidbodyType2D : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RigidbodyType2D"sv, "public enum RigidbodyType2D"sv, ""sv, 3, -1},
     {"UnityEngine.RigidbodyType2D"sv, "enum_value"sv, "Dynamic"sv, "Dynamic = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.RigidbodyType2D"sv, "enum_value"sv, "Kinematic"sv, "Kinematic = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.RigidbodyType2D"sv, "enum_value"sv, "Static"sv, "Static = 2,"sv, ""sv, 7, -1},

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/SimpleMoveMobToTarge
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "SimpleMoveMobToTarget"sv, "internal class SimpleMoveMobToTarget : MoveMobToTarget"sv, ""sv, 3, -1},
     {"SimpleMoveMobToTarget"sv, "method"sv, "SimpleMoveMobToTarget"sv, "public SimpleMoveMobToTarget() { }"sv, ""sv, 6, -1},
-    {"SimpleMoveMobToTarget"sv, "method"sv, "MoveToTarget"sv, "public virtual void MoveToTarget() { }"sv, ""sv, 8, -1},
+    {"SimpleMoveMobToTarget"sv, "method"sv, "MoveToTarget"sv, "public override void MoveToTarget() { }"sv, ""sv, 8, -1},
 }};
 }

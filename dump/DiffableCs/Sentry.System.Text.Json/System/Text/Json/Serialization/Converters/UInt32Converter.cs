@@ -1,14 +1,14 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class UInt32Converter : JsonPrimitiveConverter<UInt32>
+internal sealed class UInt32Converter
 {
 
 	public UInt32Converter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, uint value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, uint value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, uint value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
+	internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, uint value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
 
-	internal virtual void WriteNumberWithCustomHandling(Utf8JsonWriter writer, uint value, JsonNumberHandling handling) { }
+	internal override void WriteNumberWithCustomHandling(Utf8JsonWriter writer, uint value, JsonNumberHandling handling) { }
 
 }

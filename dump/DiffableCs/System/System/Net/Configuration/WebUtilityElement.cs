@@ -3,7 +3,7 @@ namespace System.Net.Configuration;
 public sealed class WebUtilityElement : ConfigurationElement
 {
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -22,7 +22,7 @@ public sealed class WebUtilityElement : ConfigurationElement
 
 	public WebUtilityElement() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public UnicodeDecodingConformance get_UnicodeDecodingConformance() { }
 

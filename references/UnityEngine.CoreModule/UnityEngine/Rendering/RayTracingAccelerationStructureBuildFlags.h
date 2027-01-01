@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_579e62603e58167f1388 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/RayTracingAccelerationStructureBuildFlags.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "RayTracingAccelerationStructureBuildFlags"sv, "public enum RayTracingAccelerationStructureBuildFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "RayTracingAccelerationStructureBuildFlags"sv, "public enum RayTracingAccelerationStructureBuildFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.RayTracingAccelerationStructureBuildFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RayTracingAccelerationStructureBuildFlags"sv, "enum_value"sv, "PreferFastTrace"sv, "PreferFastTrace = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.RayTracingAccelerationStructureBuildFlags"sv, "enum_value"sv, "PreferFastBuild"sv, "PreferFastBuild = 2,"sv, ""sv, 8, -1},

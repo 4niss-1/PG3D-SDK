@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c6b75027c3578709f69e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/SocketType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "SocketType"sv, "public enum SocketType : int"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "SocketType"sv, "public enum SocketType"sv, ""sv, 3, -1},
     {"System.Net.Sockets.SocketType"sv, "enum_value"sv, "Stream"sv, "Stream = 1,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.SocketType"sv, "enum_value"sv, "Dgram"sv, "Dgram = 2,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.SocketType"sv, "enum_value"sv, "Raw"sv, "Raw = 3,"sv, ""sv, 7, -1},

@@ -23,11 +23,11 @@ inline constexpr std::array<Declaration, 46> declarations{{
     {"Steamworks.SteamUserStats"sv, "method"sv, "GetAchievementName"sv, "public static string GetAchievementName(uint iAchievement) { }"sv, ""sv, 28, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "GetAchievementProgressLimits"sv, "public static bool GetAchievementProgressLimits(string pchName, out int pnMinProgress, out int pnMaxProgress) { }"sv, ""sv, 30, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "GetAchievementProgressLimits"sv, "public static bool GetAchievementProgressLimits(string pchName, out float pfMinProgress, out float pfMaxProgress) { }"sv, ""sv, 32, -1},
-    {"Steamworks.SteamUserStats"sv, "method"sv, "GetDownloadedLeaderboardEntry"sv, "public static bool GetDownloadedLeaderboardEntry(SteamLeaderboardEntries_t hSteamLeaderboardEntries, int index, out LeaderboardEntry_t pLeaderboardEntry, Int32[] pDetails, int cDetailsMax) { }"sv, ""sv, 34, -1},
+    {"Steamworks.SteamUserStats"sv, "method"sv, "GetDownloadedLeaderboardEntry"sv, "public static bool GetDownloadedLeaderboardEntry(SteamLeaderboardEntries_t hSteamLeaderboardEntries, int index, out LeaderboardEntry_t pLeaderboardEntry, int[] pDetails, int cDetailsMax) { }"sv, ""sv, 34, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "GetGlobalStat"sv, "public static bool GetGlobalStat(string pchStatName, out double pData) { }"sv, ""sv, 36, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "GetGlobalStat"sv, "public static bool GetGlobalStat(string pchStatName, out long pData) { }"sv, ""sv, 38, -1},
-    {"Steamworks.SteamUserStats"sv, "method"sv, "GetGlobalStatHistory"sv, "public static int GetGlobalStatHistory(string pchStatName, Double[] pData, uint cubData) { }"sv, ""sv, 40, -1},
-    {"Steamworks.SteamUserStats"sv, "method"sv, "GetGlobalStatHistory"sv, "public static int GetGlobalStatHistory(string pchStatName, Int64[] pData, uint cubData) { }"sv, ""sv, 42, -1},
+    {"Steamworks.SteamUserStats"sv, "method"sv, "GetGlobalStatHistory"sv, "public static int GetGlobalStatHistory(string pchStatName, double[] pData, uint cubData) { }"sv, ""sv, 40, -1},
+    {"Steamworks.SteamUserStats"sv, "method"sv, "GetGlobalStatHistory"sv, "public static int GetGlobalStatHistory(string pchStatName, long[] pData, uint cubData) { }"sv, ""sv, 42, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "GetLeaderboardDisplayType"sv, "public static ELeaderboardDisplayType GetLeaderboardDisplayType(SteamLeaderboard_t hSteamLeaderboard) { }"sv, ""sv, 44, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "GetLeaderboardEntryCount"sv, "public static int GetLeaderboardEntryCount(SteamLeaderboard_t hSteamLeaderboard) { }"sv, ""sv, 46, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "GetLeaderboardName"sv, "public static string GetLeaderboardName(SteamLeaderboard_t hSteamLeaderboard) { }"sv, ""sv, 48, -1},
@@ -53,6 +53,6 @@ inline constexpr std::array<Declaration, 46> declarations{{
     {"Steamworks.SteamUserStats"sv, "method"sv, "SetStat"sv, "public static bool SetStat(string pchName, int nData) { }"sv, ""sv, 88, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "StoreStats"sv, "public static bool StoreStats() { }"sv, ""sv, 90, -1},
     {"Steamworks.SteamUserStats"sv, "method"sv, "UpdateAvgRateStat"sv, "public static bool UpdateAvgRateStat(string pchName, float flCountThisSession, double dSessionLength) { }"sv, ""sv, 92, -1},
-    {"Steamworks.SteamUserStats"sv, "method"sv, "UploadLeaderboardScore"sv, "public static SteamAPICall_t UploadLeaderboardScore(SteamLeaderboard_t hSteamLeaderboard, ELeaderboardUploadScoreMethod eLeaderboardUploadScoreMethod, int nScore, Int32[] pScoreDetails, int cScoreDetailsCount) { }"sv, ""sv, 94, -1},
+    {"Steamworks.SteamUserStats"sv, "method"sv, "UploadLeaderboardScore"sv, "public static SteamAPICall_t UploadLeaderboardScore(SteamLeaderboard_t hSteamLeaderboard, ELeaderboardUploadScoreMethod eLeaderboardUploadScoreMethod, int nScore, int[] pScoreDetails, int cScoreDetailsCount) { }"sv, ""sv, 94, -1},
 }};
 }

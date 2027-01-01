@@ -12,29 +12,29 @@ internal sealed class TemplateEventViewComponentRefreshTasksByGroup : TemplateEv
 	private UILabel state_Disabled_Label; //Field offset: 0x88
 	[SerializeField]
 	private TemplateEventViewComponentRefreshTasksByGroupWindow refreshTasksWindow; //Field offset: 0x90
-	private 且不丒丕与丙上丆丙 三且万丝万丐上丘丞; //Field offset: 0x98
+	private 三丙三世丆七丟丛丕 丞丅上丈丘丅丗丑万; //Field offset: 0x98
 
-	private int 丙丏丅下丕丑丐东上
+	private int 东丟东丙丄东万下东
 	{
-		private get { } //Length: 25
+		 get { } //Length: 25
 	}
 
 	public TemplateEventViewComponentRefreshTasksByGroup() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_RefreshTasks() { }
 
-	private void 丆丈丛丛且丂丙一上(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }
+	internal void 丅丞与业世七丂万丂(三丙三世丆七丟丛丕 世丝丐丌丄三不丌丁) { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private void 丕东丆与专丞三丞下(且不丒丕与丙上丆丙 丅丆丏丄七丂丑世七) { }
+	private int 丑丑丑丏丟万业丐丁() { }
 
-	internal void 丘丅业丅不丑丟丗丟(且不丒丕与丙上丆丙 丗三丞丑丐业与丄丐) { }
+	private void 业万七专丏不丐丘上(三丙三世丆七丟丛丕 丛且丈丕丅上下世不) { }
 
-	private int 丟丄一万丈丗业东东() { }
+	private void 丛丗丛世世世丏上下(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万) { }
 
 }

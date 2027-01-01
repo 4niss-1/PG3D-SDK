@@ -5,11 +5,11 @@ internal class SharedUtils
 
 	public SharedUtils() { }
 
-	public static int ReadInput(TextReader sourceTextReader, Byte[] target, int start, int count) { }
+	public static int ReadInput(TextReader sourceTextReader, byte[] target, int start, int count) { }
 
-	internal static Byte[] ToByteArray(string sourceString) { }
+	internal static byte[] ToByteArray(string sourceString) { }
 
-	internal static Char[] ToCharArray(Byte[] byteArray) { }
+	internal static char[] ToCharArray(byte[] byteArray) { }
 
 	public static int URShift(int number, int bits) { }
 

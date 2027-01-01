@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal class GetTableEntryOperation : WaitForCurrentOperationAsyncOperationBase<TableEntryResult<TTable, TEntry>>
+internal class GetTableEntryOperation`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,8 +15,8 @@ internal class GetTableEntryOperation : WaitForCurrentOperationAsyncOperationBas
 
 	}
 
-	public static readonly ObjectPool<GetTableEntryOperation`2<TTable, TEntry>> Pool; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<TTable>> m_ExtractEntryFromTableAction; //Field offset: 0x0
+	public static readonly ObjectPool<GetTableEntryOperation<TTable, TEntry>> Pool; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<TTable>> m_ExtractEntryFromTableAction; //Field offset: 0x0
 	private AsyncOperationHandle<TTable> m_LoadTableOperation; //Field offset: 0x0
 	private TableReference m_TableReference; //Field offset: 0x0
 	private TableEntryReference m_TableEntryReference; //Field offset: 0x0
@@ -36,9 +36,9 @@ internal class GetTableEntryOperation : WaitForCurrentOperationAsyncOperationBas
 
 	private void CompleteAndRelease(TableEntryResult<TTable, TEntry> result, bool success, string errorMsg) { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
 	private void ExtractEntryFromTable(AsyncOperationHandle<TTable> asyncOperation) { }
 
@@ -50,6 +50,6 @@ internal class GetTableEntryOperation : WaitForCurrentOperationAsyncOperationBas
 
 	public void Init(LocalizedDatabase<TTable, TEntry> database, AsyncOperationHandle<TTable> loadTableOperation, TableReference tableReference, TableEntryReference tableEntryReference, Locale selectedLoale, bool UseFallBack, bool autoRelease) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

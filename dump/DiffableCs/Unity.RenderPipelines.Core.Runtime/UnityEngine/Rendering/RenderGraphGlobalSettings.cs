@@ -5,7 +5,7 @@ namespace UnityEngine.Rendering;
 [SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
 public class RenderGraphGlobalSettings : IRenderPipelineGraphicsSettings
 {
-	private enum Version : int
+	private enum Version
 	{
 		Initial = 0,
 		Count = 1,
@@ -36,14 +36,14 @@ public class RenderGraphGlobalSettings : IRenderPipelineGraphicsSettings
 		 set { } //Length: 102
 	}
 
-	private override bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild
+	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version
+	private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public RenderGraphGlobalSettings() { }
@@ -56,8 +56,8 @@ public class RenderGraphGlobalSettings : IRenderPipelineGraphicsSettings
 
 	public void set_enableValidityChecks(bool value) { }
 
-	private override bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild() { }
+	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild() { }
 
-	private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }
+	private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }
 
 }

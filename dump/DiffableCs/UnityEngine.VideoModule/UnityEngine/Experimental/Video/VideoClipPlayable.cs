@@ -10,8 +10,8 @@ public struct VideoClipPlayable : IPlayable, IEquatable<VideoClipPlayable>
 {
 	private PlayableHandle m_Handle; //Field offset: 0x0
 
-	public override bool Equals(VideoClipPlayable other) { }
+	public bool Equals(VideoClipPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 }

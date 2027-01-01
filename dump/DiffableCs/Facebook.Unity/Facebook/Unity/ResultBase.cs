@@ -5,9 +5,9 @@ internal abstract class ResultBase : IInternalResult, IResult
 	[CompilerGenerated]
 	private string <Error>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private IDictionary<String, String> <ErrorDictionary>k__BackingField; //Field offset: 0x18
+	private IDictionary<string, string> <ErrorDictionary>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private IDictionary<String, Object> <ResultDictionary>k__BackingField; //Field offset: 0x20
+	private IDictionary<string, object> <ResultDictionary>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <RawResult>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -15,25 +15,25 @@ internal abstract class ResultBase : IInternalResult, IResult
 	[CompilerGenerated]
 	private string <CallbackId>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Nullable<Int64> <CanvasErrorCode>k__BackingField; //Field offset: 0x40
+	private Nullable<long> <CanvasErrorCode>k__BackingField; //Field offset: 0x40
 
-	public override string CallbackId
+	public virtual string CallbackId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
-	public override bool Cancelled
+	public virtual bool Cancelled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	protected private Nullable<Int64> CanvasErrorCode
+	protected Nullable<long> CanvasErrorCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -41,36 +41,36 @@ internal abstract class ResultBase : IInternalResult, IResult
 		private set { } //Length: 8
 	}
 
-	public override string Error
+	public virtual string Error
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
-	public override IDictionary<String, String> ErrorDictionary
+	public virtual IDictionary<string, string> ErrorDictionary
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
-	public override string RawResult
+	public virtual string RawResult
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
-	public override IDictionary<String, Object> ResultDictionary
+	public virtual IDictionary<string, object> ResultDictionary
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	internal ResultBase(ResultContainer result) { }
@@ -78,55 +78,55 @@ internal abstract class ResultBase : IInternalResult, IResult
 	internal ResultBase(ResultContainer result, string error, bool cancelled) { }
 
 	[CompilerGenerated]
-	public override string get_CallbackId() { }
+	public virtual string get_CallbackId() { }
 
 	[CompilerGenerated]
-	public override bool get_Cancelled() { }
+	public virtual bool get_Cancelled() { }
 
 	[CompilerGenerated]
-	protected Nullable<Int64> get_CanvasErrorCode() { }
+	protected Nullable<long> get_CanvasErrorCode() { }
 
 	[CompilerGenerated]
-	public override string get_Error() { }
+	public virtual string get_Error() { }
 
 	[CompilerGenerated]
-	public override IDictionary<String, String> get_ErrorDictionary() { }
+	public virtual IDictionary<string, string> get_ErrorDictionary() { }
 
 	[CompilerGenerated]
-	public override string get_RawResult() { }
+	public virtual string get_RawResult() { }
 
 	[CompilerGenerated]
-	public override IDictionary<String, Object> get_ResultDictionary() { }
+	public virtual IDictionary<string, object> get_ResultDictionary() { }
 
-	private static string GetCallbackId(IDictionary<String, Object> result) { }
+	private static string GetCallbackId(IDictionary<string, object> result) { }
 
-	private static bool GetCancelledValue(IDictionary<String, Object> result) { }
+	private static bool GetCancelledValue(IDictionary<string, object> result) { }
 
-	private static string GetErrorValue(IDictionary<String, Object> result) { }
+	private static string GetErrorValue(IDictionary<string, object> result) { }
 
 	protected void Init(ResultContainer result, string error, bool cancelled, string callbackId) { }
 
 	[CompilerGenerated]
-	protected override void set_CallbackId(string value) { }
+	protected virtual void set_CallbackId(string value) { }
 
 	[CompilerGenerated]
-	protected override void set_Cancelled(bool value) { }
+	protected virtual void set_Cancelled(bool value) { }
 
 	[CompilerGenerated]
-	private void set_CanvasErrorCode(Nullable<Int64> value) { }
+	private void set_CanvasErrorCode(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	protected override void set_Error(string value) { }
+	protected virtual void set_Error(string value) { }
 
 	[CompilerGenerated]
-	protected override void set_ErrorDictionary(IDictionary<String, String> value) { }
+	protected virtual void set_ErrorDictionary(IDictionary<string, string> value) { }
 
 	[CompilerGenerated]
-	protected override void set_RawResult(string value) { }
+	protected virtual void set_RawResult(string value) { }
 
 	[CompilerGenerated]
-	protected override void set_ResultDictionary(IDictionary<String, Object> value) { }
+	protected virtual void set_ResultDictionary(IDictionary<string, object> value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

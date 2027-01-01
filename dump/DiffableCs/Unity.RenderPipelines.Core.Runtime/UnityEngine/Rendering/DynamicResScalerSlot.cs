@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum DynamicResScalerSlot : int
+public enum DynamicResScalerSlot
 {
 	User = 0,
 	System = 1,

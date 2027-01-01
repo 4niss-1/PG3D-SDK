@@ -66,7 +66,7 @@ internal class Uri
 
 	public Uri(string uriString, bool dontEscape) { }
 
-	public virtual bool Equals(object comparant) { }
+	public override bool Equals(object comparant) { }
 
 	protected static string EscapeString(string str) { }
 
@@ -84,7 +84,7 @@ internal class Uri
 
 	internal static int GetDefaultPort(string scheme) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public string GetLeftPart(UriPartial part) { }
 
@@ -114,7 +114,7 @@ internal class Uri
 
 	private static string Reduce(string path) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal string Unescape(string str, bool excludeSharp) { }
 

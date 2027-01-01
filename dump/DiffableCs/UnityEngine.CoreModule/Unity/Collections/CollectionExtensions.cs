@@ -5,9 +5,9 @@ namespace Unity.Collections;
 internal static class CollectionExtensions
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass7_0
+	private sealed class <>c__DisplayClass7_0`1
 	{
-		public Func<T, String> serializeElement; //Field offset: 0x0
+		public Func<T, string> serializeElement; //Field offset: 0x0
 
 		public <>c__DisplayClass7_0`1() { }
 
@@ -26,6 +26,6 @@ internal static class CollectionExtensions
 	internal static void RemoveFromArray(ref T[] array, int index) { }
 
 	[Extension]
-	internal static string SerializedView(IEnumerable<T> collection, Func<T, String> serializeElement) { }
+	internal static string SerializedView(IEnumerable<T> collection, Func<T, string> serializeElement) { }
 
 }

@@ -11,6 +11,6 @@ public struct Extents
 
 	public Extents(Vector2 min, Vector2 max) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -4,19 +4,19 @@ internal class PlayerDetector : MonoBehaviour
 {
 	public float radius; //Field offset: 0x20
 	public float height; //Field offset: 0x24
-	private bool 专丟丟丛丟专丂不七; //Field offset: 0x28
+	private bool 业丆丂丑丏万丛不丕; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<Boolean> 专不丄丟丁不丆一专; //Field offset: 0x30
+	private Action<bool> 业丙上丗丙丛一与东; //Field offset: 0x30
 
-	internal event Action<Boolean> 专不丄丟丁不丆一专
+	internal event Action<bool> 业丙上丗丙丛一与东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	public bool 万一丂丘丂丆丘丕丅
+	public bool 丙丞专丞东不丛丛丕
 	{
 		 get { } //Length: 500
 	}
@@ -30,11 +30,11 @@ internal class PlayerDetector : MonoBehaviour
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal void 一一一丕丏丐丕不丕(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丑丙丗丂丁丙与专丁(Action<bool> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丈丂三丏万且万一丁(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丒不丑丆丌与下丌业(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	protected override void 丈下丑且丂丘丘丛丗() { }
+	protected virtual void 丘丑丆世丝丏丗专丐() { }
 
 }

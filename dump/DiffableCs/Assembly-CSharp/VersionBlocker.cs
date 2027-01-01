@@ -2,13 +2,13 @@
 
 internal sealed class VersionBlocker : MonoBehaviour
 {
-	private static VersionBlocker 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private static int 丙丅丞丌业专丟上丈; //Field offset: 0x8
+	private static VersionBlocker 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private static int 业丝一世丞丆丐专丙; //Field offset: 0x8
 
-	internal static int 丟丛丐丅丟丏丏且丘
+	internal static int 丆专下丝不七与东丕
 	{
-		internal get { } //Length: 213
-		internal set { } //Length: 126
+		 get { } //Length: 213
+		 set { } //Length: 126
 	}
 
 	private static VersionBlocker() { }
@@ -17,26 +17,26 @@ internal sealed class VersionBlocker : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
+	private void OnApplicationPause(bool 三丆丟世东丞专不丕) { }
 
-	internal static bool 丁丆上丛丛丑丄丏丂() { }
+	internal static void 丄丒上三丗丐丝下丑() { }
 
-	internal static void 七丕丅三上丝丟七丝(int 丒丂丐丘丂三丅丐丕) { }
+	private bool 丅丗上丕且丗下万丈(string 东丝丄丘丆丘一丈世) { }
 
-	private bool 丅丛丝丝丈七丏丕丂(string 丆丕与丗万且丏丛丒) { }
+	internal static int 三丑丕丂丕丄丏丆丕() { }
 
-	private void 丆丂世丒丏丏丝世丏() { }
+	private void 三丕丁丟丄与业丕七() { }
 
-	private void 丒丆业七丌七丄丒丏() { }
+	private void 三业丐丗业与丏丈七() { }
 
-	internal static void 且丄一丝丑丈上一丄() { }
+	private void 丌且丌丕丌丌丄丌丈() { }
 
-	internal static void 且且世下上与七与丄() { }
+	private void 丏丙丝三与丞不丐与() { }
 
-	internal static int 丘丙东与三丑丟丁且() { }
+	internal static void 丕下丗东丒三一丛万() { }
 
-	private void 丙丙丕丄丏丕丁且丒() { }
+	internal static void 业丈万业丁丆丌丁丞(int 丁丗世下七丒丑丏丒) { }
 
-	private void 丞丘专丂丌丏丌一与() { }
+	internal static bool 丝丏上一万丌七东不() { }
 
 }

@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"FortMobSettings"sv, "field"sv, "_damageToPlayer"sv, "private float _damageToPlayer; //Field offset: 0x4C"sv, "[SerializeField]"sv, 8, 76},
     {"FortMobSettings"sv, "field"sv, "multipler"sv, "public float multipler; //Field offset: 0x50"sv, ""sv, 9, 80},
     {"FortMobSettings"sv, "method"sv, "FortMobSettings"sv, "public FortMobSettings() { }"sv, ""sv, 11, -1},
-    {"FortMobSettings"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "internal virtual void 丄丁一丒一丅业丝丒(string 丆万丘丑七专丆七且) { }"sv, ""sv, 13, -1},
-    {"FortMobSettings"sv, "method"sv, "专丑丑丞丗丑七丈丐"sv, "internal virtual float 专丑丑丞丗丑七丈丐(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 15, -1},
-    {"FortMobSettings"sv, "method"sv, "丗与丌丆东不丒不七"sv, "internal virtual bool 丗与丌丆东不丒不七() { }"sv, ""sv, 17, -1},
+    {"FortMobSettings"sv, "method"sv, "七万丒丈与丗丅不上"sv, "internal override void 七万丒丈与丗丅不上(string 丐丆不丞丕东丂不一) { }"sv, ""sv, 13, -1},
+    {"FortMobSettings"sv, "method"sv, "丅一丌七丟丞一专不"sv, "internal override bool 丅一丌七丟丞一专不() { }"sv, ""sv, 15, -1},
+    {"FortMobSettings"sv, "method"sv, "丈一丑丏世丟专丑一"sv, "internal override float 丈一丑丏世丟专丑一(object[] 丕丅丛七下丙三万三) { }"sv, ""sv, 17, -1},
 }};
 }

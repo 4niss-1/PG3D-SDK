@@ -4,19 +4,19 @@ internal class TemplateEventLobbyViewGUIBase : PGBehaviour
 {
 	[SerializeField]
 	protected GameObject holder; //Field offset: 0x50
-	protected TemplateEventView 丑且与且东丒万丂业; //Field offset: 0x58
-	protected 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x60
+	protected TemplateEventView 丛丝丄丒专丙丆丞下; //Field offset: 0x58
+	protected 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x60
 
 	public TemplateEventLobbyViewGUIBase() { }
 
 	protected void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	protected virtual void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	private void 世丐丙丘不一丅业丏(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏, 丐丛丕丏丞丗丛丒丒 丅丝与上丏丌丝丝丝) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	protected override void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private void 丕万业丗七丝不丙下(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万, 丞万东丕丈丁七万丝 三丗一专丑丂丙不丑) { }
 
 }

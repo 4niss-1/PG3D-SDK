@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Text.Encodings.Web/System/Text/Encodings/Web/TextEncoder.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Text.Encodings.Web"sv, "class"sv, "TextEncoder"sv, "public abstract class TextEncoder"sv, ""sv, 3, -1},
-    {"System.Text.Encodings.Web.TextEncoder"sv, "field"sv, "s_noEscape"sv, "private static readonly Byte[] s_noEscape; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Text.Encodings.Web.TextEncoder"sv, "field"sv, "_asciiEscape"sv, "private Byte[][] _asciiEscape; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"System.Text.Encodings.Web.TextEncoder"sv, "field"sv, "s_noEscape"sv, "private static readonly byte[] s_noEscape; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Text.Encodings.Web.TextEncoder"sv, "field"sv, "_asciiEscape"sv, "private byte[][] _asciiEscape; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "TextEncoder"sv, "private static TextEncoder() { }"sv, ""sv, 8, -1},
-    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "EncodeUtf8"sv, "public override OperationStatus EncodeUtf8(ReadOnlySpan<Byte> utf8Source, Span<Byte> utf8Destination, out int bytesConsumed, out int bytesWritten, bool isFinalBlock = true) { }"sv, ""sv, 10, -1},
-    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "EncodeUtf8Shim"sv, "internal static OperationStatus EncodeUtf8Shim(TextEncoder encoder, ReadOnlySpan<Byte> utf8Source, Span<Byte> utf8Destination, out int bytesConsumed, out int bytesWritten, bool isFinalBlock) { }"sv, ""sv, 12, -1},
-    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "FindFirstCharacterToEncodeUtf8"sv, "public override int FindFirstCharacterToEncodeUtf8(ReadOnlySpan<Byte> utf8Text) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))]"sv, 15, -1},
-    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "FindFirstCharacterToEncodeUtf8Shim"sv, "internal static int FindFirstCharacterToEncodeUtf8Shim(TextEncoder encoder, ReadOnlySpan<Byte> utf8Text) { }"sv, ""sv, 17, -1},
-    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "GetAsciiEncoding"sv, "private Byte[] GetAsciiEncoding(byte value) { }"sv, ""sv, 19, -1},
-    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "TryEncodeUnicodeScalar"sv, "public abstract bool TryEncodeUnicodeScalar(int unicodeScalar, Char* buffer, int bufferLength, out int numberOfCharactersWritten) { }"sv, "[CLSCompliant(False)] [EditorBrowsable(EditorBrowsableState::Never (1))]"sv, 23, -1},
+    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "EncodeUtf8"sv, "public virtual OperationStatus EncodeUtf8(ReadOnlySpan<byte> utf8Source, Span<byte> utf8Destination, out int bytesConsumed, out int bytesWritten, bool isFinalBlock = true) { }"sv, ""sv, 10, -1},
+    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "EncodeUtf8Shim"sv, "internal static OperationStatus EncodeUtf8Shim(TextEncoder encoder, ReadOnlySpan<byte> utf8Source, Span<byte> utf8Destination, out int bytesConsumed, out int bytesWritten, bool isFinalBlock) { }"sv, ""sv, 12, -1},
+    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "FindFirstCharacterToEncodeUtf8"sv, "public virtual int FindFirstCharacterToEncodeUtf8(ReadOnlySpan<byte> utf8Text) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))]"sv, 15, -1},
+    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "FindFirstCharacterToEncodeUtf8Shim"sv, "internal static int FindFirstCharacterToEncodeUtf8Shim(TextEncoder encoder, ReadOnlySpan<byte> utf8Text) { }"sv, ""sv, 17, -1},
+    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "GetAsciiEncoding"sv, "private byte[] GetAsciiEncoding(byte value) { }"sv, ""sv, 19, -1},
+    {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "TryEncodeUnicodeScalar"sv, "public abstract bool TryEncodeUnicodeScalar(int unicodeScalar, char* buffer, int bufferLength, out int numberOfCharactersWritten) { }"sv, "[CLSCompliant(False)] [EditorBrowsable(EditorBrowsableState::Never (1))]"sv, 23, -1},
     {"System.Text.Encodings.Web.TextEncoder"sv, "method"sv, "WillEncode"sv, "public abstract bool WillEncode(int unicodeScalar) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))]"sv, 26, -1},
 }};
 }

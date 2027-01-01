@@ -32,7 +32,7 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"UnityEngine.InputSystem.InputBindingResolver"sv, "method"sv, "AddActionMap"sv, "public void AddActionMap(InputActionMap actionMap) { }"sv, ""sv, 38, -1},
     {"UnityEngine.InputSystem.InputBindingResolver"sv, "method"sv, "ApplyParameters"sv, "private static void ApplyParameters(ReadOnlyArray<NamedValue> parameters, object instance, InputActionMap actionMap, ref InputBinding binding, string objectRegistrationName, string namesAndParameters) { }"sv, ""sv, 40, -1},
     {"UnityEngine.InputSystem.InputBindingResolver"sv, "method"sv, "AssignCompositePartIndex"sv, "private static int AssignCompositePartIndex(object composite, string name, ref int currentCompositePartCount) { }"sv, ""sv, 42, -1},
-    {"UnityEngine.InputSystem.InputBindingResolver"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 44, -1},
+    {"UnityEngine.InputSystem.InputBindingResolver"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 44, -1},
     {"UnityEngine.InputSystem.InputBindingResolver"sv, "method"sv, "get_totalActionCount"sv, "public int get_totalActionCount() { }"sv, ""sv, 46, -1},
     {"UnityEngine.InputSystem.InputBindingResolver"sv, "method"sv, "get_totalBindingCount"sv, "public int get_totalBindingCount() { }"sv, ""sv, 48, -1},
     {"UnityEngine.InputSystem.InputBindingResolver"sv, "method"sv, "get_totalControlCount"sv, "public int get_totalControlCount() { }"sv, ""sv, 50, -1},

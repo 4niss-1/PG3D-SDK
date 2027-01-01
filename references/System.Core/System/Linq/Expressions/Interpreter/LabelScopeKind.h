@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86f8feeea02f261a55a4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/Interpreter/LabelScopeKind.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Linq.Expressions.Interpreter"sv, "enum"sv, "LabelScopeKind"sv, "internal enum LabelScopeKind : int"sv, ""sv, 3, -1},
+    {"System.Linq.Expressions.Interpreter"sv, "enum"sv, "LabelScopeKind"sv, "internal enum LabelScopeKind"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.LabelScopeKind"sv, "enum_value"sv, "Statement"sv, "Statement = 0,"sv, ""sv, 5, -1},
     {"System.Linq.Expressions.Interpreter.LabelScopeKind"sv, "enum_value"sv, "Block"sv, "Block = 1,"sv, ""sv, 6, -1},
     {"System.Linq.Expressions.Interpreter.LabelScopeKind"sv, "enum_value"sv, "Switch"sv, "Switch = 2,"sv, ""sv, 7, -1},

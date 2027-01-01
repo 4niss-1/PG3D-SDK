@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AnimatorRecorderMode : int
+public enum AnimatorRecorderMode
 {
 	Offline = 0,
 	Playback = 1,

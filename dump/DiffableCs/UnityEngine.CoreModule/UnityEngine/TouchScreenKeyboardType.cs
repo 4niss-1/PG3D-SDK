@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TouchScreenKeyboardType : int
+public enum TouchScreenKeyboardType
 {
 	Default = 0,
 	ASCIICapable = 1,

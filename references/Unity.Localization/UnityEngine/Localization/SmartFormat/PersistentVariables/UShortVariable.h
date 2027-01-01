@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_9aa3765e0b1ae0f23fdf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/PersistentVariables/UShortVariable.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables"sv, "class"sv, "UShortVariable"sv, "public class UShortVariable : Variable<UInt16>"sv, "[DisplayName(\"Unsigned Short\", null)] [UxmlObject]"sv, 5, -1},
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables.UShortVariable"sv, "class"sv, "UxmlSerializedData"sv, "internal class UxmlSerializedData : UxmlSerializedData<UInt16>"sv, "[CompilerGenerated] [DisplayName(\"Unsigned Short\", null)]"sv, 9, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables"sv, "class"sv, "UShortVariable"sv, "public class UShortVariable"sv, "[DisplayName(\"Unsigned Short\", null)] [UxmlObject]"sv, 5, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables.UShortVariable"sv, "class"sv, "UxmlSerializedData"sv, "public class UxmlSerializedData"sv, "[CompilerGenerated] [DisplayName(\"Unsigned Short\", null)]"sv, 9, -1},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.UShortVariable.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "public UxmlSerializedData() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables.UShortVariable.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public virtual object CreateInstance() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables.UShortVariable.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public override object CreateInstance() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.UShortVariable.UxmlSerializedData"sv, "method"sv, "Register"sv, "public static void Register() { }"sv, "[Conditional(\"UNITY_EDITOR\")] [RegisterUxmlCache]"sv, 18, -1},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.UShortVariable"sv, "method"sv, "UShortVariable"sv, "public UShortVariable() { }"sv, ""sv, 23, -1},
 }};

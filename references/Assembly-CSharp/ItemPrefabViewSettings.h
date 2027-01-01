@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"ItemPrefabViewSettings"sv, "field"sv, "rotation"sv, "internal Vector3 rotation; //Field offset: 0x5C"sv, "[SerializeField]"sv, 8, 92},
     {"ItemPrefabViewSettings"sv, "field"sv, "scale"sv, "internal Vector3 scale; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"ItemPrefabViewSettings"sv, "method"sv, "ItemPrefabViewSettings"sv, "public ItemPrefabViewSettings() { }"sv, ""sv, 12, -1},
-    {"ItemPrefabViewSettings"sv, "method"sv, "不不丕丁丗不丙丗丂"sv, "internal void 不不丕丁丗不丙丗丂() { }"sv, ""sv, 14, -1},
+    {"ItemPrefabViewSettings"sv, "method"sv, "且不丘丝丁丟丙丁丅"sv, "internal void 且不丘丝丁丟丙丁丅() { }"sv, ""sv, 14, -1},
 }};
 }

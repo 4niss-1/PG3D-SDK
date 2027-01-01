@@ -5,25 +5,25 @@ public class GuiElement : GuiElementBase
 	[SerializeField]
 	private string _showOnScene; //Field offset: 0x30
 
-	public virtual bool 丗世丑丛下丁丑丐丌
+	public override bool 丗丛七世东丅丅不丒
 	{
 		 get { } //Length: 35
 	}
 
 	public GuiElement() { }
 
-	public virtual bool get_IsVisible() { }
+	public override bool get_IsVisible() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
-	private void 丏丄丛丄丕丕万世丂(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }
+	protected override void 一丈万丐丝业且专丅() { }
 
-	private void 丏上丝世专丂丆下丟(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }
+	private void 丁丈丗东丞丞丐三丏(丕丐不一七丗世丂且 丛丟丈且丞不且丐丝) { }
 
-	protected virtual void 且与丏丞丏与丗丈丕() { }
+	protected override void 丗专下下丌三世丝三() { }
 
-	protected virtual void 丝业丒与丗业世世丄() { }
+	private void 丛丝丈一且丘一丌专(丕丐不一七丗世丂且 丛丟丈且丞不且丐丝) { }
 
 }

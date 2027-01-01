@@ -12,13 +12,13 @@ internal sealed class ItemCoolnessView : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丁下丘丟丂丄业丛丛(ItemCoolnessEntry entry) { }
+		internal void 丈且不丙丝丏下世与(ItemCoolnessEntry entry) { }
 
 	}
 
-	internal class ItemCoolnessEntry
+	public class ItemCoolnessEntry
 	{
-		public 东三下不丆丄丏且丘 coolness; //Field offset: 0x10
+		public 丄丕丕上世丒且丝上 coolness; //Field offset: 0x10
 		public GameObject gameObject; //Field offset: 0x18
 
 		public ItemCoolnessEntry() { }
@@ -26,13 +26,13 @@ internal sealed class ItemCoolnessView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丈丏丐丗且丟丕丗
+	private sealed class 丙下且七丞一丛丏丄
 	{
-		public 一丟丙与丝丛不丈且 itemBase; //Field offset: 0x10
+		public 下丅上丐丆丁丄丒丗 itemBase; //Field offset: 0x10
 
-		public 丈丈丏丐丗且丟丕丗() { }
+		public 丙下且七丞一丛丏丄() { }
 
-		internal bool 丆丐不专不丞丆丅丝(ItemCoolnessEntry entry) { }
+		internal bool 下丒三丟丂一丙业丝(ItemCoolnessEntry entry) { }
 
 	}
 
@@ -41,10 +41,10 @@ internal sealed class ItemCoolnessView : PGBehaviour
 
 	public ItemCoolnessView() { }
 
-	internal void 丒丝专下专丐丛丛专(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }
+	internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
-	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	internal void 丆一专丝丒丗丄世一(下丅上丐丆丁丄丒丗 且丑丕丙万丝丑七丄) { }
 
 }

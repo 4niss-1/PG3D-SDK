@@ -13,40 +13,40 @@ public class AnimationTrack : TrackAsset, ILayerable
 		private int <>l__initialThreadId; //Field offset: 0x38
 		public AnimationTrack <>4__this; //Field offset: 0x40
 
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 19
+			 get { } //Length: 19
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 78
+			 get { } //Length: 78
 		}
 
 		[DebuggerHidden]
 		public <get_outputs>d__49(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
+		private IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -145,7 +145,7 @@ public class AnimationTrack : TrackAsset, ILayerable
 		 get { } //Length: 60
 	}
 
-	public internal AnimationClip infiniteClip
+	public AnimationClip infiniteClip
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 19
@@ -153,14 +153,14 @@ public class AnimationTrack : TrackAsset, ILayerable
 
 	internal bool infiniteClipApplyFootIK
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	internal LoopMode infiniteClipLoop
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 7
+		 get { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public Vector3 infiniteClipOffsetEulerAngles
@@ -195,14 +195,14 @@ public class AnimationTrack : TrackAsset, ILayerable
 
 	internal bool infiniteClipRemoveOffset
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	internal double infiniteClipTimeOffset
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 9
+		 get { } //Length: 9
+		 set { } //Length: 9
 	}
 
 	public MatchTargetFields matchTargetFields
@@ -251,7 +251,7 @@ public class AnimationTrack : TrackAsset, ILayerable
 		 set { } //Length: 7
 	}
 
-	public virtual IEnumerable<PlayableBinding> outputs
+	public override IEnumerable<PlayableBinding> outputs
 	{
 		[IteratorStateMachine(typeof(<get_outputs>d__49))]
 		 get { } //Length: 113
@@ -289,9 +289,9 @@ public class AnimationTrack : TrackAsset, ILayerable
 
 	private Playable AttachOffsetPlayable(PlayableGraph graph, Playable playable, Vector3 pos, Quaternion rot) { }
 
-	protected private virtual int CalculateItemsHash() { }
+	protected internal override int CalculateItemsHash() { }
 
-	internal virtual bool CanCompileClips() { }
+	internal override bool CanCompileClips() { }
 
 	private Playable CompileTrackPlayable(PlayableGraph graph, AnimationTrack track, GameObject go, IntervalTree<RuntimeElement> tree, AppliedOffsetMode mode) { }
 
@@ -303,13 +303,13 @@ public class AnimationTrack : TrackAsset, ILayerable
 
 	private Playable CreateInfiniteTrackPlayable(PlayableGraph graph, GameObject go, IntervalTree<RuntimeElement> tree, AppliedOffsetMode mode) { }
 
-	internal virtual Playable CreateMixerPlayableGraph(PlayableGraph graph, GameObject go, IntervalTree<RuntimeElement> tree) { }
+	internal override Playable CreateMixerPlayableGraph(PlayableGraph graph, GameObject go, IntervalTree<RuntimeElement> tree) { }
 
 	public TimelineClip CreateRecordableClip(string animClipName) { }
 
 	private static Transform FindInHierarchyBreadthFirst(Transform t, string name) { }
 
-	public virtual void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
+	public override void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
 
 	public bool get_applyAvatarMask() { }
 
@@ -354,7 +354,7 @@ public class AnimationTrack : TrackAsset, ILayerable
 	public ClipExtrapolation get_openClipPreExtrapolation() { }
 
 	[IteratorStateMachine(typeof(<get_outputs>d__49))]
-	public virtual IEnumerable<PlayableBinding> get_outputs() { }
+	public override IEnumerable<PlayableBinding> get_outputs() { }
 
 	public Vector3 get_position() { }
 
@@ -368,21 +368,21 @@ public class AnimationTrack : TrackAsset, ILayerable
 
 	private int GetDefaultBlendCount() { }
 
-	internal virtual void GetEvaluationTime(out double outStart, out double outDuration) { }
+	internal override void GetEvaluationTime(out double outStart, out double outDuration) { }
 
 	private Transform GetGenericRootNode(GameObject gameObject) { }
 
 	private AppliedOffsetMode GetOffsetMode(GameObject go, bool animatesRootTransform) { }
 
-	internal virtual void GetSequenceTime(out double outStart, out double outDuration) { }
+	internal override void GetSequenceTime(out double outStart, out double outDuration) { }
 
 	private bool HasController(GameObject gameObject) { }
 
 	private bool IsRootTransformDisabledByMask(GameObject gameObject, Transform genericRootNode) { }
 
-	protected virtual void OnCreateClip(TimelineClip clip) { }
+	protected override void OnCreateClip(TimelineClip clip) { }
 
-	internal virtual void OnUpgradeFromVersion(int oldVersion) { }
+	internal override void OnUpgradeFromVersion(int oldVersion) { }
 
 	private bool RequiresMotionXPlayable(AppliedOffsetMode mode, GameObject gameObject) { }
 
@@ -435,7 +435,7 @@ public class AnimationTrack : TrackAsset, ILayerable
 
 	public void set_trackOffset(TrackOffset value) { }
 
-	private override Playable UnityEngine.Timeline.ILayerable.CreateLayerMixer(PlayableGraph graph, GameObject go, int inputCount) { }
+	private Playable UnityEngine.Timeline.ILayerable.CreateLayerMixer(PlayableGraph graph, GameObject go, int inputCount) { }
 
 	internal void UpdateClipOffsets() { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b1021d47d5f906e2c88b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextRenderingModule/UnityEngine/HorizontalWrapMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "HorizontalWrapMode"sv, "public enum HorizontalWrapMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "HorizontalWrapMode"sv, "public enum HorizontalWrapMode"sv, ""sv, 3, -1},
     {"UnityEngine.HorizontalWrapMode"sv, "enum_value"sv, "Wrap"sv, "Wrap = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.HorizontalWrapMode"sv, "enum_value"sv, "Overflow"sv, "Overflow = 1,"sv, ""sv, 6, -1},
 }};

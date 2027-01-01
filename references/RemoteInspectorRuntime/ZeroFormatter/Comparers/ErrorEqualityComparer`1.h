@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_5995a65ed880e276f494 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Comparers/ErrorEqualityComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"ZeroFormatter.Comparers"sv, "class"sv, "ErrorEqualityComparer"sv, "internal class ErrorEqualityComparer : IEqualityComparer<T>, IErrorEqualityComparer"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Comparers.ErrorEqualityComparer"sv, "field"sv, "exception"sv, "private readonly Exception exception; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.Comparers.ErrorEqualityComparer"sv, "method"sv, "ErrorEqualityComparer`1"sv, "public ErrorEqualityComparer`1() { }"sv, ""sv, 7, -1},
-    {"ZeroFormatter.Comparers.ErrorEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(T x, T y) { }"sv, ""sv, 9, -1},
-    {"ZeroFormatter.Comparers.ErrorEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(T obj) { }"sv, ""sv, 11, -1},
+    {"ZeroFormatter.Comparers"sv, "class"sv, "ErrorEqualityComparer`1"sv, "internal class ErrorEqualityComparer`1 : IEqualityComparer<T>, IErrorEqualityComparer"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Comparers.ErrorEqualityComparer`1"sv, "field"sv, "exception"sv, "private readonly Exception exception; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Comparers.ErrorEqualityComparer`1"sv, "method"sv, "ErrorEqualityComparer`1"sv, "public ErrorEqualityComparer`1() { }"sv, ""sv, 7, -1},
+    {"ZeroFormatter.Comparers.ErrorEqualityComparer`1"sv, "method"sv, "Equals"sv, "public bool Equals(T x, T y) { }"sv, ""sv, 9, -1},
+    {"ZeroFormatter.Comparers.ErrorEqualityComparer`1"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(T obj) { }"sv, ""sv, 11, -1},
 }};
 }

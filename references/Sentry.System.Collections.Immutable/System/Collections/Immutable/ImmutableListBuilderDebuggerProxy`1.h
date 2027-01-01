@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_5fa675e31b510eebcdc8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/ImmutableListBuilderDebuggerProxy`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System.Collections.Immutable"sv, "class"sv, "ImmutableListBuilderDebuggerProxy"sv, "internal class ImmutableListBuilderDebuggerProxy"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
+    {"System.Collections.Immutable"sv, "class"sv, "ImmutableListBuilderDebuggerProxy`1"sv, "internal class ImmutableListBuilderDebuggerProxy`1"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
 }};
 }

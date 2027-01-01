@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_78b2146bd7598b161655 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/EasingMode.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "EasingMode"sv, "public enum EasingMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "EasingMode"sv, "public enum EasingMode"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.EasingMode"sv, "enum_value"sv, "Ease"sv, "Ease = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.EasingMode"sv, "enum_value"sv, "EaseIn"sv, "EaseIn = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.EasingMode"sv, "enum_value"sv, "EaseOut"sv, "EaseOut = 2,"sv, ""sv, 7, -1},

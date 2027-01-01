@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c4658d8046e6e712fafa {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/ThreadPriority.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Threading"sv, "enum"sv, "ThreadPriority"sv, "public enum ThreadPriority : int"sv, ""sv, 3, -1},
+    {"System.Threading"sv, "enum"sv, "ThreadPriority"sv, "public enum ThreadPriority"sv, ""sv, 3, -1},
     {"System.Threading.ThreadPriority"sv, "enum_value"sv, "Lowest"sv, "Lowest = 0,"sv, ""sv, 5, -1},
     {"System.Threading.ThreadPriority"sv, "enum_value"sv, "BelowNormal"sv, "BelowNormal = 1,"sv, ""sv, 6, -1},
     {"System.Threading.ThreadPriority"sv, "enum_value"sv, "Normal"sv, "Normal = 2,"sv, ""sv, 7, -1},

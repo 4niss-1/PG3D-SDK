@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.NullConsoleDriver"sv, "field"sv, "EmptyConsoleKeyInfo"sv, "private static readonly ConsoleKeyInfo EmptyConsoleKeyInfo; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.NullConsoleDriver"sv, "method"sv, "NullConsoleDriver"sv, "private static NullConsoleDriver() { }"sv, ""sv, 7, -1},
     {"System.NullConsoleDriver"sv, "method"sv, "NullConsoleDriver"sv, "public NullConsoleDriver() { }"sv, ""sv, 9, -1},
-    {"System.NullConsoleDriver"sv, "method"sv, "ReadKey"sv, "public override ConsoleKeyInfo ReadKey(bool intercept) { }"sv, ""sv, 11, -1},
+    {"System.NullConsoleDriver"sv, "method"sv, "ReadKey"sv, "public ConsoleKeyInfo ReadKey(bool intercept) { }"sv, ""sv, 11, -1},
 }};
 }

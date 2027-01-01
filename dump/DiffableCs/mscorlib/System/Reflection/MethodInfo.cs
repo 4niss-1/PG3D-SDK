@@ -3,51 +3,51 @@ namespace System.Reflection;
 public abstract class MethodInfo : MethodBase
 {
 
-	internal override int GenericParameterCount
+	internal virtual int GenericParameterCount
 	{
-		internal get { } //Length: 41
+		 get { } //Length: 41
 	}
 
-	public virtual MemberTypes MemberType
+	public override MemberTypes MemberType
 	{
 		 get { } //Length: 6
 	}
 
-	public override ParameterInfo ReturnParameter
+	public virtual ParameterInfo ReturnParameter
 	{
 		 get { } //Length: 39
 	}
 
-	public override Type ReturnType
+	public virtual Type ReturnType
 	{
 		 get { } //Length: 39
 	}
 
 	protected MethodInfo() { }
 
-	public override Delegate CreateDelegate(Type delegateType) { }
+	public virtual Delegate CreateDelegate(Type delegateType) { }
 
-	public override Delegate CreateDelegate(Type delegateType, object target) { }
+	public virtual Delegate CreateDelegate(Type delegateType, object target) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	internal override int get_GenericParameterCount() { }
+	internal virtual int get_GenericParameterCount() { }
 
-	public virtual MemberTypes get_MemberType() { }
+	public override MemberTypes get_MemberType() { }
 
-	public override ParameterInfo get_ReturnParameter() { }
+	public virtual ParameterInfo get_ReturnParameter() { }
 
-	public override Type get_ReturnType() { }
+	public virtual Type get_ReturnType() { }
 
 	public abstract MethodInfo GetBaseDefinition() { }
 
-	public virtual Type[] GetGenericArguments() { }
+	public override Type[] GetGenericArguments() { }
 
-	public override MethodInfo GetGenericMethodDefinition() { }
+	public virtual MethodInfo GetGenericMethodDefinition() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override MethodInfo MakeGenericMethod(Type[] typeArguments) { }
+	public virtual MethodInfo MakeGenericMethod(Type[] typeArguments) { }
 
 	public static bool op_Equality(MethodInfo left, MethodInfo right) { }
 

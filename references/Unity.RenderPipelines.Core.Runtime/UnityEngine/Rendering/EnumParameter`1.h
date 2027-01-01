@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8528975cb124589862a3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/EnumParameter`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "EnumParameter"sv, "public sealed class EnumParameter : VolumeParameter<T>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
-    {"UnityEngine.Rendering.EnumParameter"sv, "method"sv, "EnumParameter`1"sv, "public EnumParameter`1(T value, bool overrideState = false) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "EnumParameter`1"sv, "public sealed class EnumParameter`1"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering.EnumParameter`1"sv, "method"sv, "EnumParameter`1"sv, "public EnumParameter`1(T value, bool overrideState = false) { }"sv, ""sv, 7, -1},
 }};
 }

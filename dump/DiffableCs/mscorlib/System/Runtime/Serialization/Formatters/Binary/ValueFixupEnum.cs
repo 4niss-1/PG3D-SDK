@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum ValueFixupEnum : int
+internal enum ValueFixupEnum
 {
 	Empty = 0,
 	Array = 1,

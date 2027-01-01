@@ -6,10 +6,10 @@ public sealed class SentryRequest : ISentryJsonSerializable
 {
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, String> <InternalEnv>k__BackingField; //Field offset: 0x10
+	private Dictionary<string, string> <InternalEnv>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, String> <InternalOther>k__BackingField; //Field offset: 0x18
+	private Dictionary<string, string> <InternalOther>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private RedactedHeaders <InternalHeaders>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
@@ -50,24 +50,24 @@ public sealed class SentryRequest : ISentryJsonSerializable
 	}
 
 	[Nullable(1)]
-	public IDictionary<String, String> Env
+	public IDictionary<string, string> Env
 	{
 		[NullableContext(1)]
 		 get { } //Length: 123
 	}
 
 	[Nullable(1)]
-	public IDictionary<String, String> Headers
+	public IDictionary<string, string> Headers
 	{
 		[NullableContext(1)]
 		 get { } //Length: 106
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	internal Dictionary<String, String> InternalEnv
+	internal Dictionary<string, string> InternalEnv
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -75,16 +75,16 @@ public sealed class SentryRequest : ISentryJsonSerializable
 	internal RedactedHeaders InternalHeaders
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	internal Dictionary<String, String> InternalOther
+	internal Dictionary<string, string> InternalOther
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -98,7 +98,7 @@ public sealed class SentryRequest : ISentryJsonSerializable
 	}
 
 	[Nullable(1)]
-	public IDictionary<String, String> Other
+	public IDictionary<string, string> Other
 	{
 		[NullableContext(1)]
 		 get { } //Length: 123
@@ -137,25 +137,25 @@ public sealed class SentryRequest : ISentryJsonSerializable
 	public object get_Data() { }
 
 	[NullableContext(1)]
-	public IDictionary<String, String> get_Env() { }
+	public IDictionary<string, string> get_Env() { }
 
 	[NullableContext(1)]
-	public IDictionary<String, String> get_Headers() { }
+	public IDictionary<string, string> get_Headers() { }
 
 	[CompilerGenerated]
-	internal Dictionary<String, String> get_InternalEnv() { }
+	internal Dictionary<string, string> get_InternalEnv() { }
 
 	[CompilerGenerated]
 	internal RedactedHeaders get_InternalHeaders() { }
 
 	[CompilerGenerated]
-	internal Dictionary<String, String> get_InternalOther() { }
+	internal Dictionary<string, string> get_InternalOther() { }
 
 	[CompilerGenerated]
 	public string get_Method() { }
 
 	[NullableContext(1)]
-	public IDictionary<String, String> get_Other() { }
+	public IDictionary<string, string> get_Other() { }
 
 	[CompilerGenerated]
 	public string get_QueryString() { }
@@ -173,13 +173,13 @@ public sealed class SentryRequest : ISentryJsonSerializable
 	public void set_Data(object value) { }
 
 	[CompilerGenerated]
-	private void set_InternalEnv(Dictionary<String, String> value) { }
+	private void set_InternalEnv(Dictionary<string, string> value) { }
 
 	[CompilerGenerated]
 	private void set_InternalHeaders(RedactedHeaders value) { }
 
 	[CompilerGenerated]
-	private void set_InternalOther(Dictionary<String, String> value) { }
+	private void set_InternalOther(Dictionary<string, string> value) { }
 
 	[CompilerGenerated]
 	public void set_Method(string value) { }
@@ -191,6 +191,6 @@ public sealed class SentryRequest : ISentryJsonSerializable
 	public void set_Url(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

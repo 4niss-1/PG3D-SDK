@@ -99,7 +99,7 @@ internal class LuaBase
 
 	protected static string LuaLCheckStringStr(LuaState L, int p) { }
 
-	protected static int LuaLError(LuaState luaState, string message, Object[] args) { }
+	protected static int LuaLError(LuaState luaState, string message, object[] args) { }
 
 	protected static int LuaLOptInt(LuaState L, int pos, int def) { }
 
@@ -135,7 +135,7 @@ internal class LuaBase
 
 	protected static int memcmp(CharPtr ptr1, CharPtr ptr2, uint size) { }
 
-	public static void sprintf(CharPtr buffer, CharPtr str, Object[] argv) { }
+	public static void sprintf(CharPtr buffer, CharPtr str, object[] argv) { }
 
 	protected static CharPtr strchr(CharPtr str, char c) { }
 

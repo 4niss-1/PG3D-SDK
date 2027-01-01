@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class KeyDownEvent : KeyboardEventBase<KeyDownEvent>
+public class KeyDownEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -20,7 +20,7 @@ public class KeyDownEvent : KeyboardEventBase<KeyDownEvent>
 
 	public KeyDownEvent() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
 	private void SendEquivalentNavigationEventIfAny(IPanel panel) { }
 

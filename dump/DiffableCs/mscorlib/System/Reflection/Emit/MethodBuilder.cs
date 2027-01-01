@@ -3,53 +3,53 @@ namespace System.Reflection.Emit;
 public sealed class MethodBuilder : MethodInfo
 {
 
-	public virtual MethodAttributes Attributes
+	public override MethodAttributes Attributes
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual RuntimeMethodHandle MethodHandle
+	public override RuntimeMethodHandle MethodHandle
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual MethodAttributes get_Attributes() { }
+	public override MethodAttributes get_Attributes() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
-	public virtual RuntimeMethodHandle get_MethodHandle() { }
+	public override RuntimeMethodHandle get_MethodHandle() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
-	public virtual MethodInfo GetBaseDefinition() { }
+	public override MethodInfo GetBaseDefinition() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual MethodImplAttributes GetMethodImplementationFlags() { }
+	public override MethodImplAttributes GetMethodImplementationFlags() { }
 
-	public virtual ParameterInfo[] GetParameters() { }
+	public override ParameterInfo[] GetParameters() { }
 
-	public virtual object Invoke(object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture) { }
+	public override object Invoke(object obj, BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
 }

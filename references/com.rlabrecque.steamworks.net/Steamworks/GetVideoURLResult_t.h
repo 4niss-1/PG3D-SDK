@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Steamworks.GetVideoURLResult_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.GetVideoURLResult_t"sv, "field"sv, "m_eResult"sv, "public EResult m_eResult; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.GetVideoURLResult_t"sv, "field"sv, "m_unVideoAppID"sv, "public AppId_t m_unVideoAppID; //Field offset: 0x4"sv, ""sv, 8, 4},
-    {"Steamworks.GetVideoURLResult_t"sv, "field"sv, "m_rgchURL_"sv, "private Byte[] m_rgchURL_; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"Steamworks.GetVideoURLResult_t"sv, "field"sv, "m_rgchURL_"sv, "private byte[] m_rgchURL_; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Steamworks.GetVideoURLResult_t"sv, "property"sv, "m_rgchURL"sv, "public string m_rgchURL"sv, ""sv, 11, -1},
     {"Steamworks.GetVideoURLResult_t.m_rgchURL"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 13, -1},
     {"Steamworks.GetVideoURLResult_t.m_rgchURL"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 14, -1},

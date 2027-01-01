@@ -12,7 +12,7 @@ public class PhysicsRaycaster : BaseRaycaster
 
 		public RaycastHitComparer() { }
 
-		public override int Compare(RaycastHit x, RaycastHit y) { }
+		public int Compare(RaycastHit x, RaycastHit y) { }
 
 	}
 
@@ -25,12 +25,12 @@ public class PhysicsRaycaster : BaseRaycaster
 	protected int m_LastMaxRayIntersections; //Field offset: 0x38
 	private RaycastHit[] m_Hits; //Field offset: 0x40
 
-	public override int depth
+	public virtual int depth
 	{
 		 get { } //Length: 177
 	}
 
-	public virtual Camera eventCamera
+	public override Camera eventCamera
 	{
 		 get { } //Length: 200
 	}
@@ -56,9 +56,9 @@ public class PhysicsRaycaster : BaseRaycaster
 
 	protected bool ComputeRayAndDistance(PointerEventData eventData, ref Ray ray, ref int eventDisplayIndex, ref float distanceToClipPlane) { }
 
-	public override int get_depth() { }
+	public virtual int get_depth() { }
 
-	public virtual Camera get_eventCamera() { }
+	public override Camera get_eventCamera() { }
 
 	public LayerMask get_eventMask() { }
 
@@ -66,7 +66,7 @@ public class PhysicsRaycaster : BaseRaycaster
 
 	public int get_maxRayIntersections() { }
 
-	public virtual void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
+	public override void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
 
 	public void set_eventMask(LayerMask value) { }
 

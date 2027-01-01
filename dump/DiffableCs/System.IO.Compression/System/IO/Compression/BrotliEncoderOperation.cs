@@ -1,6 +1,6 @@
 namespace System.IO.Compression;
 
-internal enum BrotliEncoderOperation : int
+internal enum BrotliEncoderOperation
 {
 	Process = 0,
 	Flush = 1,

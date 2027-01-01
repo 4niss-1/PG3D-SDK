@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "field"sv, "<>1__state"sv, "public int <>1__state; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "field"sv, "<>t__builder"sv, "public AsyncTaskMethodBuilder<SerializableProjectConfiguration> <>t__builder; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "field"sv, "<>4__this"sv, "public StreamingAssetsConfigurationLoader <>4__this; //Field offset: 0x20"sv, ""sv, 10, 32},
-    {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "field"sv, "<>u__1"sv, "private TaskAwaiter<String> <>u__1; //Field offset: 0x28"sv, ""sv, 11, 40},
-    {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "method"sv, "MoveNext"sv, "private override void MoveNext() { }"sv, ""sv, 13, -1},
-    {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "method"sv, "SetStateMachine"sv, "private override void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 16, -1},
+    {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "field"sv, "<>u__1"sv, "private TaskAwaiter<string> <>u__1; //Field offset: 0x28"sv, ""sv, 11, 40},
+    {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "method"sv, "MoveNext"sv, "private void MoveNext() { }"sv, ""sv, 13, -1},
+    {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader.<GetConfigAsync>d__2"sv, "method"sv, "SetStateMachine"sv, "private void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 16, -1},
     {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader"sv, "field"sv, "m_Serializer"sv, "private readonly IJsonSerializer m_Serializer; //Field offset: 0x10"sv, ""sv, 20, 16},
     {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader"sv, "method"sv, "StreamingAssetsConfigurationLoader"sv, "public StreamingAssetsConfigurationLoader(IJsonSerializer serializer) { }"sv, ""sv, 22, -1},
-    {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader"sv, "method"sv, "GetConfigAsync"sv, "public override Task<SerializableProjectConfiguration> GetConfigAsync() { }"sv, "[AsyncStateMachine(typeof(<GetConfigAsync>d__2))]"sv, 25, -1},
+    {"Unity.Services.Core.Configuration.StreamingAssetsConfigurationLoader"sv, "method"sv, "GetConfigAsync"sv, "public Task<SerializableProjectConfiguration> GetConfigAsync() { }"sv, "[AsyncStateMachine(typeof(<GetConfigAsync>d__2))]"sv, 25, -1},
 }};
 }

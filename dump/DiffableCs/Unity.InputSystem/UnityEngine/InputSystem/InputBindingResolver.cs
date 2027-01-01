@@ -41,7 +41,7 @@ internal struct InputBindingResolver : IDisposable
 
 	private static int AssignCompositePartIndex(object composite, string name, ref int currentCompositePartCount) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public int get_totalActionCount() { }
 

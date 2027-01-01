@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.AdaptivePerformance"sv, "class"sv, "Holder"sv, "public static class Holder"sv, ""sv, 3, -1},
     {"UnityEngine.AdaptivePerformance.Holder"sv, "field"sv, "m_Instance"sv, "private static IAdaptivePerformance m_Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.AdaptivePerformance.Holder"sv, "field"sv, "LifecycleEventHandler"sv, "private static LifecycleEventHandler LifecycleEventHandler; //Field offset: 0x8"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 8, 8},
-    {"UnityEngine.AdaptivePerformance.Holder"sv, "property"sv, "Instance"sv, "public internal static IAdaptivePerformance Instance"sv, ""sv, 10, -1},
+    {"UnityEngine.AdaptivePerformance.Holder"sv, "property"sv, "Instance"sv, "public static IAdaptivePerformance Instance"sv, ""sv, 10, -1},
     {"UnityEngine.AdaptivePerformance.Holder.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, ""sv, 12, -1},
     {"UnityEngine.AdaptivePerformance.Holder.Instance"sv, "accessor"sv, "set"sv, "internal set { } //Length: 145"sv, ""sv, 13, -1},
     {"UnityEngine.AdaptivePerformance.Holder"sv, "method"sv, "get_Instance"sv, "public static IAdaptivePerformance get_Instance() { }"sv, ""sv, 16, -1},

@@ -12,16 +12,16 @@ internal sealed class SlowdownInRadius : PGBehaviour
 	private Player_move_c _ownerPlayerMoveC; //Field offset: 0x60
 	[SerializeField]
 	private bool activated; //Field offset: 0x68
-	private Dictionary<专东与丐丛丈丌丏丙, Single> 丐丐世与上七丈七下; //Field offset: 0x70
+	private Dictionary<丙丁丒丆万丕丝丕丞, float> 丏丛三东东丆丐一不; //Field offset: 0x70
 
 	public SlowdownInRadius() { }
 
-	public void ActivateEffect(Player_move_c 业不丈丒丏上丌丏业) { }
+	public void ActivateEffect(Player_move_c 丛丆丙丅丅丈丅三不) { }
 
 	private void OnDisable() { }
 
 	private void Update() { }
 
-	private void 丈丗且专一专业丑丌() { }
+	private void 丆丙丗丟丄丑丄上丙() { }
 
 }

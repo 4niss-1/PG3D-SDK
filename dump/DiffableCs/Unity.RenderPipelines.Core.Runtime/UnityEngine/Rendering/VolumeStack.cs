@@ -9,7 +9,7 @@ public sealed class VolumeStack : IDisposable
 	[CompilerGenerated]
 	private bool <isValid>k__BackingField; //Field offset: 0x22
 
-	public private bool isValid
+	public bool isValid
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -21,7 +21,7 @@ public sealed class VolumeStack : IDisposable
 
 	internal void Clear() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	public bool get_isValid() { }

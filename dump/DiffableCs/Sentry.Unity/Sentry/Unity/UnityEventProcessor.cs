@@ -19,9 +19,9 @@ internal class UnityEventProcessor : ISentryEventProcessor, ISentryTransactionPr
 
 	private void PopulateUnity(Unity unity) { }
 
-	public override SentryTransaction Process(SentryTransaction transaction) { }
+	public SentryTransaction Process(SentryTransaction transaction) { }
 
-	public override SentryEvent Process(SentryEvent event) { }
+	public SentryEvent Process(SentryEvent event) { }
 
 	private void SetEventContext(IEventLike sentryEvent) { }
 

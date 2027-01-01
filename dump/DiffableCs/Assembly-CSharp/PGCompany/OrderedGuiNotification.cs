@@ -2,32 +2,32 @@ namespace PGCompany;
 
 internal sealed class OrderedGuiNotification : PGBehaviour
 {
-	public struct Settings
+	internal struct Settings
 	{
 		[SerializeField]
 		internal GameObject Container; //Field offset: 0x0
 		[SerializeField]
 		internal UILabel Labels; //Field offset: 0x8
 		[SerializeField]
-		internal 下丈丏与丁丁与丒丗 Type; //Field offset: 0x10
+		internal 专丏丙七丞七丝东丅 Type; //Field offset: 0x10
 		[SerializeField]
 		internal string StrParam1; //Field offset: 0x18
 
 	}
 
 	[CompilerGenerated]
-	private static Action<Settings> 上一丅丐丂且丛丑丑; //Field offset: 0x0
+	private static Action<Settings> 丆下与丝丂丕丞七丆; //Field offset: 0x0
 	[SerializeField]
 	private List<Settings> _settings; //Field offset: 0x50
 	[NotNull]
-	private readonly Dictionary<下丈丏与丁丁与丒丗, 丟三丂业与业东丁丟> 丒上丐丛丐丁丗丝不; //Field offset: 0x58
+	private readonly Dictionary<专丏丙七丞七丝东丅, 万丆丂丆丙一世丆世> 丛丒丐丟丞与丙丏丕; //Field offset: 0x58
 
-	internal static event Action<Settings> 上一丅丐丂且丛丑丑
+	internal static event Action<Settings> 丆下与丝丂丕丞七丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
 	public OrderedGuiNotification() { }
@@ -38,22 +38,22 @@ internal sealed class OrderedGuiNotification : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丂七丌万与与世专丂(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
+	private void 丅丞与业世七丂万丂(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }
+
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal static void 下丟丕丄丛丁丄与万(Action<Settings> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 万东丟上丗丟丞丘丏(Action<Settings> 丁丗世下七丒丑丏丒) { }
 
-	private void 丌丐丗且丞丅丄业丘(下丈丏与丁丁与丒丗 与一丙丟丒丑丁一丞) { }
+	private void 三且丒不东下丒丄丌(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }
 
-	private void 丑丆丏丟东东丄丅一() { }
-
-	private void 丒丝专下专丐丛丛专() { }
+	private void 不一七上丕丞不丌万() { }
 
 	[CompilerGenerated]
-	internal static void 世丘丐专丛一下东东(Action<Settings> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丑丛下上与丝丑丟丒(Action<Settings> 丁丗世下七丒丑丏丒) { }
 
-	private void 丘丅业丅不丑丟丗丟(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
+	private void 丒业丕丄丅不且东丅(专丏丙七丞七丝东丅 丗专丄丌丝丙不丞丅) { }
 
-	private void 东丐一且丛丁丌上丅() { }
+	private void 丗丆丕丒业万丒专丛() { }
 
 }

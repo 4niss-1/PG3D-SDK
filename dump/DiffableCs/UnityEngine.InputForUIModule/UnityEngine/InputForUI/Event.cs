@@ -3,7 +3,7 @@ namespace UnityEngine.InputForUI;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal struct Event : IEventProperties
 {
-	private interface IMapFn
+	private interface IMapFn`1
 	{
 
 		public TOutputType Map(ref TEventType ev) { }
@@ -13,25 +13,25 @@ internal struct Event : IEventProperties
 	private struct MapAsEventModifiers : IMapFn<EventModifiers>
 	{
 
-		public override EventModifiers Map(ref TEventType ev) { }
+		public EventModifiers Map(ref TEventType ev) { }
 
 	}
 
 	private struct MapAsEventSource : IMapFn<EventSource>
 	{
 
-		public override EventSource Map(ref TEventType ev) { }
+		public EventSource Map(ref TEventType ev) { }
 
 	}
 
 	private struct MapAsObject : IMapFn<IEventProperties>
 	{
 
-		public override IEventProperties Map(ref TEventType ev) { }
+		public IEventProperties Map(ref TEventType ev) { }
 
 	}
 
-	internal enum Type : int
+	public enum Type
 	{
 		Invalid = 0,
 		KeyEvent = 1,
@@ -73,7 +73,7 @@ internal struct Event : IEventProperties
 
 	private IEventProperties asObject
 	{
-		private get { } //Length: 90
+		 get { } //Length: 90
 	}
 
 	public PointerEvent asPointerEvent
@@ -86,12 +86,12 @@ internal struct Event : IEventProperties
 		 get { } //Length: 120
 	}
 
-	public override EventModifiers eventModifiers
+	public EventModifiers eventModifiers
 	{
 		 get { } //Length: 90
 	}
 
-	public override EventSource eventSource
+	public EventSource eventSource
 	{
 		 get { } //Length: 90
 	}
@@ -133,9 +133,9 @@ internal struct Event : IEventProperties
 
 	public TextInputEvent get_asTextInputEvent() { }
 
-	public override EventModifiers get_eventModifiers() { }
+	public EventModifiers get_eventModifiers() { }
 
-	public override EventSource get_eventSource() { }
+	public EventSource get_eventSource() { }
 
 	public Type get_type() { }
 
@@ -143,6 +143,6 @@ internal struct Event : IEventProperties
 
 	private TOutputType Map(TMapType fn) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

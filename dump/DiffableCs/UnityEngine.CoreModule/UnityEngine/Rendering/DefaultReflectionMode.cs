@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum DefaultReflectionMode : int
+public enum DefaultReflectionMode
 {
 	Skybox = 0,
 	Custom = 1,

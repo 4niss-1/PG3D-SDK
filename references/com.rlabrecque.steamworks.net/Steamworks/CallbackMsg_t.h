@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Steamworks"sv, "struct"sv, "CallbackMsg_t"sv, "public struct CallbackMsg_t"sv, ""sv, 3, -1},
     {"Steamworks.CallbackMsg_t"sv, "field"sv, "m_hSteamUser"sv, "public int m_hSteamUser; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Steamworks.CallbackMsg_t"sv, "field"sv, "m_iCallback"sv, "public int m_iCallback; //Field offset: 0x4"sv, ""sv, 6, 4},
-    {"Steamworks.CallbackMsg_t"sv, "field"sv, "m_pubParam"sv, "public IntPtr m_pubParam; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"Steamworks.CallbackMsg_t"sv, "field"sv, "m_pubParam"sv, "public nint m_pubParam; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"Steamworks.CallbackMsg_t"sv, "field"sv, "m_cubParam"sv, "public int m_cubParam; //Field offset: 0x10"sv, ""sv, 8, 16},
 }};
 }

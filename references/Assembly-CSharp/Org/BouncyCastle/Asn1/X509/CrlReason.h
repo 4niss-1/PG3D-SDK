@@ -19,10 +19,10 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "field"sv, "RemoveFromCrl"sv, "public const int RemoveFromCrl; //Field offset: 0x0"sv, ""sv, 12, 0},
     {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "field"sv, "PrivilegeWithdrawn"sv, "public const int PrivilegeWithdrawn; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "field"sv, "AACompromise"sv, "public const int AACompromise; //Field offset: 0x0"sv, ""sv, 14, 0},
-    {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "field"sv, "ReasonString"sv, "private static readonly String[] ReasonString; //Field offset: 0x0"sv, ""sv, 15, 0},
+    {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "field"sv, "ReasonString"sv, "private static readonly string[] ReasonString; //Field offset: 0x0"sv, ""sv, 15, 0},
     {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "method"sv, "CrlReason"sv, "private static CrlReason() { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "method"sv, "CrlReason"sv, "public CrlReason(int reason) { }"sv, ""sv, 19, -1},
     {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "method"sv, "CrlReason"sv, "public CrlReason(DerEnumerated reason) { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Asn1.X509.CrlReason"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 23, -1},
 }};
 }

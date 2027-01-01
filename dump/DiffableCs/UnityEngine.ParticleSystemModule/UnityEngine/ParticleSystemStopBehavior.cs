@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemStopBehavior : int
+public enum ParticleSystemStopBehavior
 {
 	StopEmittingAndClear = 0,
 	StopEmitting = 1,

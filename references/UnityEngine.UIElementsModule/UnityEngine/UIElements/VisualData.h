@@ -26,11 +26,11 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.UIElements.VisualData"sv, "field"sv, "filter"sv, "public List<FilterFunction> filter; //Field offset: 0xC8"sv, ""sv, 19, 200},
     {"UnityEngine.UIElements.VisualData"sv, "field"sv, "opacity"sv, "public float opacity; //Field offset: 0xD0"sv, ""sv, 20, 208},
     {"UnityEngine.UIElements.VisualData"sv, "field"sv, "overflow"sv, "public OverflowInternal overflow; //Field offset: 0xD4"sv, ""sv, 21, 212},
-    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "Copy"sv, "public override VisualData Copy() { }"sv, ""sv, 23, -1},
-    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(ref VisualData other) { }"sv, ""sv, 25, -1},
-    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "Equals"sv, "public override bool Equals(VisualData other) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 29, -1},
-    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 31, -1},
+    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "Copy"sv, "public VisualData Copy() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ref VisualData other) { }"sv, ""sv, 25, -1},
+    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "Equals"sv, "public bool Equals(VisualData other) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.UIElements.VisualData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 31, -1},
     {"UnityEngine.UIElements.VisualData"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(VisualData lhs, VisualData rhs) { }"sv, ""sv, 33, -1},
 }};
 }

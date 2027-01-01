@@ -39,7 +39,7 @@ public class XmlSchemaSimpleTypeRestriction : XmlSchemaSimpleTypeContent
 
 	public XmlSchemaSimpleTypeRestriction() { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	public XmlSchemaSimpleType get_BaseType() { }
 

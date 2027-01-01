@@ -1,6 +1,6 @@
 namespace PuppeteerSharp;
 
-internal enum ScreenshotType : int
+internal enum ScreenshotType
 {
 	Jpeg = 0,
 	Png = 1,

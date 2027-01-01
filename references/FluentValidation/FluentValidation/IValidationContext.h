@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"FluentValidation.IValidationContext.IsChildContext"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"FluentValidation.IValidationContext"sv, "property"sv, "PropertyChain"sv, "public PropertyChain PropertyChain"sv, ""sv, 11, -1},
     {"FluentValidation.IValidationContext.PropertyChain"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
-    {"FluentValidation.IValidationContext"sv, "property"sv, "RootContextData"sv, "public IDictionary<String, Object> RootContextData"sv, ""sv, 16, -1},
+    {"FluentValidation.IValidationContext"sv, "property"sv, "RootContextData"sv, "public IDictionary<string, object> RootContextData"sv, ""sv, 16, -1},
     {"FluentValidation.IValidationContext.RootContextData"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 18, -1},
     {"FluentValidation.IValidationContext"sv, "property"sv, "Selector"sv, "public IValidatorSelector Selector"sv, ""sv, 21, -1},
     {"FluentValidation.IValidationContext.Selector"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 23, -1},
     {"FluentValidation.IValidationContext"sv, "method"sv, "get_IsChildContext"sv, "public bool get_IsChildContext() { }"sv, ""sv, 26, -1},
     {"FluentValidation.IValidationContext"sv, "method"sv, "get_PropertyChain"sv, "public PropertyChain get_PropertyChain() { }"sv, ""sv, 28, -1},
-    {"FluentValidation.IValidationContext"sv, "method"sv, "get_RootContextData"sv, "public IDictionary<String, Object> get_RootContextData() { }"sv, ""sv, 30, -1},
+    {"FluentValidation.IValidationContext"sv, "method"sv, "get_RootContextData"sv, "public IDictionary<string, object> get_RootContextData() { }"sv, ""sv, 30, -1},
     {"FluentValidation.IValidationContext"sv, "method"sv, "get_Selector"sv, "public IValidatorSelector get_Selector() { }"sv, ""sv, 32, -1},
 }};
 }

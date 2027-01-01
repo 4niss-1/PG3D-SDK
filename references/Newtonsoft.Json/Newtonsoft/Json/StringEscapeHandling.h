@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_42a249a54d05b2c655fd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/StringEscapeHandling.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "StringEscapeHandling"sv, "public enum StringEscapeHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "StringEscapeHandling"sv, "public enum StringEscapeHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.StringEscapeHandling"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.StringEscapeHandling"sv, "enum_value"sv, "EscapeNonAscii"sv, "EscapeNonAscii = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.StringEscapeHandling"sv, "enum_value"sv, "EscapeHtml"sv, "EscapeHtml = 2,"sv, ""sv, 7, -1},

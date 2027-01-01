@@ -5,7 +5,7 @@ namespace System.Reflection;
 [ComVisible(True)]
 public class Assembly : ICustomAttributeProvider, ISerializable, _Assembly
 {
-	public class ResolveEventHolder
+	internal class ResolveEventHolder
 	{
 
 		public ResolveEventHolder() { }
@@ -13,22 +13,22 @@ public class Assembly : ICustomAttributeProvider, ISerializable, _Assembly
 	}
 
 
-	public override string CodeBase
+	public virtual string CodeBase
 	{
 		 get { } //Length: 62
 	}
 
-	public override string EscapedCodeBase
+	public virtual string EscapedCodeBase
 	{
 		 get { } //Length: 62
 	}
 
-	public override string FullName
+	public virtual string FullName
 	{
 		 get { } //Length: 62
 	}
 
-	public override bool IsDynamic
+	public virtual bool IsDynamic
 	{
 		 get { } //Length: 3
 	}
@@ -39,23 +39,23 @@ public class Assembly : ICustomAttributeProvider, ISerializable, _Assembly
 		 get { } //Length: 3
 	}
 
-	public override string Location
+	public virtual string Location
 	{
 		 get { } //Length: 62
 	}
 
-	public override Module ManifestModule
+	public virtual Module ManifestModule
 	{
 		 get { } //Length: 39
 	}
 
-	internal override IntPtr MonoAssembly
+	internal virtual nint MonoAssembly
 	{
-		internal get { } //Length: 62
+		 get { } //Length: 62
 	}
 
 	[ComVisible(False)]
-	public override bool ReflectionOnly
+	public virtual bool ReflectionOnly
 	{
 		 get { } //Length: 62
 	}
@@ -64,35 +64,35 @@ public class Assembly : ICustomAttributeProvider, ISerializable, _Assembly
 
 	private static Exception CreateNIE() { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public override string get_CodeBase() { }
+	public virtual string get_CodeBase() { }
 
-	public override string get_EscapedCodeBase() { }
+	public virtual string get_EscapedCodeBase() { }
 
-	public override string get_FullName() { }
+	public virtual string get_FullName() { }
 
-	public override bool get_IsDynamic() { }
+	public virtual bool get_IsDynamic() { }
 
 	public bool get_IsFullyTrusted() { }
 
-	public override string get_Location() { }
+	public virtual string get_Location() { }
 
-	public override Module get_ManifestModule() { }
+	public virtual Module get_ManifestModule() { }
 
-	internal override IntPtr get_MonoAssembly() { }
+	internal virtual nint get_MonoAssembly() { }
 
-	public override bool get_ReflectionOnly() { }
+	public virtual bool get_ReflectionOnly() { }
 
 	public static Assembly GetAssembly(Type type) { }
 
 	public static Assembly GetCallingAssembly() { }
 
-	public override Object[] GetCustomAttributes(bool inherit) { }
+	public virtual object[] GetCustomAttributes(bool inherit) { }
 
-	public override Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public virtual object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public override IList<CustomAttributeData> GetCustomAttributesData() { }
+	public virtual IList<CustomAttributeData> GetCustomAttributesData() { }
 
 	public static Assembly GetEntryAssembly() { }
 
@@ -100,61 +100,61 @@ public class Assembly : ICustomAttributeProvider, ISerializable, _Assembly
 
 	private AssemblyNameFlags GetFlags() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	internal override Module GetManifestModule() { }
+	internal virtual Module GetManifestModule() { }
 
-	public override ManifestResourceInfo GetManifestResourceInfo(string resourceName) { }
+	public virtual ManifestResourceInfo GetManifestResourceInfo(string resourceName) { }
 
-	public override String[] GetManifestResourceNames() { }
+	public virtual string[] GetManifestResourceNames() { }
 
 	internal Stream GetManifestResourceStream(Type type, string name, bool skipSecurityCheck, ref StackCrawlMark stackMark) { }
 
 	internal Stream GetManifestResourceStream(string name, ref StackCrawlMark stackMark, bool skipSecurityCheck) { }
 
-	public override Stream GetManifestResourceStream(string name) { }
+	public virtual Stream GetManifestResourceStream(string name) { }
 
-	public override Module GetModule(string name) { }
+	public virtual Module GetModule(string name) { }
 
-	public override Module[] GetModules(bool getResourceModules) { }
+	public virtual Module[] GetModules(bool getResourceModules) { }
 
-	public override Module[] GetModules() { }
+	public Module[] GetModules() { }
 
-	internal override Module[] GetModulesInternal() { }
+	internal virtual Module[] GetModulesInternal() { }
 
-	public override AssemblyName GetName() { }
+	public virtual AssemblyName GetName() { }
 
-	public override AssemblyName GetName(bool copiedName) { }
+	public virtual AssemblyName GetName(bool copiedName) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	internal Byte[] GetPublicKey() { }
+	internal byte[] GetPublicKey() { }
 
-	public override AssemblyName[] GetReferencedAssemblies() { }
+	public virtual AssemblyName[] GetReferencedAssemblies() { }
 
 	internal static AssemblyName[] GetReferencedAssemblies(Assembly module) { }
 
 	internal string GetSimpleName() { }
 
-	public override Type GetType(string name, bool throwOnError, bool ignoreCase) { }
+	public virtual Type GetType(string name, bool throwOnError, bool ignoreCase) { }
 
-	public override Type GetType(string name) { }
+	public virtual Type GetType(string name) { }
 
-	public override Type GetType(string name, bool throwOnError) { }
+	public virtual Type GetType(string name, bool throwOnError) { }
 
-	internal override Type[] GetTypes(bool exportedOnly) { }
+	internal virtual Type[] GetTypes(bool exportedOnly) { }
 
-	public override Type[] GetTypes() { }
+	public virtual Type[] GetTypes() { }
 
 	internal Version GetVersion() { }
 
-	internal static IntPtr InternalGetReferencedAssemblies(Assembly module) { }
+	internal static nint InternalGetReferencedAssemblies(Assembly module) { }
 
 	internal RuntimeAssembly InternalGetSatelliteAssembly(string name, CultureInfo culture, Version version, bool throwOnFileNotFound, ref StackCrawlMark stackMark) { }
 
 	internal Type InternalGetType(Module module, string name, bool throwOnError, bool ignoreCase) { }
 
-	public override bool IsDefined(Type attributeType, bool inherit) { }
+	public virtual bool IsDefined(Type attributeType, bool inherit) { }
 
 	public static Assembly Load(string assemblyString) { }
 
@@ -176,6 +176,6 @@ public class Assembly : ICustomAttributeProvider, ISerializable, _Assembly
 
 	public static Assembly ReflectionOnlyLoad(string assemblyString) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

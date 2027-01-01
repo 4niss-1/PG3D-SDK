@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.Purchasing.Utils"sv, "class"sv, "GooglePurchaseBuilder"sv, "internal class GooglePurchaseBuilder : IGooglePurchaseBuilder"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder.<>c"sv, "field"sv, "<>9__7_1"sv, "public static Func<AndroidJavaObject, Boolean> <>9__7_1; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder.<>c"sv, "field"sv, "<>9__7_1"sv, "public static Func<AndroidJavaObject, bool> <>9__7_1; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder.<>c"sv, "method"sv, "<TryFindAllProductDetails>b__7_1"sv, "internal bool <TryFindAllProductDetails>b__7_1(AndroidJavaObject productDetail) { }"sv, ""sv, 15, -1},
@@ -30,8 +30,8 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "field"sv, "m_ProductDetailsReader"sv, "private readonly IGoogleProductDetailsReader m_ProductDetailsReader; //Field offset: 0x20"sv, ""sv, 45, 32},
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "method"sv, "GooglePurchaseBuilder"sv, "internal GooglePurchaseBuilder(IGoogleCachedQueryProductDetailsService cachedQueryProductDetailsService, ILogger logger, IGoogleProductDetailsReader productDetailsReader) { }"sv, "[Preserve]"sv, 48, -1},
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "method"sv, "BuildPurchase"sv, "public IGooglePurchase BuildPurchase(AndroidJavaObject purchase) { }"sv, ""sv, 50, -1},
-    {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "method"sv, "BuildPurchases"sv, "public override IEnumerable<IGooglePurchase> BuildPurchases(IEnumerable<AndroidJavaObject> purchases) { }"sv, ""sv, 52, -1},
+    {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "method"sv, "BuildPurchases"sv, "public IEnumerable<IGooglePurchase> BuildPurchases(IEnumerable<AndroidJavaObject> purchases) { }"sv, ""sv, 52, -1},
     {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "method"sv, "LogWarningForException"sv, "private void LogWarningForException(Exception exception) { }"sv, ""sv, 54, -1},
-    {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "method"sv, "TryFindAllProductDetails"sv, "internal IEnumerable<AndroidJavaObject> TryFindAllProductDetails(IEnumerable<String> skus, IEnumerable<AndroidJavaObject> productDetails) { }"sv, ""sv, 56, -1},
+    {"UnityEngine.Purchasing.Utils.GooglePurchaseBuilder"sv, "method"sv, "TryFindAllProductDetails"sv, "internal IEnumerable<AndroidJavaObject> TryFindAllProductDetails(IEnumerable<string> skus, IEnumerable<AndroidJavaObject> productDetails) { }"sv, ""sv, 56, -1},
 }};
 }

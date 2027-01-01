@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/UI/EventCe
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.UI"sv, "class"sv, "EventCenterNotificationBanner"sv, "public class EventCenterNotificationBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "EventCenterNotificationBanner"sv, "public EventCenterNotificationBanner() { }"sv, ""sv, 6, -1},
-    {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
-    {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 10, -1},
+    {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 8, -1},
+    {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 10, -1},
     {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "ToEventCenter"sv, "public void ToEventCenter() { }"sv, ""sv, 12, -1},
-    {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "业丗上丏丏丑丒丑丄"sv, "internal static bool 业丗上丏丏丑丒丑丄() { }"sv, ""sv, 14, -1},
+    {"PGCompany.UI.EventCenterNotificationBanner"sv, "method"sv, "丗七丂上丙业七专丄"sv, "internal static bool 丗七丂上丙业七专丄() { }"sv, ""sv, 14, -1},
 }};
 }

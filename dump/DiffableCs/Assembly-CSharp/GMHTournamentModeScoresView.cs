@@ -10,26 +10,26 @@ internal sealed class GMHTournamentModeScoresView : PGBehaviour
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x60
 	[SerializeField]
 	private List<Color> placeColors; //Field offset: 0x68
-	private 业丄丄丝丄不丛与丙 丕世且丘丛丘丂丐丈; //Field offset: 0x70
-	private 丅丐不丈丐下丒丝丈 丗一丆丕丂丂丁丏丄; //Field offset: 0x78
-	private 下丒下万与丗丒丗丒 丁丏丅丑丘三丝丁七; //Field offset: 0x7C
-	private List<GMHTournamentModeScoresEntryView> 下丗丌与与上东丞丑; //Field offset: 0x80
+	private 七丐丈丆与丂丐丆一 丛丏丙一丟丑丂丟丙; //Field offset: 0x70
+	private 三丌业丏专七丘三丕 东且丘丗丑丆丕东东; //Field offset: 0x78
+	private 丁丗丗七丌丌丏丄丕 丕丁专丈与丈丏丐丟; //Field offset: 0x7C
+	private List<GMHTournamentModeScoresEntryView> 丆业丘与世万东丟丞; //Field offset: 0x80
 
-	internal IDisposable 丟且丈与丂与丞七丘
+	internal IDisposable 丄上下不且丙丈东丛
 	{
-		internal get { } //Length: 125
+		 get { } //Length: 125
 	}
 
 	public GMHTournamentModeScoresView() { }
 
-	internal IDisposable 丂丐三丙丛专丘丗且() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	internal void 下丘丕万丕丒丁丏三(业丄丄丝丄不丛与丙 丕且丙且丂丛不世东, 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, 下丒下万与丗丒丗丒 丑丁丂且东且上丗丗) { }
+	private void 三丙丁丟七丘不世丆() { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	internal IDisposable 丒且且业丒丅丘一万() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	internal void 丛丅丅下丆丐丆业丆(七丐丈丆与丂丐丆一 三且丐与丙丁下丂丆, 三丌业丏专七丘三丕 丄东专丂下丁三丕三, 丁丗丗七丌丌丏丄丕 业世丌丞丐丗丛丅丘) { }
 
-	internal void 业与丙万丝上东世丌() { }
+	internal void 丞丝三专专丐丁丗丁() { }
 
 }

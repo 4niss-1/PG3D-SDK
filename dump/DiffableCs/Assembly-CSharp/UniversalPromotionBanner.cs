@@ -6,97 +6,97 @@ internal sealed class UniversalPromotionBanner : BannerWindowLobbyPurchase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<上东下丑三丂丈丗三> <>9__27_0; //Field offset: 0x8
+		public static Predicate<东丄下丏丙世不不丄> <>9__27_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄业丕丙丅丄与丈丐(上东下丑三丂丈丗三 pr) { }
+		internal bool 一七丞三丛与丂七丗(东丄下丏丙世不不丄 pr) { }
 
 	}
 
-	internal static UniversalPromotionBanner 下专专丆丞下东丂万; //Field offset: 0x0
+	internal static UniversalPromotionBanner 丞丙丞丈东丝丛丅专; //Field offset: 0x0
 	[CompilerGenerated]
-	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x8
+	private static bool <丌丞丞万丆丗丏丄且>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action<丌丈丗丅世丏丝丕丘> 上一丅丐丂且丛丑丑; //Field offset: 0x10
+	private static Action<专丌丞丙上丏丂丄丞> 丆下与丝丂丕丞七丆; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action<丌丈丗丅世丏丝丕丘> 东下七丑不一七一丞; //Field offset: 0x18
+	private static Action<专丌丞丙上丏丂丄丞> 世丐丈丅丆万业丟丘; //Field offset: 0x18
 	[SerializeField]
 	private UniversalPromotionUI universalPromotionUI; //Field offset: 0x1B0
-	private 丌丈丗丅世丏丝丕丘 丛丄三丌一丝七且东; //Field offset: 0x1B8
-	private 上东下丑三丂丈丗三 丒专丈丁丘丂丅丏丗; //Field offset: 0x1C8
-	private List<上东下丑三丂丈丗三> 一丗丘丅丝丏丄丒丛; //Field offset: 0x1D0
+	private 专丌丞丙上丏丂丄丞 一丅下与不东丌与丈; //Field offset: 0x1B8
+	private 东丄下丏丙世不不丄 专丕丈下丞丏丌丂丕; //Field offset: 0x1C8
+	private List<东丄下丏丙世不不丄> 丈丑丐丂与丂三且丁; //Field offset: 0x1D0
 
-	internal static event Action<丌丈丗丅世丏丝丕丘> 上一丅丐丂且丛丑丑
+	internal static event Action<专丌丞丙上丏丂丄丞> 丆下与丝丂丕丞七丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 223
+		 add { } //Length: 223
 		[CompilerGenerated]
-		internal remove { } //Length: 223
+		 remove { } //Length: 223
 	}
 
-	internal static event Action<丌丈丗丅世丏丝丕丘> 东下七丑不一七一丞
+	internal static event Action<专丌丞丙上丏丂丄丞> 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 223
+		 add { } //Length: 223
 		[CompilerGenerated]
-		internal remove { } //Length: 223
+		 remove { } //Length: 223
 	}
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 60
 	}
 
 	public UniversalPromotionBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public static void ShowBanner(上东下丑三丂丈丗三 三丄丌丛丏丅与丗丏, BankBannersHolder 丒下丏丂丅丈一丘下 = null, string 世三专丘万下丕丝世 = null, int 丒丘一与上与丗丙东 = 0) { }
+	public static void ShowBanner(东丄下丏丙世不不丄 丆丐丗丘与丒丟丛万, BankBannersHolder 丙丅丁七丌下丅丆丑 = null, string 丞丅丞丞且丛东七丝 = null, int 丑丗下丞且万丏专丘 = 0) { }
 
-	public static void ShowBanner(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, BankBannersHolder 丒下丏丂丅丈一丘下 = null) { }
+	public static void ShowBanner(丅丌与丙丏一丞丙专 丄上一万三与三世七, BankBannersHolder 丙丅丁七丌下丅丆丑 = null) { }
 
-	private void 丁世丄东丛丗一丑丝(int 上丆丙丅丞且且丅下) { }
+	private void 丁上丄万专丂三丕丄() { }
 
-	[CompilerGenerated]
-	internal static void 七丕下丂世丈专世丛(Action<丌丈丗丅世丏丝丕丘> 丒丂丐丘丂三丅丐丕) { }
+	private void 丂不丗东丝丐七七丆(东丄下丏丙世不不丄 丄上一万三与三世七, bool 东丒丘丙丌下丁丌丘, int 东丁一丑丝上专丅三) { }
 
-	[CompilerGenerated]
-	internal static void 丄下丈七丌丑丟业且(Action<丌丈丗丅世丏丝丕丘> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丄丞下丝世丟丆丟上(上东下丑三丂丈丗三 丐不丝东丟七且不业, bool 丈丑丙丟丘丌万丗丗, int 丛丄丏世丑丅丁丞丘) { }
+	private void 万世专丙七万丂丄丑() { }
 
 	[CompilerGenerated]
-	internal static void 下丟丕丄丛丁丄与万(Action<丌丈丗丅世丏丝丕丘> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 万东丟上丗丟丞丘丏(Action<专丌丞丙上丏丂丄丞> 丁丗世下七丒丑丏丒) { }
+
+	private void 与丕不一丘丈丗丁不() { }
 
 	[CompilerGenerated]
-	internal static bool 丏丂丐世且东上丅丈() { }
-
-	private void 丒上下一丅丆丑上丝() { }
+	private static void 丏专丅丈不丁上丌七(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 世丘丐专丛一下东东(Action<丌丈丗丅世丏丝丕丘> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丑丛下上与丝丑丟丒(Action<专丌丞丙上丏丂丄丞> 丁丗世下七丒丑丏丒) { }
 
-	private void 丘丘丂丂业世下丅世() { }
-
-	private void 丙七三丗丗丙丗丄下() { }
-
-	private void 东丞三业丗丕丂丈东() { }
+	private void 丗丕丁丅丘丝丁一丈(int 丛丘专专世与下三上) { }
 
 	[CompilerGenerated]
-	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丝丘丏丛与丐丛一(Action<专丌丞丙上丏丂丄丞> 丁丗世下七丒丑丏丒) { }
+
+	private void 丘七丙丈丅世下丂丒() { }
+
+	[CompilerGenerated]
+	internal static bool 丛与业下丁不世丂丆() { }
+
+	[CompilerGenerated]
+	internal static void 丞丟丈万且专丗丟丐(Action<专丌丞丙上丏丂丄丞> 丁丗世下七丒丑丏丒) { }
 
 }

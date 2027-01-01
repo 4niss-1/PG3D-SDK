@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallbackReceiver
 {
-	public struct CellCounts
+	internal struct CellCounts
 	{
 		public int bricksCount; //Field offset: 0x0
 		public int chunksCount; //Field offset: 0x4
@@ -11,7 +11,7 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	}
 
-	public class PerScenarioDataInfo
+	internal class PerScenarioDataInfo
 	{
 		public int sceneHash; //Field offset: 0x10
 		public ProbeVolumeStreamableAsset cellDataAsset; //Field offset: 0x18
@@ -31,7 +31,7 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	}
 
-	public struct ProbeLayerMask
+	internal struct ProbeLayerMask
 	{
 		public RenderingLayerMask mask; //Field offset: 0x0
 		public string name; //Field offset: 0x8
@@ -41,11 +41,11 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 	private struct SerializedPerSceneCellList
 	{
 		public string sceneGUID; //Field offset: 0x0
-		public List<Int32> cellList; //Field offset: 0x8
+		public List<int> cellList; //Field offset: 0x8
 
 	}
 
-	public enum Version : int
+	internal enum Version
 	{
 		Initial = 0,
 		RemoveProbeVolumeSceneData = 1,
@@ -60,25 +60,25 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 	[SerializeField]
 	internal ProbeVolumeBakingProcessSettings settings; //Field offset: 0x1C
 	[SerializeField]
-	private List<String> m_SceneGUIDs; //Field offset: 0x50
+	private List<string> m_SceneGUIDs; //Field offset: 0x50
 	[FormerlySerializedAs("scenesToNotBake")]
 	[Obsolete("This is now contained in the SceneBakeData structure. #from(2023.3)")]
 	[SerializeField]
-	internal List<String> obsoleteScenesToNotBake; //Field offset: 0x58
+	internal List<string> obsoleteScenesToNotBake; //Field offset: 0x58
 	[FormerlySerializedAs("lightingScenarios")]
 	[SerializeField]
-	internal List<String> m_LightingScenarios; //Field offset: 0x60
+	internal List<string> m_LightingScenarios; //Field offset: 0x60
 	[SerializeField]
-	internal SerializedDictionary<Int32, CellDesc> cellDescs; //Field offset: 0x68
-	internal Dictionary<Int32, CellData> cellDataMap; //Field offset: 0x70
-	private List<Int32> m_TotalIndexList; //Field offset: 0x78
+	internal SerializedDictionary<int, CellDesc> cellDescs; //Field offset: 0x68
+	internal Dictionary<int, CellData> cellDataMap; //Field offset: 0x70
+	private List<int> m_TotalIndexList; //Field offset: 0x78
 	[SerializeField]
 	private List<SerializedPerSceneCellList> m_SerializedPerSceneCellList; //Field offset: 0x80
-	internal Dictionary<String, List`1<Int32>> perSceneCellLists; //Field offset: 0x88
+	internal Dictionary<string, List<int>> perSceneCellLists; //Field offset: 0x88
 	[SerializeField]
 	internal ProbeVolumeStreamableAsset cellSharedDataAsset; //Field offset: 0x90
 	[SerializeField]
-	internal SerializedDictionary<String, PerScenarioDataInfo> scenarios; //Field offset: 0x98
+	internal SerializedDictionary<string, PerScenarioDataInfo> scenarios; //Field offset: 0x98
 	[SerializeField]
 	internal ProbeVolumeStreamableAsset cellBricksDataAsset; //Field offset: 0xA0
 	[SerializeField]
@@ -143,9 +143,9 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 	private float m_ScenarioBlendingFactor; //Field offset: 0x168
 	private ReadCommandArray m_ReadCommandArray; //Field offset: 0x170
 	private NativeArray<ReadCommand> m_ReadCommandBuffer; //Field offset: 0x180
-	private Stack<NativeArray`1<Byte>> m_ReadOperationScratchBuffers; //Field offset: 0x190
-	private List<Int32> m_PrunedIndexList; //Field offset: 0x198
-	private List<Int32> m_PrunedScenarioIndexList; //Field offset: 0x1A0
+	private Stack<NativeArray<byte>> m_ReadOperationScratchBuffers; //Field offset: 0x190
+	private List<int> m_PrunedIndexList; //Field offset: 0x198
+	private List<int> m_PrunedScenarioIndexList; //Field offset: 0x1A0
 	[SerializeField]
 	private Version version; //Field offset: 0x1A8
 	[SerializeField]
@@ -178,14 +178,14 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	internal bool bakedSkyOcclusion
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 28
+		 get { } //Length: 11
+		 set { } //Length: 28
 	}
 
 	internal bool bakedSkyShadingDirection
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 28
+		 get { } //Length: 11
+		 set { } //Length: 28
 	}
 
 	public int cellSizeInBricks
@@ -200,10 +200,10 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	internal bool hasDilation
 	{
-		internal get { } //Length: 24
+		 get { } //Length: 24
 	}
 
-	public IReadOnlyList<String> lightingScenarios
+	public IReadOnlyList<string> lightingScenarios
 	{
 		 get { } //Length: 5
 	}
@@ -220,15 +220,15 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	internal string otherScenario
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal float scenarioBlendingFactor
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
-	public IReadOnlyList<String> sceneGUIDs
+	public IReadOnlyList<string> sceneGUIDs
 	{
 		 get { } //Length: 5
 	}
@@ -261,7 +261,7 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	internal bool get_hasDilation() { }
 
-	public IReadOnlyList<String> get_lightingScenarios() { }
+	public IReadOnlyList<string> get_lightingScenarios() { }
 
 	public int get_maxSubdivision() { }
 
@@ -271,7 +271,7 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	internal float get_scenarioBlendingFactor() { }
 
-	public IReadOnlyList<String> get_sceneGUIDs() { }
+	public IReadOnlyList<string> get_sceneGUIDs() { }
 
 	internal int GetBakingHashCode() { }
 
@@ -287,9 +287,9 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	internal static float GetMinBrickSize(float minDistanceBetweenProbes) { }
 
-	internal List<Int32> GetSceneCellIndexList(string sceneGUID) { }
+	internal List<int> GetSceneCellIndexList(string sceneGUID) { }
 
-	private NativeArray<T> GetSubArray(NativeArray<Byte> input, int count, ref int offset) { }
+	private NativeArray<T> GetSubArray(NativeArray<byte> input, int count, ref int offset) { }
 
 	public bool HasBakedData(string scenario = null) { }
 
@@ -301,7 +301,7 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	internal void Initialize(bool useStreamingAsset) { }
 
-	private NativeArray<T> LoadStreambleAssetData(ProbeVolumeStreamableAsset asset, List<Int32> cellIndices) { }
+	private NativeArray<T> LoadStreambleAssetData(ProbeVolumeStreamableAsset asset, List<int> cellIndices) { }
 
 	internal void Migrate() { }
 
@@ -309,27 +309,27 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	private void OnValidate() { }
 
-	private void PruneCellIndexList(List<Int32> cellIndices, List<Int32> prunedIndexList) { }
+	private void PruneCellIndexList(List<int> cellIndices, List<int> prunedIndexList) { }
 
-	private void PruneCellIndexListForScenario(List<Int32> cellIndices, PerScenarioDataInfo scenarioData, List<Int32> prunedIndexList) { }
+	private void PruneCellIndexListForScenario(List<int> cellIndices, PerScenarioDataInfo scenarioData, List<int> prunedIndexList) { }
 
 	internal void ReleaseCell(int cellIndex) { }
 
 	private void ReleaseStreamableAssetData(NativeArray<T> buffer) { }
 
-	private NativeArray<Byte> RequestScratchBuffer(int size) { }
+	private NativeArray<byte> RequestScratchBuffer(int size) { }
 
 	private bool ResolveAllCellData() { }
 
-	internal bool ResolveCellData(List<Int32> cellIndices) { }
+	internal bool ResolveCellData(List<int> cellIndices) { }
 
-	internal bool ResolvePerScenarioCellData(List<Int32> cellIndices) { }
+	internal bool ResolvePerScenarioCellData(List<int> cellIndices) { }
 
-	internal bool ResolvePerScenarioCellData(NativeArray<Byte> cellData, NativeArray<Byte> cellOptionalData, NativeArray<Byte> cellProbeOcclusionData, string scenario, List<Int32> cellIndices) { }
+	internal bool ResolvePerScenarioCellData(NativeArray<byte> cellData, NativeArray<byte> cellOptionalData, NativeArray<byte> cellProbeOcclusionData, string scenario, List<int> cellIndices) { }
 
-	private void ResolveSharedCellData(List<Int32> cellIndices, NativeArray<Brick> bricksData, NativeArray<Byte> cellSharedData, NativeArray<Byte> cellSupportData) { }
+	private void ResolveSharedCellData(List<int> cellIndices, NativeArray<Brick> bricksData, NativeArray<byte> cellSharedData, NativeArray<byte> cellSupportData) { }
 
-	internal bool ResolveSharedCellData(List<Int32> cellIndices) { }
+	internal bool ResolveSharedCellData(List<int> cellIndices) { }
 
 	internal void set_bakedSkyOcclusion(bool value) { }
 
@@ -337,8 +337,8 @@ public sealed class ProbeVolumeBakingSet : ScriptableObject, ISerializationCallb
 
 	internal void SetActiveScenario(string scenario, bool verbose = true) { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
 }

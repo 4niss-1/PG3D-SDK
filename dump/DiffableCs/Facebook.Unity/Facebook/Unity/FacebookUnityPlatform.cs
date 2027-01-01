@@ -1,6 +1,6 @@
 namespace Facebook.Unity;
 
-internal enum FacebookUnityPlatform : int
+internal enum FacebookUnityPlatform
 {
 	Unknown = 0,
 	Android = 1,

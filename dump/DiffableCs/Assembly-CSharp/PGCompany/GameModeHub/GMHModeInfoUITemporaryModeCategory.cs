@@ -3,9 +3,9 @@ namespace PGCompany.GameModeHub;
 internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 {
 	[CompilerGenerated]
-	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x0
+	private static bool <丌丞丞万丆丗丏丄且>k__BackingField; //Field offset: 0x0
 	[SerializeField]
-	private 东东一丅丒丕世一不 gameMode; //Field offset: 0x98
+	private 丞东丞丗下丗丑丕丗 gameMode; //Field offset: 0x98
 	[SerializeField]
 	private GameObject _finishedState; //Field offset: 0xA0
 	[SerializeField]
@@ -17,24 +17,24 @@ internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 	[SerializeField]
 	private ArmRaceModeInfoView _armRaceInfo; //Field offset: 0xC0
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 59
 	}
 
-	private 丄下丛丞丈丄丐丙一 丞不七专丆丌丏丐丅
+	private 七丑丛丐丌且丅丛万 三三丑丄业且丛业丘
 	{
-		private get { } //Length: 36
+		 get { } //Length: 36
 	}
 
 	public GMHModeInfoUITemporaryModeCategory() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_Back() { }
 
@@ -44,25 +44,25 @@ internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 
 	public void U_ToTeam() { }
 
-	private bool 七丙丑丕丄丕丙业丘(out int 丗三丑丝东丞三业丙) { }
+	private bool 一下丈世与丄上丗丅(out int 业万丂上七丛世丝丂) { }
 
-	private 丄下丛丞丈丄丐丙一 上丁丗不丁丞丛上与() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private bool 上专丌丐世丁丙七丂() { }
-
-	[CompilerGenerated]
-	internal static bool 丏丂丐世且东上丅丈() { }
-
-	internal static bool 丑丞三丌且丟丞丕丛(丄下丛丞丈丄丐丙一 丑万世丁丒丏丈丒丏) { }
-
-	internal virtual void 丒丝专下专丐丛丛专() { }
-
-	private void 业丌上与丆东丒丅丌(世丙上丈丞丁上丂丅 丂丞丌丑上丟丞丂丑) { }
+	private 七丑丛丐丌且丅丛万 丆丈丙丐东丑丑丆不() { }
 
 	[Conditional("RILISOFT_DEBUG")]
-	private void 丟上七下与东上丏丌(丄下丛丞丈丄丐丙一 丑万世丁丒丏丈丒丏) { }
+	private void 丏三丞丙丝世世丏万(七丑丛丐丌且丅丛万 丄不丙丝万丈三丛丁) { }
 
 	[CompilerGenerated]
-	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
+	private static void 丏专丅丈不丁上丌七(bool 丁丗世下七丒丑丏丒) { }
+
+	internal static bool 丏丗丟丝丆三与丁丅(七丑丛丐丌且丅丛万 丄不丙丝万丈三丛丁) { }
+
+	[CompilerGenerated]
+	internal static bool 丛与业下丁不世丂丆() { }
+
+	private bool 东丞丝丘丏万丅丑东() { }
+
+	private void 丞丛下丁丆丁三三丕(丌丌丛丌且下专丁且 丘丗丈三丙丆丆不丁) { }
 
 }

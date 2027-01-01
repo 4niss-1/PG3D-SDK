@@ -7,11 +7,11 @@ public struct HighlightState
 
 	public HighlightState(Color32 color, TMP_Offset padding) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool Equals(HighlightState other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HighlightState lhs, HighlightState rhs) { }
 

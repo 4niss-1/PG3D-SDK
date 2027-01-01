@@ -14,14 +14,14 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "property"sv, "camera"sv, "public Camera camera"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.WorldDocumentRaycaster.camera"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.WorldDocumentRaycaster.camera"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "property"sv, "eventCamera"sv, "public virtual Camera eventCamera"sv, ""sv, 16, -1},
+    {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "property"sv, "eventCamera"sv, "public override Camera eventCamera"sv, ""sv, 16, -1},
     {"UnityEngine.UIElements.WorldDocumentRaycaster.eventCamera"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 18, -1},
     {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "WorldDocumentRaycaster"sv, "private static WorldDocumentRaycaster() { }"sv, ""sv, 21, -1},
     {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "WorldDocumentRaycaster"sv, "public WorldDocumentRaycaster() { }"sv, ""sv, 23, -1},
     {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "get_camera"sv, "public Camera get_camera() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "get_eventCamera"sv, "public virtual Camera get_eventCamera() { }"sv, ""sv, 27, -1},
-    {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "GetWorldRay"sv, "protected override bool GetWorldRay(PointerEventData eventData, out Ray worldRay, out float maxDistance, out int layerMask) { }"sv, ""sv, 29, -1},
-    {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "Raycast"sv, "public virtual void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }"sv, ""sv, 31, -1},
+    {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "get_eventCamera"sv, "public override Camera get_eventCamera() { }"sv, ""sv, 27, -1},
+    {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "GetWorldRay"sv, "protected virtual bool GetWorldRay(PointerEventData eventData, out Ray worldRay, out float maxDistance, out int layerMask) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "Raycast"sv, "public override void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }"sv, ""sv, 31, -1},
     {"UnityEngine.UIElements.WorldDocumentRaycaster"sv, "method"sv, "set_camera"sv, "public void set_camera(Camera value) { }"sv, ""sv, 33, -1},
 }};
 }

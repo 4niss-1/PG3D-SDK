@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2a07607905aa5d18540b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/IImmutableList`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Collections.Immutable"sv, "interface"sv, "IImmutableList"sv, "internal interface IImmutableList : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, IReadOnlyCollection<T>"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"System.Collections.Immutable.IImmutableList"sv, "method"sv, "IndexOf"sv, "public int IndexOf(T item, int index, int count, IEqualityComparer<T> equalityComparer) { }"sv, ""sv, 7, -1},
+    {"System.Collections.Immutable"sv, "interface"sv, "IImmutableList`1"sv, "internal interface IImmutableList`1 : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, IReadOnlyCollection<T>"sv, "[NullableContext(1)]"sv, 4, -1},
+    {"System.Collections.Immutable.IImmutableList`1"sv, "method"sv, "IndexOf"sv, "public int IndexOf(T item, int index, int count, IEqualityComparer<T> equalityComparer) { }"sv, ""sv, 7, -1},
 }};
 }

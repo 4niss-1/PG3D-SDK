@@ -7,9 +7,9 @@ public class ContentCatalogDataEntry
 	[CompilerGenerated]
 	private string <Provider>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private List<Object> <Keys>k__BackingField; //Field offset: 0x20
+	private List<object> <Keys>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private List<Object> <Dependencies>k__BackingField; //Field offset: 0x28
+	private List<object> <Dependencies>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private object <Data>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
@@ -23,7 +23,7 @@ public class ContentCatalogDataEntry
 		 set { } //Length: 13
 	}
 
-	public private List<Object> Dependencies
+	public List<object> Dependencies
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,7 +39,7 @@ public class ContentCatalogDataEntry
 		 set { } //Length: 13
 	}
 
-	public private List<Object> Keys
+	public List<object> Keys
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -47,7 +47,7 @@ public class ContentCatalogDataEntry
 		private set { } //Length: 13
 	}
 
-	public private string Provider
+	public string Provider
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -55,7 +55,7 @@ public class ContentCatalogDataEntry
 		private set { } //Length: 13
 	}
 
-	public private Type ResourceType
+	public Type ResourceType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -63,19 +63,19 @@ public class ContentCatalogDataEntry
 		private set { } //Length: 13
 	}
 
-	public ContentCatalogDataEntry(Type type, string internalId, string provider, IEnumerable<Object> keys, IEnumerable<Object> dependencies = null, object extraData = null) { }
+	public ContentCatalogDataEntry(Type type, string internalId, string provider, IEnumerable<object> keys, IEnumerable<object> dependencies = null, object extraData = null) { }
 
 	[CompilerGenerated]
 	public object get_Data() { }
 
 	[CompilerGenerated]
-	public List<Object> get_Dependencies() { }
+	public List<object> get_Dependencies() { }
 
 	[CompilerGenerated]
 	public string get_InternalId() { }
 
 	[CompilerGenerated]
-	public List<Object> get_Keys() { }
+	public List<object> get_Keys() { }
 
 	[CompilerGenerated]
 	public string get_Provider() { }
@@ -87,13 +87,13 @@ public class ContentCatalogDataEntry
 	public void set_Data(object value) { }
 
 	[CompilerGenerated]
-	private void set_Dependencies(List<Object> value) { }
+	private void set_Dependencies(List<object> value) { }
 
 	[CompilerGenerated]
 	public void set_InternalId(string value) { }
 
 	[CompilerGenerated]
-	private void set_Keys(List<Object> value) { }
+	private void set_Keys(List<object> value) { }
 
 	[CompilerGenerated]
 	private void set_Provider(string value) { }

@@ -3,14 +3,14 @@ namespace Mono.Security.Protocol.Ntlm;
 public class Type3Message : MessageBase
 {
 	private NtlmAuthLevel _level; //Field offset: 0x18
-	private Byte[] _challenge; //Field offset: 0x20
+	private byte[] _challenge; //Field offset: 0x20
 	private string _host; //Field offset: 0x28
 	private string _domain; //Field offset: 0x30
 	private string _username; //Field offset: 0x38
 	private string _password; //Field offset: 0x40
 	private Type2Message _type2; //Field offset: 0x48
-	private Byte[] _lm; //Field offset: 0x50
-	private Byte[] _nt; //Field offset: 0x58
+	private byte[] _lm; //Field offset: 0x50
+	private byte[] _nt; //Field offset: 0x58
 
 	public string Domain
 	{
@@ -29,15 +29,15 @@ public class Type3Message : MessageBase
 
 	public Type3Message(Type2Message type2) { }
 
-	protected virtual void Decode(Byte[] message) { }
+	protected override void Decode(byte[] message) { }
 
-	private string DecodeString(Byte[] buffer, int offset, int len) { }
+	private string DecodeString(byte[] buffer, int offset, int len) { }
 
-	private Byte[] EncodeString(string text) { }
+	private byte[] EncodeString(string text) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public virtual Byte[] GetBytes() { }
+	public override byte[] GetBytes() { }
 
 	public void set_Domain(string value) { }
 

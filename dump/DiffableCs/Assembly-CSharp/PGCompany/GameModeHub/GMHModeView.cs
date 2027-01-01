@@ -3,13 +3,13 @@ namespace PGCompany.GameModeHub;
 internal sealed class GMHModeView : GMHEntityView
 {
 
-	internal 下丝丙丒丕与丈三丘 丙专下万东丝丙不万
+	internal 丄丟丗上丐丞三丌丄 业三丕万东丂丅丑丌
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	public GMHModeView() { }
 
-	internal 下丝丙丒丕与丈三丘 业业丕丛丄专丂丏丄() { }
+	internal 丄丟丗上丐丞三丌丄 专丂丙丕丘丏丟丟万() { }
 
 }

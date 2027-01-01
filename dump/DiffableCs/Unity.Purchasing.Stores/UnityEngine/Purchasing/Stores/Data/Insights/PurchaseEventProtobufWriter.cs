@@ -109,7 +109,7 @@ internal static class PurchaseEventProtobufWriter
 
 	private static void SerializeIaps(Stream s, IAPSDKEvent e) { }
 
-	public static Byte[] Write(IAPSDKEvent e) { }
+	public static byte[] Write(IAPSDKEvent e) { }
 
 	private static void WriteAppStorePayload(Stream s, AppStorePayload p) { }
 

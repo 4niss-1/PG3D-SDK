@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-internal enum OfferType : int
+internal enum OfferType
 {
 	Introductory = 1,
 	Promotional = 2,

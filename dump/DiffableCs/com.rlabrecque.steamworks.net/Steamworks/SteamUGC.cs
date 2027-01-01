@@ -23,7 +23,7 @@ public static class SteamUGC
 
 	public static bool AddRequiredTag(UGCQueryHandle_t handle, string pTagName) { }
 
-	public static bool AddRequiredTagGroup(UGCQueryHandle_t handle, IList<String> pTagGroups) { }
+	public static bool AddRequiredTagGroup(UGCQueryHandle_t handle, IList<string> pTagGroups) { }
 
 	public static bool BInitWorkshopForGameServer(DepotId_t unWorkshopDepotID, string pszFolder) { }
 
@@ -121,7 +121,7 @@ public static class SteamUGC
 
 	public static bool SetItemPreview(UGCUpdateHandle_t handle, string pszPreviewFile) { }
 
-	public static bool SetItemTags(UGCUpdateHandle_t updateHandle, IList<String> pTags) { }
+	public static bool SetItemTags(UGCUpdateHandle_t updateHandle, IList<string> pTags) { }
 
 	public static bool SetItemTitle(UGCUpdateHandle_t handle, string pchTitle) { }
 

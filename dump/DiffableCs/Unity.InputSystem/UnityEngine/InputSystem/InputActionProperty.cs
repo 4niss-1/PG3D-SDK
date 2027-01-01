@@ -21,25 +21,25 @@ public struct InputActionProperty : IEquatable<InputActionProperty>, IEquatable<
 
 	internal InputAction serializedAction
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal InputActionReference serializedReference
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public InputActionProperty(InputAction action) { }
 
 	public InputActionProperty(InputActionReference reference) { }
 
-	public override bool Equals(InputActionProperty other) { }
+	public bool Equals(InputActionProperty other) { }
 
-	public override bool Equals(InputAction other) { }
+	public bool Equals(InputAction other) { }
 
-	public override bool Equals(InputActionReference other) { }
+	public bool Equals(InputActionReference other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public InputAction get_action() { }
 
@@ -49,7 +49,7 @@ public struct InputActionProperty : IEquatable<InputActionProperty>, IEquatable<
 
 	internal InputActionReference get_serializedReference() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(InputActionProperty left, InputActionProperty right) { }
 

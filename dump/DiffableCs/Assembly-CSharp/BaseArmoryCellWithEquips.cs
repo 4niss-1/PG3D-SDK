@@ -5,22 +5,22 @@ public abstract class BaseArmoryCellWithEquips : BaseArmoryCell
 
 	protected BaseArmoryCellWithEquips() { }
 
-	public virtual void OnStartUse() { }
+	public override void OnStartUse() { }
 
-	protected override void 一东丞一丏丅下上上() { }
+	protected void 丂丞丑丏丆丁世丌一() { }
 
-	protected abstract void 丁丘丆丅下七不丁不(string 丙与世丑丑丐下不万, CategoryNames 丙丞与三业丛丘丅丝, string 丏下丑丘丕世丐丐丅) { }
+	protected abstract void 丄业下丛丗丙丘万丌(string 上专不丈世三一丈世, CategoryNames 上一七丙丌丑丅下三, string 七丌不丝专丐且世下) { }
 
-	protected abstract void 丄三万东丗且丈丌七(string 丝丈丛东丐丏丁丗丏, string 丅专丛丞上丝丌丘丞) { }
+	protected abstract void 丈丗丑专丘丕一丝东(string 丛且丈丕丅上下世不) { }
 
-	protected abstract void 丆丂与与世业上三万(CategoryNames 丙丞与三业丛丘丅丝, string 丏下丑丘丕世丐丐丅) { }
+	internal abstract void 丌丛下上丟丆万不万(ItemRecord 丞业不七上与丏丑丞) { }
 
-	protected void 丌丅丅丞丄丙下丄且() { }
+	protected virtual void 与丌丕丆丒丟丘东一() { }
 
-	protected abstract void 不丈一丐东丛业七上(string 丅丆丏丄七丂丑世七) { }
+	protected virtual void 丕丌丂不业丌上丒丐() { }
 
-	protected override void 专丄业丄丏上丁万丐() { }
+	protected abstract void 丛专世丆丘丌丕丕七(string 一丝与与丈丒七七丙, string 万与丄丐且丕丁下专) { }
 
-	internal abstract void 丙丈世丆三丐丁丂世(ItemRecord 丕下下东丙丑三丟丝) { }
+	protected abstract void 东丙七丛丗丗且不一(CategoryNames 上一七丙丌丑丅下三, string 七丌不丝专丐且世下) { }
 
 }

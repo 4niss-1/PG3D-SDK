@@ -1,54 +1,54 @@
 namespace Unity.Properties.Internal;
 
-internal class BoundsPropertyBag : ContainerPropertyBag<Bounds>
+internal class BoundsPropertyBag
 {
-	private class CenterProperty : Property<Bounds, Vector3>
+	private class CenterProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public CenterProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual Vector3 GetValue(ref Bounds container) { }
+		public override Vector3 GetValue(ref Bounds container) { }
 
-		public virtual void SetValue(ref Bounds container, Vector3 value) { }
+		public override void SetValue(ref Bounds container, Vector3 value) { }
 
 	}
 
-	private class ExtentsProperty : Property<Bounds, Vector3>
+	private class ExtentsProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public ExtentsProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual Vector3 GetValue(ref Bounds container) { }
+		public override Vector3 GetValue(ref Bounds container) { }
 
-		public virtual void SetValue(ref Bounds container, Vector3 value) { }
+		public override void SetValue(ref Bounds container, Vector3 value) { }
 
 	}
 

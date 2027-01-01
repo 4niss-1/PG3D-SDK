@@ -8,7 +8,7 @@ public class EntityTagHeaderValue : ICloneable
 	[CompilerGenerated]
 	private string <Tag>k__BackingField; //Field offset: 0x18
 
-	public internal bool IsWeak
+	public bool IsWeak
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,7 +16,7 @@ public class EntityTagHeaderValue : ICloneable
 		internal set { } //Length: 4
 	}
 
-	public internal string Tag
+	public string Tag
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -28,7 +28,7 @@ public class EntityTagHeaderValue : ICloneable
 
 	internal EntityTagHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_IsWeak() { }
@@ -36,7 +36,7 @@ public class EntityTagHeaderValue : ICloneable
 	[CompilerGenerated]
 	public string get_Tag() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	internal void set_IsWeak(bool value) { }
@@ -44,13 +44,13 @@ public class EntityTagHeaderValue : ICloneable
 	[CompilerGenerated]
 	internal void set_Tag(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string input, out EntityTagHeaderValue parsedValue) { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<EntityTagHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<EntityTagHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out EntityTagHeaderValue parsedValue, out Token t) { }
 

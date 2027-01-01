@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/NativeRingQueueDispose.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Unity.Collections"sv, "struct"sv, "NativeRingQueueDispose"sv, "internal struct NativeRingQueueDispose"sv, "[GenerateTestsForBurstCompatibility] [NativeContainer]"sv, 5, -1},
-    {"Unity.Collections.NativeRingQueueDispose"sv, "field"sv, "m_QueueData"sv, "public UnsafeRingQueue<Int32>* m_QueueData; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 8, 0},
+    {"Unity.Collections.NativeRingQueueDispose"sv, "field"sv, "m_QueueData"sv, "public UnsafeRingQueue<int>* m_QueueData; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 8, 0},
     {"Unity.Collections.NativeRingQueueDispose"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 10, -1},
 }};
 }

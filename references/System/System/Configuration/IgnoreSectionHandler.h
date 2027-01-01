@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/System/Configuration/IgnoreSe
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Configuration"sv, "class"sv, "IgnoreSectionHandler"sv, "public class IgnoreSectionHandler : IConfigurationSectionHandler"sv, ""sv, 3, -1},
     {"System.Configuration.IgnoreSectionHandler"sv, "method"sv, "IgnoreSectionHandler"sv, "public IgnoreSectionHandler() { }"sv, ""sv, 6, -1},
-    {"System.Configuration.IgnoreSectionHandler"sv, "method"sv, "Create"sv, "public override object Create(object parent, object configContext, XmlNode section) { }"sv, ""sv, 8, -1},
+    {"System.Configuration.IgnoreSectionHandler"sv, "method"sv, "Create"sv, "public virtual object Create(object parent, object configContext, XmlNode section) { }"sv, ""sv, 8, -1},
 }};
 }

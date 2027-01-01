@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/PetEffectHandler.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Rilisoft"sv, "class"sv, "PetEffectHandler"sv, "public class PetEffectHandler : PGBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.PetEffectHandler"sv, "field"sv, "世丙一丑丐上上下丑"sv, "private Transform 世丙一丑丐上上下丑; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"Rilisoft.PetEffectHandler"sv, "field"sv, "一丞三业丆丝丞丕丆"sv, "private float 一丞三业丆丝丞丕丆; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"Rilisoft.PetEffectHandler"sv, "field"sv, "不上丅丛丒东丙丘万"sv, "private Transform 不上丅丛丒东丙丘万; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"Rilisoft.PetEffectHandler"sv, "field"sv, "万业且下世丅丗七业"sv, "private float 万业且下世丅丗七业; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"Rilisoft.PetEffectHandler"sv, "field"sv, "OnEffectCompleted"sv, "public UnityEvent OnEffectCompleted; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"Rilisoft.PetEffectHandler"sv, "field"sv, "WaitTime"sv, "public float WaitTime; //Field offset: 0x68"sv, ""sv, 8, 104},
-    {"Rilisoft.PetEffectHandler"sv, "property"sv, "且丂丏丗世丄丗下丞"sv, "internal bool 且丂丏丗世丄丗下丞"sv, ""sv, 10, -1},
-    {"Rilisoft.PetEffectHandler.且丂丏丗世丄丗下丞"sv, "accessor"sv, "get"sv, "internal get { } //Length: 35"sv, ""sv, 12, -1},
+    {"Rilisoft.PetEffectHandler"sv, "property"sv, "丑不一丘世丗丏丆丄"sv, "internal bool 丑不一丘世丗丏丆丄"sv, ""sv, 10, -1},
+    {"Rilisoft.PetEffectHandler.丑不一丘世丗丏丆丄"sv, "accessor"sv, "get"sv, "get { } //Length: 35"sv, ""sv, 12, -1},
     {"Rilisoft.PetEffectHandler"sv, "method"sv, "PetEffectHandler"sv, "public PetEffectHandler() { }"sv, ""sv, 15, -1},
     {"Rilisoft.PetEffectHandler"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
     {"Rilisoft.PetEffectHandler"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
     {"Rilisoft.PetEffectHandler"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.PetEffectHandler"sv, "method"sv, "业丆下丆丞万丐丒丒"sv, "internal bool 业丆下丆丞万丐丒丒() { }"sv, ""sv, 23, -1},
-    {"Rilisoft.PetEffectHandler"sv, "method"sv, "业丌上与丆东丒丅丌"sv, "internal void 业丌上与丆东丒丅丌() { }"sv, ""sv, 25, -1},
+    {"Rilisoft.PetEffectHandler"sv, "method"sv, "丕丑丌丏丐万下世一"sv, "internal bool 丕丑丌丏丐万下世一() { }"sv, ""sv, 23, -1},
+    {"Rilisoft.PetEffectHandler"sv, "method"sv, "丞丛下丁丆丁三三丕"sv, "internal void 丞丛下丁丆丁三三丕() { }"sv, ""sv, 25, -1},
 }};
 }

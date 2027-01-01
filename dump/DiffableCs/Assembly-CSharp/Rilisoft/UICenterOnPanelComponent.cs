@@ -3,14 +3,14 @@ namespace Rilisoft;
 public class UICenterOnPanelComponent : MonoBehaviour
 {
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	protected bool _centered; //Field offset: 0x20
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	protected UIPanel _panel; //Field offset: 0x28
 	[SerializeField]
-	public 东丂丁丏专且上丙与 Direction; //Field offset: 0x30
-	protected Vector2 下丂丈丁与丈与三与; //Field offset: 0x34
+	public 丌丅丒七丏丙丁下丒 Direction; //Field offset: 0x30
+	protected Vector2 丙丁丆上上丒丛丛且; //Field offset: 0x34
 	[SerializeField]
 	public UnityEvent OnCentered; //Field offset: 0x40
 	[SerializeField]
@@ -18,19 +18,19 @@ public class UICenterOnPanelComponent : MonoBehaviour
 	[SerializeField]
 	public float Slack; //Field offset: 0x50
 
-	public 且丐丘与万世丏丄万 且丐丘与万世丏丄万
+	public Vector3 世丝三丘丏上丐丘丘
+	{
+		 get { } //Length: 140
+	}
+
+	public 东三不丁业丝丙丁丞 东三不丁业丝丙丁丞
 	{
 		 get { } //Length: 173
 	}
 
-	public bool 丙丝且丁丒丙东上丐
+	public bool 东丙上丞丛且丁丙丞
 	{
 		 get { } //Length: 5
-	}
-
-	public Vector3 东且丛丆丌丕丐丄业
-	{
-		 get { } //Length: 140
 	}
 
 	public UICenterOnPanelComponent() { }
@@ -39,12 +39,12 @@ public class UICenterOnPanelComponent : MonoBehaviour
 
 	public Vector3 get_Center() { }
 
-	public 且丐丘与万世丏丄万 get_CenterDirection() { }
+	public 东三不丁业丝丙丁丞 get_CenterDirection() { }
 
 	public bool get_IsCentered() { }
 
 	private void OnEnable() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
 }

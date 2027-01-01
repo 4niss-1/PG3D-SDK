@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/InfoWindow
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.InfoWindows.ReportSystem.Data"sv, "class"sv, "ReportedPlayerExpiration"sv, "internal class ReportedPlayerExpiration : ExpirationDataValue"sv, ""sv, 3, -1},
     {"PGCompany.InfoWindows.ReportSystem.Data.ReportedPlayerExpiration"sv, "field"sv, "playerId"sv, "public int playerId; //Field offset: 0x18"sv, "[JsonProperty(\"i\")]"sv, 6, 24},
-    {"PGCompany.InfoWindows.ReportSystem.Data.ReportedPlayerExpiration"sv, "field"sv, "reportType"sv, "public 一丞丈丁专丌一与丆 reportType; //Field offset: 0x1C"sv, "[JsonProperty(\"r\")]"sv, 8, 28},
+    {"PGCompany.InfoWindows.ReportSystem.Data.ReportedPlayerExpiration"sv, "field"sv, "reportType"sv, "public 丒上七一丑丄丁丕三 reportType; //Field offset: 0x1C"sv, "[JsonProperty(\"r\")]"sv, 8, 28},
     {"PGCompany.InfoWindows.ReportSystem.Data.ReportedPlayerExpiration"sv, "field"sv, "isAi"sv, "public bool isAi; //Field offset: 0x1D"sv, "[JsonProperty(\"a\")]"sv, 10, 29},
-    {"PGCompany.InfoWindows.ReportSystem.Data.ReportedPlayerExpiration"sv, "method"sv, "ReportedPlayerExpiration"sv, "public ReportedPlayerExpiration(int 丝丑七丌万丁丆七丏, long 丂业丏丂丄丐七丘丁, 一丞丈丁专丌一与丆 不丁丁丏丑丒丙东丗, bool 丐丛丛丐专下三世丑) { }"sv, ""sv, 12, -1},
+    {"PGCompany.InfoWindows.ReportSystem.Data.ReportedPlayerExpiration"sv, "method"sv, "ReportedPlayerExpiration"sv, "public ReportedPlayerExpiration(int 专业丙东丑七万且丕, long 丑丕丈且丗丌东丑丂, 丒上七一丑丄丁丕三 丂丝丄万丕丕丂丑丞, bool 丁下丅丝万丝上丞下) { }"sv, ""sv, 12, -1},
 }};
 }

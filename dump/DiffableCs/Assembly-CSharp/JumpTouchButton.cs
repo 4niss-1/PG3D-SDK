@@ -11,19 +11,19 @@ public class JumpTouchButton : TouchButton
 	public GameObject blockedJump; //Field offset: 0xB8
 	public GameObject circle; //Field offset: 0xC0
 	public GameObject backGround; //Field offset: 0xC8
-	private bool 一专世丄丟下丆丟下; //Field offset: 0xD0
-	private float 三七丝一万丏丌下下; //Field offset: 0xD4
-	private float 一业丄丁世上丏丏不; //Field offset: 0xD8
-	private bool 与丑七七丌业丌丄不; //Field offset: 0xDC
+	private bool 丂万丁丒东丟丂丛上; //Field offset: 0xD0
+	private float 七不且丌东丈丞丒下; //Field offset: 0xD4
+	private float 一下且万丌上丐七丘; //Field offset: 0xD8
+	private bool 丄丅万丄丑丟丁丆丛; //Field offset: 0xDC
 
 	public JumpTouchButton() { }
 
-	public virtual void ButtonUpdate() { }
+	public override void ButtonUpdate() { }
 
-	public virtual bool CanPress() { }
+	public override bool CanPress() { }
 
-	public virtual bool IsActive() { }
+	public override bool IsActive() { }
 
-	public virtual void SetPressed(bool 丌业且丟丕业丏丕丏) { }
+	public override void SetPressed(bool 丏丅丂世下丅丑东丝) { }
 
 }

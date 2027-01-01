@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Net.HeaderInfoTable"sv, "field"sv, "SingleParser"sv, "private static HeaderParser SingleParser; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"System.Net.HeaderInfoTable"sv, "field"sv, "MultiParser"sv, "private static HeaderParser MultiParser; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"System.Net.HeaderInfoTable"sv, "property"sv, "Item"sv, "internal HeaderInfo Item"sv, ""sv, 11, -1},
-    {"System.Net.HeaderInfoTable.Item"sv, "accessor"sv, "get"sv, "internal get { } //Length: 233"sv, ""sv, 13, -1},
+    {"System.Net.HeaderInfoTable.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 233"sv, ""sv, 13, -1},
     {"System.Net.HeaderInfoTable"sv, "method"sv, "HeaderInfoTable"sv, "private static HeaderInfoTable() { }"sv, ""sv, 16, -1},
     {"System.Net.HeaderInfoTable"sv, "method"sv, "HeaderInfoTable"sv, "public HeaderInfoTable() { }"sv, ""sv, 18, -1},
     {"System.Net.HeaderInfoTable"sv, "method"sv, "get_Item"sv, "internal HeaderInfo get_Item(string name) { }"sv, ""sv, 20, -1},
-    {"System.Net.HeaderInfoTable"sv, "method"sv, "ParseMultiValue"sv, "private static String[] ParseMultiValue(string value) { }"sv, ""sv, 22, -1},
-    {"System.Net.HeaderInfoTable"sv, "method"sv, "ParseSingleValue"sv, "private static String[] ParseSingleValue(string value) { }"sv, ""sv, 24, -1},
+    {"System.Net.HeaderInfoTable"sv, "method"sv, "ParseMultiValue"sv, "private static string[] ParseMultiValue(string value) { }"sv, ""sv, 22, -1},
+    {"System.Net.HeaderInfoTable"sv, "method"sv, "ParseSingleValue"sv, "private static string[] ParseSingleValue(string value) { }"sv, ""sv, 24, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_585defa97ea80ac4f107 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/TerrainSystem/Scripts/RecalculateHiMeshEvent.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"PGCompany.TerrainSystem.Scripts"sv, "class"sv, "RecalculateHiMeshEvent"sv, "public class RecalculateHiMeshEvent : UnityEvent<Int32, Int32>"sv, ""sv, 3, -1},
+    {"PGCompany.TerrainSystem.Scripts"sv, "class"sv, "RecalculateHiMeshEvent"sv, "public class RecalculateHiMeshEvent"sv, ""sv, 3, -1},
     {"PGCompany.TerrainSystem.Scripts.RecalculateHiMeshEvent"sv, "method"sv, "RecalculateHiMeshEvent"sv, "public RecalculateHiMeshEvent() { }"sv, ""sv, 6, -1},
 }};
 }

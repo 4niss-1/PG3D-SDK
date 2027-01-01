@@ -66,10 +66,10 @@ public struct Vector4 : IEquatable<Vector4>, IFormattable
 	public bool Equals(in Vector4 other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Vector4 other) { }
+	public bool Equals(Vector4 other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
 	public float get_Item(int index) { }
@@ -88,7 +88,7 @@ public struct Vector4 : IEquatable<Vector4>, IFormattable
 	public static Vector4 get_zero() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Vector4 Lerp(Vector4 a, Vector4 b, float t) { }
 
@@ -125,9 +125,9 @@ public struct Vector4 : IEquatable<Vector4>, IFormattable
 	public void set_Item(int index, float value) { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

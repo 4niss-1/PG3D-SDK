@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/R
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine"sv, "struct"sv, "RenderBuffer"sv, "public struct RenderBuffer"sv, "[NativeHeader(\"Runtime/Graphics/GraphicsScriptBindings.h\")]"sv, 4, -1},
     {"UnityEngine.RenderBuffer"sv, "field"sv, "m_RenderTextureInstanceID"sv, "internal int m_RenderTextureInstanceID; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.RenderBuffer"sv, "field"sv, "m_BufferPtr"sv, "internal IntPtr m_BufferPtr; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"UnityEngine.RenderBuffer"sv, "field"sv, "m_BufferPtr"sv, "internal nint m_BufferPtr; //Field offset: 0x8"sv, ""sv, 7, 8},
 }};
 }

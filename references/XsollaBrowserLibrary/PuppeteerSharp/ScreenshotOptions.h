@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/ScreenshotOptions.cs"sv;
 inline constexpr std::array<Declaration, 36> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "ScreenshotOptions"sv, "internal class ScreenshotOptions"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "_extensionScreenshotTypeMap"sv, "private static readonly Dictionary<String, Nullable`1<ScreenshotType>> _extensionScreenshotTypeMap; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "_extensionScreenshotTypeMap"sv, "private static readonly Dictionary<string, Nullable<ScreenshotType>> _extensionScreenshotTypeMap; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "<Clip>k__BackingField"sv, "private Clip <Clip>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 7, 16},
     {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "<FullPage>k__BackingField"sv, "private bool <FullPage>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 9, 24},
     {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "<OmitBackground>k__BackingField"sv, "private bool <OmitBackground>k__BackingField; //Field offset: 0x19"sv, "[CompilerGenerated]"sv, 11, 25},
     {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "<Type>k__BackingField"sv, "private Nullable<ScreenshotType> <Type>k__BackingField; //Field offset: 0x1C"sv, "[CompilerGenerated]"sv, 13, 28},
-    {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "<Quality>k__BackingField"sv, "private Nullable<Int32> <Quality>k__BackingField; //Field offset: 0x24"sv, "[CompilerGenerated]"sv, 15, 36},
+    {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "<Quality>k__BackingField"sv, "private Nullable<int> <Quality>k__BackingField; //Field offset: 0x24"sv, "[CompilerGenerated]"sv, 15, 36},
     {"PuppeteerSharp.ScreenshotOptions"sv, "field"sv, "<BurstMode>k__BackingField"sv, "private bool <BurstMode>k__BackingField; //Field offset: 0x2C"sv, "[CompilerGenerated]"sv, 17, 44},
     {"PuppeteerSharp.ScreenshotOptions"sv, "property"sv, "BurstMode"sv, "public bool BurstMode"sv, "[JsonIgnore]"sv, 20, -1},
     {"PuppeteerSharp.ScreenshotOptions.BurstMode"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 23, -1},
@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"PuppeteerSharp.ScreenshotOptions.FullPage"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 39, -1},
     {"PuppeteerSharp.ScreenshotOptions"sv, "property"sv, "OmitBackground"sv, "public bool OmitBackground"sv, ""sv, 42, -1},
     {"PuppeteerSharp.ScreenshotOptions.OmitBackground"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 45, -1},
-    {"PuppeteerSharp.ScreenshotOptions"sv, "property"sv, "Quality"sv, "public Nullable<Int32> Quality"sv, ""sv, 48, -1},
+    {"PuppeteerSharp.ScreenshotOptions"sv, "property"sv, "Quality"sv, "public Nullable<int> Quality"sv, ""sv, 48, -1},
     {"PuppeteerSharp.ScreenshotOptions.Quality"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 51, -1},
     {"PuppeteerSharp.ScreenshotOptions.Quality"sv, "accessor"sv, "set"sv, "set { } //Length: 5"sv, "[CompilerGenerated]"sv, 53, -1},
     {"PuppeteerSharp.ScreenshotOptions"sv, "property"sv, "Type"sv, "public Nullable<ScreenshotType> Type"sv, ""sv, 56, -1},
@@ -38,11 +38,11 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "get_Clip"sv, "public Clip get_Clip() { }"sv, "[CompilerGenerated]"sv, 72, -1},
     {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "get_FullPage"sv, "public bool get_FullPage() { }"sv, "[CompilerGenerated]"sv, 75, -1},
     {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "get_OmitBackground"sv, "public bool get_OmitBackground() { }"sv, "[CompilerGenerated]"sv, 78, -1},
-    {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "get_Quality"sv, "public Nullable<Int32> get_Quality() { }"sv, "[CompilerGenerated]"sv, 81, -1},
+    {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "get_Quality"sv, "public Nullable<int> get_Quality() { }"sv, "[CompilerGenerated]"sv, 81, -1},
     {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "get_Type"sv, "public Nullable<ScreenshotType> get_Type() { }"sv, "[CompilerGenerated]"sv, 84, -1},
     {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "set_BurstMode"sv, "public void set_BurstMode(bool value) { }"sv, "[CompilerGenerated]"sv, 87, -1},
     {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "set_FullPage"sv, "public void set_FullPage(bool value) { }"sv, "[CompilerGenerated]"sv, 90, -1},
-    {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "set_Quality"sv, "public void set_Quality(Nullable<Int32> value) { }"sv, "[CompilerGenerated]"sv, 93, -1},
+    {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "set_Quality"sv, "public void set_Quality(Nullable<int> value) { }"sv, "[CompilerGenerated]"sv, 93, -1},
     {"PuppeteerSharp.ScreenshotOptions"sv, "method"sv, "set_Type"sv, "public void set_Type(Nullable<ScreenshotType> value) { }"sv, "[CompilerGenerated]"sv, 96, -1},
 }};
 }

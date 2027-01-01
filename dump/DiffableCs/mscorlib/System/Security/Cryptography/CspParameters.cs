@@ -10,7 +10,7 @@ public sealed class CspParameters
 	private int m_flags; //Field offset: 0x2C
 	private CryptoKeySecurity m_cryptoKeySecurity; //Field offset: 0x30
 	private SecureString m_keyPassword; //Field offset: 0x38
-	private IntPtr m_parentWindowHandle; //Field offset: 0x40
+	private nint m_parentWindowHandle; //Field offset: 0x40
 
 	public CryptoKeySecurity CryptoKeySecurity
 	{
@@ -30,7 +30,7 @@ public sealed class CspParameters
 		 set { } //Length: 36
 	}
 
-	public IntPtr ParentWindowHandle
+	public nint ParentWindowHandle
 	{
 		 get { } //Length: 5
 		 set { } //Length: 23
@@ -46,7 +46,7 @@ public sealed class CspParameters
 
 	public CspParameters(int providerType, string providerName, string keyContainerName, CryptoKeySecurity cryptoKeySecurity, SecureString keyPassword) { }
 
-	public CspParameters(int providerType, string providerName, string keyContainerName, CryptoKeySecurity cryptoKeySecurity, IntPtr parentWindowHandle) { }
+	public CspParameters(int providerType, string providerName, string keyContainerName, CryptoKeySecurity cryptoKeySecurity, nint parentWindowHandle) { }
 
 	internal CspParameters(int providerType, string providerName, string keyContainerName, CspProviderFlags flags) { }
 
@@ -58,7 +58,7 @@ public sealed class CspParameters
 
 	public SecureString get_KeyPassword() { }
 
-	public IntPtr get_ParentWindowHandle() { }
+	public nint get_ParentWindowHandle() { }
 
 	public void set_CryptoKeySecurity(CryptoKeySecurity value) { }
 
@@ -66,6 +66,6 @@ public sealed class CspParameters
 
 	public void set_KeyPassword(SecureString value) { }
 
-	public void set_ParentWindowHandle(IntPtr value) { }
+	public void set_ParentWindowHandle(nint value) { }
 
 }

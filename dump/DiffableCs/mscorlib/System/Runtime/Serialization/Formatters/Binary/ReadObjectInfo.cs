@@ -12,7 +12,7 @@ internal sealed class ReadObjectInfo
 	internal bool isTyped; //Field offset: 0x2E
 	internal bool bSimpleAssembly; //Field offset: 0x2F
 	internal SerObjectInfoCache cache; //Field offset: 0x30
-	internal String[] wireMemberNames; //Field offset: 0x38
+	internal string[] wireMemberNames; //Field offset: 0x38
 	internal Type[] wireMemberTypes; //Field offset: 0x40
 	private int lastPosition; //Field offset: 0x48
 	internal ISerializationSurrogate serializationSurrogate; //Field offset: 0x50
@@ -23,27 +23,27 @@ internal sealed class ReadObjectInfo
 
 	internal ReadObjectInfo() { }
 
-	internal void AddValue(string name, object value, ref SerializationInfo si, ref Object[] memberData) { }
+	internal void AddValue(string name, object value, ref SerializationInfo si, ref object[] memberData) { }
 
 	internal static ReadObjectInfo Create(Type objectType, ISurrogateSelector surrogateSelector, StreamingContext context, ObjectManager objectManager, SerObjectInfoInit serObjectInfoInit, IFormatterConverter converter, bool bSimpleAssembly) { }
 
-	internal static ReadObjectInfo Create(Type objectType, String[] memberNames, Type[] memberTypes, ISurrogateSelector surrogateSelector, StreamingContext context, ObjectManager objectManager, SerObjectInfoInit serObjectInfoInit, IFormatterConverter converter, bool bSimpleAssembly) { }
+	internal static ReadObjectInfo Create(Type objectType, string[] memberNames, Type[] memberTypes, ISurrogateSelector surrogateSelector, StreamingContext context, ObjectManager objectManager, SerObjectInfoInit serObjectInfoInit, IFormatterConverter converter, bool bSimpleAssembly) { }
 
 	internal MemberInfo GetMemberInfo(string name) { }
 
 	internal Type GetMemberType(MemberInfo objMember) { }
 
-	internal Type[] GetMemberTypes(String[] inMemberNames, Type objectType) { }
+	internal Type[] GetMemberTypes(string[] inMemberNames, Type objectType) { }
 
 	private static ReadObjectInfo GetObjectInfo(SerObjectInfoInit serObjectInfoInit) { }
 
 	internal Type GetType(string name) { }
 
-	internal void Init(Type objectType, String[] memberNames, Type[] memberTypes, ISurrogateSelector surrogateSelector, StreamingContext context, ObjectManager objectManager, SerObjectInfoInit serObjectInfoInit, IFormatterConverter converter, bool bSimpleAssembly) { }
+	internal void Init(Type objectType, string[] memberNames, Type[] memberTypes, ISurrogateSelector surrogateSelector, StreamingContext context, ObjectManager objectManager, SerObjectInfoInit serObjectInfoInit, IFormatterConverter converter, bool bSimpleAssembly) { }
 
 	internal void Init(Type objectType, ISurrogateSelector surrogateSelector, StreamingContext context, ObjectManager objectManager, SerObjectInfoInit serObjectInfoInit, IFormatterConverter converter, bool bSimpleAssembly) { }
 
-	internal void InitDataStore(ref SerializationInfo si, ref Object[] memberData) { }
+	internal void InitDataStore(ref SerializationInfo si, ref object[] memberData) { }
 
 	private void InitMemberInfo() { }
 
@@ -55,7 +55,7 @@ internal sealed class ReadObjectInfo
 
 	internal void ObjectEnd() { }
 
-	internal void PopulateObjectMembers(object obj, Object[] memberData) { }
+	internal void PopulateObjectMembers(object obj, object[] memberData) { }
 
 	private int Position(string name) { }
 

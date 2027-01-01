@@ -3,7 +3,7 @@ namespace System.Reflection.Metadata;
 [IsReadOnly]
 internal struct BlobHandle : IEquatable<BlobHandle>
 {
-	public enum VirtualIndex : byte
+	internal enum VirtualIndex
 	{
 		Nil = 0,
 		ContractPublicKeyToken = 1,
@@ -17,25 +17,25 @@ internal struct BlobHandle : IEquatable<BlobHandle>
 
 	internal bool IsVirtual
 	{
-		internal get { } //Length: 10
+		 get { } //Length: 10
 	}
 
 	internal uint RawValue
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private ushort VirtualValue
 	{
-		private get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	private BlobHandle(uint value) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(BlobHandle other) { }
+	public bool Equals(BlobHandle other) { }
 
 	internal static BlobHandle FromOffset(int heapOffset) { }
 
@@ -45,13 +45,13 @@ internal struct BlobHandle : IEquatable<BlobHandle>
 
 	private ushort get_VirtualValue() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal int GetHeapOffset() { }
 
 	internal VirtualIndex GetVirtualIndex() { }
 
 	[NullableContext(1)]
-	internal void SubstituteTemplateParameters(Byte[] blob) { }
+	internal void SubstituteTemplateParameters(byte[] blob) { }
 
 }

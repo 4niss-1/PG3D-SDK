@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.UIElements.StyleSheets"sv, "class"sv, "HierarchyTraversal"sv, "internal abstract class HierarchyTraversal"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.StyleSheets.HierarchyTraversal"sv, "method"sv, "HierarchyTraversal"sv, "protected HierarchyTraversal() { }"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.StyleSheets.HierarchyTraversal"sv, "method"sv, "Recurse"sv, "protected void Recurse(VisualElement element, int depth) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.StyleSheets.HierarchyTraversal"sv, "method"sv, "Traverse"sv, "public override void Traverse(VisualElement element) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.StyleSheets.HierarchyTraversal"sv, "method"sv, "Traverse"sv, "public virtual void Traverse(VisualElement element) { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.StyleSheets.HierarchyTraversal"sv, "method"sv, "TraverseRecursive"sv, "public abstract void TraverseRecursive(VisualElement element, int depth) { }"sv, ""sv, 12, -1},
 }};
 }

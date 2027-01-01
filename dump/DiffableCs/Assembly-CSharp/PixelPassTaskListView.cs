@@ -6,39 +6,39 @@ internal sealed class PixelPassTaskListView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丆丕不丆丝世一下丕> <>9__27_0; //Field offset: 0x8
-		public static Func<丘丒三丁丑丞丗丁丂, Boolean> <>9__28_0; //Field offset: 0x10
-		public static Func<丆丕不丆丝世一下丕, Boolean> <>9__41_0; //Field offset: 0x18
-		public static Func<丆丕不丆丝世一下丕, Boolean> <>9__49_0; //Field offset: 0x20
-		public static Func<丘丒三丁丑丞丗丁丂, Boolean> <>9__49_1; //Field offset: 0x28
+		public static Predicate<丝一丕三三丞丑丕不> <>9__27_0; //Field offset: 0x8
+		public static Func<丌世丝且丙上丂东东, bool> <>9__28_0; //Field offset: 0x10
+		public static Func<丝一丕三三丞丑丕不, bool> <>9__41_0; //Field offset: 0x18
+		public static Func<丝一丕三三丞丑丕不, bool> <>9__49_0; //Field offset: 0x20
+		public static Func<丌世丝且丙上丂东东, bool> <>9__49_1; //Field offset: 0x28
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丆业与丈且丟丏业丝(丘丒三丁丑丞丗丁丂 task) { }
+		internal bool 丅东丈丅丝丑不丒丒(丝一丕三三丞丑丕不 t) { }
 
-		internal bool 下丌世丒且且世万丐(丆丕不丆丝世一下丕 x) { }
+		internal bool 下丙丝不七丟万丛世(丝一丕三三丞丑丕不 x) { }
 
-		internal bool 丏一丞丒世丏三丆丘(丆丕不丆丝世一下丕 x) { }
+		internal bool 丏丛丐丏东丘与三下(丌世丝且丙上丂东东 t) { }
 
-		internal bool 丐丆丟丂丝丆世丂丏(丘丒三丁丑丞丗丁丂 t) { }
+		internal bool 丗丘丗业丗丅丏一丙(丝一丕三三丞丑丕不 x) { }
 
-		internal bool 丑东丗且丟东丞不丆(丆丕不丆丝世一下丕 t) { }
+		internal bool 东丙东世丈丕丞丈丟(丌世丝且丙上丂东东 task) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 与万上且丆丒丕丌丄
+	private sealed class 万丛丕丟万丘专七业
 	{
 		public int taskIndex; //Field offset: 0x10
-		public Predicate<丘丒三丁丑丞丗丁丂> <>9__2; //Field offset: 0x18
+		public Predicate<丌世丝且丙上丂东东> <>9__2; //Field offset: 0x18
 
-		public 与万上且丆丒丕丌丄() { }
+		public 万丛丕丟万丘专七业() { }
 
-		internal bool 且丌且丈且丗丒丅东(丘丒三丁丑丞丗丁丂 y) { }
+		internal bool 丅下丁一不世专丞丏(丌世丝且丙上丂东东 y) { }
 
-		internal bool 丛丅东丟丙丕丅且丄(丆丕不丆丝世一下丕 x) { }
+		internal bool 丙丅丌丆世世丘七业(丝一丕三三丞丑丕不 x) { }
 
 	}
 
@@ -75,13 +75,13 @@ internal sealed class PixelPassTaskListView : PGBehaviour
 	private TimerUI headerTimer; //Field offset: 0xC0
 	[SerializeField]
 	private bool hideEliteCell; //Field offset: 0xC8
-	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0xD0
-	private List<丆丕不丆丝世一下丕> 与与下东上丒世不丌; //Field offset: 0xD8
-	private 丅下且七业世专丈不 丄下世七丘且丕一一; //Field offset: 0xE0
-	private 丆丕不丆丝世一下丕 东丅丂业万丄丙丆丆; //Field offset: 0xE8
-	private int 万专丞七丐不不专丂; //Field offset: 0xF0
-	private EndlessScrollCellDynamic 丕丒丏丑丒不丆丐丏; //Field offset: 0xF8
-	private GameObject 上丛与丘丙丗七丌业; //Field offset: 0x100
+	private 东丒丗三丒丈下一专 不丁丌丝上与丅世一; //Field offset: 0xD0
+	private List<丝一丕三三丞丑丕不> 丑丐丌丐上丏丅一东; //Field offset: 0xD8
+	private 上一丞一业丌专三丏 丞七不丝万丈丗丕丂; //Field offset: 0xE0
+	private 丝一丕三三丞丑丕不 丞不与丌丆上丗丟丗; //Field offset: 0xE8
+	private int 丟万丐丏东万三丄一; //Field offset: 0xF0
+	private EndlessScrollCellDynamic 丞丆丘丑下业丐东丟; //Field offset: 0xF8
+	private GameObject 丕丑万三世丅世丘专; //Field offset: 0x100
 	[SerializeField]
 	private GameObject headerTargetRight; //Field offset: 0x108
 	[SerializeField]
@@ -90,14 +90,14 @@ internal sealed class PixelPassTaskListView : PGBehaviour
 	public int firstCellsPosition; //Field offset: 0x11C
 	public float additionalOffset; //Field offset: 0x120
 
-	private 丅下且七业世专丈不 与丑丕丗业丐丂丐丒
+	internal 东丒丗三丒丈下一专 丅专一丌丈东三丁一
 	{
-		private get { } //Length: 273
+		 get { } //Length: 8
 	}
 
-	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
+	private 上一丞一业丌专三丏 万东丈丆专上不不七
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 273
 	}
 
 	public PixelPassTaskListView() { }
@@ -114,40 +114,40 @@ internal sealed class PixelPassTaskListView : PGBehaviour
 
 	public void U_UpdateDailyTasks() { }
 
-	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
-
-	private void 万丒丏万下丘万丐丞() { }
-
-	private void 万专一丞与丕丗三丆(EndlessScrollCellDynamic 世上丑丅丛七丏七丂) { }
+	private void 一丗丟丕丁丙专丆不() { }
 
 	[CompilerGenerated]
-	private void 三下上世下丌专且丏(Task 三丝丈一东丒丄丆世) { }
+	private void 丂业丕丘丁三丆一丁(Task 丝一丗丂万丂下七丂) { }
 
-	private 丅下且七业世专丈不 三丒丙丄丟丙丟丞七() { }
+	private void 丄不下丑与丑丑丙丝() { }
 
-	private void 三世丙丌丑万一丘丝(丘丒三丁丑丞丗丁丂 三丝丈一东丒丄丆世) { }
+	internal void 丅丞与业世七丂万丂(东丒丗三丒丈下一专 丐丁七丒下丅万丐丆, int 三万丏丞业丗七万丒) { }
 
-	internal void 丌专丞丐丛与与一上(PixelPassTaskCellView 丁专丂下丁丆七与上) { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	private void 丏丘东丛丅丛不丘丄() { }
+	private void 万与万丌上专丙且丝(int 丒丐丑万丝丗七丕丑) { }
 
-	private void 丏丟丒丛丌丗专丑丝(int 丄三东丂丘丅丅丄一) { }
+	private void 三三东七丏万丈七不() { }
 
-	private float 丑一丂丌丐丅与丝丈() { }
+	private 上一丞一业丌专三丏 丌丟不不丆万丄丑丄() { }
 
-	internal void 丒丅世丛丑与丈丈丆() { }
-
-	private void 丒丝丁丂丘东东丐与() { }
-
-	internal void 丒丝专下专丐丛丛专() { }
+	private void 丏下业丐一上世下丘(EndlessScrollCellDynamic 世丘丂且丄丗一七世) { }
 
 	[CompilerGenerated]
-	private bool 且丆丒专丘丈丝丅一(EndlessScrollCellDynamic 且三业与丅一丐丒丝) { }
+	private bool 专丆丁业七三丁专丂(EndlessScrollCellDynamic 丈丘专丁丒万丄丒丝) { }
 
-	private void 丕丆三专七丗丕丕丕() { }
+	private float 且三七丞业丙上上且() { }
 
-	internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙, int 丛丑七丘丒丐丝丝丘) { }
+	internal void 且且丏丝丕七七丈丟() { }
 
-	private void 丞丂丙丞丄丁业丐下() { }
+	internal 东丒丗三丒丈下一专 世丕丒丁丁下且丝丁() { }
+
+	internal void 世丝丂丕丟丅丅与且(PixelPassTaskCellView 且与专上丈万一丛丅) { }
+
+	private void 业丗业世丝丘丑业丈() { }
+
+	private void 丛丙上丅业世丑与丕() { }
+
+	private void 丟一东三下七上不丒(丌世丝且丙上丂东东 丝一丗丂万丂下七丂) { }
 
 }

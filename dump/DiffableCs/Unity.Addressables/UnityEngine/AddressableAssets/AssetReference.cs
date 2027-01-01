@@ -4,19 +4,19 @@ public class AssetReference : IKeyEvaluator
 {
 	[FormerlySerializedAs("m_assetGUID")]
 	[SerializeField]
-	protected private string m_AssetGUID; //Field offset: 0x10
+	protected internal string m_AssetGUID; //Field offset: 0x10
 	[SerializeField]
 	private string m_SubObjectName; //Field offset: 0x18
 	[SerializeField]
 	private string m_SubObjectType; //Field offset: 0x20
 	private AsyncOperationHandle m_Operation; //Field offset: 0x28
 
-	public override object Asset
+	public virtual Object Asset
 	{
 		 get { } //Length: 147
 	}
 
-	public override string AssetGUID
+	public virtual string AssetGUID
 	{
 		 get { } //Length: 5
 	}
@@ -26,26 +26,26 @@ public class AssetReference : IKeyEvaluator
 		 get { } //Length: 11
 	}
 
-	public internal AsyncOperationHandle OperationHandle
+	public AsyncOperationHandle OperationHandle
 	{
 		 get { } //Length: 21
 		internal set { } //Length: 28
 	}
 
-	public override object RuntimeKey
+	public virtual object RuntimeKey
 	{
 		 get { } //Length: 126
 	}
 
-	public override string SubObjectName
+	public virtual string SubObjectName
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	internal override Type SubObjectType
+	internal virtual Type SubObjectType
 	{
-		internal get { } //Length: 131
+		 get { } //Length: 131
 	}
 
 	public AssetReference(string guid) { }
@@ -54,46 +54,46 @@ public class AssetReference : IKeyEvaluator
 
 	private static AsyncOperationHandle<T> CreateFailedOperation() { }
 
-	public override object get_Asset() { }
+	public virtual Object get_Asset() { }
 
-	public override string get_AssetGUID() { }
+	public virtual string get_AssetGUID() { }
 
 	public bool get_IsDone() { }
 
 	public AsyncOperationHandle get_OperationHandle() { }
 
-	public override object get_RuntimeKey() { }
+	public virtual object get_RuntimeKey() { }
 
-	public override string get_SubObjectName() { }
+	public virtual string get_SubObjectName() { }
 
-	internal override Type get_SubObjectType() { }
+	internal virtual Type get_SubObjectType() { }
 
-	public override AsyncOperationHandle<GameObject> InstantiateAsync(Transform parent = null, bool instantiateInWorldSpace = false) { }
+	public virtual AsyncOperationHandle<GameObject> InstantiateAsync(Transform parent = null, bool instantiateInWorldSpace = false) { }
 
-	public override AsyncOperationHandle<GameObject> InstantiateAsync(Vector3 position, Quaternion rotation, Transform parent = null) { }
+	public virtual AsyncOperationHandle<GameObject> InstantiateAsync(Vector3 position, Quaternion rotation, Transform parent = null) { }
 
 	public bool IsValid() { }
 
-	public override AsyncOperationHandle<TObject> LoadAssetAsync() { }
+	public virtual AsyncOperationHandle<TObject> LoadAssetAsync() { }
 
-	public override AsyncOperationHandle<SceneInstance> LoadSceneAsync(LoadSceneMode loadMode = 0, bool activateOnLoad = true, int priority = 100) { }
+	public virtual AsyncOperationHandle<SceneInstance> LoadSceneAsync(LoadSceneMode loadMode = 0, bool activateOnLoad = true, int priority = 100) { }
 
-	public override void ReleaseAsset() { }
+	public virtual void ReleaseAsset() { }
 
-	public override void ReleaseInstance(GameObject obj) { }
+	public virtual void ReleaseInstance(GameObject obj) { }
 
-	public override bool RuntimeKeyIsValid() { }
+	public virtual bool RuntimeKeyIsValid() { }
 
 	internal void set_OperationHandle(AsyncOperationHandle value) { }
 
-	public override void set_SubObjectName(string value) { }
+	public virtual void set_SubObjectName(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override AsyncOperationHandle<SceneInstance> UnLoadScene() { }
+	public virtual AsyncOperationHandle<SceneInstance> UnLoadScene() { }
 
-	public override bool ValidateAsset(object obj) { }
+	public virtual bool ValidateAsset(Object obj) { }
 
-	public override bool ValidateAsset(string path) { }
+	public virtual bool ValidateAsset(string path) { }
 
 }

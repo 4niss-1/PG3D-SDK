@@ -69,9 +69,9 @@ public struct ColorBlock : IEquatable<ColorBlock>
 
 	private static ColorBlock() { }
 
-	public override bool Equals(ColorBlock other) { }
+	public bool Equals(ColorBlock other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public float get_colorMultiplier() { }
 
@@ -87,7 +87,7 @@ public struct ColorBlock : IEquatable<ColorBlock>
 
 	public Color get_selectedColor() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(ColorBlock point1, ColorBlock point2) { }
 

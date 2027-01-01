@@ -5,8 +5,8 @@ public class TMP_TextParsingUtilities
 	private static readonly TMP_TextParsingUtilities s_Instance; //Field offset: 0x0
 	private const string k_LookupStringL; //Field offset: 0x0
 	private const string k_LookupStringU; //Field offset: 0x0
-	private static readonly HashSet<UInt32> k_EmojiLookup; //Field offset: 0x8
-	private static readonly HashSet<UInt32> k_EmojiPresentationFormLookup; //Field offset: 0x10
+	private static readonly HashSet<uint> k_EmojiLookup; //Field offset: 0x8
+	private static readonly HashSet<uint> k_EmojiPresentationFormLookup; //Field offset: 0x10
 
 	public static TMP_TextParsingUtilities instance
 	{

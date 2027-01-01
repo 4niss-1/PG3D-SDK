@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"TMPro.Mesh_Extents"sv, "field"sv, "min"sv, "public Vector2 min; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"TMPro.Mesh_Extents"sv, "field"sv, "max"sv, "public Vector2 max; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"TMPro.Mesh_Extents"sv, "method"sv, "Mesh_Extents"sv, "public Mesh_Extents(Vector2 min, Vector2 max) { }"sv, ""sv, 8, -1},
-    {"TMPro.Mesh_Extents"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 10, -1},
+    {"TMPro.Mesh_Extents"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 10, -1},
 }};
 }

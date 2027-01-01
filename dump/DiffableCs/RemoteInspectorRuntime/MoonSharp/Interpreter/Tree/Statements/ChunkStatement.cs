@@ -9,8 +9,8 @@ internal class ChunkStatement : Statement, IClosureBuilder
 
 	public ChunkStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
-	public override SymbolRef CreateUpvalue(BuildTimeScope scope, SymbolRef symbol) { }
+	public SymbolRef CreateUpvalue(BuildTimeScope scope, SymbolRef symbol) { }
 
 }

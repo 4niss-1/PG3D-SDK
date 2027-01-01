@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "field"sv, "m_BoxProjection"sv, "private int m_BoxProjection; //Field offset: 0x7C"sv, ""sv, 12, 124},
     {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "field"sv, "m_InstanceId"sv, "private int m_InstanceId; //Field offset: 0x80"sv, ""sv, 13, 128},
     {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "field"sv, "m_TextureId"sv, "private int m_TextureId; //Field offset: 0x84"sv, ""sv, 14, 132},
-    {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "method"sv, "Equals"sv, "public override bool Equals(VisibleReflectionProbe other) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "method"sv, "Equals"sv, "public bool Equals(VisibleReflectionProbe other) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.VisibleReflectionProbe"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -2,7 +2,21 @@ namespace Rilisoft;
 
 internal sealed class LotteryPityCountersView : LotteryPityViewBase
 {
-	public sealed class ChestCounter
+	[CompilerGenerated]
+	private sealed class <>c
+	{
+		public static readonly <>c <>9; //Field offset: 0x0
+		public static Predicate<int> <>9__6_0; //Field offset: 0x8
+
+		private static <>c() { }
+
+		public <>c() { }
+
+		internal bool 上丂丝世上丟丁丗一(int opens) { }
+
+	}
+
+	internal sealed class ChestCounter
 	{
 		public GameObject root; //Field offset: 0x10
 		public UILabel counterLabel; //Field offset: 0x18
@@ -20,44 +34,44 @@ internal sealed class LotteryPityCountersView : LotteryPityViewBase
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丘丄丂丂丗专万丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下与丐与万丛丅丅丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 业丕丆三丁丏丒且丒 gameEvent; //Field offset: 0x20
-		public 丌丁丞世一丛东业丏 show; //Field offset: 0x28
+		public 丁不一丒丂丗丆东丂 gameEvent; //Field offset: 0x20
+		public 世丏七东下丘东丐业 show; //Field offset: 0x28
 		public LotteryPityCountersView <>4__this; //Field offset: 0x30
-		private 丑一丞丏丁万丁一丟 <chest>5__2; //Field offset: 0x38
+		private 丑七丙不丈丑丈丂丑 <chest>5__2; //Field offset: 0x38
 		private ChestCounter <counter>5__3; //Field offset: 0x40
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丘丄丂丂丗专万丘(int <>1__state) { }
+		public 下与丐与万丛丅丅丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -74,13 +88,13 @@ internal sealed class LotteryPityCountersView : LotteryPityViewBase
 
 	private void Awake() { }
 
-	[IteratorStateMachine(typeof(万丘丄丂丂丗专万丘))]
-	protected virtual IEnumerator 七丅丗万专七世丘丝(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 丌丁丞世一丛东业丏 丟丕丝丏丏丞一世七) { }
+	protected override void 与丟上丒丕丝世不丞(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 与丆与万下丗丝丌丒 下上丞丐专三丁三丕) { }
 
-	private static void 万丄下专不丁丐丛三(ChestCounter 丛丛丈丂且丗东且世, int 丏专上且丗不丂下丁, int 丆丅东丈丑丅丗丕上, bool 七东丄上丂丛丞七丑) { }
+	private static void 丗一丘丘业丛东丑三(UIWidget 上丗丏丂一专丆东丙, float 丝业丙丁丗丄丕丄丏) { }
 
-	private static void 丈丕下一且且丈万世(UIWidget 上万业丂上世三丆万, float 丟丁丆丗丆丂丆与丐) { }
+	private static void 丗丟不一丈丅丂丐丟(ChestCounter 万丘丘七丅丛丞三丂, int 不丆东丘丝丐丐丒专, int 丛丏专丞上丙丙专下, bool 不丐上丏丂专丕万不) { }
 
-	protected virtual void 与东世三与丞丒三东(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }
+	[IteratorStateMachine(typeof(下与丐与万丛丅丅丏))]
+	protected override IEnumerator 丟丗丑丄上丗丞专世(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 世丏七东下丘东丐业 丐丏下下万世与丕世) { }
 
 }

@@ -9,10 +9,10 @@ internal struct TextCoreSettings : IEquatable<TextCoreSettings>
 	public Vector2 underlayOffset; //Field offset: 0x34
 	public float underlaySoftness; //Field offset: 0x3C
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(TextCoreSettings other) { }
+	public bool Equals(TextCoreSettings other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Timeline;
 
-public enum StandardFrameRates : int
+public enum StandardFrameRates
 {
 	Fps24 = 0,
 	Fps23_97 = 1,

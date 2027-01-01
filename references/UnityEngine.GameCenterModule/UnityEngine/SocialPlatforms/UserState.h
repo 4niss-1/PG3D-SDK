@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1b855ca5d63bae8dd0cf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.GameCenterModule/UnityEngine/SocialPlatforms/UserState.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.SocialPlatforms"sv, "enum"sv, "UserState"sv, "public enum UserState : int"sv, "[Obsolete(\"UserState is deprecated and will be removed in a future release.\", False)]"sv, 4, -1},
+    {"UnityEngine.SocialPlatforms"sv, "enum"sv, "UserState"sv, "public enum UserState"sv, "[Obsolete(\"UserState is deprecated and will be removed in a future release.\", False)]"sv, 4, -1},
     {"UnityEngine.SocialPlatforms.UserState"sv, "enum_value"sv, "Online"sv, "Online = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.SocialPlatforms.UserState"sv, "enum_value"sv, "OnlineAndAway"sv, "OnlineAndAway = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.SocialPlatforms.UserState"sv, "enum_value"sv, "OnlineAndBusy"sv, "OnlineAndBusy = 2,"sv, ""sv, 8, -1},

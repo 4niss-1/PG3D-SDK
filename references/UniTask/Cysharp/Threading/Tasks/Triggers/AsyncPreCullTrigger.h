@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_70ab284513c68a055628 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncPreCullTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncPreCullTrigger"sv, "public sealed class AsyncPreCullTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncPreCullTrigger"sv, "public sealed class AsyncPreCullTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPreCullTrigger"sv, "method"sv, "AsyncPreCullTrigger"sv, "public AsyncPreCullTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPreCullTrigger"sv, "method"sv, "GetOnPreCullAsyncHandler"sv, "public IAsyncOnPreCullHandler GetOnPreCullAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPreCullTrigger"sv, "method"sv, "GetOnPreCullAsyncHandler"sv, "public IAsyncOnPreCullHandler GetOnPreCullAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

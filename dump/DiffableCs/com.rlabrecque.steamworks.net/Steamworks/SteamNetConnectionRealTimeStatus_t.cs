@@ -15,6 +15,6 @@ public struct SteamNetConnectionRealTimeStatus_t
 	public int m_cbPendingReliable; //Field offset: 0x28
 	public int m_cbSentUnackedReliable; //Field offset: 0x2C
 	public SteamNetworkingMicroseconds m_usecQueueTime; //Field offset: 0x30
-	public UInt32[] reserved; //Field offset: 0x38
+	public uint[] reserved; //Field offset: 0x38
 
 }

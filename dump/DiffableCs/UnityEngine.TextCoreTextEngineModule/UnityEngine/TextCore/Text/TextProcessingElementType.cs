@@ -1,6 +1,6 @@
 namespace UnityEngine.TextCore.Text;
 
-internal enum TextProcessingElementType : int
+internal enum TextProcessingElementType
 {
 	Undefined = 0,
 	TextCharacterElement = 1,

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_3e255ebec910b2e1557c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Headers/TryParseDelegate`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net.Http.Headers"sv, "class"sv, "TryParseDelegate"sv, "internal sealed class TryParseDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.Http.Headers.TryParseDelegate"sv, "method"sv, "TryParseDelegate`1"sv, "public TryParseDelegate`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.Http.Headers.TryParseDelegate"sv, "method"sv, "Invoke"sv, "public override bool Invoke(string value, out T result) { }"sv, ""sv, 8, -1},
+    {"System.Net.Http.Headers"sv, "property"sv, "TryParseDelegate`1"sv, "internal delegate TryParseDelegate`1"sv, ""sv, 3, -1},
+    {"System.Net.Http.Headers.TryParseDelegate`1"sv, "method"sv, "TryParseDelegate`1"sv, "public TryParseDelegate`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.Http.Headers.TryParseDelegate`1"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(string value, out T result) { }"sv, ""sv, 8, -1},
 }};
 }

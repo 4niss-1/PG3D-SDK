@@ -16,6 +16,6 @@ public class GadgetArmoryItem : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 三丐下丐丕东丑丌丝() { }
+	internal void 丌丝世业丏丑且万丟() { }
 
 }

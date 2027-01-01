@@ -2,12 +2,12 @@ namespace Mono.Security.Cryptography;
 
 internal class RSAManaged : RSA
 {
-	internal sealed class KeyGeneratedEventHandler : MulticastDelegate
+	public delegate KeyGeneratedEventHandler
 	{
 
-		public KeyGeneratedEventHandler(object object, IntPtr method) { }
+		public KeyGeneratedEventHandler(object object, nint method) { }
 
-		public override void Invoke(object sender, EventArgs e) { }
+		public virtual void Invoke(object sender, EventArgs e) { }
 
 	}
 
@@ -39,12 +39,12 @@ internal class RSAManaged : RSA
 		 get { } //Length: 13
 	}
 
-	public virtual string KeyExchangeAlgorithm
+	public override string KeyExchangeAlgorithm
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int KeySize
+	public override int KeySize
 	{
 		 get { } //Length: 165
 	}
@@ -54,7 +54,7 @@ internal class RSAManaged : RSA
 		 get { } //Length: 154
 	}
 
-	public virtual string SignatureAlgorithm
+	public override string SignatureAlgorithm
 	{
 		 get { } //Length: 44
 	}
@@ -64,35 +64,35 @@ internal class RSAManaged : RSA
 	[CompilerGenerated]
 	public void add_KeyGenerated(KeyGeneratedEventHandler value) { }
 
-	public virtual Byte[] DecryptValue(Byte[] rgb) { }
+	public override byte[] DecryptValue(byte[] rgb) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual Byte[] EncryptValue(Byte[] rgb) { }
+	public override byte[] EncryptValue(byte[] rgb) { }
 
-	public virtual RSAParameters ExportParameters(bool includePrivateParameters) { }
+	public override RSAParameters ExportParameters(bool includePrivateParameters) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	private void GenerateKeyPair() { }
 
 	public bool get_IsCrtPossible() { }
 
-	public virtual string get_KeyExchangeAlgorithm() { }
+	public override string get_KeyExchangeAlgorithm() { }
 
-	public virtual int get_KeySize() { }
+	public override int get_KeySize() { }
 
 	public bool get_PublicOnly() { }
 
-	public virtual string get_SignatureAlgorithm() { }
+	public override string get_SignatureAlgorithm() { }
 
-	private Byte[] GetPaddedValue(BigInteger value, int length) { }
+	private byte[] GetPaddedValue(BigInteger value, int length) { }
 
-	public virtual void ImportParameters(RSAParameters parameters) { }
+	public override void ImportParameters(RSAParameters parameters) { }
 
 	[CompilerGenerated]
 	public void remove_KeyGenerated(KeyGeneratedEventHandler value) { }
 
-	public virtual string ToXmlString(bool includePrivateParameters) { }
+	public override string ToXmlString(bool includePrivateParameters) { }
 
 }

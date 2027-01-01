@@ -23,7 +23,7 @@ public class RemoteComponent
 	private string <error>k__BackingField; //Field offset: 0x40
 
 	[Index(5)]
-	public override RemoteArrayField[] arrayFields
+	public virtual RemoteArrayField[] arrayFields
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,7 +32,7 @@ public class RemoteComponent
 	}
 
 	[Index(7)]
-	public override RemoteArrayProperty[] arrayProperties
+	public virtual RemoteArrayProperty[] arrayProperties
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -41,7 +41,7 @@ public class RemoteComponent
 	}
 
 	[Index(3)]
-	public override bool enabled
+	public virtual bool enabled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -50,7 +50,7 @@ public class RemoteComponent
 	}
 
 	[Index(8)]
-	public override string error
+	public virtual string error
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -59,7 +59,7 @@ public class RemoteComponent
 	}
 
 	[Index(4)]
-	public override RemoteField[] fields
+	public virtual RemoteField[] fields
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -68,7 +68,7 @@ public class RemoteComponent
 	}
 
 	[Index(2)]
-	public override bool hasEnabled
+	public virtual bool hasEnabled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -77,7 +77,7 @@ public class RemoteComponent
 	}
 
 	[Index(1)]
-	public override int instanceId
+	public virtual int instanceId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -86,7 +86,7 @@ public class RemoteComponent
 	}
 
 	[Index(6)]
-	public override RemoteProperty[] properties
+	public virtual RemoteProperty[] properties
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -95,7 +95,7 @@ public class RemoteComponent
 	}
 
 	[Index(0)]
-	public override string type
+	public virtual string type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -106,57 +106,57 @@ public class RemoteComponent
 	public RemoteComponent() { }
 
 	[CompilerGenerated]
-	public override RemoteArrayField[] get_arrayFields() { }
+	public virtual RemoteArrayField[] get_arrayFields() { }
 
 	[CompilerGenerated]
-	public override RemoteArrayProperty[] get_arrayProperties() { }
+	public virtual RemoteArrayProperty[] get_arrayProperties() { }
 
 	[CompilerGenerated]
-	public override bool get_enabled() { }
+	public virtual bool get_enabled() { }
 
 	[CompilerGenerated]
-	public override string get_error() { }
+	public virtual string get_error() { }
 
 	[CompilerGenerated]
-	public override RemoteField[] get_fields() { }
+	public virtual RemoteField[] get_fields() { }
 
 	[CompilerGenerated]
-	public override bool get_hasEnabled() { }
+	public virtual bool get_hasEnabled() { }
 
 	[CompilerGenerated]
-	public override int get_instanceId() { }
+	public virtual int get_instanceId() { }
 
 	[CompilerGenerated]
-	public override RemoteProperty[] get_properties() { }
+	public virtual RemoteProperty[] get_properties() { }
 
 	[CompilerGenerated]
-	public override string get_type() { }
+	public virtual string get_type() { }
 
 	[CompilerGenerated]
-	public override void set_arrayFields(RemoteArrayField[] value) { }
+	public virtual void set_arrayFields(RemoteArrayField[] value) { }
 
 	[CompilerGenerated]
-	public override void set_arrayProperties(RemoteArrayProperty[] value) { }
+	public virtual void set_arrayProperties(RemoteArrayProperty[] value) { }
 
 	[CompilerGenerated]
-	public override void set_enabled(bool value) { }
+	public virtual void set_enabled(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_error(string value) { }
+	public virtual void set_error(string value) { }
 
 	[CompilerGenerated]
-	public override void set_fields(RemoteField[] value) { }
+	public virtual void set_fields(RemoteField[] value) { }
 
 	[CompilerGenerated]
-	public override void set_hasEnabled(bool value) { }
+	public virtual void set_hasEnabled(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_instanceId(int value) { }
+	public virtual void set_instanceId(int value) { }
 
 	[CompilerGenerated]
-	public override void set_properties(RemoteProperty[] value) { }
+	public virtual void set_properties(RemoteProperty[] value) { }
 
 	[CompilerGenerated]
-	public override void set_type(string value) { }
+	public virtual void set_type(string value) { }
 
 }

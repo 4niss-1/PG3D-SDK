@@ -6,9 +6,9 @@ internal sealed class WebSocketHandle
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Object> <>9__26_0; //Field offset: 0x8
-		public static Action<Object> <>9__27_0; //Field offset: 0x10
-		public static Action<Object> <>9__27_1; //Field offset: 0x18
+		public static Action<object> <>9__26_0; //Field offset: 0x8
+		public static Action<object> <>9__27_0; //Field offset: 0x10
+		public static Action<object> <>9__27_1; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -44,16 +44,16 @@ internal sealed class WebSocketHandle
 		public ClientWebSocketOptions options; //Field offset: 0x38
 		private CancellationTokenRegistration <registration>5__2; //Field offset: 0x40
 		private Stream <stream>5__3; //Field offset: 0x58
-		private KeyValuePair<String, String> <secKeyAndSecWebSocketAccept>5__4; //Field offset: 0x60
+		private KeyValuePair<string, string> <secKeyAndSecWebSocketAccept>5__4; //Field offset: 0x60
 		private ConfiguredTaskAwaiter<Socket> <>u__1; //Field offset: 0x70
 		private SslStream <sslStream>5__5; //Field offset: 0x80
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x88
-		private ConfiguredTaskAwaiter<String> <>u__3; //Field offset: 0x98
+		private ConfiguredTaskAwaiter<string> <>u__3; //Field offset: 0x98
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -74,10 +74,10 @@ internal sealed class WebSocketHandle
 		private CancellationTokenRegistration <>7__wrap5; //Field offset: 0x80
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x98
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -85,7 +85,7 @@ internal sealed class WebSocketHandle
 	private struct <ParseAndValidateConnectResponseAsync>d__30 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public Stream stream; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		public string expectedSecWebSocketAccept; //Field offset: 0x30
@@ -94,12 +94,12 @@ internal sealed class WebSocketHandle
 		private bool <foundConnection>5__3; //Field offset: 0x41
 		private bool <foundSecWebSocketAccept>5__4; //Field offset: 0x42
 		private string <subprotocol>5__5; //Field offset: 0x48
-		private ConfiguredTaskAwaiter<String> <>u__1; //Field offset: 0x50
+		private ConfiguredTaskAwaiter<string> <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -107,18 +107,18 @@ internal sealed class WebSocketHandle
 	private struct <ReadResponseHeaderLineAsync>d__32 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public Stream stream; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		private StringBuilder <sb>5__2; //Field offset: 0x30
-		private Byte[] <arr>5__3; //Field offset: 0x38
+		private byte[] <arr>5__3; //Field offset: 0x38
 		private char <prevChar>5__4; //Field offset: 0x40
-		private ConfiguredTaskAwaiter<Int32> <>u__1; //Field offset: 0x48
+		private ConfiguredTaskAwaiter<int> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -135,7 +135,7 @@ internal sealed class WebSocketHandle
 
 	public void Abort() { }
 
-	private static Byte[] BuildRequestHeader(Uri uri, ClientWebSocketOptions options, string secKey) { }
+	private static byte[] BuildRequestHeader(Uri uri, ClientWebSocketOptions options, string secKey) { }
 
 	public static void CheckPlatformSupport() { }
 
@@ -149,21 +149,21 @@ internal sealed class WebSocketHandle
 
 	public static WebSocketHandle Create() { }
 
-	private static KeyValuePair<String, String> CreateSecKeyAndSecWebSocketAccept() { }
+	private static KeyValuePair<string, string> CreateSecKeyAndSecWebSocketAccept() { }
 
 	public void Dispose() { }
 
 	public static bool IsValid(WebSocketHandle handle) { }
 
 	[AsyncStateMachine(typeof(<ParseAndValidateConnectResponseAsync>d__30))]
-	private Task<String> ParseAndValidateConnectResponseAsync(Stream stream, ClientWebSocketOptions options, string expectedSecWebSocketAccept, CancellationToken cancellationToken) { }
+	private Task<string> ParseAndValidateConnectResponseAsync(Stream stream, ClientWebSocketOptions options, string expectedSecWebSocketAccept, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<ReadResponseHeaderLineAsync>d__32))]
-	private static Task<String> ReadResponseHeaderLineAsync(Stream stream, CancellationToken cancellationToken) { }
+	private static Task<string> ReadResponseHeaderLineAsync(Stream stream, CancellationToken cancellationToken) { }
 
-	public Task<WebSocketReceiveResult> ReceiveAsync(ArraySegment<Byte> buffer, CancellationToken cancellationToken) { }
+	public Task<WebSocketReceiveResult> ReceiveAsync(ArraySegment<byte> buffer, CancellationToken cancellationToken) { }
 
-	public Task SendAsync(ArraySegment<Byte> buffer, WebSocketMessageType messageType, bool endOfMessage, CancellationToken cancellationToken) { }
+	public Task SendAsync(ArraySegment<byte> buffer, WebSocketMessageType messageType, bool endOfMessage, CancellationToken cancellationToken) { }
 
 	private static void ValidateAndTrackHeader(string targetHeaderName, string targetHeaderValue, string foundHeaderName, string foundHeaderValue, ref bool foundHeader) { }
 

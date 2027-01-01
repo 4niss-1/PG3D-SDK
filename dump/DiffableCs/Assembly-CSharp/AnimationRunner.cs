@@ -5,6 +5,6 @@ internal abstract class AnimationRunner : MonoBehaviour
 
 	protected AnimationRunner() { }
 
-	internal abstract void 丝万丕七丂丗丑丑丆(Action 与丅丞专丆丈丄且丞) { }
+	internal abstract void 上业下丗业且万东丕(Action 丈七丅丌业丏丒丑不) { }
 
 }

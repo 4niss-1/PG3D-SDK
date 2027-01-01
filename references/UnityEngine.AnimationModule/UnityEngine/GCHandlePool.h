@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.GCHandlePool"sv, "field"sv, "m_current"sv, "private int m_current; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.GCHandlePool"sv, "method"sv, "GCHandlePool"sv, "public GCHandlePool() { }"sv, ""sv, 8, -1},
     {"UnityEngine.GCHandlePool"sv, "method"sv, "Alloc"sv, "public GCHandle Alloc(object o) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.GCHandlePool"sv, "method"sv, "AllocHandleIfNotNull"sv, "public IntPtr AllocHandleIfNotNull(object o) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.GCHandlePool"sv, "method"sv, "AllocHandleIfNotNull"sv, "public nint AllocHandleIfNotNull(object o) { }"sv, ""sv, 12, -1},
     {"UnityEngine.GCHandlePool"sv, "method"sv, "Free"sv, "public void Free(GCHandle h) { }"sv, ""sv, 14, -1},
 }};
 }

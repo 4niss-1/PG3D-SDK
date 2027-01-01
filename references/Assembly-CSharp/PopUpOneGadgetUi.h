@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PopUpOneGadgetUi"sv, "field"sv, "_perksSprites"sv, "protected List<UISprite> _perksSprites; //Field offset: 0xD8"sv, "[SerializeField]"sv, 14, 216},
     {"PopUpOneGadgetUi"sv, "field"sv, "_perksLabels"sv, "protected List<UILabel> _perksLabels; //Field offset: 0xE0"sv, "[SerializeField]"sv, 16, 224},
     {"PopUpOneGadgetUi"sv, "method"sv, "PopUpOneGadgetUi"sv, "public PopUpOneGadgetUi() { }"sv, ""sv, 18, -1},
-    {"PopUpOneGadgetUi"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 20, -1},
-    {"PopUpOneGadgetUi"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "protected virtual void 丄丁一丒一丅业丝丒(string 一丌丒东丙丁丗丒丐) { }"sv, ""sv, 22, -1},
-    {"PopUpOneGadgetUi"sv, "method"sv, "丈丘专业丌丏丅专专"sv, "internal virtual void 丈丘专业丌丏丅专专(int 丙丒丈丂三丗丙丄丑, int 三丛一东与丒三丘丟, bool 丟丝丁丟且专丁丑上) { }"sv, ""sv, 24, -1},
+    {"PopUpOneGadgetUi"sv, "method"sv, "Update"sv, "protected override void Update() { }"sv, ""sv, 20, -1},
+    {"PopUpOneGadgetUi"sv, "method"sv, "七万丒丈与丗丅不上"sv, "protected override void 七万丒丈与丗丅不上(string 专丙丂万丆丞丟丁丂) { }"sv, ""sv, 22, -1},
+    {"PopUpOneGadgetUi"sv, "method"sv, "丈丌东丁丌丟丄丑丗"sv, "internal override void 丈丌东丁丌丟丄丑丗(int 丗丛下且丆丘丟丄东, int 丄丟专丂丏三下三丈, bool 丕丘且万丞丙与丁丘) { }"sv, ""sv, 24, -1},
 }};
 }

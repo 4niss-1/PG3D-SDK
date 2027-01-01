@@ -9,7 +9,7 @@ internal static class JspbConverter
 
 	internal static string ToJspb(ClientPingMetadata metadata) { }
 
-	private static string ToJspb(List<String> list) { }
+	private static string ToJspb(List<string> list) { }
 
 	internal static string ToJspb(ExceptionLoggablePayload payload) { }
 

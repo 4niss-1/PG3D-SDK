@@ -12,6 +12,6 @@ public sealed class MotionBlur : PostProcessEffectSettings
 
 	public MotionBlur() { }
 
-	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 }

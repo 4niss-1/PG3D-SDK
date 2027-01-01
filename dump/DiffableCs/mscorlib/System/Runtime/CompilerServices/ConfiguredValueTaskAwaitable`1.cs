@@ -1,10 +1,10 @@
 namespace System.Runtime.CompilerServices;
 
 [IsReadOnly]
-public struct ConfiguredValueTaskAwaitable
+public struct ConfiguredValueTaskAwaitable`1
 {
 	[IsReadOnly]
-	internal struct ConfiguredValueTaskAwaiter : ICriticalNotifyCompletion
+	public struct ConfiguredValueTaskAwaiter : ICriticalNotifyCompletion
 	{
 		private readonly ValueTask<TResult> _value; //Field offset: 0x0
 
@@ -20,7 +20,7 @@ public struct ConfiguredValueTaskAwaitable
 		[StackTraceHidden]
 		public TResult GetResult() { }
 
-		public override void UnsafeOnCompleted(Action continuation) { }
+		public void UnsafeOnCompleted(Action continuation) { }
 
 	}
 

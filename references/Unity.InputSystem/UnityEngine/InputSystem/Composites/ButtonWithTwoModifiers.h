@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_63b8ea4e2be3ef3fbe1e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Composites/ButtonWithTwoModifiers.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine.InputSystem.Composites"sv, "class"sv, "ButtonWithTwoModifiers"sv, "public class ButtonWithTwoModifiers : InputBindingComposite<Single>"sv, "[DesignTimeVisible(False)] [DisplayStringFormat(\"{modifier1}+{modifier2}+{button}\")]"sv, 5, -1},
-    {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "enum"sv, "ModifiersOrder"sv, "internal enum ModifiersOrder : int"sv, ""sv, 7, -1},
+    {"UnityEngine.InputSystem.Composites"sv, "class"sv, "ButtonWithTwoModifiers"sv, "public class ButtonWithTwoModifiers"sv, "[DesignTimeVisible(False)] [DisplayStringFormat(\"{modifier1}+{modifier2}+{button}\")]"sv, 5, -1},
+    {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "enum"sv, "ModifiersOrder"sv, "public enum ModifiersOrder"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers.ModifiersOrder"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers.ModifiersOrder"sv, "enum_value"sv, "Ordered"sv, "Ordered = 1,"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers.ModifiersOrder"sv, "enum_value"sv, "Unordered"sv, "Unordered = 2,"sv, ""sv, 11, -1},
@@ -19,9 +19,9 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "field"sv, "overrideModifiersNeedToBePressedFirst"sv, "public bool overrideModifiersNeedToBePressedFirst; //Field offset: 0x1C"sv, "[Obsolete(\"Use ModifiersOrder.Unordered with 'modifiersOrder' instead\")] [Tooltip(\"Obsolete please use modifiers Order. If enabled, this will override the Input Consumption setting, allowing the modifier keys to be pressed after the button and the composite will still trigger.\")]"sv, 22, 28},
     {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "field"sv, "modifiersOrder"sv, "public ModifiersOrder modifiersOrder; //Field offset: 0x20"sv, "[Tooltip(\"By default it follows the Input Consumption setting to determine if the modifers keys need to be pressed first.\")]"sv, 24, 32},
     {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "method"sv, "ButtonWithTwoModifiers"sv, "public ButtonWithTwoModifiers() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "method"sv, "EvaluateMagnitude"sv, "public virtual float EvaluateMagnitude(ref InputBindingCompositeContext context) { }"sv, ""sv, 28, -1},
-    {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup(ref InputBindingCompositeContext context) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "method"sv, "EvaluateMagnitude"sv, "public override float EvaluateMagnitude(ref InputBindingCompositeContext context) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup(ref InputBindingCompositeContext context) { }"sv, ""sv, 30, -1},
     {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "method"sv, "ModifiersArePressed"sv, "private bool ModifiersArePressed(ref InputBindingCompositeContext context) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "method"sv, "ReadValue"sv, "public virtual float ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 34, -1},
+    {"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers"sv, "method"sv, "ReadValue"sv, "public override float ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 34, -1},
 }};
 }

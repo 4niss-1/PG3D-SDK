@@ -5,6 +5,6 @@ internal class ProductCatalogImpl : IProductCatalogImpl
 
 	public ProductCatalogImpl() { }
 
-	public override ProductCatalog LoadDefaultCatalog() { }
+	public ProductCatalog LoadDefaultCatalog() { }
 
 }

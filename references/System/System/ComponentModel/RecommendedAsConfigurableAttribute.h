@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.ComponentModel.RecommendedAsConfigurableAttribute.RecommendedAsConfigurable"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 16, -1},
     {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "RecommendedAsConfigurableAttribute"sv, "private static RecommendedAsConfigurableAttribute() { }"sv, ""sv, 19, -1},
     {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "RecommendedAsConfigurableAttribute"sv, "public RecommendedAsConfigurableAttribute(bool recommendedAsConfigurable) { }"sv, ""sv, 21, -1},
-    {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 23, -1},
+    {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 23, -1},
     {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "get_RecommendedAsConfigurable"sv, "public bool get_RecommendedAsConfigurable() { }"sv, "[CompilerGenerated]"sv, 26, -1},
-    {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 28, -1},
-    {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 30, -1},
+    {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 28, -1},
+    {"System.ComponentModel.RecommendedAsConfigurableAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 30, -1},
 }};
 }

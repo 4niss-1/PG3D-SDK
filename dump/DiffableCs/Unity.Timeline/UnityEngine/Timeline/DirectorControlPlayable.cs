@@ -2,7 +2,7 @@ namespace UnityEngine.Timeline;
 
 public class DirectorControlPlayable : PlayableBehaviour
 {
-	internal enum PauseAction : int
+	public enum PauseAction
 	{
 		StopDirector = 0,
 		PauseDirector = 1,
@@ -21,15 +21,15 @@ public class DirectorControlPlayable : PlayableBehaviour
 
 	private bool DetectOutOfSync(Playable playable) { }
 
-	public virtual void OnBehaviourPause(Playable playable, FrameData info) { }
+	public override void OnBehaviourPause(Playable playable, FrameData info) { }
 
-	public virtual void OnBehaviourPlay(Playable playable, FrameData info) { }
+	public override void OnBehaviourPlay(Playable playable, FrameData info) { }
 
-	public virtual void OnPlayableDestroy(Playable playable) { }
+	public override void OnPlayableDestroy(Playable playable) { }
 
-	public virtual void PrepareFrame(Playable playable, FrameData info) { }
+	public override void PrepareFrame(Playable playable, FrameData info) { }
 
-	public virtual void ProcessFrame(Playable playable, FrameData info, object playerData) { }
+	public override void ProcessFrame(Playable playable, FrameData info, object playerData) { }
 
 	private void SyncSpeed(double speed) { }
 

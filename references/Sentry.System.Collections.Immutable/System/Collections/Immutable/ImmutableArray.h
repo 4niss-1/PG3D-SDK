@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/ImmutableArray.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Collections.Immutable"sv, "class"sv, "ImmutableArray"sv, "internal static class ImmutableArray"sv, "[Extension] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
-    {"System.Collections.Immutable.ImmutableArray"sv, "field"sv, "TwoElementArray"sv, "internal static readonly Byte[] TwoElementArray; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"System.Collections.Immutable.ImmutableArray"sv, "field"sv, "TwoElementArray"sv, "internal static readonly byte[] TwoElementArray; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"System.Collections.Immutable.ImmutableArray"sv, "method"sv, "ImmutableArray"sv, "private static ImmutableArray() { }"sv, ""sv, 10, -1},
     {"System.Collections.Immutable.ImmutableArray"sv, "method"sv, "CreateBuilder"sv, "public static Builder<T> CreateBuilder(int initialCapacity) { }"sv, ""sv, 12, -1},
 }};

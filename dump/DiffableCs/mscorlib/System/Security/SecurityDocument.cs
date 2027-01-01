@@ -2,7 +2,7 @@ namespace System.Security;
 
 internal sealed class SecurityDocument
 {
-	internal Byte[] m_data; //Field offset: 0x10
+	internal byte[] m_data; //Field offset: 0x10
 
 	public SecurityDocument(int numData) { }
 

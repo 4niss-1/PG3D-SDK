@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Playables/PlayableBinding.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.Playables"sv, "struct"sv, "PlayableBinding"sv, "public struct PlayableBinding"sv, ""sv, 3, -1},
-    {"UnityEngine.Playables.PlayableBinding"sv, "class"sv, "CreateOutputMethod"sv, "public sealed class CreateOutputMethod : MulticastDelegate"sv, "[VisibleToOtherModules]"sv, 6, -1},
-    {"UnityEngine.Playables.PlayableBinding.CreateOutputMethod"sv, "method"sv, "CreateOutputMethod"sv, "public CreateOutputMethod(object object, IntPtr method) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Playables.PlayableBinding.CreateOutputMethod"sv, "method"sv, "Invoke"sv, "public override PlayableOutput Invoke(PlayableGraph graph, string name) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Playables.PlayableBinding"sv, "property"sv, "CreateOutputMethod"sv, "internal delegate CreateOutputMethod"sv, "[VisibleToOtherModules]"sv, 6, -1},
+    {"UnityEngine.Playables.PlayableBinding.CreateOutputMethod"sv, "method"sv, "CreateOutputMethod"sv, "public CreateOutputMethod(object object, nint method) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Playables.PlayableBinding.CreateOutputMethod"sv, "method"sv, "Invoke"sv, "public virtual PlayableOutput Invoke(PlayableGraph graph, string name) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Playables.PlayableBinding"sv, "field"sv, "None"sv, "public static readonly PlayableBinding[] None; //Field offset: 0x0"sv, ""sv, 15, 0},
     {"UnityEngine.Playables.PlayableBinding"sv, "field"sv, "DefaultDuration"sv, "public static readonly double DefaultDuration; //Field offset: 0x8"sv, ""sv, 16, 8},
     {"UnityEngine.Playables.PlayableBinding"sv, "field"sv, "m_StreamName"sv, "private string m_StreamName; //Field offset: 0x0"sv, ""sv, 17, 0},
-    {"UnityEngine.Playables.PlayableBinding"sv, "field"sv, "m_SourceObject"sv, "private object m_SourceObject; //Field offset: 0x8"sv, ""sv, 18, 8},
+    {"UnityEngine.Playables.PlayableBinding"sv, "field"sv, "m_SourceObject"sv, "private Object m_SourceObject; //Field offset: 0x8"sv, ""sv, 18, 8},
     {"UnityEngine.Playables.PlayableBinding"sv, "field"sv, "m_SourceBindingType"sv, "private Type m_SourceBindingType; //Field offset: 0x10"sv, ""sv, 19, 16},
     {"UnityEngine.Playables.PlayableBinding"sv, "field"sv, "m_CreateOutputMethod"sv, "private CreateOutputMethod m_CreateOutputMethod; //Field offset: 0x18"sv, ""sv, 20, 24},
-    {"UnityEngine.Playables.PlayableBinding"sv, "property"sv, "sourceObject"sv, "public object sourceObject"sv, ""sv, 22, -1},
+    {"UnityEngine.Playables.PlayableBinding"sv, "property"sv, "sourceObject"sv, "public Object sourceObject"sv, ""sv, 22, -1},
     {"UnityEngine.Playables.PlayableBinding.sourceObject"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 24, -1},
     {"UnityEngine.Playables.PlayableBinding"sv, "method"sv, "PlayableBinding"sv, "private static PlayableBinding() { }"sv, ""sv, 27, -1},
-    {"UnityEngine.Playables.PlayableBinding"sv, "method"sv, "CreateInternal"sv, "internal static PlayableBinding CreateInternal(string name, object sourceObject, Type sourceType, CreateOutputMethod createFunction) { }"sv, "[VisibleToOtherModules]"sv, 30, -1},
+    {"UnityEngine.Playables.PlayableBinding"sv, "method"sv, "CreateInternal"sv, "internal static PlayableBinding CreateInternal(string name, Object sourceObject, Type sourceType, CreateOutputMethod createFunction) { }"sv, "[VisibleToOtherModules]"sv, 30, -1},
     {"UnityEngine.Playables.PlayableBinding"sv, "method"sv, "CreateOutput"sv, "internal PlayableOutput CreateOutput(PlayableGraph graph) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Playables.PlayableBinding"sv, "method"sv, "get_sourceObject"sv, "public object get_sourceObject() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Playables.PlayableBinding"sv, "method"sv, "get_sourceObject"sv, "public Object get_sourceObject() { }"sv, ""sv, 34, -1},
 }};
 }

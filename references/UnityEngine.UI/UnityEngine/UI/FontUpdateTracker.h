@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/FontUpdateTracker.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UI"sv, "class"sv, "FontUpdateTracker"sv, "public static class FontUpdateTracker"sv, ""sv, 3, -1},
-    {"UnityEngine.UI.FontUpdateTracker"sv, "field"sv, "m_Tracked"sv, "private static Dictionary<Font, HashSet`1<Text>> m_Tracked; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.UI.FontUpdateTracker"sv, "field"sv, "m_Tracked"sv, "private static Dictionary<Font, HashSet<Text>> m_Tracked; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UI.FontUpdateTracker"sv, "method"sv, "FontUpdateTracker"sv, "private static FontUpdateTracker() { }"sv, ""sv, 7, -1},
     {"UnityEngine.UI.FontUpdateTracker"sv, "method"sv, "RebuildForFont"sv, "private static void RebuildForFont(Font f) { }"sv, ""sv, 9, -1},
     {"UnityEngine.UI.FontUpdateTracker"sv, "method"sv, "TrackText"sv, "public static void TrackText(Text t) { }"sv, ""sv, 11, -1},

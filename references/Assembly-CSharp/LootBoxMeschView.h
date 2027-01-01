@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/LootBoxMeschView.cs"
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "LootBoxMeschView"sv, "internal sealed class LootBoxMeschView : PGBehaviour"sv, ""sv, 3, -1},
     {"LootBoxMeschView"sv, "field"sv, "lootBoxHolder"sv, "private Transform lootBoxHolder; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"LootBoxMeschView"sv, "field"sv, "世业丛丝业丗丙丟丌"sv, "private 丌七三丘丁上丞丅丄 世业丛丝业丗丙丟丌; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"LootBoxMeschView"sv, "field"sv, "丝丙丈丆丒丗丕丕与"sv, "private ModuleChestAnimationController 丝丙丈丆丒丗丕丕与; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"LootBoxMeschView"sv, "field"sv, "且丆丆七丁丏丏上万"sv, "private 丗丘专业丞丗丅丕与 且丆丆七丁丏丏上万; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"LootBoxMeschView"sv, "field"sv, "业丒丕丟丈丁丗丛世"sv, "private ModuleChestAnimationController 业丒丕丟丈丁丗丛世; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"LootBoxMeschView"sv, "method"sv, "LootBoxMeschView"sv, "public LootBoxMeschView() { }"sv, ""sv, 10, -1},
-    {"LootBoxMeschView"sv, "method"sv, "丒丙丒与七丕丛一丏"sv, "private ModuleChestAnimationController 丒丙丒与七丕丛一丏(丌七三丘丁上丞丅丄 丏下七丛业丘世丐七) { }"sv, ""sv, 12, -1},
-    {"LootBoxMeschView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 14, -1},
-    {"LootBoxMeschView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 业下丁丈丅世且东东) { }"sv, ""sv, 16, -1},
-    {"LootBoxMeschView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丌七三丘丁上丞丅丄 七丏丄丕丕丛丕东世) { }"sv, ""sv, 18, -1},
+    {"LootBoxMeschView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 七丐一丙丝且不丞丙) { }"sv, ""sv, 12, -1},
+    {"LootBoxMeschView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丗丘专业丞丗丅丕与 丑东丘丟下丏三七丏) { }"sv, ""sv, 14, -1},
+    {"LootBoxMeschView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 16, -1},
+    {"LootBoxMeschView"sv, "method"sv, "丙丟上丟丅丗丕世丁"sv, "private ModuleChestAnimationController 丙丟上丟丅丗丕世丁(丗丘专业丞丗丅丕与 丅丗一丑丗下且丘一) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal enum CommandType : int
+internal enum CommandType
 {
 	Draw = 0,
 	ImmediateCull = 1,

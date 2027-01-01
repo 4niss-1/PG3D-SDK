@@ -2,21 +2,21 @@ namespace UnityEngine.Windows.Speech;
 
 public static class PhraseRecognitionSystem
 {
-	internal sealed class ErrorDelegate : MulticastDelegate
+	public delegate ErrorDelegate
 	{
 
-		public ErrorDelegate(object object, IntPtr method) { }
+		public ErrorDelegate(object object, nint method) { }
 
-		public override void Invoke(SpeechError errorCode) { }
+		public virtual void Invoke(SpeechError errorCode) { }
 
 	}
 
-	internal sealed class StatusDelegate : MulticastDelegate
+	public delegate StatusDelegate
 	{
 
-		public StatusDelegate(object object, IntPtr method) { }
+		public StatusDelegate(object object, nint method) { }
 
-		public override void Invoke(SpeechSystemStatus status) { }
+		public virtual void Invoke(SpeechSystemStatus status) { }
 
 	}
 

@@ -10,7 +10,7 @@ internal sealed class EventCenterLobbyViewClickDetector : PGBehaviour
 	private EventCenterEntryBaseView entryView; //Field offset: 0x60
 	[SerializeField]
 	private EventCenterLobbyViewLoader lobbyViewLoader; //Field offset: 0x68
-	private TransformPoint 丗丌万丂不七专上丈; //Field offset: 0x70
+	private TransformPoint 丑丑丛丝与丄丐一丑; //Field offset: 0x70
 
 	public EventCenterLobbyViewClickDetector() { }
 

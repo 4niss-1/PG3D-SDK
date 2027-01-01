@@ -2,7 +2,7 @@ namespace PuppeteerSharp.Messaging;
 
 internal class LogEntryAddedResponse
 {
-	public class LogEntry
+	internal class LogEntry
 	{
 		[CompilerGenerated]
 		private TargetType <Source>k__BackingField; //Field offset: 0x10
@@ -15,7 +15,7 @@ internal class LogEntryAddedResponse
 		[CompilerGenerated]
 		private string <URL>k__BackingField; //Field offset: 0x30
 		[CompilerGenerated]
-		private Nullable<Int32> <LineNumber>k__BackingField; //Field offset: 0x38
+		private Nullable<int> <LineNumber>k__BackingField; //Field offset: 0x38
 
 		public RemoteObject[] Args
 		{
@@ -29,7 +29,7 @@ internal class LogEntryAddedResponse
 			 get { } //Length: 4
 		}
 
-		public Nullable<Int32> LineNumber
+		public Nullable<int> LineNumber
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -60,7 +60,7 @@ internal class LogEntryAddedResponse
 		public ConsoleType get_Level() { }
 
 		[CompilerGenerated]
-		public Nullable<Int32> get_LineNumber() { }
+		public Nullable<int> get_LineNumber() { }
 
 		[CompilerGenerated]
 		public TargetType get_Source() { }

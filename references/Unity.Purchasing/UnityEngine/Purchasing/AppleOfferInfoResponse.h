@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing"sv, "struct"sv, "AppleOfferInfoResponse"sv, "internal struct AppleOfferInfoResponse"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "paymentMode"sv, "public string paymentMode; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "price"sv, "public Nullable<Decimal> price; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "price"sv, "public Nullable<decimal> price; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "displayPrice"sv, "public string displayPrice; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "periodUnit"sv, "public string periodUnit; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "periodValue"sv, "public Nullable<Int64> periodValue; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "periodCount"sv, "public Nullable<Int64> periodCount; //Field offset: 0x40"sv, ""sv, 10, 64},
+    {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "periodValue"sv, "public Nullable<long> periodValue; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "periodCount"sv, "public Nullable<long> periodCount; //Field offset: 0x40"sv, ""sv, 10, 64},
     {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "type"sv, "public string type; //Field offset: 0x50"sv, ""sv, 11, 80},
     {"UnityEngine.Purchasing.AppleOfferInfoResponse"sv, "field"sv, "id"sv, "public string id; //Field offset: 0x58"sv, ""sv, 12, 88},
 }};

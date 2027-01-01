@@ -70,11 +70,11 @@ public struct StencilState : IEquatable<StencilState>
 		 set { } //Length: 4
 	}
 
-	public override bool Equals(StencilState other) { }
+	public bool Equals(StencilState other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_compareFunctionBack(CompareFunction value) { }
 

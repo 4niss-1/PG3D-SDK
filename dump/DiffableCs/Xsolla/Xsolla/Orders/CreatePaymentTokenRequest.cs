@@ -2,9 +2,9 @@ namespace Xsolla.Orders;
 
 internal class CreatePaymentTokenRequest
 {
-	internal class Purchase
+	public class Purchase
 	{
-		internal class Checkout
+		public class Checkout
 		{
 			public float amount; //Field offset: 0x10
 			public string currency; //Field offset: 0x18
@@ -13,7 +13,7 @@ internal class CreatePaymentTokenRequest
 
 		}
 
-		internal class Description
+		public class Description
 		{
 			public string value; //Field offset: 0x10
 
@@ -21,9 +21,9 @@ internal class CreatePaymentTokenRequest
 
 		}
 
-		internal class Item
+		public class Item
 		{
-			internal class Price
+			public class Price
 			{
 				public string amount; //Field offset: 0x10
 				public string amount_before_discount; //Field offset: 0x18
@@ -36,10 +36,10 @@ internal class CreatePaymentTokenRequest
 			public string image_url; //Field offset: 0x18
 			public string description; //Field offset: 0x20
 			public Price price; //Field offset: 0x28
-			public Nullable<Int32> quantity; //Field offset: 0x30
-			public Nullable<Boolean> is_bonus; //Field offset: 0x38
+			public Nullable<int> quantity; //Field offset: 0x30
+			public Nullable<bool> is_bonus; //Field offset: 0x38
 
-			public Item(string name, Price price, string image_url = null, string description = null, Nullable<Int32> quantity = null, Nullable<Boolean> is_bonus = null) { }
+			public Item(string name, Price price, string image_url = null, string description = null, Nullable<int> quantity = null, Nullable<bool> is_bonus = null) { }
 
 		}
 
@@ -53,16 +53,16 @@ internal class CreatePaymentTokenRequest
 
 	}
 
-	internal class Settings
+	public class Settings
 	{
 		public string return_url; //Field offset: 0x10
 		public PayStationUI ui; //Field offset: 0x18
 		public RedirectPolicy redirect_policy; //Field offset: 0x20
 		public string currency; //Field offset: 0x28
 		public string locale; //Field offset: 0x30
-		public Nullable<Boolean> sandbox; //Field offset: 0x38
+		public Nullable<bool> sandbox; //Field offset: 0x38
 		public string external_id; //Field offset: 0x40
-		public Nullable<Int32> payment_method; //Field offset: 0x48
+		public Nullable<int> payment_method; //Field offset: 0x48
 
 		public Settings() { }
 

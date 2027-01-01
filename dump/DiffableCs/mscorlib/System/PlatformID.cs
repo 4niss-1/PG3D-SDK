@@ -1,7 +1,7 @@
 namespace System;
 
 [ComVisible(True)]
-public enum PlatformID : int
+public enum PlatformID
 {
 	Win32S = 0,
 	Win32Windows = 1,

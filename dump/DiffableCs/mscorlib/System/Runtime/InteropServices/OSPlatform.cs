@@ -35,11 +35,11 @@ public struct OSPlatform : IEquatable<OSPlatform>
 
 	public static OSPlatform Create(string osPlatform) { }
 
-	public override bool Equals(OSPlatform other) { }
+	public bool Equals(OSPlatform other) { }
 
 	internal bool Equals(string other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public static OSPlatform get_Linux() { }
@@ -50,10 +50,10 @@ public struct OSPlatform : IEquatable<OSPlatform>
 	[CompilerGenerated]
 	public static OSPlatform get_Windows() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(OSPlatform left, OSPlatform right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

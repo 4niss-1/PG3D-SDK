@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.DebugDisplaySettingsUI"sv, "field"sv, "m_DisposablePanels"sv, "private IEnumerable<IDebugDisplaySettingsPanelDisposable> m_DisposablePanels; //Field offset: 0x10"sv, ""sv, 17, 16},
     {"UnityEngine.Rendering.DebugDisplaySettingsUI"sv, "field"sv, "m_Settings"sv, "private IDebugDisplaySettings m_Settings; //Field offset: 0x18"sv, ""sv, 18, 24},
     {"UnityEngine.Rendering.DebugDisplaySettingsUI"sv, "method"sv, "DebugDisplaySettingsUI"sv, "public DebugDisplaySettingsUI() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Rendering.DebugDisplaySettingsUI"sv, "method"sv, "GetReset"sv, "public override Action GetReset() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Rendering.DebugDisplaySettingsUI"sv, "method"sv, "GetReset"sv, "public Action GetReset() { }"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.DebugDisplaySettingsUI"sv, "method"sv, "RegisterDebug"sv, "public void RegisterDebug(IDebugDisplaySettings settings) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Rendering.DebugDisplaySettingsUI"sv, "method"sv, "Reset"sv, "private void Reset() { }"sv, ""sv, 26, -1},
     {"UnityEngine.Rendering.DebugDisplaySettingsUI"sv, "method"sv, "UnregisterDebug"sv, "public void UnregisterDebug() { }"sv, ""sv, 28, -1},

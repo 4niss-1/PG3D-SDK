@@ -3,52 +3,52 @@ namespace HuaweiMobileServices.Ads;
 public class BannerView : JavaObjectWrapper
 {
 
-	public override string AdId
+	public virtual string AdId
 	{
 		 get { } //Length: 87
 	}
 
-	public override IAdListener AdListener
+	public virtual IAdListener AdListener
 	{
 		 set { } //Length: 247
 	}
 
-	public override BannerAdSize BannerAdSize
+	public virtual BannerAdSize BannerAdSize
 	{
 		 get { } //Length: 103
 		 set { } //Length: 196
 	}
 
-	public override long BannerRefresh
+	public virtual long BannerRefresh
 	{
 		 set { } //Length: 222
 	}
 
-	public override bool Loading
+	public virtual bool Loading
 	{
 		 get { } //Length: 103
 	}
 
 	public BannerView(AndroidJavaObject javaObject) { }
 
-	public override void Destroy() { }
+	public virtual void Destroy() { }
 
-	public override string get_AdId() { }
+	public virtual string get_AdId() { }
 
-	public override BannerAdSize get_BannerAdSize() { }
+	public virtual BannerAdSize get_BannerAdSize() { }
 
-	public override bool get_Loading() { }
+	public virtual bool get_Loading() { }
 
-	public override void LoadAd(AdParam paramAdParam) { }
+	public virtual void LoadAd(AdParam paramAdParam) { }
 
-	public override void Pause() { }
+	public virtual void Pause() { }
 
-	public override void Resume() { }
+	public virtual void Resume() { }
 
-	public override void set_AdListener(IAdListener value) { }
+	public virtual void set_AdListener(IAdListener value) { }
 
-	public override void set_BannerAdSize(BannerAdSize value) { }
+	public virtual void set_BannerAdSize(BannerAdSize value) { }
 
-	public override void set_BannerRefresh(long value) { }
+	public virtual void set_BannerRefresh(long value) { }
 
 }

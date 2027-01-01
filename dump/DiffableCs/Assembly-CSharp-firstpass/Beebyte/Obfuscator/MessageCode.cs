@@ -1,6 +1,6 @@
 namespace Beebyte.Obfuscator;
 
-public enum MessageCode : int
+public enum MessageCode
 {
 	UnityReflectionMethodNotFound = 0,
 }

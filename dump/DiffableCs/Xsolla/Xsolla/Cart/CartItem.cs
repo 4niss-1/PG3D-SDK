@@ -2,7 +2,7 @@ namespace Xsolla.Cart;
 
 public class CartItem
 {
-	internal class Group
+	public class Group
 	{
 		public string external_id; //Field offset: 0x10
 		public string name; //Field offset: 0x18

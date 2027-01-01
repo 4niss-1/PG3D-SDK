@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_a7564590f8cee197e481 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Collections/Generic/TreeSet`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "TreeSet"sv, "internal sealed class TreeSet : SortedSet<T>"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.TreeSet"sv, "method"sv, "TreeSet`1"sv, "public TreeSet`1() { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.TreeSet"sv, "method"sv, "TreeSet`1"sv, "public TreeSet`1(IComparer<T> comparer) { }"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.TreeSet"sv, "method"sv, "TreeSet`1"sv, "public TreeSet`1(SerializationInfo siInfo, StreamingContext context) { }"sv, ""sv, 10, -1},
-    {"System.Collections.Generic.TreeSet"sv, "method"sv, "AddIfNotPresent"sv, "internal virtual bool AddIfNotPresent(T item) { }"sv, ""sv, 12, -1},
+    {"System.Collections.Generic"sv, "class"sv, "TreeSet`1"sv, "internal sealed class TreeSet`1"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.TreeSet`1"sv, "method"sv, "TreeSet`1"sv, "public TreeSet`1() { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.TreeSet`1"sv, "method"sv, "TreeSet`1"sv, "public TreeSet`1(IComparer<T> comparer) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.TreeSet`1"sv, "method"sv, "TreeSet`1"sv, "public TreeSet`1(SerializationInfo siInfo, StreamingContext context) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Generic.TreeSet`1"sv, "method"sv, "AddIfNotPresent"sv, "internal override bool AddIfNotPresent(T item) { }"sv, ""sv, 12, -1},
 }};
 }

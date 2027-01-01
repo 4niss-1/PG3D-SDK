@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements.StyleSheets;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal struct Dimension : IEquatable<Dimension>
 {
-	internal enum Unit : int
+	public enum Unit
 	{
 		Unitless = 0,
 		Pixel = 1,
@@ -21,11 +21,11 @@ internal struct Dimension : IEquatable<Dimension>
 
 	public Dimension(float value, Unit unit) { }
 
-	public override bool Equals(Dimension other) { }
+	public bool Equals(Dimension other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsAngle() { }
 
@@ -39,7 +39,7 @@ internal struct Dimension : IEquatable<Dimension>
 
 	public Length ToLength() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public TimeValue ToTime() { }
 

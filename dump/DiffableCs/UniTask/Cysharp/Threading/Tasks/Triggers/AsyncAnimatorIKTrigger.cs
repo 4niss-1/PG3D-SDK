@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncAnimatorIKTrigger : AsyncTriggerBase<Int32>
+public sealed class AsyncAnimatorIKTrigger
 {
 
 	public AsyncAnimatorIKTrigger() { }
@@ -12,8 +12,8 @@ public sealed class AsyncAnimatorIKTrigger : AsyncTriggerBase<Int32>
 
 	private void OnAnimatorIK(int layerIndex) { }
 
-	public UniTask<Int32> OnAnimatorIKAsync() { }
+	public UniTask<int> OnAnimatorIKAsync() { }
 
-	public UniTask<Int32> OnAnimatorIKAsync(CancellationToken cancellationToken) { }
+	public UniTask<int> OnAnimatorIKAsync(CancellationToken cancellationToken) { }
 
 }

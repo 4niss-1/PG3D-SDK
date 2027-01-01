@@ -4,22 +4,22 @@ namespace UnityEngine;
 internal class UnityLogWriter : TextWriter
 {
 
-	public virtual Encoding Encoding
+	public override Encoding Encoding
 	{
 		 get { } //Length: 9
 	}
 
 	public UnityLogWriter() { }
 
-	public virtual Encoding get_Encoding() { }
+	public override Encoding get_Encoding() { }
 
 	public static void Init() { }
 
-	public virtual void Write(char value) { }
+	public override void Write(char value) { }
 
-	public virtual void Write(string s) { }
+	public override void Write(string s) { }
 
-	public virtual void Write(Char[] buffer, int index, int count) { }
+	public override void Write(char[] buffer, int index, int count) { }
 
 	[ThreadAndSerializationSafe]
 	public static void WriteStringToUnityLog(string s) { }

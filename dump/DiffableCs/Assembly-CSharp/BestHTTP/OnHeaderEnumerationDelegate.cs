@@ -1,14 +1,14 @@
 namespace BestHTTP;
 
-public sealed class OnHeaderEnumerationDelegate : MulticastDelegate
+public delegate OnHeaderEnumerationDelegate
 {
 
-	public OnHeaderEnumerationDelegate(object object, IntPtr method) { }
+	public OnHeaderEnumerationDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(string header, List<String> values, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(string header, List<string> values, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(string header, List<String> values) { }
+	public virtual void Invoke(string header, List<string> values) { }
 
 }

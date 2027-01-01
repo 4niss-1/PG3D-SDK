@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e152c9425c5ca2c17dd6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/Telemetry/TelemetryMetricTypes.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Purchasing.Telemetry"sv, "enum"sv, "TelemetryMetricTypes"sv, "internal enum TelemetryMetricTypes : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.Telemetry"sv, "enum"sv, "TelemetryMetricTypes"sv, "internal enum TelemetryMetricTypes"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricTypes"sv, "enum_value"sv, "Gauge"sv, "Gauge = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricTypes"sv, "enum_value"sv, "Sum"sv, "Sum = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricTypes"sv, "enum_value"sv, "Histogram"sv, "Histogram = 2,"sv, ""sv, 7, -1},

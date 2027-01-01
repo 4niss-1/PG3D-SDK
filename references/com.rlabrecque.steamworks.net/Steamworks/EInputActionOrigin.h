@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e4ae038ace733bf1e2cf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EInputActionOrigin.cs"sv;
 inline constexpr std::array<Declaration, 409> declarations{{
-    {"Steamworks"sv, "enum"sv, "EInputActionOrigin"sv, "public enum EInputActionOrigin : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EInputActionOrigin"sv, "public enum EInputActionOrigin"sv, ""sv, 3, -1},
     {"Steamworks.EInputActionOrigin"sv, "enum_value"sv, "k_EInputActionOrigin_None"sv, "k_EInputActionOrigin_None = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EInputActionOrigin"sv, "enum_value"sv, "k_EInputActionOrigin_SteamController_A"sv, "k_EInputActionOrigin_SteamController_A = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EInputActionOrigin"sv, "enum_value"sv, "k_EInputActionOrigin_SteamController_B"sv, "k_EInputActionOrigin_SteamController_B = 2,"sv, ""sv, 7, -1},

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/HashUnsafeUtilities.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine"sv, "class"sv, "HashUnsafeUtilities"sv, "public static class HashUnsafeUtilities"sv, ""sv, 3, -1},
-    {"UnityEngine.HashUnsafeUtilities"sv, "method"sv, "ComputeHash128"sv, "public static void ComputeHash128(Void* data, ulong dataSize, UInt64* hash1, UInt64* hash2) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.HashUnsafeUtilities"sv, "method"sv, "ComputeHash128"sv, "public static void ComputeHash128(Void* data, ulong dataSize, Hash128* hash) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.HashUnsafeUtilities"sv, "method"sv, "ComputeHash128"sv, "public static void ComputeHash128(void* data, ulong dataSize, ulong* hash1, ulong* hash2) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.HashUnsafeUtilities"sv, "method"sv, "ComputeHash128"sv, "public static void ComputeHash128(void* data, ulong dataSize, Hash128* hash) { }"sv, ""sv, 8, -1},
 }};
 }

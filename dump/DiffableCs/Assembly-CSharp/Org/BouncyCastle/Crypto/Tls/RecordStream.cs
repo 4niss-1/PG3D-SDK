@@ -27,15 +27,15 @@ internal class RecordStream
 	private int mCompressedLimit; //Field offset: 0x90
 	private int mCiphertextLimit; //Field offset: 0x94
 
-	internal override TlsHandshakeHash HandshakeHash
+	internal virtual TlsHandshakeHash HandshakeHash
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal override ProtocolVersion ReadVersion
+	internal virtual ProtocolVersion ReadVersion
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal RecordStream(TlsProtocol handler, Stream input, Stream output) { }
@@ -44,46 +44,46 @@ internal class RecordStream
 
 	private static void CheckType(byte type, byte alertDescription) { }
 
-	internal override Byte[] DecodeAndVerify(byte type, Stream input, int len) { }
+	internal virtual byte[] DecodeAndVerify(byte type, Stream input, int len) { }
 
-	internal override void FinaliseHandshake() { }
+	internal virtual void FinaliseHandshake() { }
 
-	internal override void Flush() { }
+	internal virtual void Flush() { }
 
-	internal override TlsHandshakeHash get_HandshakeHash() { }
+	internal virtual TlsHandshakeHash get_HandshakeHash() { }
 
-	internal override ProtocolVersion get_ReadVersion() { }
+	internal virtual ProtocolVersion get_ReadVersion() { }
 
-	private Byte[] GetBufferContents() { }
+	private byte[] GetBufferContents() { }
 
-	internal override int GetPlaintextLimit() { }
+	internal virtual int GetPlaintextLimit() { }
 
-	internal override void Init(TlsContext context) { }
+	internal virtual void Init(TlsContext context) { }
 
-	internal override void NotifyHelloComplete() { }
+	internal virtual void NotifyHelloComplete() { }
 
-	internal override TlsHandshakeHash PrepareToFinish() { }
+	internal virtual TlsHandshakeHash PrepareToFinish() { }
 
-	internal override bool ReadRecord() { }
+	internal virtual bool ReadRecord() { }
 
-	internal override void ReceivedReadCipherSpec() { }
+	internal virtual void ReceivedReadCipherSpec() { }
 
-	internal override void SafeClose() { }
+	internal virtual void SafeClose() { }
 
-	internal override void SentWriteCipherSpec() { }
+	internal virtual void SentWriteCipherSpec() { }
 
-	internal override void set_ReadVersion(ProtocolVersion value) { }
+	internal virtual void set_ReadVersion(ProtocolVersion value) { }
 
-	internal override void SetPendingConnectionState(TlsCompression tlsCompression, TlsCipher tlsCipher) { }
+	internal virtual void SetPendingConnectionState(TlsCompression tlsCompression, TlsCipher tlsCipher) { }
 
-	internal override void SetPlaintextLimit(int plaintextLimit) { }
+	internal virtual void SetPlaintextLimit(int plaintextLimit) { }
 
-	internal override void SetRestrictReadVersion(bool enabled) { }
+	internal virtual void SetRestrictReadVersion(bool enabled) { }
 
-	internal override void SetWriteVersion(ProtocolVersion writeVersion) { }
+	internal virtual void SetWriteVersion(ProtocolVersion writeVersion) { }
 
-	internal override void UpdateHandshakeData(Byte[] message, int offset, int len) { }
+	internal virtual void UpdateHandshakeData(byte[] message, int offset, int len) { }
 
-	internal override void WriteRecord(byte type, Byte[] plaintext, int plaintextOffset, int plaintextLength) { }
+	internal virtual void WriteRecord(byte type, byte[] plaintext, int plaintextOffset, int plaintextLength) { }
 
 }

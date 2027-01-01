@@ -2,12 +2,12 @@ namespace Unity.Jobs;
 
 public class EarlyInitHelpers
 {
-	internal sealed class EarlyInitFunction : MulticastDelegate
+	public delegate EarlyInitFunction
 	{
 
-		public EarlyInitFunction(object object, IntPtr method) { }
+		public EarlyInitFunction(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 

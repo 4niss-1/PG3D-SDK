@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter
 inline constexpr std::array<Declaration, 4> declarations{{
     {"ZeroFormatter.Comparers"sv, "class"sv, "DeteTimeOffsetEqualityComparer"sv, "internal class DeteTimeOffsetEqualityComparer : IEqualityComparer<DateTimeOffset>"sv, ""sv, 3, -1},
     {"ZeroFormatter.Comparers.DeteTimeOffsetEqualityComparer"sv, "method"sv, "DeteTimeOffsetEqualityComparer"sv, "public DeteTimeOffsetEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Comparers.DeteTimeOffsetEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(DateTimeOffset x, DateTimeOffset y) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Comparers.DeteTimeOffsetEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(DateTimeOffset dateTime) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Comparers.DeteTimeOffsetEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(DateTimeOffset x, DateTimeOffset y) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Comparers.DeteTimeOffsetEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(DateTimeOffset dateTime) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -4,7 +4,7 @@ namespace UnityEngine.Localization;
 public abstract class LocalizedAssetBase : LocalizedReference
 {
 	[CompilerGenerated]
-	internal abstract class UxmlSerializedData : UxmlSerializedData
+	public abstract class UxmlSerializedData : UxmlSerializedData
 	{
 
 		protected UxmlSerializedData() { }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SendMessageOptions : int
+public enum SendMessageOptions
 {
 	RequireReceiver = 0,
 	DontRequireReceiver = 1,

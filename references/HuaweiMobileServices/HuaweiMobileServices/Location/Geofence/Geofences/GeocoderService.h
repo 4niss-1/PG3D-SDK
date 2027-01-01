@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"HuaweiMobileServices.Location.Geofence.Geofences.GeocoderService"sv, "method"sv, "GeocoderService"sv, "public GeocoderService(AndroidJavaObject javaObject) { }"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.Location.Geofence.Geofences.GeocoderService"sv, "method"sv, "GeocoderService"sv, "public GeocoderService() { }"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.Location.Geofence.Geofences.GeocoderService"sv, "method"sv, "GeocoderService"sv, "public GeocoderService(Locale locale) { }"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.Location.Geofence.Geofences.GeocoderService"sv, "method"sv, "GetFromLocation"sv, "public ITask<IList`1<HWLocation>> GetFromLocation(GetFromLocationRequest getFromLocationRequest) { }"sv, ""sv, 15, -1},
-    {"HuaweiMobileServices.Location.Geofence.Geofences.GeocoderService"sv, "method"sv, "GetFromLocationName"sv, "public ITask<IList`1<HWLocation>> GetFromLocationName(GetFromLocationNameRequest getFromLocationNameRequest) { }"sv, ""sv, 17, -1},
+    {"HuaweiMobileServices.Location.Geofence.Geofences.GeocoderService"sv, "method"sv, "GetFromLocation"sv, "public ITask<IList<HWLocation>> GetFromLocation(GetFromLocationRequest getFromLocationRequest) { }"sv, ""sv, 15, -1},
+    {"HuaweiMobileServices.Location.Geofence.Geofences.GeocoderService"sv, "method"sv, "GetFromLocationName"sv, "public ITask<IList<HWLocation>> GetFromLocationName(GetFromLocationNameRequest getFromLocationNameRequest) { }"sv, ""sv, 17, -1},
 }};
 }

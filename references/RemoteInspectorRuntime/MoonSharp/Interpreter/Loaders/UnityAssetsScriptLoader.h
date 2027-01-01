@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 10> declarations{{
     {"MoonSharp.Interpreter.Loaders"sv, "class"sv, "UnityAssetsScriptLoader"sv, "internal class UnityAssetsScriptLoader : ScriptLoaderBase"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "field"sv, "DEFAULT_PATH"sv, "public const string DEFAULT_PATH; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "field"sv, "m_Resources"sv, "private Dictionary<String, String> m_Resources; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "field"sv, "m_Resources"sv, "private Dictionary<string, string> m_Resources; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "UnityAssetsScriptLoader"sv, "public UnityAssetsScriptLoader(string assetsPath = null) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "UnityAssetsScriptLoader"sv, "public UnityAssetsScriptLoader(Dictionary<String, String> scriptToCodeMap) { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "UnityAssetsScriptLoader"sv, "public UnityAssetsScriptLoader(Dictionary<string, string> scriptToCodeMap) { }"sv, ""sv, 10, -1},
     {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "GetFileName"sv, "private string GetFileName(string filename) { }"sv, ""sv, 12, -1},
-    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "GetLoadedScripts"sv, "public String[] GetLoadedScripts() { }"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "LoadFile"sv, "public virtual object LoadFile(string file, Table globalContext) { }"sv, ""sv, 16, -1},
+    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "GetLoadedScripts"sv, "public string[] GetLoadedScripts() { }"sv, ""sv, 14, -1},
+    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "LoadFile"sv, "public override object LoadFile(string file, Table globalContext) { }"sv, ""sv, 16, -1},
     {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "LoadResourcesWithReflection"sv, "private void LoadResourcesWithReflection(string assetsPath) { }"sv, ""sv, 18, -1},
-    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "ScriptFileExists"sv, "public virtual bool ScriptFileExists(string file) { }"sv, ""sv, 20, -1},
+    {"MoonSharp.Interpreter.Loaders.UnityAssetsScriptLoader"sv, "method"sv, "ScriptFileExists"sv, "public override bool ScriptFileExists(string file) { }"sv, ""sv, 20, -1},
 }};
 }

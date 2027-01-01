@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.InputForUI.EventProvider"sv, "struct"sv, "Registration"sv, "private struct Registration"sv, ""sv, 31, -1},
     {"UnityEngine.InputForUI.EventProvider.Registration"sv, "field"sv, "handler"sv, "public EventConsumer handler; //Field offset: 0x0"sv, ""sv, 33, 0},
     {"UnityEngine.InputForUI.EventProvider.Registration"sv, "field"sv, "priority"sv, "public int priority; //Field offset: 0x8"sv, ""sv, 34, 8},
-    {"UnityEngine.InputForUI.EventProvider.Registration"sv, "field"sv, "playerId"sv, "public Nullable<Int32> playerId; //Field offset: 0xC"sv, ""sv, 35, 12},
+    {"UnityEngine.InputForUI.EventProvider.Registration"sv, "field"sv, "playerId"sv, "public Nullable<int> playerId; //Field offset: 0xC"sv, ""sv, 35, 12},
     {"UnityEngine.InputForUI.EventProvider.Registration"sv, "field"sv, "_types"sv, "public HashSet<Type> _types; //Field offset: 0x18"sv, ""sv, 36, 24},
     {"UnityEngine.InputForUI.EventProvider"sv, "field"sv, "s_impl"sv, "private static IEventProviderImpl s_impl; //Field offset: 0x0"sv, ""sv, 40, 0},
     {"UnityEngine.InputForUI.EventProvider"sv, "field"sv, "s_sanitizer"sv, "private static EventSanitizer s_sanitizer; //Field offset: 0x8"sv, ""sv, 41, 8},
@@ -40,7 +40,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.InputForUI.EventProvider"sv, "method"sv, "SetEnabled"sv, "public static void SetEnabled(bool enable) { }"sv, ""sv, 61, -1},
     {"UnityEngine.InputForUI.EventProvider"sv, "method"sv, "SetInputSystemProvider"sv, "internal static void SetInputSystemProvider(IEventProviderImpl impl) { }"sv, ""sv, 63, -1},
     {"UnityEngine.InputForUI.EventProvider"sv, "method"sv, "Shutdown"sv, "private static void Shutdown() { }"sv, ""sv, 65, -1},
-    {"UnityEngine.InputForUI.EventProvider"sv, "method"sv, "Subscribe"sv, "public static void Subscribe(EventConsumer handler, int priority = 0, Nullable<Int32> playerId = null, Type[] type) { }"sv, ""sv, 67, -1},
+    {"UnityEngine.InputForUI.EventProvider"sv, "method"sv, "Subscribe"sv, "public static void Subscribe(EventConsumer handler, int priority = 0, Nullable<int> playerId = null, Type[] type) { }"sv, ""sv, 67, -1},
     {"UnityEngine.InputForUI.EventProvider"sv, "method"sv, "Unsubscribe"sv, "public static void Unsubscribe(EventConsumer handler) { }"sv, ""sv, 69, -1},
 }};
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System/System/Net/Sockets/SocketExce
 inline constexpr std::array<Declaration, 17> declarations{{
     {"System.Net.Sockets"sv, "class"sv, "SocketException"sv, "public class SocketException : Win32Exception"sv, ""sv, 3, -1},
     {"System.Net.Sockets.SocketException"sv, "field"sv, "m_EndPoint"sv, "private EndPoint m_EndPoint; //Field offset: 0x98"sv, ""sv, 5, 152},
-    {"System.Net.Sockets.SocketException"sv, "property"sv, "ErrorCode"sv, "public virtual int ErrorCode"sv, ""sv, 7, -1},
+    {"System.Net.Sockets.SocketException"sv, "property"sv, "ErrorCode"sv, "public override int ErrorCode"sv, ""sv, 7, -1},
     {"System.Net.Sockets.SocketException.ErrorCode"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 9, -1},
-    {"System.Net.Sockets.SocketException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 12, -1},
+    {"System.Net.Sockets.SocketException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 12, -1},
     {"System.Net.Sockets.SocketException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 142"sv, ""sv, 14, -1},
     {"System.Net.Sockets.SocketException"sv, "property"sv, "SocketErrorCode"sv, "public SocketError SocketErrorCode"sv, ""sv, 17, -1},
     {"System.Net.Sockets.SocketException.SocketErrorCode"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 19, -1},
@@ -21,8 +21,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"System.Net.Sockets.SocketException"sv, "method"sv, "SocketException"sv, "public SocketException(int errorCode) { }"sv, ""sv, 26, -1},
     {"System.Net.Sockets.SocketException"sv, "method"sv, "SocketException"sv, "internal SocketException(SocketError socketError) { }"sv, ""sv, 28, -1},
     {"System.Net.Sockets.SocketException"sv, "method"sv, "SocketException"sv, "protected SocketException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 30, -1},
-    {"System.Net.Sockets.SocketException"sv, "method"sv, "get_ErrorCode"sv, "public virtual int get_ErrorCode() { }"sv, ""sv, 32, -1},
-    {"System.Net.Sockets.SocketException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 34, -1},
+    {"System.Net.Sockets.SocketException"sv, "method"sv, "get_ErrorCode"sv, "public override int get_ErrorCode() { }"sv, ""sv, 32, -1},
+    {"System.Net.Sockets.SocketException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 34, -1},
     {"System.Net.Sockets.SocketException"sv, "method"sv, "get_SocketErrorCode"sv, "public SocketError get_SocketErrorCode() { }"sv, ""sv, 36, -1},
     {"System.Net.Sockets.SocketException"sv, "method"sv, "WSAGetLastError_icall"sv, "private static int WSAGetLastError_icall() { }"sv, ""sv, 38, -1},
 }};

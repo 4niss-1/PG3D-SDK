@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_21827175304bf12aead6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/Core/GetLinkUrlDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"CubicId.Sdk.Core"sv, "class"sv, "GetLinkUrlDelegate"sv, "public sealed class GetLinkUrlDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"CubicId.Sdk.Core.GetLinkUrlDelegate"sv, "method"sv, "GetLinkUrlDelegate"sv, "public GetLinkUrlDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"CubicId.Sdk.Core.GetLinkUrlDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(string linkId, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"CubicId.Sdk.Core.GetLinkUrlDelegate"sv, "method"sv, "EndInvoke"sv, "public override string EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"CubicId.Sdk.Core.GetLinkUrlDelegate"sv, "method"sv, "Invoke"sv, "public override string Invoke(string linkId) { }"sv, ""sv, 12, -1},
+    {"CubicId.Sdk.Core"sv, "property"sv, "GetLinkUrlDelegate"sv, "public delegate GetLinkUrlDelegate"sv, ""sv, 3, -1},
+    {"CubicId.Sdk.Core.GetLinkUrlDelegate"sv, "method"sv, "GetLinkUrlDelegate"sv, "public GetLinkUrlDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"CubicId.Sdk.Core.GetLinkUrlDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(string linkId, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"CubicId.Sdk.Core.GetLinkUrlDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual string EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"CubicId.Sdk.Core.GetLinkUrlDelegate"sv, "method"sv, "Invoke"sv, "public virtual string Invoke(string linkId) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"HuaweiMobileServices.AppMessaging.AppMessage.StartTime"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 33, -1},
     {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "property"sv, "TestFlag"sv, "public int TestFlag"sv, ""sv, 36, -1},
     {"HuaweiMobileServices.AppMessaging.AppMessage.TestFlag"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 38, -1},
-    {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "property"sv, "TriggerEvents"sv, "public List<String> TriggerEvents"sv, ""sv, 41, -1},
+    {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "property"sv, "TriggerEvents"sv, "public List<string> TriggerEvents"sv, ""sv, 41, -1},
     {"HuaweiMobileServices.AppMessaging.AppMessage.TriggerEvents"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 43, -1},
     {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "method"sv, "AppMessage"sv, "public AppMessage(AndroidJavaObject javaObject) { }"sv, ""sv, 46, -1},
     {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "method"sv, "get_EndTime"sv, "public long get_EndTime() { }"sv, ""sv, 48, -1},
@@ -33,6 +33,6 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "method"sv, "get_MessageType"sv, "public MessageType get_MessageType() { }"sv, ""sv, 56, -1},
     {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "method"sv, "get_StartTime"sv, "public long get_StartTime() { }"sv, ""sv, 58, -1},
     {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "method"sv, "get_TestFlag"sv, "public int get_TestFlag() { }"sv, ""sv, 60, -1},
-    {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "method"sv, "get_TriggerEvents"sv, "public List<String> get_TriggerEvents() { }"sv, ""sv, 62, -1},
+    {"HuaweiMobileServices.AppMessaging.AppMessage"sv, "method"sv, "get_TriggerEvents"sv, "public List<string> get_TriggerEvents() { }"sv, ""sv, 62, -1},
 }};
 }

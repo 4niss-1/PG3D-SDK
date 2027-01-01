@@ -31,11 +31,11 @@ public struct TouchState : IInputStateTypeInfo
 
 	internal bool beganInSameFrame
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 33
+		 get { } //Length: 8
+		 set { } //Length: 33
 	}
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
@@ -63,8 +63,8 @@ public struct TouchState : IInputStateTypeInfo
 
 	internal bool isOrphanedPrimaryTouch
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 33
+		 get { } //Length: 8
+		 set { } //Length: 33
 	}
 
 	public bool isPrimaryTouch
@@ -81,14 +81,14 @@ public struct TouchState : IInputStateTypeInfo
 
 	internal bool isTapPress
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 33
+		 get { } //Length: 8
+		 set { } //Length: 33
 	}
 
 	internal bool isTapRelease
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 33
+		 get { } //Length: 8
+		 set { } //Length: 33
 	}
 
 	public TouchPhase phase
@@ -99,7 +99,7 @@ public struct TouchState : IInputStateTypeInfo
 
 	internal bool get_beganInSameFrame() { }
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_Format() { }
 
@@ -137,6 +137,6 @@ public struct TouchState : IInputStateTypeInfo
 
 	public void set_phase(TouchPhase value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

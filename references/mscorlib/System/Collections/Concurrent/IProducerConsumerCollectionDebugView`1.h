@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_cc83a27ac3b81a2b541e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Concurrent/IProducerConsumerCollectionDebugView`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System.Collections.Concurrent"sv, "class"sv, "IProducerConsumerCollectionDebugView"sv, "internal sealed class IProducerConsumerCollectionDebugView"sv, ""sv, 3, -1},
+    {"System.Collections.Concurrent"sv, "class"sv, "IProducerConsumerCollectionDebugView`1"sv, "internal sealed class IProducerConsumerCollectionDebugView`1"sv, ""sv, 3, -1},
 }};
 }

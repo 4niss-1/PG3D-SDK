@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_df71694e382d07ed5c57 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/MemberBindingType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Linq.Expressions"sv, "enum"sv, "MemberBindingType"sv, "public enum MemberBindingType : int"sv, ""sv, 3, -1},
+    {"System.Linq.Expressions"sv, "enum"sv, "MemberBindingType"sv, "public enum MemberBindingType"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.MemberBindingType"sv, "enum_value"sv, "Assignment"sv, "Assignment = 0,"sv, ""sv, 5, -1},
     {"System.Linq.Expressions.MemberBindingType"sv, "enum_value"sv, "MemberBinding"sv, "MemberBinding = 1,"sv, ""sv, 6, -1},
     {"System.Linq.Expressions.MemberBindingType"sv, "enum_value"sv, "ListBinding"sv, "ListBinding = 2,"sv, ""sv, 7, -1},

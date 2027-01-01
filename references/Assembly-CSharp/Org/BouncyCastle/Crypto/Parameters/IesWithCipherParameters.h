@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.IesWithCipherParameters"sv, "field"sv, "cipherKeySize"sv, "private int cipherKeySize; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"Org.BouncyCastle.Crypto.Parameters.IesWithCipherParameters"sv, "property"sv, "CipherKeySize"sv, "public int CipherKeySize"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Parameters.IesWithCipherParameters.CipherKeySize"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.IesWithCipherParameters"sv, "method"sv, "IesWithCipherParameters"sv, "public IesWithCipherParameters(Byte[] derivation, Byte[] encoding, int macKeySize, int cipherKeySize) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.IesWithCipherParameters"sv, "method"sv, "IesWithCipherParameters"sv, "public IesWithCipherParameters(byte[] derivation, byte[] encoding, int macKeySize, int cipherKeySize) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Crypto.Parameters.IesWithCipherParameters"sv, "method"sv, "get_CipherKeySize"sv, "public int get_CipherKeySize() { }"sv, ""sv, 14, -1},
 }};
 }

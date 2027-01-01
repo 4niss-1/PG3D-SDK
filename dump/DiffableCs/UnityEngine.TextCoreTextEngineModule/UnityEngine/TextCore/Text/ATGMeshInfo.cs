@@ -4,7 +4,7 @@ namespace UnityEngine.TextCore.Text;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal struct ATGMeshInfo
 {
-	private IntPtr m_TextElementInfosPtr; //Field offset: 0x0
+	private nint m_TextElementInfosPtr; //Field offset: 0x0
 	private int m_TextElementCount; //Field offset: 0x8
 	public int textAssetId; //Field offset: 0xC
 

@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.Layout;
 
 [DefaultMember("Item")]
-internal struct LayoutList : IDisposable
+internal struct LayoutList`1 : IDisposable
 {
 	private struct Data
 	{
@@ -35,7 +35,7 @@ internal struct LayoutList : IDisposable
 
 	public LayoutList`1(int initialCapacity) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void EnsureCapacity(int capacity) { }
 
@@ -51,7 +51,7 @@ internal struct LayoutList : IDisposable
 
 	public void RemoveAt(int index) { }
 
-	private static Void* ResizeArray(Void* fromPtr, long fromCount, long toCount, long size, int align) { }
+	private static void* ResizeArray(void* fromPtr, long fromCount, long toCount, long size, int align) { }
 
 	private void ResizeCapacity(int capacity) { }
 

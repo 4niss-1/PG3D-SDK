@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Engines/DesEdeEngine.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Org.BouncyCastle.Crypto.Engines"sv, "class"sv, "DesEdeEngine"sv, "public class DesEdeEngine : DesEngine"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "field"sv, "workingKey1"sv, "private Int32[] workingKey1; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "field"sv, "workingKey2"sv, "private Int32[] workingKey2; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "field"sv, "workingKey3"sv, "private Int32[] workingKey3; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "field"sv, "workingKey1"sv, "private int[] workingKey1; //Field offset: 0x18"sv, ""sv, 5, 24},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "field"sv, "workingKey2"sv, "private int[] workingKey2; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "field"sv, "workingKey3"sv, "private int[] workingKey3; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "field"sv, "forEncryption"sv, "private bool forEncryption; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "property"sv, "AlgorithmName"sv, "public virtual string AlgorithmName"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "property"sv, "AlgorithmName"sv, "public override string AlgorithmName"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "DesEdeEngine"sv, "public DesEdeEngine() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "get_AlgorithmName"sv, "public virtual string get_AlgorithmName() { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "GetBlockSize"sv, "public virtual int GetBlockSize() { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "Init"sv, "public virtual void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "ProcessBlock"sv, "public virtual int ProcessBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }"sv, ""sv, 23, -1},
-    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "Reset"sv, "public virtual void Reset() { }"sv, ""sv, 25, -1},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "get_AlgorithmName"sv, "public override string get_AlgorithmName() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "GetBlockSize"sv, "public override int GetBlockSize() { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "Init"sv, "public override void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "ProcessBlock"sv, "public override int ProcessBlock(byte[] input, int inOff, byte[] output, int outOff) { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Crypto.Engines.DesEdeEngine"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 25, -1},
 }};
 }

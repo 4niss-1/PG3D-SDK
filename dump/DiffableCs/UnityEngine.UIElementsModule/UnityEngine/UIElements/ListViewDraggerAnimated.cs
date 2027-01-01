@@ -18,7 +18,7 @@ internal class ListViewDraggerAnimated : ListViewDragger
 		 get { } //Length: 8
 	}
 
-	public private bool isDragging
+	public bool isDragging
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -26,7 +26,7 @@ internal class ListViewDraggerAnimated : ListViewDragger
 		private set { } //Length: 7
 	}
 
-	protected virtual bool supportsDragEvents
+	protected override bool supportsDragEvents
 	{
 		 get { } //Length: 3
 	}
@@ -35,24 +35,24 @@ internal class ListViewDraggerAnimated : ListViewDragger
 
 	private void Animate(ReusableCollectionItem element, float paddingTop) { }
 
-	protected virtual void ClearDragAndDropUI(bool dragCancelled) { }
+	protected override void ClearDragAndDropUI(bool dragCancelled) { }
 
 	public ReusableCollectionItem get_draggedItem() { }
 
 	[CompilerGenerated]
 	public bool get_isDragging() { }
 
-	protected virtual bool get_supportsDragEvents() { }
+	protected override bool get_supportsDragEvents() { }
 
-	protected private virtual void OnDrop(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal override void OnDrop(Vector3 pointerPosition, EventModifiers modifiers) { }
 
 	[CompilerGenerated]
 	private void set_isDragging(bool value) { }
 
-	protected private virtual StartDragArgs StartDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal override StartDragArgs StartDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
 
-	protected virtual bool TryGetDragPosition(Vector2 pointerPosition, ref DragPosition dragPosition) { }
+	protected override bool TryGetDragPosition(Vector2 pointerPosition, ref DragPosition dragPosition) { }
 
-	protected private virtual void UpdateDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal override void UpdateDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
 
 }

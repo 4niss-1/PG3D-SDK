@@ -3,12 +3,12 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 public sealed class NestHighlighter : MonoBehaviour
 {
-	private const string 丑三且丄丈一丅丘丗; //Field offset: 0x0
-	private Color 与丑丅丝下且万与业; //Field offset: 0x20
-	private Color 丞下不丛丞丘不丏丄; //Field offset: 0x30
-	private Color 万丑一且丙不丞不万; //Field offset: 0x40
-	private float 丈一丕专业丏上丁业; //Field offset: 0x50
-	private Material 万且丈丅丈丒专业一; //Field offset: 0x58
+	private const string 三东且丝丆丒七丈丄; //Field offset: 0x0
+	private Color 丌与丙丅三七丅万丄; //Field offset: 0x20
+	private Color 丝丕丕丆丕丑三丆丒; //Field offset: 0x30
+	private Color 丟三丂三丘丘丆丛丈; //Field offset: 0x40
+	private float 丐专丛丐丗丟丁丐三; //Field offset: 0x50
+	private Material 世丐丂丝丄丗丘丐世; //Field offset: 0x58
 
 	public NestHighlighter() { }
 

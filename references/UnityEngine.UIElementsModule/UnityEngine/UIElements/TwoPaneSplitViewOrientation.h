@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5f7fcf1bac23955c8257 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/TwoPaneSplitViewOrientation.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "TwoPaneSplitViewOrientation"sv, "public enum TwoPaneSplitViewOrientation : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "TwoPaneSplitViewOrientation"sv, "public enum TwoPaneSplitViewOrientation"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.TwoPaneSplitViewOrientation"sv, "enum_value"sv, "Horizontal"sv, "Horizontal = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.TwoPaneSplitViewOrientation"sv, "enum_value"sv, "Vertical"sv, "Vertical = 1,"sv, ""sv, 6, -1},
 }};

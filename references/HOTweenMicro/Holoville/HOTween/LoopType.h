@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_461cf723b6399f328287 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HOTweenMicro/Holoville/HOTween/LoopType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Holoville.HOTween"sv, "enum"sv, "LoopType"sv, "public enum LoopType : int"sv, ""sv, 3, -1},
+    {"Holoville.HOTween"sv, "enum"sv, "LoopType"sv, "public enum LoopType"sv, ""sv, 3, -1},
     {"Holoville.HOTween.LoopType"sv, "enum_value"sv, "Restart"sv, "Restart = 0,"sv, ""sv, 5, -1},
     {"Holoville.HOTween.LoopType"sv, "enum_value"sv, "Yoyo"sv, "Yoyo = 1,"sv, ""sv, 6, -1},
     {"Holoville.HOTween.LoopType"sv, "enum_value"sv, "YoyoInverse"sv, "YoyoInverse = 2,"sv, ""sv, 7, -1},

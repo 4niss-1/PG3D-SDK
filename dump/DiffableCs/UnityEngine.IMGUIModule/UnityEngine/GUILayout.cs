@@ -2,12 +2,12 @@ namespace UnityEngine;
 
 public class GUILayout
 {
-	internal class HorizontalScope : Scope
+	public class HorizontalScope : Scope
 	{
 
 		public HorizontalScope(GUILayoutOption[] options) { }
 
-		protected virtual void CloseScope() { }
+		protected override void CloseScope() { }
 
 	}
 
@@ -105,15 +105,15 @@ public class GUILayout
 
 	public static bool Toggle(bool value, string text, GUILayoutOption[] options) { }
 
-	public static int Toolbar(int selected, GUIContent[] contents, Boolean[] enabled, GUIStyle style, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }
+	public static int Toolbar(int selected, GUIContent[] contents, bool[] enabled, GUIStyle style, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }
 
 	public static int Toolbar(int selected, GUIContent[] contents, GUIStyle style, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }
 
 	public static int Toolbar(int selected, GUIContent[] contents, GUIStyle style, GUILayoutOption[] options) { }
 
-	public static int Toolbar(int selected, String[] texts, GUILayoutOption[] options) { }
+	public static int Toolbar(int selected, string[] texts, GUILayoutOption[] options) { }
 
-	internal static int Toolbar(int selected, GUIContent[] contents, Boolean[] enabled, GUIStyle style, GUIStyle firstStyle, GUIStyle midStyle, GUIStyle lastStyle, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }
+	internal static int Toolbar(int selected, GUIContent[] contents, bool[] enabled, GUIStyle style, GUIStyle firstStyle, GUIStyle midStyle, GUIStyle lastStyle, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }
 
 	public static GUILayoutOption Width(float width) { }
 

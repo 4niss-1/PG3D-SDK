@@ -9,9 +9,9 @@ internal class AppLinkResult : ResultBase, IAppLinkResult, IResult
 	[CompilerGenerated]
 	private string <Ref>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private IDictionary<String, Object> <Extras>k__BackingField; //Field offset: 0x68
+	private IDictionary<string, object> <Extras>k__BackingField; //Field offset: 0x68
 
-	public private override IDictionary<String, Object> Extras
+	public IDictionary<string, object> Extras
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ internal class AppLinkResult : ResultBase, IAppLinkResult, IResult
 		private set { } //Length: 13
 	}
 
-	public private override string Ref
+	public string Ref
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ internal class AppLinkResult : ResultBase, IAppLinkResult, IResult
 		private set { } //Length: 13
 	}
 
-	public private override string TargetUrl
+	public string TargetUrl
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ internal class AppLinkResult : ResultBase, IAppLinkResult, IResult
 		private set { } //Length: 13
 	}
 
-	public private override string Url
+	public string Url
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -46,19 +46,19 @@ internal class AppLinkResult : ResultBase, IAppLinkResult, IResult
 	public AppLinkResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override IDictionary<String, Object> get_Extras() { }
+	public IDictionary<string, object> get_Extras() { }
 
 	[CompilerGenerated]
-	public override string get_Ref() { }
+	public string get_Ref() { }
 
 	[CompilerGenerated]
-	public override string get_TargetUrl() { }
+	public string get_TargetUrl() { }
 
 	[CompilerGenerated]
-	public override string get_Url() { }
+	public string get_Url() { }
 
 	[CompilerGenerated]
-	private void set_Extras(IDictionary<String, Object> value) { }
+	private void set_Extras(IDictionary<string, object> value) { }
 
 	[CompilerGenerated]
 	private void set_Ref(string value) { }
@@ -69,6 +69,6 @@ internal class AppLinkResult : ResultBase, IAppLinkResult, IResult
 	[CompilerGenerated]
 	private void set_Url(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

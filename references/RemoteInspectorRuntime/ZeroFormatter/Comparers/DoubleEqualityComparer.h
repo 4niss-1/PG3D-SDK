@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_537358054fff5c46d652 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Comparers/DoubleEqualityComparer.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"ZeroFormatter.Comparers"sv, "class"sv, "DoubleEqualityComparer"sv, "internal class DoubleEqualityComparer : IEqualityComparer<Double>"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Comparers"sv, "class"sv, "DoubleEqualityComparer"sv, "internal class DoubleEqualityComparer : IEqualityComparer<double>"sv, ""sv, 3, -1},
     {"ZeroFormatter.Comparers.DoubleEqualityComparer"sv, "method"sv, "DoubleEqualityComparer"sv, "public DoubleEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Comparers.DoubleEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(double x, double y) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Comparers.DoubleEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(double obj) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Comparers.DoubleEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(double x, double y) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Comparers.DoubleEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(double obj) { }"sv, ""sv, 10, -1},
 }};
 }

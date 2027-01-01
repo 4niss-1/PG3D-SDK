@@ -1,12 +1,12 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class VolumeParameter : VolumeParameter, IEquatable<VolumeParameter`1<T>>
+public class VolumeParameter`1 : VolumeParameter, IEquatable<VolumeParameter<T>>
 {
 	[SerializeField]
 	protected T m_Value; //Field offset: 0x0
 
-	public override T value
+	public virtual T value
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -16,19 +16,19 @@ public class VolumeParameter : VolumeParameter, IEquatable<VolumeParameter`1<T>>
 
 	protected VolumeParameter`1(T value, bool overrideState = false) { }
 
-	public virtual object Clone() { }
+	public override object Clone() { }
 
-	public override bool Equals(VolumeParameter<T> other) { }
+	public bool Equals(VolumeParameter<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override T get_value() { }
+	public virtual T get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	internal virtual void Interp(VolumeParameter from, VolumeParameter to, float t) { }
+	internal override void Interp(VolumeParameter from, VolumeParameter to, float t) { }
 
-	public override void Interp(T from, T to, float t) { }
+	public virtual void Interp(T from, T to, float t) { }
 
 	public static bool op_Equality(VolumeParameter<T> lhs, T rhs) { }
 
@@ -38,10 +38,10 @@ public class VolumeParameter : VolumeParameter, IEquatable<VolumeParameter`1<T>>
 
 	public void Override(T x) { }
 
-	public override void set_value(T value) { }
+	public virtual void set_value(T value) { }
 
-	public virtual void SetValue(VolumeParameter parameter) { }
+	public override void SetValue(VolumeParameter parameter) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

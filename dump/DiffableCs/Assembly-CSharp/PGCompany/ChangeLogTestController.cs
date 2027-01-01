@@ -2,17 +2,17 @@ namespace PGCompany;
 
 internal sealed class ChangeLogTestController : PGBehaviour
 {
-	private static ChangeLogTestController 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private static ChangeLogTestController 丙丞三东丐丈下丛丝; //Field offset: 0x0
 
-	internal static ChangeLogTestController 下专专丆丞下东丂万
+	internal static ChangeLogTestController 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 288
+		 get { } //Length: 288
 	}
 
 	public ChangeLogTestController() { }
 
 	private void Awake() { }
 
-	internal static ChangeLogTestController 专丅丈丅丗七一丕丛() { }
+	internal static ChangeLogTestController 与丟丏丏丌丛丟专丝() { }
 
 }

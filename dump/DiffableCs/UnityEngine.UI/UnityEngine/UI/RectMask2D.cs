@@ -23,7 +23,7 @@ public class RectMask2D : UIBehaviour, IClipper, ICanvasRaycastFilter
 
 	internal Canvas Canvas
 	{
-		internal get { } //Length: 356
+		 get { } //Length: 356
 	}
 
 	public Rect canvasRect
@@ -44,7 +44,7 @@ public class RectMask2D : UIBehaviour, IClipper, ICanvasRaycastFilter
 
 	private Rect rootCanvasRect
 	{
-		private get { } //Length: 467
+		 get { } //Length: 467
 	}
 
 	public Vector2Int softness
@@ -69,19 +69,19 @@ public class RectMask2D : UIBehaviour, IClipper, ICanvasRaycastFilter
 
 	public Vector2Int get_softness() { }
 
-	public override bool IsRaycastLocationValid(Vector2 sp, Camera eventCamera) { }
+	public virtual bool IsRaycastLocationValid(Vector2 sp, Camera eventCamera) { }
 
-	protected virtual void OnCanvasHierarchyChanged() { }
+	protected override void OnCanvasHierarchyChanged() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
-	public override void PerformClipping() { }
+	public virtual void PerformClipping() { }
 
 	public void RemoveClippable(IClippable clippable) { }
 
@@ -89,6 +89,6 @@ public class RectMask2D : UIBehaviour, IClipper, ICanvasRaycastFilter
 
 	public void set_softness(Vector2Int value) { }
 
-	public override void UpdateClipSoftness() { }
+	public virtual void UpdateClipSoftness() { }
 
 }

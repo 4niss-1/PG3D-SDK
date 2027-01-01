@@ -32,11 +32,11 @@ internal sealed class PixelPassCellRegularView : PixelPassCellBaseView
 
 	public PixelPassCellRegularView() { }
 
-	private void 丏与丘三丑丑丑且丝() { }
+	internal override void 丅丞与业世七丂万丂(丙丏与丌丆丈丑丞专 丒丈且与丘丟世丄丈) { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丒丝丂丁不丙万且丝 丏世丞丐上丆丁丁下) { }
+	private void 丕东丅丈丄与丘丙专() { }
 
 	[CompilerGenerated]
-	private void 丘丝专丘东东丌丄丂() { }
+	private void 丝丑七丆万丒丝丏丌() { }
 
 }

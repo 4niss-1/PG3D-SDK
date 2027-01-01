@@ -29,10 +29,10 @@ public class TemplateFormatter : FormatterBase
 
 	[SerializeField]
 	private List<Template> m_Templates; //Field offset: 0x18
-	private IDictionary<String, Format> m_TemplatesDict; //Field offset: 0x20
+	private IDictionary<string, Format> m_TemplatesDict; //Field offset: 0x20
 	private SmartFormatter m_Formatter; //Field offset: 0x28
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 155
 	}
@@ -43,22 +43,22 @@ public class TemplateFormatter : FormatterBase
 		 set { } //Length: 13
 	}
 
-	private IDictionary<String, Format> Templates
+	private IDictionary<string, Format> Templates
 	{
-		private get { } //Length: 1147
+		 get { } //Length: 1147
 	}
 
 	public TemplateFormatter() { }
 
 	public void Clear() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
 	public SmartFormatter get_Formatter() { }
 
-	private IDictionary<String, Format> get_Templates() { }
+	private IDictionary<string, Format> get_Templates() { }
 
-	public virtual void OnAfterDeserialize() { }
+	public override void OnAfterDeserialize() { }
 
 	public void Register(string templateName, string template) { }
 
@@ -66,6 +66,6 @@ public class TemplateFormatter : FormatterBase
 
 	public void set_Formatter(SmartFormatter value) { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
 }

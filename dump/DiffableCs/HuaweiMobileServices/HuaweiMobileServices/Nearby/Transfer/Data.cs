@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Nearby.Transfer;
 
 public class Data : JavaObjectWrapper
 {
-	internal static class Type
+	public static class Type
 	{
 		private static AndroidJavaClass androidJavaClass; //Field offset: 0x0
 
@@ -26,7 +26,7 @@ public class Data : JavaObjectWrapper
 
 	private static readonly AndroidJavaClass androidJavaClass; //Field offset: 0x0
 
-	public Byte[] AsBytes
+	public byte[] AsBytes
 	{
 		 get { } //Length: 103
 	}
@@ -45,9 +45,9 @@ public class Data : JavaObjectWrapper
 
 	public Data(AndroidJavaObject javaObject) { }
 
-	public static Data FromBytes(Byte[] bytes) { }
+	public static Data FromBytes(byte[] bytes) { }
 
-	public Byte[] get_AsBytes() { }
+	public byte[] get_AsBytes() { }
 
 	public int get_DataType() { }
 

@@ -1,7 +1,7 @@
 namespace PuppeteerSharp.Messaging;
 
 [JsonConverter(typeof(StringEnumConverter))]
-internal enum MouseEventType : int
+internal enum MouseEventType
 {
 	MouseMoved = 0,
 	MousePressed = 1,

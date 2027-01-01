@@ -18,7 +18,7 @@ internal interface IJSHandle : IAsyncDisposable
 		 get { } //Length: 0
 	}
 
-	public Task<IJSHandle> EvaluateFunctionHandleAsync(string pageFunction, Object[] args) { }
+	public Task<IJSHandle> EvaluateFunctionHandleAsync(string pageFunction, object[] args) { }
 
 	public bool get_Disposed() { }
 
@@ -26,6 +26,6 @@ internal interface IJSHandle : IAsyncDisposable
 
 	public RemoteObject get_RemoteObject() { }
 
-	public Task<Dictionary`2<String, IJSHandle>> GetPropertiesAsync() { }
+	public Task<Dictionary<string, IJSHandle>> GetPropertiesAsync() { }
 
 }

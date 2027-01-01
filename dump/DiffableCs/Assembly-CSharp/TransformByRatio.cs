@@ -4,21 +4,21 @@ internal sealed class TransformByRatio : PGBehaviour
 {
 	private struct RatioSettings
 	{
-		public 东丐丐世丅上丐丒丌 aspectRatio; //Field offset: 0x0
+		public 丁下丙下丏丒丏丑丗 aspectRatio; //Field offset: 0x0
 		public Vector3 position; //Field offset: 0x4
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丗七丁丏三丂丏丕
+	private sealed class 丞且上丒丐丒丄丗下
 	{
-		public 东丐丐世丅上丐丒丌 ratio; //Field offset: 0x10
+		public 丁下丙下丏丒丏丑丗 ratio; //Field offset: 0x10
 
-		public 丅丗七丁丏三丂丏丕() { }
+		public 丞且上丒丐丒丄丗下() { }
 
-		internal bool 上丆万丕丄不三丕三(RatioSettings x) { }
+		internal bool 万东丆上丆三丒丆丁(RatioSettings x) { }
 
-		internal bool 丘丏且三业下丄专丅(RatioSettings x) { }
+		internal bool 丛七世丌丛专万三丏(RatioSettings x) { }
 
 	}
 

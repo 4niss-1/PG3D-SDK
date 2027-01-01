@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/InstanceCreationEditor.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.ComponentModel"sv, "class"sv, "InstanceCreationEditor"sv, "public abstract class InstanceCreationEditor"sv, ""sv, 3, -1},
-    {"System.ComponentModel.InstanceCreationEditor"sv, "property"sv, "Text"sv, "public override string Text"sv, ""sv, 6, -1},
+    {"System.ComponentModel.InstanceCreationEditor"sv, "property"sv, "Text"sv, "public virtual string Text"sv, ""sv, 6, -1},
     {"System.ComponentModel.InstanceCreationEditor.Text"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"System.ComponentModel.InstanceCreationEditor"sv, "method"sv, "InstanceCreationEditor"sv, "protected InstanceCreationEditor() { }"sv, ""sv, 11, -1},
     {"System.ComponentModel.InstanceCreationEditor"sv, "method"sv, "CreateInstance"sv, "public abstract object CreateInstance(ITypeDescriptorContext context, Type instanceType) { }"sv, ""sv, 13, -1},
-    {"System.ComponentModel.InstanceCreationEditor"sv, "method"sv, "get_Text"sv, "public override string get_Text() { }"sv, ""sv, 15, -1},
+    {"System.ComponentModel.InstanceCreationEditor"sv, "method"sv, "get_Text"sv, "public virtual string get_Text() { }"sv, ""sv, 15, -1},
 }};
 }

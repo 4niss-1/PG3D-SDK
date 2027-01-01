@@ -2,17 +2,17 @@
 
 internal class ChasingAreaModifierControllerDungeon : ChasingAreaModifierController
 {
-	private Vector3 丆丆丂丗丞丟丗丁丝; //Field offset: 0x20
-	private Vector3 丌丛一与不七丞丕下; //Field offset: 0x2C
-	private List<AreaInfo> 丅丐三丆丙丆不丑一; //Field offset: 0x38
-	private bool 丕丕丑丑丝丗一三丈; //Field offset: 0x40
+	private Vector3 下丂丙不丛丑丄丟丟; //Field offset: 0x20
+	private Vector3 丙一与丏丝万丝丛一; //Field offset: 0x2C
+	private List<AreaInfo> 丝三东七不业东丟丘; //Field offset: 0x38
+	private bool 丂下丄丄业一丕专七; //Field offset: 0x40
 
 	public ChasingAreaModifierControllerDungeon() { }
 
-	internal void 丂下丏三东七丄万丏(Vector3 与七丄且丒丌丐万与, Vector3 上丟下丈丑丛丂下丁, bool 丕丕丑丑丝丗一三丈) { }
+	internal void 丛丒丞专不上三丏与(Vector3 万下三丗万丙东世丛, Vector3 一业七丛东丑东丕世, bool 丂下丄丄业一丕专七) { }
 
-	internal void 丂下丏三东七丄万丏(List<AreaInfo> 丄世丗丁丈万丁下东, bool 丕丕丑丑丝丗一三丈) { }
+	internal void 丛丒丞专不上三丏与(List<AreaInfo> 不世不丂丕丂丅世丕, bool 丂下丄丄业一丕专七) { }
 
-	internal virtual bool 下万下三丝丞丟一丆(Vector3 丟上下不一业东万上) { }
+	internal override bool 东丞不丟丙丈丝丁丒(Vector3 业上丘丏丕不下上丆) { }
 
 }

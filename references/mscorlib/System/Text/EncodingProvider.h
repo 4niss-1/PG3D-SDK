@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Text.EncodingProvider"sv, "method"sv, "EncodingProvider"sv, "private static EncodingProvider() { }"sv, ""sv, 8, -1},
     {"System.Text.EncodingProvider"sv, "method"sv, "GetEncoding"sv, "public abstract Encoding GetEncoding(string name) { }"sv, ""sv, 10, -1},
     {"System.Text.EncodingProvider"sv, "method"sv, "GetEncoding"sv, "public abstract Encoding GetEncoding(int codepage) { }"sv, ""sv, 12, -1},
-    {"System.Text.EncodingProvider"sv, "method"sv, "GetEncoding"sv, "public override Encoding GetEncoding(int codepage, EncoderFallback encoderFallback, DecoderFallback decoderFallback) { }"sv, ""sv, 14, -1},
+    {"System.Text.EncodingProvider"sv, "method"sv, "GetEncoding"sv, "public virtual Encoding GetEncoding(int codepage, EncoderFallback encoderFallback, DecoderFallback decoderFallback) { }"sv, ""sv, 14, -1},
     {"System.Text.EncodingProvider"sv, "method"sv, "GetEncodingFromProvider"sv, "internal static Encoding GetEncodingFromProvider(int codepage) { }"sv, ""sv, 16, -1},
     {"System.Text.EncodingProvider"sv, "method"sv, "GetEncodingFromProvider"sv, "internal static Encoding GetEncodingFromProvider(string encodingName) { }"sv, ""sv, 18, -1},
     {"System.Text.EncodingProvider"sv, "method"sv, "GetEncodingFromProvider"sv, "internal static Encoding GetEncodingFromProvider(int codepage, EncoderFallback enc, DecoderFallback dec) { }"sv, ""sv, 20, -1},

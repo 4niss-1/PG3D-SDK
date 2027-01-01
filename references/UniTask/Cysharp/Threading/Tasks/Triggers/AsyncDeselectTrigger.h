@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_911015786c777db5c9c2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncDeselectTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncDeselectTrigger"sv, "public sealed class AsyncDeselectTrigger : AsyncTriggerBase<BaseEventData>, IDeselectHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncDeselectTrigger"sv, "public sealed class AsyncDeselectTrigger : IDeselectHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDeselectTrigger"sv, "method"sv, "AsyncDeselectTrigger"sv, "public AsyncDeselectTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDeselectTrigger"sv, "method"sv, "GetOnDeselectAsyncHandler"sv, "public IAsyncOnDeselectHandler GetOnDeselectAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDeselectTrigger"sv, "method"sv, "GetOnDeselectAsyncHandler"sv, "public IAsyncOnDeselectHandler GetOnDeselectAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDeselectTrigger"sv, "method"sv, "OnDeselectAsync"sv, "public UniTask<BaseEventData> OnDeselectAsync() { }"sv, ""sv, 13, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDeselectTrigger"sv, "method"sv, "OnDeselectAsync"sv, "public UniTask<BaseEventData> OnDeselectAsync(CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncDeselectTrigger"sv, "method"sv, "UnityEngine.EventSystems.IDeselectHandler.OnDeselect"sv, "private override void UnityEngine.EventSystems.IDeselectHandler.OnDeselect(BaseEventData eventData) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncDeselectTrigger"sv, "method"sv, "UnityEngine.EventSystems.IDeselectHandler.OnDeselect"sv, "private void UnityEngine.EventSystems.IDeselectHandler.OnDeselect(BaseEventData eventData) { }"sv, ""sv, 17, -1},
 }};
 }

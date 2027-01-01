@@ -4,7 +4,7 @@ namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 [IsReadOnly]
 internal struct LoadAudit
 {
-	public static readonly String[] LoadReasonMessages; //Field offset: 0x0
+	public static readonly string[] LoadReasonMessages; //Field offset: 0x0
 	public readonly LoadReason reason; //Field offset: 0x0
 	public readonly int passId; //Field offset: 0x4
 

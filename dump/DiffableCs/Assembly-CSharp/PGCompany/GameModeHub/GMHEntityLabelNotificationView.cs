@@ -6,12 +6,12 @@ internal sealed class GMHEntityLabelNotificationView : PGBehaviour
 	private GameObject _notificationGO; //Field offset: 0x50
 	[SerializeField]
 	private UILabel _label; //Field offset: 0x58
-	private 不世业丑不丂与不丈 丒不丝丛丆丒丕一上; //Field offset: 0x60
+	private 丑与丁丅丌与丟七丑 丅专丝下丁三万丞丈; //Field offset: 0x60
 
 	public GMHEntityLabelNotificationView() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }
 
-	internal void 丘丅业丅不丑丟丗丟(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
+	internal void 丆一专丝丒丗丄世一() { }
 
 }

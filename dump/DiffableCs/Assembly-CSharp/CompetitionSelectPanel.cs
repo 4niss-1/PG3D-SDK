@@ -14,7 +14,7 @@ internal sealed class CompetitionSelectPanel : PGBehaviour
 	private GameObject competitionOnHold; //Field offset: 0x70
 	[SerializeField]
 	private TimerUI competitionOnHoldTimer; //Field offset: 0x78
-	private bool 万下丁丁万丁万丄丄; //Field offset: 0x80
+	private bool 丂三七丑不且丕七丁; //Field offset: 0x80
 
 	public CompetitionSelectPanel() { }
 
@@ -24,8 +24,8 @@ internal sealed class CompetitionSelectPanel : PGBehaviour
 
 	private void Update() { }
 
-	internal static void 丌专丛丈丙七丞丏丗() { }
+	private void 下丘业一丘丂丙丟丄() { }
 
-	private void 丟丈丒业丂丙丌专东() { }
+	internal static void 不且丙丒丑万丒丏七() { }
 
 }

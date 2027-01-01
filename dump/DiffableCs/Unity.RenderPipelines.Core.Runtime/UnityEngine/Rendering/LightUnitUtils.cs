@@ -6,12 +6,12 @@ public static class LightUnitUtils
 
 	private static float k_EvToLuminanceFactor
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	private static float k_LuminanceToEvFactor
 	{
-		private get { } //Length: 169
+		 get { } //Length: 169
 	}
 
 	public static float CandelaToEv100(float candela) { }

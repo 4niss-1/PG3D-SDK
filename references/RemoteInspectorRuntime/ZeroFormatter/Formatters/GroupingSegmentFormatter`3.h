@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_aa1de2726894d4b3de38 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/GroupingSegmentFormatter`3.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "GroupingSegmentFormatter"sv, "internal class GroupingSegmentFormatter : Formatter<TTypeResolver, GroupingSegment`3<TTypeResolver, TKey, TValue>>"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
-    {"ZeroFormatter.Formatters.GroupingSegmentFormatter"sv, "method"sv, "GroupingSegmentFormatter`3"sv, "public GroupingSegmentFormatter`3() { }"sv, "[Preserve]"sv, 8, -1},
-    {"ZeroFormatter.Formatters.GroupingSegmentFormatter"sv, "method"sv, "Deserialize"sv, "public virtual GroupingSegment<TTypeResolver, TKey, TValue> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Formatters.GroupingSegmentFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 12, -1},
-    {"ZeroFormatter.Formatters.GroupingSegmentFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, GroupingSegment<TTypeResolver, TKey, TValue> value) { }"sv, ""sv, 14, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "GroupingSegmentFormatter`3"sv, "internal class GroupingSegmentFormatter`3"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
+    {"ZeroFormatter.Formatters.GroupingSegmentFormatter`3"sv, "method"sv, "GroupingSegmentFormatter`3"sv, "public GroupingSegmentFormatter`3() { }"sv, "[Preserve]"sv, 8, -1},
+    {"ZeroFormatter.Formatters.GroupingSegmentFormatter`3"sv, "method"sv, "Deserialize"sv, "public override GroupingSegment<TTypeResolver, TKey, TValue> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Formatters.GroupingSegmentFormatter`3"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Formatters.GroupingSegmentFormatter`3"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, GroupingSegment<TTypeResolver, TKey, TValue> value) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -6,22 +6,22 @@ internal class Datatype_byte : Datatype_short
 	private static readonly Type listValueType; //Field offset: 0x8
 	private static readonly FacetsChecker numeric10FacetsChecker; //Field offset: 0x10
 
-	internal virtual FacetsChecker FacetsChecker
+	internal override FacetsChecker FacetsChecker
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	internal virtual Type ListValueType
+	internal override Type ListValueType
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	public virtual XmlTypeCode TypeCode
+	public override XmlTypeCode TypeCode
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 78
 	}
@@ -30,16 +30,16 @@ internal class Datatype_byte : Datatype_short
 
 	public Datatype_byte() { }
 
-	internal virtual int Compare(object value1, object value2) { }
+	internal override int Compare(object value1, object value2) { }
 
-	internal virtual FacetsChecker get_FacetsChecker() { }
+	internal override FacetsChecker get_FacetsChecker() { }
 
-	internal virtual Type get_ListValueType() { }
+	internal override Type get_ListValueType() { }
 
-	public virtual XmlTypeCode get_TypeCode() { }
+	public override XmlTypeCode get_TypeCode() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	internal virtual Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
+	internal override Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
 
 }

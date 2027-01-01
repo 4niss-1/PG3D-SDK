@@ -5,9 +5,9 @@ internal abstract class CriticalDisposableObject : CriticalFinalizerObject, IDis
 
 	protected CriticalDisposableObject() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	protected abstract void Release() { }
 

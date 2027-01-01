@@ -1,5 +1,5 @@
 namespace System;
 
-internal enum Int16Enum : short
+internal enum Int16Enum
 {
 }

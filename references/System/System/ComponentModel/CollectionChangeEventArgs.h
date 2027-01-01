@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.ComponentModel"sv, "class"sv, "CollectionChangeEventArgs"sv, "public class CollectionChangeEventArgs : EventArgs"sv, ""sv, 3, -1},
     {"System.ComponentModel.CollectionChangeEventArgs"sv, "field"sv, "<Action>k__BackingField"sv, "private readonly CollectionChangeAction <Action>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"System.ComponentModel.CollectionChangeEventArgs"sv, "field"sv, "<Element>k__BackingField"sv, "private readonly object <Element>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
-    {"System.ComponentModel.CollectionChangeEventArgs"sv, "property"sv, "Action"sv, "public override CollectionChangeAction Action"sv, ""sv, 10, -1},
+    {"System.ComponentModel.CollectionChangeEventArgs"sv, "property"sv, "Action"sv, "public virtual CollectionChangeAction Action"sv, ""sv, 10, -1},
     {"System.ComponentModel.CollectionChangeEventArgs.Action"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"System.ComponentModel.CollectionChangeEventArgs"sv, "property"sv, "Element"sv, "public override object Element"sv, ""sv, 16, -1},
+    {"System.ComponentModel.CollectionChangeEventArgs"sv, "property"sv, "Element"sv, "public virtual object Element"sv, ""sv, 16, -1},
     {"System.ComponentModel.CollectionChangeEventArgs.Element"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 19, -1},
     {"System.ComponentModel.CollectionChangeEventArgs"sv, "method"sv, "CollectionChangeEventArgs"sv, "public CollectionChangeEventArgs(CollectionChangeAction action, object element) { }"sv, ""sv, 22, -1},
-    {"System.ComponentModel.CollectionChangeEventArgs"sv, "method"sv, "get_Action"sv, "public override CollectionChangeAction get_Action() { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"System.ComponentModel.CollectionChangeEventArgs"sv, "method"sv, "get_Element"sv, "public override object get_Element() { }"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"System.ComponentModel.CollectionChangeEventArgs"sv, "method"sv, "get_Action"sv, "public virtual CollectionChangeAction get_Action() { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"System.ComponentModel.CollectionChangeEventArgs"sv, "method"sv, "get_Element"sv, "public virtual object get_Element() { }"sv, "[CompilerGenerated]"sv, 28, -1},
 }};
 }

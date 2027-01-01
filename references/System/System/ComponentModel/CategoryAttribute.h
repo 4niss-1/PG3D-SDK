@@ -57,7 +57,7 @@ inline constexpr std::array<Declaration, 68> declarations{{
     {"System.ComponentModel.CategoryAttribute.WindowStyle"sv, "accessor"sv, "get"sv, "get { } //Length: 217"sv, ""sv, 95, -1},
     {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "CategoryAttribute"sv, "public CategoryAttribute(string category) { }"sv, ""sv, 98, -1},
     {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "CategoryAttribute"sv, "public CategoryAttribute() { }"sv, ""sv, 100, -1},
-    {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 102, -1},
+    {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 102, -1},
     {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "get_Action"sv, "public static CategoryAttribute get_Action() { }"sv, ""sv, 104, -1},
     {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "get_Appearance"sv, "public static CategoryAttribute get_Appearance() { }"sv, ""sv, 106, -1},
     {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "get_Asynchronous"sv, "public static CategoryAttribute get_Asynchronous() { }"sv, ""sv, 108, -1},
@@ -73,8 +73,8 @@ inline constexpr std::array<Declaration, 68> declarations{{
     {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "get_Layout"sv, "public static CategoryAttribute get_Layout() { }"sv, ""sv, 128, -1},
     {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "get_Mouse"sv, "public static CategoryAttribute get_Mouse() { }"sv, ""sv, 130, -1},
     {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "get_WindowStyle"sv, "public static CategoryAttribute get_WindowStyle() { }"sv, ""sv, 132, -1},
-    {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 134, -1},
-    {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "GetLocalizedString"sv, "protected override string GetLocalizedString(string value) { }"sv, ""sv, 136, -1},
-    {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 138, -1},
+    {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 134, -1},
+    {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "GetLocalizedString"sv, "protected virtual string GetLocalizedString(string value) { }"sv, ""sv, 136, -1},
+    {"System.ComponentModel.CategoryAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 138, -1},
 }};
 }

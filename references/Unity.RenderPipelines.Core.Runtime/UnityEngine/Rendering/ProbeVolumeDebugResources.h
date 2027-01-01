@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.ProbeVolumeDebugResources"sv, "field"sv, "probeVolumeOffsetDebugShader"sv, "public Shader probeVolumeOffsetDebugShader; //Field offset: 0x30"sv, "[ResourcePath(\"Runtime/Debug/ProbeVolumeOffsetDebug.shader\", SearchType::ProjectPath (0))]"sv, 19, 48},
     {"UnityEngine.Rendering.ProbeVolumeDebugResources"sv, "field"sv, "probeSamplingDebugMesh"sv, "public Mesh probeSamplingDebugMesh; //Field offset: 0x38"sv, "[ResourcePath(\"Runtime/Debug/ProbeSamplingDebugMesh.fbx\", SearchType::ProjectPath (0))]"sv, 21, 56},
     {"UnityEngine.Rendering.ProbeVolumeDebugResources"sv, "field"sv, "numbersDisplayTex"sv, "public Texture2D numbersDisplayTex; //Field offset: 0x40"sv, "[ResourcePath(\"Runtime/Debug/ProbeVolumeNumbersDisplayTex.png\", SearchType::ProjectPath (0))]"sv, 23, 64},
-    {"UnityEngine.Rendering.ProbeVolumeDebugResources"sv, "property"sv, "version"sv, "public override int version"sv, ""sv, 25, -1},
+    {"UnityEngine.Rendering.ProbeVolumeDebugResources"sv, "property"sv, "version"sv, "public int version"sv, ""sv, 25, -1},
     {"UnityEngine.Rendering.ProbeVolumeDebugResources.version"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 27, -1},
     {"UnityEngine.Rendering.ProbeVolumeDebugResources"sv, "method"sv, "ProbeVolumeDebugResources"sv, "public ProbeVolumeDebugResources() { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Rendering.ProbeVolumeDebugResources"sv, "method"sv, "get_version"sv, "public override int get_version() { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Rendering.ProbeVolumeDebugResources"sv, "method"sv, "get_version"sv, "public int get_version() { }"sv, ""sv, 32, -1},
 }};
 }

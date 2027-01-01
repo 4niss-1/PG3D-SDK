@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class ContextClickEvent : MouseEventBase<ContextClickEvent>
+public class ContextClickEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -20,7 +20,7 @@ public class ContextClickEvent : MouseEventBase<ContextClickEvent>
 
 	public ContextClickEvent() { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

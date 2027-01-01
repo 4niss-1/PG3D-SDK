@@ -6,7 +6,7 @@ internal static class EnvironmentHelpers
 
 	internal static bool IsUnityRuntime
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	internal static bool get_IsUnityRuntime() { }

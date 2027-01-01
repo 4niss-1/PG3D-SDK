@@ -8,40 +8,40 @@ internal class TraceJsonReader : JsonReader, IJsonLineInfo
 	private readonly JsonTextWriter _textWriter; //Field offset: 0x80
 	private readonly StringWriter _sw; //Field offset: 0x88
 
-	public virtual int Depth
+	public override int Depth
 	{
 		 get { } //Length: 42
 	}
 
-	private override int Newtonsoft.Json.IJsonLineInfo.LineNumber
+	private int Newtonsoft.Json.IJsonLineInfo.LineNumber
 	{
-		private get { } //Length: 89
+		 get { } //Length: 89
 	}
 
-	private override int Newtonsoft.Json.IJsonLineInfo.LinePosition
+	private int Newtonsoft.Json.IJsonLineInfo.LinePosition
 	{
-		private get { } //Length: 89
+		 get { } //Length: 89
 	}
 
-	public virtual string Path
+	public override string Path
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual JsonToken TokenType
+	public override JsonToken TokenType
 	{
 		 get { } //Length: 42
 	}
 
 	[Nullable(2)]
-	public virtual object Value
+	public override object Value
 	{
 		[NullableContext(2)]
 		 get { } //Length: 42
 	}
 
 	[Nullable(2)]
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		[NullableContext(2)]
 		 get { } //Length: 42
@@ -49,47 +49,47 @@ internal class TraceJsonReader : JsonReader, IJsonLineInfo
 
 	public TraceJsonReader(JsonReader innerReader) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	public virtual int get_Depth() { }
+	public override int get_Depth() { }
 
-	public virtual string get_Path() { }
+	public override string get_Path() { }
 
-	public virtual JsonToken get_TokenType() { }
-
-	[NullableContext(2)]
-	public virtual object get_Value() { }
+	public override JsonToken get_TokenType() { }
 
 	[NullableContext(2)]
-	public virtual Type get_ValueType() { }
+	public override object get_Value() { }
+
+	[NullableContext(2)]
+	public override Type get_ValueType() { }
 
 	public string GetDeserializedJsonMessage() { }
 
-	private override int Newtonsoft.Json.IJsonLineInfo.get_LineNumber() { }
+	private int Newtonsoft.Json.IJsonLineInfo.get_LineNumber() { }
 
-	private override int Newtonsoft.Json.IJsonLineInfo.get_LinePosition() { }
+	private int Newtonsoft.Json.IJsonLineInfo.get_LinePosition() { }
 
-	private override bool Newtonsoft.Json.IJsonLineInfo.HasLineInfo() { }
+	private bool Newtonsoft.Json.IJsonLineInfo.HasLineInfo() { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
-	public virtual Nullable<Boolean> ReadAsBoolean() { }
-
-	[NullableContext(2)]
-	public virtual Byte[] ReadAsBytes() { }
-
-	public virtual Nullable<DateTime> ReadAsDateTime() { }
-
-	public virtual Nullable<DateTimeOffset> ReadAsDateTimeOffset() { }
-
-	public virtual Nullable<Decimal> ReadAsDecimal() { }
-
-	public virtual Nullable<Double> ReadAsDouble() { }
-
-	public virtual Nullable<Int32> ReadAsInt32() { }
+	public override Nullable<bool> ReadAsBoolean() { }
 
 	[NullableContext(2)]
-	public virtual string ReadAsString() { }
+	public override byte[] ReadAsBytes() { }
+
+	public override Nullable<DateTime> ReadAsDateTime() { }
+
+	public override Nullable<DateTimeOffset> ReadAsDateTimeOffset() { }
+
+	public override Nullable<decimal> ReadAsDecimal() { }
+
+	public override Nullable<double> ReadAsDouble() { }
+
+	public override Nullable<int> ReadAsInt32() { }
+
+	[NullableContext(2)]
+	public override string ReadAsString() { }
 
 	public void WriteCurrentToken() { }
 

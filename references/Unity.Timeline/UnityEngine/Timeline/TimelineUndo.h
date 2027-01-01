@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Timeline"sv, "class"sv, "TimelineUndo"sv, "internal static class TimelineUndo"sv, ""sv, 3, -1},
     {"UnityEngine.Timeline.TimelineUndo"sv, "property"sv, "undoEnabled"sv, "internal static bool undoEnabled"sv, ""sv, 6, -1},
-    {"UnityEngine.Timeline.TimelineUndo.undoEnabled"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
+    {"UnityEngine.Timeline.TimelineUndo.undoEnabled"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "get_undoEnabled"sv, "internal static bool get_undoEnabled() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "PushDestroyUndo"sv, "public static void PushDestroyUndo(TimelineAsset timeline, object thingToDirty, object objectToDestroy) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "PushDestroyUndo"sv, "public static void PushDestroyUndo(TimelineAsset timeline, Object thingToDirty, Object objectToDestroy) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "PushUndo"sv, "public static void PushUndo(Object[] thingsToDirty, string operation) { }"sv, "[Conditional(\"UNITY_EDITOR\")]"sv, 16, -1},
-    {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "PushUndo"sv, "public static void PushUndo(object thingToDirty, string operation) { }"sv, "[Conditional(\"UNITY_EDITOR\")]"sv, 19, -1},
-    {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "RegisterCreatedObjectUndo"sv, "public static void RegisterCreatedObjectUndo(object thingCreated, string operation) { }"sv, "[Conditional(\"UNITY_EDITOR\")]"sv, 22, -1},
+    {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "PushUndo"sv, "public static void PushUndo(Object thingToDirty, string operation) { }"sv, "[Conditional(\"UNITY_EDITOR\")]"sv, 19, -1},
+    {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "RegisterCreatedObjectUndo"sv, "public static void RegisterCreatedObjectUndo(Object thingCreated, string operation) { }"sv, "[Conditional(\"UNITY_EDITOR\")]"sv, 22, -1},
     {"UnityEngine.Timeline.TimelineUndo"sv, "method"sv, "UndoName"sv, "internal static string UndoName(string name) { }"sv, ""sv, 24, -1},
 }};
 }

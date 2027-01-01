@@ -3,55 +3,55 @@
 [RequireComponent(typeof(BoxCollider))]
 public class CheckpointController : MonoBehaviour
 {
-	internal static CheckpointController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static CheckpointController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	public PlayerCheckpoint startCheckpoint; //Field offset: 0x20
-	private PlayerCheckpoint 丏丝丙业丏与业丝东; //Field offset: 0x28
+	private PlayerCheckpoint 丞丕业东丅丝上丛丆; //Field offset: 0x28
 	public PlayerCheckpoint savedCheckpoint; //Field offset: 0x30
-	private List<PlayerCheckpoint> 东世丌丁丟丆丞丒丁; //Field offset: 0x38
-	private int 丐专万七丙上万东丛; //Field offset: 0x40
-	private float 下万丌丆丘丏丛丐丟; //Field offset: 0x44
-	private 丟丞专丕丕与三三业 东丑上丌丕丙万不丘; //Field offset: 0x48
+	private List<PlayerCheckpoint> 不世丆且业七三丟丙; //Field offset: 0x38
+	private int 丁专丕丟不不不丐丈; //Field offset: 0x40
+	private float 丝丟丒丘丘丙丗丟丟; //Field offset: 0x44
+	private 七丌丌丌丝东万丗丒 不丝丕丐一丌业万丆; //Field offset: 0x48
 	public float reachedDistance; //Field offset: 0x50
-	private int 七三丕七丄且丄丌与; //Field offset: 0x54
-	private bool 专世三东丟丘丈不世; //Field offset: 0x58
+	private int 丏丑丂丙丝东丟万丝; //Field offset: 0x54
+	private bool 丑丐丁下不丞丟上丟; //Field offset: 0x58
 	[HideInInspector]
 	public bool runFinishedOnce; //Field offset: 0x59
-	internal float 专万丏丄丆三专七三; //Field offset: 0x5C
+	internal float 世专丈丗丐丆七丗丆; //Field offset: 0x5C
 	[HideInInspector]
 	public int bestLapTimeMili; //Field offset: 0x60
 	[HideInInspector]
 	public int lapRecordTimeMili; //Field offset: 0x64
-	private bool 丁不专丑丒东丒丆丁; //Field offset: 0x68
-	private bool 与东丐世丒世万不丁; //Field offset: 0x69
-	private bool 与丄世丑不丒丆丘丗; //Field offset: 0x6A
-	private bool 且不下一万且上三丒; //Field offset: 0x6B
-	private int 一丞丞丝下丒丕专丄; //Field offset: 0x6C
+	private bool 丑丂丑丐且且丘丌丛; //Field offset: 0x68
+	private bool 丗丘东丏世三丅丘与; //Field offset: 0x69
+	private bool 丛丟不丄不下丙丈丟; //Field offset: 0x6A
+	private bool 丌与丐丝上东丙一丏; //Field offset: 0x6B
+	private int 一丈丅东丙丙七丅丝; //Field offset: 0x6C
 
-	public private bool 丏且上丘丑丁丏丛丌
+	public int 丆且万丆与丗丏丌丂
+	{
+		 get { } //Length: 4
+	}
+
+	public bool 专丛丝丏万丐丏丄丒
 	{
 		 get { } //Length: 195
 		private set { } //Length: 4
 	}
 
-	public int 丐一三一东丆业不一
+	public int 丕丆业丌丞丒丈丂丕
 	{
 		 get { } //Length: 220
 	}
 
-	public float 丐一丐丏万丞丞丄丄
+	public float 丕丙丄丟丈且万丈丛
 	{
 		 get { } //Length: 29
 		 set { } //Length: 30
 	}
 
-	public bool 丗丘东丒不丒丈丘且
+	public bool 丟丒专万丙丙丙丂丄
 	{
 		 get { } //Length: 5
-	}
-
-	public int 东不丂丌丗丏丅七丂
-	{
-		 get { } //Length: 4
 	}
 
 	public CheckpointController() { }
@@ -74,11 +74,11 @@ public class CheckpointController : MonoBehaviour
 
 	public int GetFreeCheckpointsCount() { }
 
-	public void RegisterInCheckpoint(PlayerCheckpoint 丟上下不一业东万上, bool 丗丝丛东丁丙一世丞) { }
+	public void RegisterInCheckpoint(PlayerCheckpoint 业上丘丏丕不下上丆, bool 万一万丟专东业丟丟) { }
 
 	public void ResetCheckpoint() { }
 
-	public void set_distancePassed(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_distancePassed(float 丁丗世下七丒丑丏丒) { }
 
 	public void ShowLapFinishedInterface() { }
 
@@ -90,15 +90,15 @@ public class CheckpointController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁丛丗上丌丙七三丂(PlayerCheckpoint 丟上下不一业东万上) { }
+	private void 丅丁丒丘丁丁不丄丏(float 七丁三丆世不东七丂) { }
 
-	private void 丂万三丏与一丐东东(PlayerCheckpoint 丟上下不一业东万上) { }
+	private void 上丞丝且丈丟一丂丟(bool 丁丗世下七丒丑丏丒) { }
+
+	private void 丑丕专丛丑丌丙丂丑(PlayerCheckpoint 业上丘丏丕不下上丆) { }
 
 	[CompilerGenerated]
-	private void 丑专一丗丟专丏不业() { }
+	private void 世世丑丏一不丝丒与() { }
 
-	private void 东丂不丘丑业三业丈(float 一丘丄一丆三丛丝丏) { }
-
-	private void 东专丅丄丘万丄丈且(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 东丁丆丐与世丕世万(PlayerCheckpoint 业上丘丏丕不下上丆) { }
 
 }

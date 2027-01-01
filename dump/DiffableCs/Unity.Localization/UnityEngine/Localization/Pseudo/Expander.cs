@@ -2,7 +2,7 @@ namespace UnityEngine.Localization.Pseudo;
 
 public class Expander : IPseudoLocalizationMethod
 {
-	internal struct ExpansionRule : IComparable<ExpansionRule>
+	public struct ExpansionRule : IComparable<ExpansionRule>
 	{
 		[SerializeField]
 		private int m_MinCharacters; //Field offset: 0x0
@@ -31,7 +31,7 @@ public class Expander : IPseudoLocalizationMethod
 
 		public ExpansionRule(int minCharacters, int maxCharacters, float expansion) { }
 
-		public override int CompareTo(ExpansionRule other) { }
+		public int CompareTo(ExpansionRule other) { }
 
 		public float get_ExpansionAmount() { }
 
@@ -49,7 +49,7 @@ public class Expander : IPseudoLocalizationMethod
 
 	}
 
-	internal enum InsertLocation : int
+	public enum InsertLocation
 	{
 		Start = 0,
 		End = 1,
@@ -63,7 +63,7 @@ public class Expander : IPseudoLocalizationMethod
 	[SerializeField]
 	private int m_MinimumStringLength; //Field offset: 0x1C
 	[SerializeField]
-	private List<Char> m_PaddingCharacters; //Field offset: 0x20
+	private List<char> m_PaddingCharacters; //Field offset: 0x20
 
 	public List<ExpansionRule> ExpansionRules
 	{
@@ -82,7 +82,7 @@ public class Expander : IPseudoLocalizationMethod
 		 set { } //Length: 13
 	}
 
-	public List<Char> PaddingCharacters
+	public List<char> PaddingCharacters
 	{
 		 get { } //Length: 5
 	}
@@ -97,7 +97,7 @@ public class Expander : IPseudoLocalizationMethod
 
 	public void AddExpansionRule(int minCharacters, int maxCharacters, float expansion) { }
 
-	private void AddPaddingToMessage(Message message, Char[] padding) { }
+	private void AddPaddingToMessage(Message message, char[] padding) { }
 
 	public List<ExpansionRule> get_ExpansionRules() { }
 
@@ -105,7 +105,7 @@ public class Expander : IPseudoLocalizationMethod
 
 	public int get_MinimumStringLength() { }
 
-	public List<Char> get_PaddingCharacters() { }
+	public List<char> get_PaddingCharacters() { }
 
 	internal float GetExpansionForLength(int length) { }
 
@@ -117,6 +117,6 @@ public class Expander : IPseudoLocalizationMethod
 
 	public void SetConstantExpansion(float expansion) { }
 
-	public override void Transform(Message message) { }
+	public void Transform(Message message) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public sealed class ShaderVariantCollection : object
+public sealed class ShaderVariantCollection : Object
 {
 
 }

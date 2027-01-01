@@ -6,18 +6,18 @@ public class WeakReference : ISerializable
 	private bool isLongReference; //Field offset: 0x10
 	private GCHandle gcHandle; //Field offset: 0x18
 
-	public override bool IsAlive
+	public virtual bool IsAlive
 	{
 		 get { } //Length: 34
 	}
 
-	public override object Target
+	public virtual object Target
 	{
 		 get { } //Length: 57
 		 set { } //Length: 95
 	}
 
-	public override bool TrackResurrection
+	public virtual bool TrackResurrection
 	{
 		 get { } //Length: 5
 	}
@@ -32,16 +32,16 @@ public class WeakReference : ISerializable
 
 	private void AllocateHandle(object target) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override bool get_IsAlive() { }
+	public virtual bool get_IsAlive() { }
 
-	public override object get_Target() { }
+	public virtual object get_Target() { }
 
-	public override bool get_TrackResurrection() { }
+	public virtual bool get_TrackResurrection() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public override void set_Target(object value) { }
+	public virtual void set_Target(object value) { }
 
 }

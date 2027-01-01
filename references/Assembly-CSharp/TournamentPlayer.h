@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"TournamentPlayer"sv, "field"sv, "score"sv, "public int score; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"TournamentPlayer"sv, "field"sv, "place"sv, "public int place; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"TournamentPlayer"sv, "method"sv, "TournamentPlayer"sv, "public TournamentPlayer() { }"sv, ""sv, 10, -1},
-    {"TournamentPlayer"sv, "method"sv, "TournamentPlayer"sv, "public TournamentPlayer(string 丗丙专丝丅上丕丙丕, string 丅下七世丐丑丅丂丂, int 丗丑专丒七丂丁万业, int 丅东下七世丛丞万七) { }"sv, ""sv, 12, -1},
+    {"TournamentPlayer"sv, "method"sv, "TournamentPlayer"sv, "public TournamentPlayer(string 东丑丝丑丂一世七丕, string 丑丁与丕丂丐丁一与, int 万丒丈丁三丂七丏丘, int 万七丆丛丅世且万不) { }"sv, ""sv, 12, -1},
 }};
 }

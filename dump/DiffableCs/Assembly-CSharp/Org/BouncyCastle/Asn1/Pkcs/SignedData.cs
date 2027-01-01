@@ -57,6 +57,6 @@ public class SignedData : Asn1Encodable
 
 	public static SignedData GetInstance(object obj) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

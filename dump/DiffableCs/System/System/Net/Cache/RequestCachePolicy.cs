@@ -13,6 +13,6 @@ public class RequestCachePolicy
 
 	public RequestCacheLevel get_Level() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

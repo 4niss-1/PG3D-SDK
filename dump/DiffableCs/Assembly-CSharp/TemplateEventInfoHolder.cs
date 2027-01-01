@@ -6,13 +6,13 @@ internal sealed class TemplateEventInfoHolder : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__16_0; //Field offset: 0x8
+		public static Func<与专丙七东且丞丐东, bool> <>9__16_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丂丄丞东一丈丐丕丂(丌丞丂丕丘丌万不丆 p) { }
+		internal bool 万丂丛业丞上丗丑丅(与专丙七东且丞丐东 p) { }
 
 	}
 
@@ -21,7 +21,7 @@ internal sealed class TemplateEventInfoHolder : PGBehaviour
 	[SerializeField]
 	private List<UIRect> rectsToUpdate; //Field offset: 0x58
 	[SerializeField]
-	private 七丁丅丟上丄丛丒世 place; //Field offset: 0x60
+	private 下上一丟三丙不丄丏 place; //Field offset: 0x60
 	[SerializeField]
 	private TemplateEventViewLoader infoViewLoader; //Field offset: 0x68
 	[SerializeField]
@@ -32,13 +32,13 @@ internal sealed class TemplateEventInfoHolder : PGBehaviour
 	private bool InConnectScene; //Field offset: 0x80
 	[SerializeField]
 	private MainStoreView mainStoreView; //Field offset: 0x88
-	private List<一丄与丒丐丌丆万丅> 东丕与丈丘业专七世; //Field offset: 0x90
-	private List<TemplateEventInfoButton> 丂丝丒丝丙下丏丌上; //Field offset: 0x98
-	private 丗丑丆东丑世不丆丛 三专丝丟丂与业丑丂; //Field offset: 0xA0
+	private List<专世世丛丁丘丞丂丐> 丑业丞丟与丙万丒丂; //Field offset: 0x90
+	private List<TemplateEventInfoButton> 丘丕东丂丝丛一丁丟; //Field offset: 0x98
+	private 七丂丕下三丈业丑丌 一丁下七丛万一丗下; //Field offset: 0xA0
 
-	internal 丗丑丆东丑世不丆丛 不上丈七三丕丆丂丈
+	internal 七丂丕下三丈业丑丌 丞丞与丌专丗万丌丆
 	{
-		internal get { } //Length: 290
+		 get { } //Length: 290
 	}
 
 	public TemplateEventInfoHolder() { }
@@ -47,14 +47,14 @@ internal sealed class TemplateEventInfoHolder : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	internal 七丂丕下三丈业丑丌 丆丈上丑丛丝丈丙丄() { }
 
-	internal 丗丑丆东丑世不丆丛 丒丐丈不丗丕业丁丏() { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	private void 三丙丁丟七丘不世丆() { }
 
-	private void 丘丁丗丈一专丒丞上(TemplateEventInfoButton 世东丟业业丁丁丗专) { }
+	private void 不丞丗丏丗丒不丈下(TemplateEventInfoButton 丘丘专与丄三且丌一) { }
 
 }

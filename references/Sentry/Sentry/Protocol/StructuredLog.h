@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Sentry.Protocol.StructuredLog.Length"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 11, -1},
     {"Sentry.Protocol.StructuredLog"sv, "method"sv, "StructuredLog"sv, "public StructuredLog(SentryLog[] logs) { }"sv, ""sv, 14, -1},
     {"Sentry.Protocol.StructuredLog"sv, "method"sv, "get_Length"sv, "public int get_Length() { }"sv, ""sv, 16, -1},
-    {"Sentry.Protocol.StructuredLog"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 18, -1},
+    {"Sentry.Protocol.StructuredLog"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 18, -1},
 }};
 }

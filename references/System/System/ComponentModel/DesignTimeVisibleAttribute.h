@@ -18,9 +18,9 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "DesignTimeVisibleAttribute"sv, "private static DesignTimeVisibleAttribute() { }"sv, ""sv, 18, -1},
     {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "DesignTimeVisibleAttribute"sv, "public DesignTimeVisibleAttribute(bool visible) { }"sv, ""sv, 20, -1},
     {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "DesignTimeVisibleAttribute"sv, "public DesignTimeVisibleAttribute() { }"sv, ""sv, 22, -1},
-    {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 24, -1},
+    {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 24, -1},
     {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "get_Visible"sv, "public bool get_Visible() { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 29, -1},
-    {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 31, -1},
+    {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 29, -1},
+    {"System.ComponentModel.DesignTimeVisibleAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 31, -1},
 }};
 }

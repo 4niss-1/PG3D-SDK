@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Tls/TlsCipher.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "interface"sv, "TlsCipher"sv, "public interface TlsCipher"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsCipher"sv, "method"sv, "DecodeCiphertext"sv, "public Byte[] DecodeCiphertext(long seqNo, byte type, Byte[] ciphertext, int offset, int len) { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsCipher"sv, "method"sv, "EncodePlaintext"sv, "public Byte[] EncodePlaintext(long seqNo, byte type, Byte[] plaintext, int offset, int len) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsCipher"sv, "method"sv, "DecodeCiphertext"sv, "public byte[] DecodeCiphertext(long seqNo, byte type, byte[] ciphertext, int offset, int len) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsCipher"sv, "method"sv, "EncodePlaintext"sv, "public byte[] EncodePlaintext(long seqNo, byte type, byte[] plaintext, int offset, int len) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsCipher"sv, "method"sv, "GetPlaintextLimit"sv, "public int GetPlaintextLimit(int ciphertextLimit) { }"sv, ""sv, 10, -1},
 }};
 }

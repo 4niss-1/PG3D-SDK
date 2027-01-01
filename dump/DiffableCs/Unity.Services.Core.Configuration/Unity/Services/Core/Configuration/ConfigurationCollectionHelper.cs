@@ -5,12 +5,12 @@ internal static class ConfigurationCollectionHelper
 {
 
 	[Extension]
-	public static void FillWith(IDictionary<String, ConfigurationEntry> self, SerializableProjectConfiguration config) { }
+	public static void FillWith(IDictionary<string, ConfigurationEntry> self, SerializableProjectConfiguration config) { }
 
 	[Extension]
-	public static void FillWith(IDictionary<String, ConfigurationEntry> self, InitializationOptions options) { }
+	public static void FillWith(IDictionary<string, ConfigurationEntry> self, InitializationOptions options) { }
 
 	[Extension]
-	private static void SetOrCreateEntry(IDictionary<String, ConfigurationEntry> self, string key, ConfigurationEntry entry) { }
+	private static void SetOrCreateEntry(IDictionary<string, ConfigurationEntry> self, string key, ConfigurationEntry entry) { }
 
 }

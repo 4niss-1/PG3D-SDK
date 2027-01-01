@@ -28,8 +28,8 @@ inline constexpr std::array<Declaration, 44> declarations{{
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "Deserialize_Vector3"sv, "private static object Deserialize_Vector3(string serialized) { }"sv, ""sv, 39, -1},
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "Deserialize_Vector3Int"sv, "private static object Deserialize_Vector3Int(string serialized) { }"sv, ""sv, 41, -1},
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "Deserialize_Vector4"sv, "private static object Deserialize_Vector4(string serialized) { }"sv, ""sv, 43, -1},
-    {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "DeserializeArray"sv, "public static List<Object> DeserializeArray(Type elementType, List<String> serialized) { }"sv, ""sv, 45, -1},
-    {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "DeserializeResponse"sv, "internal static T DeserializeResponse(Byte[] inBuf) { }"sv, ""sv, 47, -1},
+    {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "DeserializeArray"sv, "public static List<object> DeserializeArray(Type elementType, List<string> serialized) { }"sv, ""sv, 45, -1},
+    {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "DeserializeResponse"sv, "internal static T DeserializeResponse(byte[] inBuf) { }"sv, ""sv, 47, -1},
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "GetDefaultValue"sv, "public static object GetDefaultValue(Type type) { }"sv, ""sv, 49, -1},
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "IsNull"sv, "private static bool IsNull(object obj) { }"sv, "[Extension]"sv, 52, -1},
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "Serialize"sv, "public static string Serialize(Type t, object obj) { }"sv, ""sv, 54, -1},
@@ -50,7 +50,7 @@ inline constexpr std::array<Declaration, 44> declarations{{
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "Serialize_Vector3"sv, "public static string Serialize_Vector3(object obj) { }"sv, ""sv, 84, -1},
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "Serialize_Vector3Int"sv, "public static string Serialize_Vector3Int(object obj) { }"sv, ""sv, 86, -1},
     {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "Serialize_Vector4"sv, "public static string Serialize_Vector4(object obj) { }"sv, ""sv, 88, -1},
-    {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "SerializeArray"sv, "public static List<String> SerializeArray(Type elementType, IList list) { }"sv, ""sv, 90, -1},
-    {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "SerializeResponse"sv, "internal static int SerializeResponse(ref Byte[] outBuf, T obj) { }"sv, ""sv, 92, -1},
+    {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "SerializeArray"sv, "public static List<string> SerializeArray(Type elementType, IList list) { }"sv, ""sv, 90, -1},
+    {"UsingTheirs.RemoteInspector.SerializationCustom"sv, "method"sv, "SerializeResponse"sv, "internal static int SerializeResponse(ref byte[] outBuf, T obj) { }"sv, ""sv, 92, -1},
 }};
 }

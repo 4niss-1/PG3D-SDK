@@ -16,18 +16,18 @@ public class RegionInfo
 	private string currencyNativeName; //Field offset: 0x58
 
 	[ComVisible(False)]
-	public override string CurrencyEnglishName
+	public virtual string CurrencyEnglishName
 	{
 		 get { } //Length: 5
 	}
 
 	[ComVisible(False)]
-	public override string CurrencyNativeName
+	public virtual string CurrencyNativeName
 	{
 		 get { } //Length: 5
 	}
 
-	public override string CurrencySymbol
+	public virtual string CurrencySymbol
 	{
 		 get { } //Length: 5
 	}
@@ -38,54 +38,54 @@ public class RegionInfo
 	}
 
 	[MonoTODO("DisplayName currently only returns the EnglishName")]
-	public override string DisplayName
+	public virtual string DisplayName
 	{
 		 get { } //Length: 5
 	}
 
-	public override string EnglishName
+	public virtual string EnglishName
 	{
 		 get { } //Length: 5
 	}
 
 	[ComVisible(False)]
-	public override int GeoId
+	public virtual int GeoId
 	{
 		 get { } //Length: 4
 	}
 
-	public override bool IsMetric
+	public virtual bool IsMetric
 	{
 		 get { } //Length: 112
 	}
 
-	public override string ISOCurrencySymbol
+	public virtual string ISOCurrencySymbol
 	{
 		 get { } //Length: 5
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 5
 	}
 
 	[ComVisible(False)]
-	public override string NativeName
+	public virtual string NativeName
 	{
 		 get { } //Length: 5
 	}
 
-	public override string ThreeLetterISORegionName
+	public virtual string ThreeLetterISORegionName
 	{
 		 get { } //Length: 5
 	}
 
-	public override string ThreeLetterWindowsRegionName
+	public virtual string ThreeLetterWindowsRegionName
 	{
 		 get { } //Length: 5
 	}
 
-	public override string TwoLetterISORegionName
+	public virtual string TwoLetterISORegionName
 	{
 		 get { } //Length: 5
 	}
@@ -100,40 +100,40 @@ public class RegionInfo
 
 	private bool construct_internal_region_from_name(string name) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public override string get_CurrencyEnglishName() { }
+	public virtual string get_CurrencyEnglishName() { }
 
-	public override string get_CurrencyNativeName() { }
+	public virtual string get_CurrencyNativeName() { }
 
-	public override string get_CurrencySymbol() { }
+	public virtual string get_CurrencySymbol() { }
 
 	public static RegionInfo get_CurrentRegion() { }
 
-	public override string get_DisplayName() { }
+	public virtual string get_DisplayName() { }
 
-	public override string get_EnglishName() { }
+	public virtual string get_EnglishName() { }
 
-	public override int get_GeoId() { }
+	public virtual int get_GeoId() { }
 
-	public override bool get_IsMetric() { }
+	public virtual bool get_IsMetric() { }
 
-	public override string get_ISOCurrencySymbol() { }
+	public virtual string get_ISOCurrencySymbol() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
-	public override string get_NativeName() { }
+	public virtual string get_NativeName() { }
 
-	public override string get_ThreeLetterISORegionName() { }
+	public virtual string get_ThreeLetterISORegionName() { }
 
-	public override string get_ThreeLetterWindowsRegionName() { }
+	public virtual string get_ThreeLetterWindowsRegionName() { }
 
-	public override string get_TwoLetterISORegionName() { }
+	public virtual string get_TwoLetterISORegionName() { }
 
 	private bool GetByTerritory(CultureInfo ci) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

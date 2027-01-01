@@ -3,14 +3,14 @@ namespace UnityEngine;
 internal class GlobalJavaObjectRef
 {
 	private bool m_disposed; //Field offset: 0x10
-	protected IntPtr m_jobject; //Field offset: 0x18
+	protected nint m_jobject; //Field offset: 0x18
 
-	public GlobalJavaObjectRef(IntPtr jobject) { }
+	public GlobalJavaObjectRef(nint jobject) { }
 
 	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public static IntPtr op_Implicit(GlobalJavaObjectRef obj) { }
+	public static nint op_Implicit(GlobalJavaObjectRef obj) { }
 
 }

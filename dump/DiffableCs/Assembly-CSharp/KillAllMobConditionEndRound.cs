@@ -2,22 +2,22 @@
 
 internal sealed class KillAllMobConditionEndRound : BaseConditionEndRound
 {
-	private int 丝七丅不业丘丛世世; //Field offset: 0x30
+	private int 不下丒专丞一丙丈三; //Field offset: 0x30
 
 	public KillAllMobConditionEndRound() { }
 
 	private void OnDestroy() { }
 
-	private void 丅丂下七且丙业与不(BaseBot 七丌丒丝丒丝下丒丗) { }
+	internal override void 丄丕丁丐万与丛丏业() { }
 
-	internal static bool 丆世丑上丗丒丐下丐(int 丘东丙专丄丒专丞丄, int 专丅丞一丟上丁丆丐, bool 上丏丆丑丙丘丂三不, bool 丈丄丆丒业丁丌丞丘) { }
+	internal override void 三丅丁丙万七丂东三() { }
 
-	internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }
+	internal static bool 丏丑丑丌丕丟三丑丂(int 且上丄丄下三不丂一, int 丌丘丕与丁一丄不丙, bool 不丟万专三丙丙丙东, bool 专丌万丟不丞丄丙与) { }
 
-	internal virtual void 不丞丂丈与下丌丕丏() { }
+	internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }
 
-	private void 丕丄丅丐与东丈丝丈(BaseBot 三专三与丝丏不丏丟) { }
+	private void 东东七丏与丗丛三丗(BaseBot 丞万东三与不丘三三) { }
 
-	internal virtual void 丟丙七万丟丂丐三丙() { }
+	private void 丝丐丁丝丙与丟上丕(BaseBot 丐丑七丘丞丂三三丞) { }
 
 }

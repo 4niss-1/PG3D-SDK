@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/MissingMethodException.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System"sv, "class"sv, "MissingMethodException"sv, "public class MissingMethodException : MissingMemberException"sv, ""sv, 3, -1},
-    {"System.MissingMethodException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 6, -1},
+    {"System.MissingMethodException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 6, -1},
     {"System.MissingMethodException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 236"sv, ""sv, 8, -1},
     {"System.MissingMethodException"sv, "method"sv, "MissingMethodException"sv, "public MissingMethodException() { }"sv, ""sv, 11, -1},
     {"System.MissingMethodException"sv, "method"sv, "MissingMethodException"sv, "public MissingMethodException(string message) { }"sv, ""sv, 13, -1},
     {"System.MissingMethodException"sv, "method"sv, "MissingMethodException"sv, "public MissingMethodException(string className, string methodName) { }"sv, ""sv, 15, -1},
     {"System.MissingMethodException"sv, "method"sv, "MissingMethodException"sv, "protected MissingMethodException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 17, -1},
-    {"System.MissingMethodException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 19, -1},
+    {"System.MissingMethodException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 19, -1},
 }};
 }

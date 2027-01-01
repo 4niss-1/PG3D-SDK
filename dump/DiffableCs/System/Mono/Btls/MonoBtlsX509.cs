@@ -2,21 +2,21 @@ namespace Mono.Btls;
 
 internal class MonoBtlsX509 : MonoBtlsObject
 {
-	public class BoringX509Handle : MonoBtlsHandle
+	internal class BoringX509Handle : MonoBtlsHandle
 	{
 
-		public BoringX509Handle(IntPtr handle) { }
+		public BoringX509Handle(nint handle) { }
 
-		protected virtual bool ReleaseHandle() { }
+		protected override bool ReleaseHandle() { }
 
-		public IntPtr StealHandle() { }
+		public nint StealHandle() { }
 
 	}
 
 
 	internal BoringX509Handle Handle
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	internal MonoBtlsX509(BoringX509Handle handle) { }
@@ -29,26 +29,26 @@ internal class MonoBtlsX509 : MonoBtlsObject
 
 	internal BoringX509Handle get_Handle() { }
 
-	public Byte[] GetRawData(MonoBtlsX509Format format) { }
+	public byte[] GetRawData(MonoBtlsX509Format format) { }
 
 	public MonoBtlsX509Name GetSubjectName() { }
 
 	public long GetSubjectNameHash() { }
 
-	public static MonoBtlsX509 LoadFromData(Byte[] buffer, MonoBtlsX509Format format) { }
+	public static MonoBtlsX509 LoadFromData(byte[] buffer, MonoBtlsX509Format format) { }
 
-	private static int mono_btls_x509_add_explicit_trust(IntPtr handle, MonoBtlsX509TrustKind kind) { }
+	private static int mono_btls_x509_add_explicit_trust(nint handle, MonoBtlsX509TrustKind kind) { }
 
-	private static int mono_btls_x509_cmp(IntPtr a, IntPtr b) { }
+	private static int mono_btls_x509_cmp(nint a, nint b) { }
 
-	private static void mono_btls_x509_free(IntPtr handle) { }
+	private static void mono_btls_x509_free(nint handle) { }
 
-	private static IntPtr mono_btls_x509_from_data(IntPtr data, int len, MonoBtlsX509Format format) { }
+	private static nint mono_btls_x509_from_data(nint data, int len, MonoBtlsX509Format format) { }
 
-	private static int mono_btls_x509_get_raw_data(IntPtr handle, IntPtr bio, MonoBtlsX509Format format) { }
+	private static int mono_btls_x509_get_raw_data(nint handle, nint bio, MonoBtlsX509Format format) { }
 
-	private static IntPtr mono_btls_x509_get_subject_name(IntPtr handle) { }
+	private static nint mono_btls_x509_get_subject_name(nint handle) { }
 
-	private static IntPtr mono_btls_x509_up_ref(IntPtr handle) { }
+	private static nint mono_btls_x509_up_ref(nint handle) { }
 
 }

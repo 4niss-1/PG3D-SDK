@@ -7,6 +7,6 @@ public class ChooseBoxItemOnClick : MonoBehaviour
 
 	internal void OnClick() { }
 
-	private string 丘丙丐丒东不东不丗() { }
+	private string 上世丗丆专丒丟与丗() { }
 
 }

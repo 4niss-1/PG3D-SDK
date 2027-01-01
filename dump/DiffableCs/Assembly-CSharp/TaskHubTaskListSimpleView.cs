@@ -6,24 +6,24 @@ internal sealed class TaskHubTaskListSimpleView : PGBehaviour
 	private MiniPoolGroup pool; //Field offset: 0x50
 	[SerializeField]
 	private WidgetLayout layout; //Field offset: 0x58
-	private List<丛丄丌不丝丒上不丈> 丞丘下丆丒丌一上下; //Field offset: 0x60
-	private List<TaskHubTaskViewBase> 丙丌下不七丝下丙下; //Field offset: 0x68
+	private List<不丘专丙丅丅不三丛> 万丗丐丆丑丟丂丙不; //Field offset: 0x60
+	private List<TaskHubTaskViewBase> 丘上丁丗丌万万丈世; //Field offset: 0x68
 
-	internal List<丛丄丌不丝丒上不丈> 丁丁丈丛丌且丈丗丗
+	internal List<不丘专丙丅丅不三丛> 丏丙丟丛丏丏丏丈丌
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public TaskHubTaskListSimpleView() { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal void 丅丞与业世七丂万丂(List<不丘专丙丅丅不三丛> 丒东专与丈丅丏丐丗, int 丌上世丕丒丐三与丏) { }
 
-	internal List<丛丄丌不丝丒上不丈> 与丄丏丗丂专东丑丑() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	private void 三丙丁丟七丘不世丆() { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<丛丄丌不丝丒上不丈> 丁丅万七不丝业三与, int 三丆丅丆三丈下丘丙) { }
+	internal List<不丘专丙丅丅不三丛> 丝丅丟丟丌业丞丁丌() { }
 
 }

@@ -9,7 +9,7 @@ public sealed class SettingElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -32,7 +32,7 @@ public sealed class SettingElement : ConfigurationElement
 
 	public string get_Name() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public SettingsSerializeAs get_SerializeAs() { }
 

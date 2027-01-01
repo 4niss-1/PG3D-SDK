@@ -165,7 +165,7 @@ public class ScriptableSentryUnityOptions : ScriptableObject
 	private bool <CaptureFailedRequests>k__BackingField; //Field offset: 0xB8
 	[CompilerGenerated]
 	[SerializeField]
-	private List<Int32> <FailedRequestStatusCodes>k__BackingField; //Field offset: 0xC0
+	private List<int> <FailedRequestStatusCodes>k__BackingField; //Field offset: 0xC0
 	[CompilerGenerated]
 	[SerializeField]
 	private bool <FilterBadGatewayExceptions>k__BackingField; //Field offset: 0xC8
@@ -526,7 +526,7 @@ public class ScriptableSentryUnityOptions : ScriptableObject
 		 set { } //Length: 19
 	}
 
-	public List<Int32> FailedRequestStatusCodes
+	public List<int> FailedRequestStatusCodes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -945,7 +945,7 @@ public class ScriptableSentryUnityOptions : ScriptableObject
 	public ExperimentalSentryUnityOptions get_Experimental() { }
 
 	[CompilerGenerated]
-	public List<Int32> get_FailedRequestStatusCodes() { }
+	public List<int> get_FailedRequestStatusCodes() { }
 
 	[CompilerGenerated]
 	public bool get_FilterBadGatewayExceptions() { }
@@ -1176,7 +1176,7 @@ public class ScriptableSentryUnityOptions : ScriptableObject
 	public void set_Experimental(ExperimentalSentryUnityOptions value) { }
 
 	[CompilerGenerated]
-	public void set_FailedRequestStatusCodes(List<Int32> value) { }
+	public void set_FailedRequestStatusCodes(List<int> value) { }
 
 	[CompilerGenerated]
 	public void set_FilterBadGatewayExceptions(bool value) { }

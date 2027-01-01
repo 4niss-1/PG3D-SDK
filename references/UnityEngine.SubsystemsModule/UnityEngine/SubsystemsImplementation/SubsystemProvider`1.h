@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_fe79bc13b4363e1ac606 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SubsystemsModule/UnityEngine/SubsystemsImplementation/SubsystemProvider`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.SubsystemsImplementation"sv, "class"sv, "SubsystemProvider"sv, "public abstract class SubsystemProvider : SubsystemProvider"sv, ""sv, 3, -1},
-    {"UnityEngine.SubsystemsImplementation.SubsystemProvider"sv, "method"sv, "SubsystemProvider`1"sv, "protected SubsystemProvider`1() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.SubsystemsImplementation.SubsystemProvider"sv, "method"sv, "Destroy"sv, "public abstract void Destroy() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.SubsystemsImplementation.SubsystemProvider"sv, "method"sv, "Stop"sv, "public abstract void Stop() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.SubsystemsImplementation"sv, "class"sv, "SubsystemProvider`1"sv, "public abstract class SubsystemProvider`1 : SubsystemProvider"sv, ""sv, 3, -1},
+    {"UnityEngine.SubsystemsImplementation.SubsystemProvider`1"sv, "method"sv, "SubsystemProvider`1"sv, "protected SubsystemProvider`1() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.SubsystemsImplementation.SubsystemProvider`1"sv, "method"sv, "Destroy"sv, "public abstract void Destroy() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.SubsystemsImplementation.SubsystemProvider`1"sv, "method"sv, "Stop"sv, "public abstract void Stop() { }"sv, ""sv, 10, -1},
 }};
 }

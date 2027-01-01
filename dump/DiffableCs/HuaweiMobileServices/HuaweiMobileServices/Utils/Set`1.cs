@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Utils;
 
-public class Set : JavaObjectWrapper
+public class Set`1 : JavaObjectWrapper
 {
 	private const string CLASS_NAME; //Field offset: 0x0
 

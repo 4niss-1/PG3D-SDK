@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "PlayerEffectConfig"sv, "internal sealed class PlayerEffectConfig : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"PlayerEffectConfig\", menuName = \"ScriptableObjects/PlayerEffectConfig\", order = 1)]"sv, 4, -1},
     {"PlayerEffectConfig"sv, "field"sv, "_instance"sv, "private static PlayerEffectConfig _instance; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"PlayerEffectConfig"sv, "field"sv, "_listPlayerEffects"sv, "private List<PlayerEffectSettings> _listPlayerEffects; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
-    {"PlayerEffectConfig"sv, "field"sv, "dictionaryPlayerEffects"sv, "internal Dictionary<String, PlayerEffectSettings> dictionaryPlayerEffects; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"PlayerEffectConfig"sv, "field"sv, "dictionaryPlayerEffects"sv, "internal Dictionary<string, PlayerEffectSettings> dictionaryPlayerEffects; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"PlayerEffectConfig"sv, "property"sv, "Instance"sv, "internal static PlayerEffectConfig Instance"sv, ""sv, 11, -1},
-    {"PlayerEffectConfig.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 273"sv, ""sv, 13, -1},
+    {"PlayerEffectConfig.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 273"sv, ""sv, 13, -1},
     {"PlayerEffectConfig"sv, "method"sv, "PlayerEffectConfig"sv, "public PlayerEffectConfig() { }"sv, ""sv, 16, -1},
     {"PlayerEffectConfig"sv, "method"sv, "get_Instance"sv, "internal static PlayerEffectConfig get_Instance() { }"sv, ""sv, 18, -1},
-    {"PlayerEffectConfig"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "private void 丄丁一丒一丅业丝丒() { }"sv, ""sv, 20, -1},
+    {"PlayerEffectConfig"sv, "method"sv, "七万丒丈与丗丅不上"sv, "private void 七万丒丈与丗丅不上() { }"sv, ""sv, 20, -1},
 }};
 }

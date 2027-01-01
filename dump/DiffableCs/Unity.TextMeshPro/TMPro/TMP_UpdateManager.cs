@@ -8,18 +8,18 @@ public class TMP_UpdateManager
 	private static ProfilerMarker k_RegisterTextElementForCullingUpdateMarker; //Field offset: 0x18
 	private static ProfilerMarker k_UnregisterTextObjectForUpdateMarker; //Field offset: 0x20
 	private static ProfilerMarker k_UnregisterTextElementForGraphicRebuildMarker; //Field offset: 0x28
-	private readonly HashSet<Int32> m_LayoutQueueLookup; //Field offset: 0x10
+	private readonly HashSet<int> m_LayoutQueueLookup; //Field offset: 0x10
 	private readonly List<TMP_Text> m_LayoutRebuildQueue; //Field offset: 0x18
-	private readonly HashSet<Int32> m_GraphicQueueLookup; //Field offset: 0x20
+	private readonly HashSet<int> m_GraphicQueueLookup; //Field offset: 0x20
 	private readonly List<TMP_Text> m_GraphicRebuildQueue; //Field offset: 0x28
-	private readonly HashSet<Int32> m_InternalUpdateLookup; //Field offset: 0x30
+	private readonly HashSet<int> m_InternalUpdateLookup; //Field offset: 0x30
 	private readonly List<TMP_Text> m_InternalUpdateQueue; //Field offset: 0x38
-	private readonly HashSet<Int32> m_CullingUpdateLookup; //Field offset: 0x40
+	private readonly HashSet<int> m_CullingUpdateLookup; //Field offset: 0x40
 	private readonly List<TMP_Text> m_CullingUpdateQueue; //Field offset: 0x48
 
 	private static TMP_UpdateManager instance
 	{
-		private get { } //Length: 219
+		 get { } //Length: 219
 	}
 
 	private static TMP_UpdateManager() { }

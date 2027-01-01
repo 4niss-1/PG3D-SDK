@@ -41,7 +41,7 @@ public static class XsollaCatalog
 		public string itemSku; //Field offset: 0x18
 		public Action<OrderData> onSuccess; //Field offset: 0x20
 		public PurchaseParams purchaseParams; //Field offset: 0x28
-		public Dictionary<String, String> customHeaders; //Field offset: 0x30
+		public Dictionary<string, string> customHeaders; //Field offset: 0x30
 		public Action <>9__1; //Field offset: 0x38
 
 		public <>c__DisplayClass12_0() { }
@@ -61,7 +61,7 @@ public static class XsollaCatalog
 		public Action<OrderId> onSuccess; //Field offset: 0x28
 		public PurchaseParams purchaseParams; //Field offset: 0x30
 		public string platform; //Field offset: 0x38
-		public Dictionary<String, String> customHeaders; //Field offset: 0x40
+		public Dictionary<string, string> customHeaders; //Field offset: 0x40
 		public Action <>9__1; //Field offset: 0x48
 
 		public <>c__DisplayClass13_0() { }
@@ -79,7 +79,7 @@ public static class XsollaCatalog
 		public Action<Error> onError; //Field offset: 0x18
 		public string itemSku; //Field offset: 0x20
 		public PurchaseParams purchaseParams; //Field offset: 0x28
-		public Dictionary<String, String> customHeaders; //Field offset: 0x30
+		public Dictionary<string, string> customHeaders; //Field offset: 0x30
 		public Action <>9__2; //Field offset: 0x38
 
 		public <>c__DisplayClass14_0() { }
@@ -207,8 +207,8 @@ public static class XsollaCatalog
 		public Action<Error> onError; //Field offset: 0x10
 		public string groupExternalId; //Field offset: 0x18
 		public Action<StoreItems> onSuccess; //Field offset: 0x20
-		public Nullable<Int32> limit; //Field offset: 0x28
-		public Nullable<Int32> offset; //Field offset: 0x30
+		public Nullable<int> limit; //Field offset: 0x28
+		public Nullable<int> offset; //Field offset: 0x30
 		public string locale; //Field offset: 0x38
 		public string country; //Field offset: 0x40
 		public string additionalFields; //Field offset: 0x48
@@ -321,14 +321,14 @@ public static class XsollaCatalog
 
 	private static string BaseUrl
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
-	public static void CreateOrder(string itemSku, Action<OrderData> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, Dictionary<String, String> customHeaders = null) { }
+	public static void CreateOrder(string itemSku, Action<OrderData> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, Dictionary<string, string> customHeaders = null) { }
 
-	public static void CreateOrderByVirtualCurrency(string itemSku, string priceSku, Action<OrderId> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, string platform = null, Dictionary<String, String> customHeaders = null) { }
+	public static void CreateOrderByVirtualCurrency(string itemSku, string priceSku, Action<OrderId> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, string platform = null, Dictionary<string, string> customHeaders = null) { }
 
-	public static void CreateOrderWithFreeItem(string itemSku, Action<OrderId> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, Dictionary<String, String> customHeaders = null) { }
+	public static void CreateOrderWithFreeItem(string itemSku, Action<OrderId> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, Dictionary<string, string> customHeaders = null) { }
 
 	private static string get_BaseUrl() { }
 
@@ -342,7 +342,7 @@ public static class XsollaCatalog
 
 	public static void GetCouponRewards(string couponCode, Action<CouponReward> onSuccess, Action<Error> onError) { }
 
-	public static void GetGroupItems(string groupExternalId, Action<StoreItems> onSuccess, Action<Error> onError, Nullable<Int32> limit = null, Nullable<Int32> offset = null, string locale = null, string country = null, string additionalFields = null) { }
+	public static void GetGroupItems(string groupExternalId, Action<StoreItems> onSuccess, Action<Error> onError, Nullable<int> limit = null, Nullable<int> offset = null, string locale = null, string country = null, string additionalFields = null) { }
 
 	public static void GetItemGroups(Action<Groups> onSuccess, Action<Error> onError, int limit = 50, int offset = 0, string locale = null) { }
 
@@ -350,11 +350,11 @@ public static class XsollaCatalog
 
 	public static void GetVirtualCurrencyPackagesList(Action<VirtualCurrencyPackages> onSuccess, Action<Error> onError, int limit = 50, int offset = 0, string locale = null, string country = null, string additionalFields = null) { }
 
-	public static void Purchase(string itemSku, Action<OrderStatus> onSuccess, Action<Error> onError, Action<BrowserCloseInfo> onBrowseClosed = null, PurchaseParams purchaseParams = null, Dictionary<String, String> customHeaders = null) { }
+	public static void Purchase(string itemSku, Action<OrderStatus> onSuccess, Action<Error> onError, Action<BrowserCloseInfo> onBrowseClosed = null, PurchaseParams purchaseParams = null, Dictionary<string, string> customHeaders = null) { }
 
-	public static void PurchaseForVirtualCurrency(string itemSku, string priceSku, Action<OrderStatus> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, string platform = null, Dictionary<String, String> customHeaders = null) { }
+	public static void PurchaseForVirtualCurrency(string itemSku, string priceSku, Action<OrderStatus> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, string platform = null, Dictionary<string, string> customHeaders = null) { }
 
-	public static void PurchaseFreeItem(string itemSku, Action<OrderStatus> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, Dictionary<String, String> customHeaders = null) { }
+	public static void PurchaseFreeItem(string itemSku, Action<OrderStatus> onSuccess, Action<Error> onError, PurchaseParams purchaseParams = null, Dictionary<string, string> customHeaders = null) { }
 
 	public static void RedeemCouponCode(string couponCode, Action<CouponRedeemedItems> onSuccess, Action<Error> onError) { }
 

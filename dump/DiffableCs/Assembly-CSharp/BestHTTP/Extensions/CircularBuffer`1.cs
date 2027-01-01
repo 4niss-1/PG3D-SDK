@@ -1,7 +1,7 @@
 namespace BestHTTP.Extensions;
 
 [DefaultMember("Item")]
-public sealed class CircularBuffer
+public sealed class CircularBuffer`1
 {
 	[CompilerGenerated]
 	private int <Capacity>k__BackingField; //Field offset: 0x0
@@ -11,7 +11,7 @@ public sealed class CircularBuffer
 	private int startIdx; //Field offset: 0x0
 	private int endIdx; //Field offset: 0x0
 
-	public private int Capacity
+	public int Capacity
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -19,7 +19,7 @@ public sealed class CircularBuffer
 		private set { } //Length: 4
 	}
 
-	public private int Count
+	public int Count
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

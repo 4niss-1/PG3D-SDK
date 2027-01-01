@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Sentry.Integrations.AppDomainUnhandledExceptionIntegration"sv, "field"sv, "_options"sv, "private SentryOptions _options; //Field offset: 0x20"sv, "[Nullable(2)]"sv, 11, 32},
     {"Sentry.Integrations.AppDomainUnhandledExceptionIntegration"sv, "method"sv, "AppDomainUnhandledExceptionIntegration"sv, "internal AppDomainUnhandledExceptionIntegration(IAppDomain appDomain = null) { }"sv, "[NullableContext(2)]"sv, 14, -1},
     {"Sentry.Integrations.AppDomainUnhandledExceptionIntegration"sv, "method"sv, "Handle"sv, "internal void Handle(object sender, UnhandledExceptionEventArgs e) { }"sv, "[HandleProcessCorruptedStateExceptions]"sv, 17, -1},
-    {"Sentry.Integrations.AppDomainUnhandledExceptionIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions options) { }"sv, ""sv, 19, -1},
+    {"Sentry.Integrations.AppDomainUnhandledExceptionIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions options) { }"sv, ""sv, 19, -1},
 }};
 }

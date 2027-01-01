@@ -1,14 +1,14 @@
 namespace System.Collections.Generic;
 
-internal class GenericComparer : Comparer<T>
+internal class GenericComparer`1
 {
 
 	public GenericComparer`1() { }
 
-	public virtual int Compare(T x, T y) { }
+	public override int Compare(T x, T y) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

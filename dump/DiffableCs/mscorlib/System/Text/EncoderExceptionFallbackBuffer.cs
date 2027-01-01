@@ -3,21 +3,21 @@ namespace System.Text;
 public sealed class EncoderExceptionFallbackBuffer : EncoderFallbackBuffer
 {
 
-	public virtual int Remaining
+	public override int Remaining
 	{
 		 get { } //Length: 3
 	}
 
 	public EncoderExceptionFallbackBuffer() { }
 
-	public virtual bool Fallback(char charUnknown, int index) { }
+	public override bool Fallback(char charUnknown, int index) { }
 
-	public virtual bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }
+	public override bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }
 
-	public virtual int get_Remaining() { }
+	public override int get_Remaining() { }
 
-	public virtual char GetNextChar() { }
+	public override char GetNextChar() { }
 
-	public virtual bool MovePrevious() { }
+	public override bool MovePrevious() { }
 
 }

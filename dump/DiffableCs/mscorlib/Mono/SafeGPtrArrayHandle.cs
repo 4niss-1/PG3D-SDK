@@ -5,21 +5,21 @@ internal struct SafeGPtrArrayHandle : IDisposable
 {
 	private RuntimeGPtrArrayHandle handle; //Field offset: 0x0
 
-	internal IntPtr Item
+	internal nint Item
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal int Length
 	{
-		internal get { } //Length: 25
+		 get { } //Length: 25
 	}
 
-	internal SafeGPtrArrayHandle(IntPtr ptr) { }
+	internal SafeGPtrArrayHandle(nint ptr) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	internal IntPtr get_Item(int i) { }
+	internal nint get_Item(int i) { }
 
 	internal int get_Length() { }
 

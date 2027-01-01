@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [CompilerGenerated]
-internal sealed class <>f__AnonymousType4
+internal sealed class <>f__AnonymousType4`2
 {
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly <AmmoInClip>j__TPar <AmmoInClip>i__Field; //Field offset: 0x0
@@ -22,16 +22,16 @@ internal sealed class <>f__AnonymousType4
 	public <>f__AnonymousType4`2(<AmmoInClip>j__TPar AmmoInClip, <AmmoInBackpack>j__TPar AmmoInBackpack) { }
 
 	[DebuggerHidden]
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	[DebuggerHidden]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[DebuggerHidden]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public <AmmoInClip>j__TPar 丅一一且丌七丘丄世() { }
+	public <AmmoInClip>j__TPar 万丟丒丙丂世不一丈() { }
 
-	public <AmmoInBackpack>j__TPar 丘业丌业下丄三一丏() { }
+	public <AmmoInBackpack>j__TPar 丌一丅上且七丞丐万() { }
 
 }

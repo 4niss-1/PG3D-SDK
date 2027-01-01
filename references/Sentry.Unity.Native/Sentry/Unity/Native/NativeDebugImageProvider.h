@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Sentry.Unity.Native/Sentry/Unity/Nat
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Sentry.Unity.Native"sv, "class"sv, "NativeDebugImageProvider"sv, "internal class NativeDebugImageProvider : INativeDebugImageProvider"sv, ""sv, 3, -1},
     {"Sentry.Unity.Native.NativeDebugImageProvider"sv, "method"sv, "NativeDebugImageProvider"sv, "public NativeDebugImageProvider() { }"sv, ""sv, 6, -1},
-    {"Sentry.Unity.Native.NativeDebugImageProvider"sv, "method"sv, "GetDebugImages"sv, "public override IEnumerable<DebugImage> GetDebugImages() { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Sentry.Unity.Native.NativeDebugImageProvider"sv, "method"sv, "GetDebugImages"sv, "public IEnumerable<DebugImage> GetDebugImages() { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

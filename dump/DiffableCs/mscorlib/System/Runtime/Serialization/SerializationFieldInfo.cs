@@ -5,83 +5,83 @@ internal sealed class SerializationFieldInfo : FieldInfo
 	private RuntimeFieldInfo m_field; //Field offset: 0x10
 	private string m_serializationName; //Field offset: 0x18
 
-	public virtual FieldAttributes Attributes
+	public override FieldAttributes Attributes
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual RuntimeFieldHandle FieldHandle
+	public override RuntimeFieldHandle FieldHandle
 	{
 		 get { } //Length: 42
 	}
 
 	internal RuntimeFieldInfo FieldInfo
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual Type FieldType
+	public override Type FieldType
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual int MetadataToken
+	public override int MetadataToken
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual Module Module
+	public override Module Module
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 42
 	}
 
 	internal SerializationFieldInfo(RuntimeFieldInfo field, string namePrefix) { }
 
-	public virtual FieldAttributes get_Attributes() { }
+	public override FieldAttributes get_Attributes() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
-	public virtual RuntimeFieldHandle get_FieldHandle() { }
+	public override RuntimeFieldHandle get_FieldHandle() { }
 
 	internal RuntimeFieldInfo get_FieldInfo() { }
 
-	public virtual Type get_FieldType() { }
+	public override Type get_FieldType() { }
 
-	public virtual int get_MetadataToken() { }
+	public override int get_MetadataToken() { }
 
-	public virtual Module get_Module() { }
+	public override Module get_Module() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual object GetValue(object obj) { }
+	public override object GetValue(object obj) { }
 
 	internal object InternalGetValue(object obj) { }
 
 	internal void InternalSetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture) { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture) { }
+	public override void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_be68c6659ebbe350dec1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/CaretPosition.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"TMPro"sv, "enum"sv, "CaretPosition"sv, "public enum CaretPosition : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "CaretPosition"sv, "public enum CaretPosition"sv, ""sv, 3, -1},
     {"TMPro.CaretPosition"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"TMPro.CaretPosition"sv, "enum_value"sv, "Left"sv, "Left = 1,"sv, ""sv, 6, -1},
     {"TMPro.CaretPosition"sv, "enum_value"sv, "Right"sv, "Right = 2,"sv, ""sv, 7, -1},

@@ -4,7 +4,7 @@ namespace Steamworks;
 public struct StoreAuthURLResponse_t
 {
 	public const int k_iCallback; //Field offset: 0x0
-	private Byte[] m_szURL_; //Field offset: 0x0
+	private byte[] m_szURL_; //Field offset: 0x0
 
 	public string m_szURL
 	{

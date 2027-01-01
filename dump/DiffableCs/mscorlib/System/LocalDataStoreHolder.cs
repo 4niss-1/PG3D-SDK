@@ -11,7 +11,7 @@ internal sealed class LocalDataStoreHolder
 
 	public LocalDataStoreHolder(LocalDataStore store) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public LocalDataStore get_Store() { }
 

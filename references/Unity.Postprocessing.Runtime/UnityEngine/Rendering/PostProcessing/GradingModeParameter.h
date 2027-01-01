@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f6b65edb215f4141bb5e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/GradingModeParameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "GradingModeParameter"sv, "public sealed class GradingModeParameter : ParameterOverride<GradingMode>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "GradingModeParameter"sv, "public sealed class GradingModeParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.GradingModeParameter"sv, "method"sv, "GradingModeParameter"sv, "public GradingModeParameter() { }"sv, ""sv, 6, -1},
 }};
 }

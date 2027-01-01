@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class FocusEvent : FocusEventBase<FocusEvent>
+public class FocusEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

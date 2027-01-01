@@ -5,32 +5,32 @@ internal class Datatype_boolean : Datatype_anySimpleType
 	private static readonly Type atomicValueType; //Field offset: 0x0
 	private static readonly Type listValueType; //Field offset: 0x8
 
-	internal virtual XmlSchemaWhiteSpace BuiltInWhitespaceFacet
-	{
-		internal get { } //Length: 6
-	}
-
-	internal virtual FacetsChecker FacetsChecker
-	{
-		internal get { } //Length: 79
-	}
-
-	internal virtual Type ListValueType
-	{
-		internal get { } //Length: 79
-	}
-
-	public virtual XmlTypeCode TypeCode
+	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet
 	{
 		 get { } //Length: 6
 	}
 
-	internal virtual RestrictionFlags ValidRestrictionFlags
+	internal override FacetsChecker FacetsChecker
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 79
 	}
 
-	public virtual Type ValueType
+	internal override Type ListValueType
+	{
+		 get { } //Length: 79
+	}
+
+	public override XmlTypeCode TypeCode
+	{
+		 get { } //Length: 6
+	}
+
+	internal override RestrictionFlags ValidRestrictionFlags
+	{
+		 get { } //Length: 6
+	}
+
+	public override Type ValueType
 	{
 		 get { } //Length: 78
 	}
@@ -39,22 +39,22 @@ internal class Datatype_boolean : Datatype_anySimpleType
 
 	public Datatype_boolean() { }
 
-	internal virtual int Compare(object value1, object value2) { }
+	internal override int Compare(object value1, object value2) { }
 
-	internal virtual XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }
+	internal override XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }
 
-	internal virtual XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
 
-	internal virtual FacetsChecker get_FacetsChecker() { }
+	internal override FacetsChecker get_FacetsChecker() { }
 
-	internal virtual Type get_ListValueType() { }
+	internal override Type get_ListValueType() { }
 
-	public virtual XmlTypeCode get_TypeCode() { }
+	public override XmlTypeCode get_TypeCode() { }
 
-	internal virtual RestrictionFlags get_ValidRestrictionFlags() { }
+	internal override RestrictionFlags get_ValidRestrictionFlags() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	internal virtual Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
+	internal override Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
 
 }

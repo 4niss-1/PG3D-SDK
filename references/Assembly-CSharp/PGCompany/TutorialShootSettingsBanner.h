@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/TutorialShootSettingsBanner.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany"sv, "class"sv, "TutorialShootSettingsBanner"sv, "internal sealed class TutorialShootSettingsBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
-    {"PGCompany.TutorialShootSettingsBanner"sv, "field"sv, "上一丅丐丂且丛丑丑"sv, "private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"PGCompany.TutorialShootSettingsBanner"sv, "event"sv, "上一丅丐丂且丛丑丑"sv, "internal static event Action 上一丅丐丂且丛丑丑"sv, ""sv, 8, -1},
-    {"PGCompany.TutorialShootSettingsBanner.上一丅丐丂且丛丑丑"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PGCompany.TutorialShootSettingsBanner.上一丅丐丂且丛丑丑"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.TutorialShootSettingsBanner"sv, "field"sv, "丆下与丝丂丕丞七丆"sv, "private static Action 丆下与丝丂丕丞七丆; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.TutorialShootSettingsBanner"sv, "event"sv, "丆下与丝丂丕丞七丆"sv, "internal static event Action 丆下与丝丂丕丞七丆"sv, ""sv, 8, -1},
+    {"PGCompany.TutorialShootSettingsBanner.丆下与丝丂丕丞七丆"sv, "accessor"sv, "add"sv, "add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PGCompany.TutorialShootSettingsBanner.丆下与丝丂丕丞七丆"sv, "accessor"sv, "remove"sv, "remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "TutorialShootSettingsBanner"sv, "public TutorialShootSettingsBanner() { }"sv, ""sv, 16, -1},
-    {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 18, -1},
-    {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 20, -1},
+    {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 18, -1},
+    {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 20, -1},
     {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "U_GoToSettings"sv, "public void U_GoToSettings() { }"sv, ""sv, 22, -1},
-    {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "下丟丕丄丛丁丄与万"sv, "internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "世丘丐专丛一下东东"sv, "internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "万东丟上丗丟丞丘丏"sv, "internal static void 万东丟上丗丟丞丘丏(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"PGCompany.TutorialShootSettingsBanner"sv, "method"sv, "丑丛下上与丝丑丟丒"sv, "internal static void 丑丛下上与丝丑丟丒(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 28, -1},
 }};
 }

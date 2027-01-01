@@ -26,12 +26,12 @@ public abstract class WebRequest : MarshalByRefObject, ISerializable
 
 	}
 
-	public class DesignerWebRequestCreate : IWebRequestCreate
+	internal class DesignerWebRequestCreate : IWebRequestCreate
 	{
 
 		public DesignerWebRequestCreate() { }
 
-		public override WebRequest Create(Uri uri) { }
+		public WebRequest Create(Uri uri) { }
 
 	}
 
@@ -47,34 +47,34 @@ public abstract class WebRequest : MarshalByRefObject, ISerializable
 	private RequestCacheProtocol m_CacheProtocol; //Field offset: 0x28
 	private RequestCacheBinding m_CacheBinding; //Field offset: 0x30
 
-	public override RequestCachePolicy CachePolicy
+	public virtual RequestCachePolicy CachePolicy
 	{
 		 set { } //Length: 216
 	}
 
 	internal RequestCacheProtocol CacheProtocol
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	public override string ConnectionGroupName
+	public virtual string ConnectionGroupName
 	{
 		 set { } //Length: 39
 	}
 
-	public override long ContentLength
+	public virtual long ContentLength
 	{
 		 get { } //Length: 39
 		 set { } //Length: 39
 	}
 
-	public override string ContentType
+	public virtual string ContentType
 	{
 		 set { } //Length: 39
 	}
 
-	public override ICredentials Credentials
+	public virtual ICredentials Credentials
 	{
 		 get { } //Length: 39
 		 set { } //Length: 39
@@ -85,7 +85,7 @@ public abstract class WebRequest : MarshalByRefObject, ISerializable
 		 get { } //Length: 102
 	}
 
-	public override WebHeaderCollection Headers
+	public virtual WebHeaderCollection Headers
 	{
 		 get { } //Length: 39
 		 set { } //Length: 39
@@ -93,48 +93,48 @@ public abstract class WebRequest : MarshalByRefObject, ISerializable
 
 	internal static IWebProxy InternalDefaultWebProxy
 	{
-		internal get { } //Length: 484
+		 get { } //Length: 484
 	}
 
 	private static object InternalSyncObject
 	{
-		private get { } //Length: 234
+		 get { } //Length: 234
 	}
 
-	public override string Method
+	public virtual string Method
 	{
 		 get { } //Length: 39
 		 set { } //Length: 39
 	}
 
-	public override bool PreAuthenticate
+	public virtual bool PreAuthenticate
 	{
 		 set { } //Length: 39
 	}
 
 	internal static ArrayList PrefixList
 	{
-		internal get { } //Length: 423
+		 get { } //Length: 423
 	}
 
-	public override IWebProxy Proxy
+	public virtual IWebProxy Proxy
 	{
 		 get { } //Length: 39
 		 set { } //Length: 39
 	}
 
-	public override Uri RequestUri
+	public virtual Uri RequestUri
 	{
 		 get { } //Length: 39
 	}
 
-	public override int Timeout
+	public virtual int Timeout
 	{
 		 get { } //Length: 39
 		 set { } //Length: 39
 	}
 
-	public override bool UseDefaultCredentials
+	public virtual bool UseDefaultCredentials
 	{
 		 get { } //Length: 39
 	}
@@ -151,11 +151,11 @@ public abstract class WebRequest : MarshalByRefObject, ISerializable
 	[CompilerGenerated]
 	private Task<WebResponse> <GetResponseAsync>b__79_0() { }
 
-	public override void Abort() { }
+	public virtual void Abort() { }
 
-	public override IAsyncResult BeginGetRequestStream(AsyncCallback callback, object state) { }
+	public virtual IAsyncResult BeginGetRequestStream(AsyncCallback callback, object state) { }
 
-	public override IAsyncResult BeginGetResponse(AsyncCallback callback, object state) { }
+	public virtual IAsyncResult BeginGetResponse(AsyncCallback callback, object state) { }
 
 	private static WebRequest Create(Uri requestUri, bool useUriBase) { }
 
@@ -163,43 +163,43 @@ public abstract class WebRequest : MarshalByRefObject, ISerializable
 
 	public static WebRequest Create(Uri requestUri) { }
 
-	public override Stream EndGetRequestStream(IAsyncResult asyncResult) { }
+	public virtual Stream EndGetRequestStream(IAsyncResult asyncResult) { }
 
-	public override WebResponse EndGetResponse(IAsyncResult asyncResult) { }
+	public virtual WebResponse EndGetResponse(IAsyncResult asyncResult) { }
 
 	internal RequestCacheProtocol get_CacheProtocol() { }
 
-	public override long get_ContentLength() { }
+	public virtual long get_ContentLength() { }
 
-	public override ICredentials get_Credentials() { }
+	public virtual ICredentials get_Credentials() { }
 
 	public static RequestCachePolicy get_DefaultCachePolicy() { }
 
-	public override WebHeaderCollection get_Headers() { }
+	public virtual WebHeaderCollection get_Headers() { }
 
 	internal static IWebProxy get_InternalDefaultWebProxy() { }
 
 	private static object get_InternalSyncObject() { }
 
-	public override string get_Method() { }
+	public virtual string get_Method() { }
 
 	internal static ArrayList get_PrefixList() { }
 
-	public override IWebProxy get_Proxy() { }
+	public virtual IWebProxy get_Proxy() { }
 
-	public override Uri get_RequestUri() { }
+	public virtual Uri get_RequestUri() { }
 
-	public override int get_Timeout() { }
+	public virtual int get_Timeout() { }
 
-	public override bool get_UseDefaultCredentials() { }
+	public virtual bool get_UseDefaultCredentials() { }
 
-	protected override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	protected virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public override Task<Stream> GetRequestStreamAsync() { }
+	public virtual Task<Stream> GetRequestStreamAsync() { }
 
-	public override WebResponse GetResponse() { }
+	public virtual WebResponse GetResponse() { }
 
-	public override Task<WebResponse> GetResponseAsync() { }
+	public virtual Task<WebResponse> GetResponseAsync() { }
 
 	private void InternalSetCachePolicy(RequestCachePolicy policy) { }
 
@@ -207,28 +207,28 @@ public abstract class WebRequest : MarshalByRefObject, ISerializable
 
 	private WindowsIdentity SafeCaptureIdenity() { }
 
-	public override void set_CachePolicy(RequestCachePolicy value) { }
+	public virtual void set_CachePolicy(RequestCachePolicy value) { }
 
 	internal void set_CacheProtocol(RequestCacheProtocol value) { }
 
-	public override void set_ConnectionGroupName(string value) { }
+	public virtual void set_ConnectionGroupName(string value) { }
 
-	public override void set_ContentLength(long value) { }
+	public virtual void set_ContentLength(long value) { }
 
-	public override void set_ContentType(string value) { }
+	public virtual void set_ContentType(string value) { }
 
-	public override void set_Credentials(ICredentials value) { }
+	public virtual void set_Credentials(ICredentials value) { }
 
-	public override void set_Headers(WebHeaderCollection value) { }
+	public virtual void set_Headers(WebHeaderCollection value) { }
 
-	public override void set_Method(string value) { }
+	public virtual void set_Method(string value) { }
 
-	public override void set_PreAuthenticate(bool value) { }
+	public virtual void set_PreAuthenticate(bool value) { }
 
-	public override void set_Proxy(IWebProxy value) { }
+	public virtual void set_Proxy(IWebProxy value) { }
 
-	public override void set_Timeout(int value) { }
+	public virtual void set_Timeout(int value) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 }

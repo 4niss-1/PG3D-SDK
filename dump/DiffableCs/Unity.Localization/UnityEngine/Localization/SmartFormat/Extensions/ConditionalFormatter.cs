@@ -4,7 +4,7 @@ public class ConditionalFormatter : FormatterBase, IFormatterLiteralExtractor
 {
 	private static readonly Regex _complexConditionPattern; //Field offset: 0x0
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 193
 	}
@@ -13,12 +13,12 @@ public class ConditionalFormatter : FormatterBase, IFormatterLiteralExtractor
 
 	public ConditionalFormatter() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
 	private static bool TryEvaluateCondition(Format parameter, decimal value, out bool conditionResult, out Format outputItem) { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
-	public override void WriteAllLiterals(IFormattingInfo formattingInfo) { }
+	public void WriteAllLiterals(IFormattingInfo formattingInfo) { }
 
 }

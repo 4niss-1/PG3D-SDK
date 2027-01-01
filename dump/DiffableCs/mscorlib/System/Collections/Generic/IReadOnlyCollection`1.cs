@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-public interface IReadOnlyCollection : IEnumerable<T>, IEnumerable
+public interface IReadOnlyCollection`1 : IEnumerable<T>, IEnumerable
 {
 
 	public int Count

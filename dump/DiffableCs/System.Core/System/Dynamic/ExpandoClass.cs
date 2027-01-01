@@ -3,24 +3,24 @@ namespace System.Dynamic;
 internal class ExpandoClass
 {
 	internal static readonly ExpandoClass Empty; //Field offset: 0x0
-	private readonly String[] _keys; //Field offset: 0x10
+	private readonly string[] _keys; //Field offset: 0x10
 	private readonly int _hashCode; //Field offset: 0x18
-	private Dictionary<Int32, List`1<WeakReference>> _transitions; //Field offset: 0x20
+	private Dictionary<int, List<WeakReference>> _transitions; //Field offset: 0x20
 
-	internal String[] Keys
+	internal string[] Keys
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static ExpandoClass() { }
 
 	internal ExpandoClass() { }
 
-	internal ExpandoClass(String[] keys, int hashCode) { }
+	internal ExpandoClass(string[] keys, int hashCode) { }
 
 	internal ExpandoClass FindNewClass(string newKey) { }
 
-	internal String[] get_Keys() { }
+	internal string[] get_Keys() { }
 
 	private List<WeakReference> GetTransitionList(int hashCode) { }
 

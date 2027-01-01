@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PropertiesPopupController"sv, "field"sv, "grid"sv, "private UIGrid grid; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PropertiesPopupController"sv, "field"sv, "properties"sv, "private List<PropertyUI> properties; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PropertiesPopupController"sv, "field"sv, "heightRegulator"sv, "private UIWidget heightRegulator; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"PropertiesPopupController"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"PropertiesPopupController"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"PropertiesPopupController"sv, "method"sv, "PropertiesPopupController"sv, "public PropertiesPopupController() { }"sv, ""sv, 13, -1},
     {"PropertiesPopupController"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 15, -1},
-    {"PropertiesPopupController"sv, "method"sv, "丏业丟七丞丟丐丗丗"sv, "private void 丏业丟七丞丟丐丗丗() { }"sv, ""sv, 17, -1},
-    {"PropertiesPopupController"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 丘丑丞且丅丈丑丄丄, int 一丗与丕丌丙业三丒) { }"sv, ""sv, 19, -1},
-    {"PropertiesPopupController"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 丘丑丞且丅丈丑丄丄) { }"sv, ""sv, 21, -1},
+    {"PropertiesPopupController"sv, "method"sv, "丅丕丞丙丆丟丁上丅"sv, "private void 丅丕丞丙丆丟丁上丅() { }"sv, ""sv, 17, -1},
+    {"PropertiesPopupController"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(string 与丆专丟丆三七丂下, int 三世且上世丌丂丏万) { }"sv, ""sv, 19, -1},
+    {"PropertiesPopupController"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(string 与丆专丟丆三七丂下) { }"sv, ""sv, 21, -1},
 }};
 }

@@ -13,16 +13,16 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 		private IEnumerator<TrackAsset> <>7__wrap1; //Field offset: 0x48
 		private IEnumerator<PlayableBinding> <>7__wrap2; //Field offset: 0x50
 
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 19
+			 get { } //Length: 19
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 78
+			 get { } //Length: 78
 		}
 
 		[DebuggerHidden]
@@ -32,35 +32,35 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
+		private IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal enum DurationMode : int
+	public enum DurationMode
 	{
 		BasedOnClips = 0,
 		FixedLength = 1,
 	}
 
-	internal class EditorSettings
+	public class EditorSettings
 	{
 		internal static readonly double kMinFrameRate; //Field offset: 0x0
 		internal static readonly double kMaxFrameRate; //Field offset: 0x8
@@ -113,7 +113,7 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 	}
 
 	[Obsolete("MediaType has been deprecated. It is no longer required, and will be removed in a future release.", False)]
-	internal enum MediaType : int
+	public enum MediaType
 	{
 		Animation = 0,
 		Audio = 1,
@@ -129,7 +129,7 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 
 	}
 
-	private enum Versions : int
+	private enum Versions
 	{
 		Initial = 0,
 	}
@@ -159,12 +159,12 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 	[SerializeField]
 	private MarkerTrack m_MarkerTrack; //Field offset: 0x58
 
-	public override ClipCaps clipCaps
+	public ClipCaps clipCaps
 	{
 		 get { } //Length: 421
 	}
 
-	public virtual double duration
+	public override double duration
 	{
 		 get { } //Length: 206
 	}
@@ -188,7 +188,7 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 
 	internal TrackAsset[] flattenedTracks
 	{
-		internal get { } //Length: 378
+		 get { } //Length: 378
 	}
 
 	public MarkerTrack markerTrack
@@ -196,7 +196,7 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 		 get { } //Length: 5
 	}
 
-	public virtual IEnumerable<PlayableBinding> outputs
+	public override IEnumerable<PlayableBinding> outputs
 	{
 		[IteratorStateMachine(typeof(<get_outputs>d__27))]
 		 get { } //Length: 113
@@ -214,14 +214,14 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 
 	internal List<ScriptableObject> trackObjects
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private void __internalAwake() { }
 
 	public TimelineAsset() { }
 
-	private static void AddSubTracksRecursive(TrackAsset track, ref List<TrackAsset>& allTracks) { }
+	private static void AddSubTracksRecursive(TrackAsset track, ref List<TrackAsset> allTracks) { }
 
 	internal void AddTrackInternal(TrackAsset track) { }
 
@@ -231,7 +231,7 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 
 	public void CreateMarkerTrack() { }
 
-	public virtual Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
+	public override Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
 
 	public T CreateTrack(TrackAsset parent, string trackName) { }
 
@@ -249,11 +249,11 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 
 	public bool DeleteTrack(TrackAsset track) { }
 
-	public override void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
+	public void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
 
-	public override ClipCaps get_clipCaps() { }
+	public ClipCaps get_clipCaps() { }
 
-	public virtual double get_duration() { }
+	public override double get_duration() { }
 
 	public DurationMode get_durationMode() { }
 
@@ -266,7 +266,7 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 	public MarkerTrack get_markerTrack() { }
 
 	[IteratorStateMachine(typeof(<get_outputs>d__27))]
-	public virtual IEnumerable<PlayableBinding> get_outputs() { }
+	public override IEnumerable<PlayableBinding> get_outputs() { }
 
 	public int get_outputTrackCount() { }
 
@@ -298,9 +298,9 @@ public class TimelineAsset : PlayableAsset, ISerializationCallbackReceiver, ITim
 
 	public void set_fixedDuration(double value) { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
 	internal void UpdateFixedDurationWithItemsDuration() { }
 

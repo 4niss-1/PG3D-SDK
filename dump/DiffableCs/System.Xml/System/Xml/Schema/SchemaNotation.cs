@@ -8,19 +8,19 @@ internal sealed class SchemaNotation
 
 	internal XmlQualifiedName Name
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string Pubid
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal string SystemLiteral
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal SchemaNotation(XmlQualifiedName name) { }

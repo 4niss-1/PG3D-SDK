@@ -2,13 +2,13 @@ namespace System.Net;
 
 internal sealed class HttpConnection
 {
-	private enum InputState : int
+	private enum InputState
 	{
 		RequestLine = 0,
 		Headers = 1,
 	}
 
-	private enum LineState : int
+	private enum LineState
 	{
 		None = 0,
 		CR = 1,
@@ -20,7 +20,7 @@ internal sealed class HttpConnection
 	private Stream stream; //Field offset: 0x18
 	private EndPointListener epl; //Field offset: 0x20
 	private MemoryStream ms; //Field offset: 0x28
-	private Byte[] buffer; //Field offset: 0x30
+	private byte[] buffer; //Field offset: 0x30
 	private HttpListenerContext context; //Field offset: 0x38
 	private StringBuilder current_line; //Field offset: 0x40
 	private ListenerPrefix prefix; //Field offset: 0x48
@@ -35,7 +35,7 @@ internal sealed class HttpConnection
 	private Timer timer; //Field offset: 0x80
 	private IPEndPoint local_ep; //Field offset: 0x88
 	private HttpListener last_listener; //Field offset: 0x90
-	private Int32[] client_cert_errors; //Field offset: 0x98
+	private int[] client_cert_errors; //Field offset: 0x98
 	private X509Certificate2 client_cert; //Field offset: 0xA0
 	private SslStream ssl_stream; //Field offset: 0xA8
 	private InputState input_state; //Field offset: 0xB0
@@ -95,7 +95,7 @@ internal sealed class HttpConnection
 
 	private bool ProcessInput(MemoryStream ms) { }
 
-	private string ReadLine(Byte[] buffer, int offset, int len, ref int used) { }
+	private string ReadLine(byte[] buffer, int offset, int len, ref int used) { }
 
 	private void RemoveConnection() { }
 

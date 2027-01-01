@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/UsingTheirs/R
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "ContextMenuGameObjectRes"sv, "public class ContextMenuGameObjectRes : BaseResponse"sv, "[ZeroFormattable]"sv, 4, -1},
     {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes"sv, "field"sv, "<newGameObject>k__BackingField"sv, "private RemoteGameObject <newGameObject>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
-    {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes"sv, "property"sv, "newGameObject"sv, "public override RemoteGameObject newGameObject"sv, "[Index(1)]"sv, 10, -1},
+    {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes"sv, "property"sv, "newGameObject"sv, "public virtual RemoteGameObject newGameObject"sv, "[Index(1)]"sv, 10, -1},
     {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes.newGameObject"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes.newGameObject"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes"sv, "method"sv, "ContextMenuGameObjectRes"sv, "public ContextMenuGameObjectRes() { }"sv, ""sv, 18, -1},
-    {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes"sv, "method"sv, "get_newGameObject"sv, "public override RemoteGameObject get_newGameObject() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes"sv, "method"sv, "set_newGameObject"sv, "public override void set_newGameObject(RemoteGameObject value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes"sv, "method"sv, "get_newGameObject"sv, "public virtual RemoteGameObject get_newGameObject() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"UsingTheirs.RemoteInspector.ContextMenuGameObjectRes"sv, "method"sv, "set_newGameObject"sv, "public virtual void set_newGameObject(RemoteGameObject value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

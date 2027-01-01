@@ -6,19 +6,19 @@ internal sealed class PlayerProfileHistoryView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丒与三丄丞丅丂丘七, Boolean> <>9__19_0; //Field offset: 0x8
-		public static Func<丒与三丄丞丅丂丘七, Boolean> <>9__19_1; //Field offset: 0x10
-		public static Func<丒与三丄丞丅丂丘七, String> <>9__19_2; //Field offset: 0x18
+		public static Func<丐丐七丛丗不丘一业, bool> <>9__19_0; //Field offset: 0x8
+		public static Func<丐丐七丛丗不丘一业, bool> <>9__19_1; //Field offset: 0x10
+		public static Func<丐丐七丛丗不丘一业, string> <>9__19_2; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 丑丁丙丄丛丛一丄丞(丒与三丄丞丅丂丘七 x) { }
+		internal bool 丂丏且万七丟三丁业(丐丐七丛丗不丘一业 x) { }
 
-		internal bool 丗且丏专丂丛七世丌(丒与三丄丞丅丂丘七 x) { }
+		internal string 丒丂丌世且七丈上东(丐丐七丛丗不丘一业 x) { }
 
-		internal bool 且丞丂一丕丁丄世业(丒与三丄丞丅丂丘七 x) { }
+		internal bool 丙丅专丘丙丙且七丌(丐丐七丛丗不丘一业 x) { }
 
 	}
 
@@ -44,7 +44,7 @@ internal sealed class PlayerProfileHistoryView : PGBehaviour
 	private GameObject _scrollBarGameObject; //Field offset: 0x98
 	[SerializeField]
 	private GameObject _noneHistoryGameObject; //Field offset: 0xA0
-	private List<GameObject> 丌丌丑一丑丝丒东三; //Field offset: 0xA8
+	private List<GameObject> 丘不丂丟丟丗下丝丐; //Field offset: 0xA8
 
 	public PlayerProfileHistoryView() { }
 
@@ -54,16 +54,16 @@ internal sealed class PlayerProfileHistoryView : PGBehaviour
 
 	private void Start() { }
 
-	private void 丅东丒与丝不世世三() { }
+	private void 一七丒下丆丄丒七七() { }
 
-	private void 三七丐丈与七一丘万() { }
+	private void 丂丅丐业世丒下丈丒() { }
 
-	internal GameObject 上丒丞三且丂万专丛() { }
+	private void 丅丞与业世七丂万丂() { }
 
-	private void 专三丛与丗万丐丞丄() { }
+	private void 丆丝三丑上专丄丆且() { }
 
-	private void 丘丅业丅不丑丟丗丟() { }
+	private void 丐业专三丈丛丁下丐() { }
 
-	private void 丙丙丞丟七上丑一丕() { }
+	internal GameObject 丞丙丟丞且东丄丘丘() { }
 
 }

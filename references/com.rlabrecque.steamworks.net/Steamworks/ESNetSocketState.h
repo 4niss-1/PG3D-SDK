@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_da1674126cc6468f85cc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESNetSocketState.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESNetSocketState"sv, "public enum ESNetSocketState : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESNetSocketState"sv, "public enum ESNetSocketState"sv, ""sv, 3, -1},
     {"Steamworks.ESNetSocketState"sv, "enum_value"sv, "k_ESNetSocketStateInvalid"sv, "k_ESNetSocketStateInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ESNetSocketState"sv, "enum_value"sv, "k_ESNetSocketStateConnected"sv, "k_ESNetSocketStateConnected = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ESNetSocketState"sv, "enum_value"sv, "k_ESNetSocketStateInitiated"sv, "k_ESNetSocketStateInitiated = 10,"sv, ""sv, 7, -1},

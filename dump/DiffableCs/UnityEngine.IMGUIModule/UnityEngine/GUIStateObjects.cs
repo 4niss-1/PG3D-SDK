@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 internal class GUIStateObjects
 {
-	private static Dictionary<Int32, Object> s_StateCache; //Field offset: 0x0
+	private static Dictionary<int, object> s_StateCache; //Field offset: 0x0
 
 	private static GUIStateObjects() { }
 

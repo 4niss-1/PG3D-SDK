@@ -2,9 +2,9 @@ namespace System.Net.Http.Headers;
 
 internal class Lexer
 {
-	private static readonly Boolean[] token_chars; //Field offset: 0x0
+	private static readonly bool[] token_chars; //Field offset: 0x0
 	private static readonly int last_token_char; //Field offset: 0x8
-	private static readonly String[] dt_formats; //Field offset: 0x10
+	private static readonly string[] dt_formats; //Field offset: 0x10
 	private readonly string s; //Field offset: 0x10
 	private int pos; //Field offset: 0x18
 

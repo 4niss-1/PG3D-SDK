@@ -6,6 +6,6 @@ public class StaticStringSource : IStringSource
 
 	public StaticStringSource(string message) { }
 
-	public override string GetString(ICommonContext context) { }
+	public string GetString(ICommonContext context) { }
 
 }

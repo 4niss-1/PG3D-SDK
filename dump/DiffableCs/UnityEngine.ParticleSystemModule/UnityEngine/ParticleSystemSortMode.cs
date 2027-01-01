@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemSortMode : int
+public enum ParticleSystemSortMode
 {
 	None = 0,
 	Distance = 1,

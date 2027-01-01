@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "BundleDownloaderEndlessScrollCellDynamic"sv, "internal sealed class BundleDownloaderEndlessScrollCellDynamic : EndlessScrollCellDynamic"sv, ""sv, 3, -1},
     {"BundleDownloaderEndlessScrollCellDynamic"sv, "field"sv, "bundleMonitorView"sv, "private AssetBundlesStateMonitorView bundleMonitorView; //Field offset: 0x48"sv, "[SerializeField]"sv, 6, 72},
     {"BundleDownloaderEndlessScrollCellDynamic"sv, "method"sv, "BundleDownloaderEndlessScrollCellDynamic"sv, "public BundleDownloaderEndlessScrollCellDynamic() { }"sv, ""sv, 8, -1},
-    {"BundleDownloaderEndlessScrollCellDynamic"sv, "method"sv, "丆丅东丆丁业业丕丄"sv, "internal void 丆丅东丆丁业业丕丄(丑一丒丟三万丁丛丕 丞业丄业丅丘丕丈丌) { }"sv, ""sv, 10, -1},
-    {"BundleDownloaderEndlessScrollCellDynamic"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丗丑丆东丑世不丆丛 丅丄丕专丅丒丙丐业) { }"sv, ""sv, 12, -1},
+    {"BundleDownloaderEndlessScrollCellDynamic"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(七丂丕下三丈业丑丌 东丌丗下丞世业一丆) { }"sv, ""sv, 10, -1},
+    {"BundleDownloaderEndlessScrollCellDynamic"sv, "method"sv, "丟七丑业丈丏丝丝丐"sv, "internal void 丟七丑业丈丏丝丝丐(上丑东且丟上万丈丄 丘东丆丐丐与三业丗) { }"sv, ""sv, 12, -1},
 }};
 }

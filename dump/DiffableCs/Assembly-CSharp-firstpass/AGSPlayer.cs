@@ -17,6 +17,6 @@ public class AGSPlayer
 
 	public static AGSPlayer GetBlankPlayer() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

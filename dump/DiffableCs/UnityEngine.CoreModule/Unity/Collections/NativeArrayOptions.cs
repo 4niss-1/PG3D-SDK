@@ -1,6 +1,6 @@
 namespace Unity.Collections;
 
-public enum NativeArrayOptions : int
+public enum NativeArrayOptions
 {
 	UninitializedMemory = 0,
 	ClearMemory = 1,

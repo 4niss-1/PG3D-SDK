@@ -10,7 +10,7 @@ internal class FetchProductsException : IapException
 	internal ProductFetchFailureDescription FailureDescription
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public FetchProductsException(ProductFetchFailureDescription failureDescription) { }

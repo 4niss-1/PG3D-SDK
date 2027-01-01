@@ -8,10 +8,10 @@ internal class FortGuardMob_Melee : FortGuardMob
 
 	public FortGuardMob_Melee() { }
 
-	public virtual bool IsCanAttackCurrentTarget() { }
+	public override bool IsCanAttackCurrentTarget() { }
 
-	public virtual void Shot() { }
+	public override void Shot() { }
 
-	private bool 世丄不丌一丒丁业世() { }
+	private bool 丟丏丆丗丌丘不丝七() { }
 
 }

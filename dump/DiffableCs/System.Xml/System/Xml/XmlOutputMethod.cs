@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum XmlOutputMethod : int
+public enum XmlOutputMethod
 {
 	Xml = 0,
 	Html = 1,

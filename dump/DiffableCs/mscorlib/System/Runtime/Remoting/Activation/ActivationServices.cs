@@ -6,14 +6,14 @@ internal class ActivationServices
 
 	private static IActivator ConstructionActivator
 	{
-		private get { } //Length: 160
+		 get { } //Length: 160
 	}
 
 	public static IMessage Activate(RemotingProxy proxy, ConstructionCall ctorCall) { }
 
 	public static object AllocateUninitializedClassInstance(Type type) { }
 
-	public static ConstructionCall CreateConstructionCall(Type type, string activationUrl, Object[] activationAttributes) { }
+	public static ConstructionCall CreateConstructionCall(Type type, string activationUrl, object[] activationAttributes) { }
 
 	public static IMessage CreateInstanceFromMessage(IConstructionCallMessage ctorCall) { }
 

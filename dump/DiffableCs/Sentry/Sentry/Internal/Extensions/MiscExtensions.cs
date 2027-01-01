@@ -10,7 +10,7 @@ internal static class MiscExtensions
 	private static MiscExtensions() { }
 
 	[Extension]
-	public static void Add(ICollection<KeyValuePair`2<TKey, TValue>> collection, TKey key, TValue value) { }
+	public static void Add(ICollection<KeyValuePair<TKey, TValue>> collection, TKey key, TValue value) { }
 
 	[Extension]
 	public static void CancelAfterSafe(CancellationTokenSource cts, TimeSpan timeout) { }
@@ -33,10 +33,10 @@ internal static class MiscExtensions
 	public static string ToHexString(long l, bool upperCase = false) { }
 
 	[Extension]
-	public static string ToHexString(Byte[] bytes, bool upperCase = false) { }
+	public static string ToHexString(byte[] bytes, bool upperCase = false) { }
 
 	[Extension]
 	[NullableContext(0)]
-	public static string ToHexString(ReadOnlySpan<Byte> bytes, bool upperCase = false) { }
+	public static string ToHexString(ReadOnlySpan<byte> bytes, bool upperCase = false) { }
 
 }

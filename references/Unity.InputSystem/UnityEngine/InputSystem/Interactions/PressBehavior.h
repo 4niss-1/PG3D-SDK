@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_706da3ebf85dbb8c35bc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Interactions/PressBehavior.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.InputSystem.Interactions"sv, "enum"sv, "PressBehavior"sv, "public enum PressBehavior : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Interactions"sv, "enum"sv, "PressBehavior"sv, "public enum PressBehavior"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.Interactions.PressBehavior"sv, "enum_value"sv, "PressOnly"sv, "PressOnly = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.Interactions.PressBehavior"sv, "enum_value"sv, "ReleaseOnly"sv, "ReleaseOnly = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.Interactions.PressBehavior"sv, "enum_value"sv, "PressAndRelease"sv, "PressAndRelease = 2,"sv, ""sv, 7, -1},

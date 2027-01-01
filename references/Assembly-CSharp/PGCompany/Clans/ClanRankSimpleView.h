@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.Clans.ClanRankSimpleView"sv, "method"sv, "ClanRankSimpleView"sv, "public ClanRankSimpleView() { }"sv, ""sv, 12, -1},
     {"PGCompany.Clans.ClanRankSimpleView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
     {"PGCompany.Clans.ClanRankSimpleView"sv, "method"sv, "U_OnClicked"sv, "public void U_OnClicked() { }"sv, ""sv, 16, -1},
-    {"PGCompany.Clans.ClanRankSimpleView"sv, "method"sv, "业丗丅丏丑丆下丗业"sv, "internal void 业丗丅丏丑丆下丗业(int 世与不七丅丑丌与丞) { }"sv, ""sv, 18, -1},
+    {"PGCompany.Clans.ClanRankSimpleView"sv, "method"sv, "丈一丒丏下七且丕丂"sv, "internal void 丈一丒丏下七且丕丂(int 丆且万一丛丛丏一丞) { }"sv, ""sv, 18, -1},
 }};
 }

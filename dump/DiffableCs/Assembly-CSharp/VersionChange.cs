@@ -6,24 +6,24 @@ public class VersionChange
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<VersionChangeText, Boolean> <>9__10_1; //Field offset: 0x8
+		public static Func<VersionChangeText, bool> <>9__10_1; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丌专七丒丙丌与丈丆(VersionChangeText t) { }
+		internal bool 且丞一丅丌丂下业丐(VersionChangeText t) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丟七丏丏不上丄丅丛
 	{
 		public string settedLang; //Field offset: 0x10
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丟七丏丏不上丄丅丛() { }
 
-		internal bool 下三丝万丗丐一专丝(VersionChangeText t) { }
+		internal bool 丌丄丞世丒丘丝丕丈(VersionChangeText t) { }
 
 	}
 
@@ -58,6 +58,6 @@ public class VersionChange
 
 	public Texture2D get_ImageTexture() { }
 
-	private string 七丞不三三不丅与万(List<VersionChangeText> 丕下七丟与丛七一丌) { }
+	private string 丏丆七七丆上丘丅且(List<VersionChangeText> 丌丅丁万丕丗丐丕丁) { }
 
 }

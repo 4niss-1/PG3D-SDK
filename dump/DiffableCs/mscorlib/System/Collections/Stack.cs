@@ -4,7 +4,7 @@ namespace System.Collections;
 [DebuggerTypeProxy(typeof(StackDebugView))]
 public class Stack : ICollection, IEnumerable, ICloneable
 {
-	public class StackDebugView
+	internal class StackDebugView
 	{
 
 	}
@@ -16,39 +16,39 @@ public class Stack : ICollection, IEnumerable, ICloneable
 		private int _version; //Field offset: 0x1C
 		private object _currentElement; //Field offset: 0x20
 
-		public override object Current
+		public virtual object Current
 		{
 			 get { } //Length: 173
 		}
 
 		internal StackEnumerator(Stack stack) { }
 
-		public override object Clone() { }
+		public object Clone() { }
 
-		public override object get_Current() { }
+		public virtual object get_Current() { }
 
-		public override bool MoveNext() { }
+		public virtual bool MoveNext() { }
 
-		public override void Reset() { }
+		public virtual void Reset() { }
 
 	}
 
-	private Object[] _array; //Field offset: 0x10
+	private object[] _array; //Field offset: 0x10
 	private int _size; //Field offset: 0x18
 	private int _version; //Field offset: 0x1C
 	private object _syncRoot; //Field offset: 0x20
 
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 4
 	}
 
-	public override bool IsSynchronized
+	public virtual bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
 
-	public override object SyncRoot
+	public virtual object SyncRoot
 	{
 		 get { } //Length: 104
 	}
@@ -57,24 +57,24 @@ public class Stack : ICollection, IEnumerable, ICloneable
 
 	public Stack(int initialCapacity) { }
 
-	public override void Clear() { }
+	public virtual void Clear() { }
 
-	public override object Clone() { }
+	public virtual object Clone() { }
 
-	public override void CopyTo(Array array, int index) { }
+	public virtual void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public virtual bool get_IsSynchronized() { }
 
-	public override object get_SyncRoot() { }
+	public virtual object get_SyncRoot() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public virtual IEnumerator GetEnumerator() { }
 
-	public override object Peek() { }
+	public virtual object Peek() { }
 
-	public override object Pop() { }
+	public virtual object Pop() { }
 
-	public override void Push(object obj) { }
+	public virtual void Push(object obj) { }
 
 }

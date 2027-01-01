@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_e26216ac5393d5a36cf9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/DynamicObjectSegments/UsingTheirs/RemoteInspector/NullableContextMenuGameObjectReq_ActionFormatter`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector"sv, "class"sv, "NullableContextMenuGameObjectReq_ActionFormatter"sv, "public class NullableContextMenuGameObjectReq_ActionFormatter : Formatter<TTypeResolver, Nullable`1<Action>>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.NullableContextMenuGameObjectReq_ActionFormatter"sv, "method"sv, "NullableContextMenuGameObjectReq_ActionFormatter`1"sv, "public NullableContextMenuGameObjectReq_ActionFormatter`1() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.NullableContextMenuGameObjectReq_ActionFormatter"sv, "method"sv, "Deserialize"sv, "public virtual Nullable<Action> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.NullableContextMenuGameObjectReq_ActionFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.NullableContextMenuGameObjectReq_ActionFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, Nullable<Action> value) { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector"sv, "class"sv, "NullableContextMenuGameObjectReq_ActionFormatter`1"sv, "public class NullableContextMenuGameObjectReq_ActionFormatter`1"sv, ""sv, 3, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.NullableContextMenuGameObjectReq_ActionFormatter`1"sv, "method"sv, "NullableContextMenuGameObjectReq_ActionFormatter`1"sv, "public NullableContextMenuGameObjectReq_ActionFormatter`1() { }"sv, ""sv, 6, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.NullableContextMenuGameObjectReq_ActionFormatter`1"sv, "method"sv, "Deserialize"sv, "public override Nullable<Action> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.NullableContextMenuGameObjectReq_ActionFormatter`1"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.NullableContextMenuGameObjectReq_ActionFormatter`1"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, Nullable<Action> value) { }"sv, ""sv, 12, -1},
 }};
 }

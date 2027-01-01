@@ -91,7 +91,7 @@ public struct FaceInfo
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
 	internal int faceIndex
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string familyName
@@ -170,8 +170,8 @@ public struct FaceInfo
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
 	internal int unitsPerEM
 	{
-		internal get { } //Length: 6
-		internal set { } //Length: 4
+		 get { } //Length: 6
+		 set { } //Length: 4
 	}
 
 	public float get_ascentLine() { }

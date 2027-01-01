@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum AmbientMode : int
+public enum AmbientMode
 {
 	Skybox = 0,
 	Trilight = 1,

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UIElements.Experimental"sv, "struct"sv, "EventDebuggerLogCall"sv, "internal struct EventDebuggerLogCall : IDisposable"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Experimental.EventDebuggerLogCall"sv, "method"sv, "EventDebuggerLogCall"sv, "public EventDebuggerLogCall(Delegate callback, EventBase evt) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.Experimental.EventDebuggerLogCall"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.Experimental.EventDebuggerLogCall"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 8, -1},
 }};
 }

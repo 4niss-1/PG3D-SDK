@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.LiveContentAdapterService/UnityEngine/Purchasing/LiveContentAdapterService/Apis/Client/IClientApiClient.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.LiveContentAdapterService.Apis.Client"sv, "interface"sv, "IClientApiClient"sv, "internal interface IClientApiClient"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Apis.Client.IClientApiClient"sv, "method"sv, "GetPlayerConfigsContentAsync"sv, "public Task<Response`1<List`1<ClientFileWithContent>>> GetPlayerConfigsContentAsync(GetPlayerConfigsContentRequest request, Configuration operationConfiguration = null) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Apis.Client.IClientApiClient"sv, "method"sv, "GetPlayerConfigsContentAsync"sv, "public Task<Response<List<ClientFileWithContent>>> GetPlayerConfigsContentAsync(GetPlayerConfigsContentRequest request, Configuration operationConfiguration = null) { }"sv, ""sv, 6, -1},
 }};
 }

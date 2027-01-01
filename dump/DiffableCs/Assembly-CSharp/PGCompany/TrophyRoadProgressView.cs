@@ -27,18 +27,18 @@ internal sealed class TrophyRoadProgressView : PGBehaviour
 
 	public void U_OpenTrophyRoad() { }
 
-	private void 丈丏丗世丏三丙丟丗() { }
+	private void 丂丈东下丙丂且世东() { }
 
-	private void 丏一丄丆丕且丛一丈(int 丈丐丑丌丕丒丏丂与) { }
+	private void 七万七丟万丙丐业丒(int 且东丕七丒丂业专丏) { }
 
-	private void 丏与三丈丒丐七与丁(int 丐丟且丞三万丂丈一) { }
+	private void 七世丌丘丆丞丏丕上() { }
 
-	private void 丗且丑丏与丐丒七丒() { }
+	private void 丅丞与业世七丂万丂() { }
 
-	private void 丘丅业丅不丑丟丗丟() { }
+	private void 上丗丞丞丒世丏丛专() { }
 
-	private void 丘丆不丂丐丆丑丘丁() { }
+	private void 与上三丏丑世丐丐与(int 丕丘丆丛丁丛下丈丄) { }
 
-	private void 丙丛丞丆下且世丑七() { }
+	private void 丗丝丄丆丁丏万丘丒() { }
 
 }

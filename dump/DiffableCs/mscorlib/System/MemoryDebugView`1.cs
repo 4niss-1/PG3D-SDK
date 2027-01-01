@@ -1,6 +1,6 @@
 namespace System;
 
-internal sealed class MemoryDebugView
+internal sealed class MemoryDebugView`1
 {
 
 }

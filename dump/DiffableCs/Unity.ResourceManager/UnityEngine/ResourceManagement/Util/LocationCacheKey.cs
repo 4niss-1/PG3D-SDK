@@ -7,12 +7,12 @@ internal sealed class LocationCacheKey : IOperationCacheKey, IEquatable<IOperati
 
 	public LocationCacheKey(IResourceLocation location, Type desiredType) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(IOperationCacheKey other) { }
+	public bool Equals(IOperationCacheKey other) { }
 
 	private bool Equals(LocationCacheKey other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

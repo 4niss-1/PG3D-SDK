@@ -29,9 +29,9 @@ internal class GooglePlayPurchaseUseCase : PurchaseUseCase, IGooglePlayChangeSub
 
 	internal void InvokeOnDeferredPaymentUntilRenewalDate(DeferredPaymentUntilRenewalDateOrder pendingPurchase) { }
 
-	public override void OnSubscriptionChange(string storeSpecificId) { }
+	public void OnSubscriptionChange(string storeSpecificId) { }
 
-	public override void OnSubscriptionChangeDeferredUntilRenewal(string storeSpecificId) { }
+	public void OnSubscriptionChangeDeferredUntilRenewal(string storeSpecificId) { }
 
 	private void OnSubscriptionChangeFailed(FailedOrder order) { }
 

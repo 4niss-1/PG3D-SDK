@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public enum DataSetDateTime : int
+public enum DataSetDateTime
 {
 	Local = 1,
 	Unspecified = 2,

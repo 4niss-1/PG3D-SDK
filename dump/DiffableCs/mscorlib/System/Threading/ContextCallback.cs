@@ -1,11 +1,11 @@
 namespace System.Threading;
 
 [ComVisible(True)]
-public sealed class ContextCallback : MulticastDelegate
+public delegate ContextCallback
 {
 
-	public ContextCallback(object object, IntPtr method) { }
+	public ContextCallback(object object, nint method) { }
 
-	public override void Invoke(object state) { }
+	public virtual void Invoke(object state) { }
 
 }

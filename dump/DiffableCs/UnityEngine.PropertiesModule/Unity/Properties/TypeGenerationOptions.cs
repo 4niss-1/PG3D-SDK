@@ -1,7 +1,7 @@
 namespace Unity.Properties;
 
 [Flags]
-public enum TypeGenerationOptions : int
+public enum TypeGenerationOptions
 {
 	None = 0,
 	ValueType = 2,

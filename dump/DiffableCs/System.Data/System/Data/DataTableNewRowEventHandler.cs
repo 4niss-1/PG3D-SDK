@@ -1,10 +1,10 @@
 namespace System.Data;
 
-public sealed class DataTableNewRowEventHandler : MulticastDelegate
+public delegate DataTableNewRowEventHandler
 {
 
-	public DataTableNewRowEventHandler(object object, IntPtr method) { }
+	public DataTableNewRowEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, DataTableNewRowEventArgs e) { }
+	public virtual void Invoke(object sender, DataTableNewRowEventArgs e) { }
 
 }

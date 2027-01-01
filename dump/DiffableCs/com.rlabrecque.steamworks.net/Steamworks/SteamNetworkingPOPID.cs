@@ -6,13 +6,13 @@ public struct SteamNetworkingPOPID : IEquatable<SteamNetworkingPOPID>, IComparab
 
 	public SteamNetworkingPOPID(uint value) { }
 
-	public override int CompareTo(SteamNetworkingPOPID other) { }
+	public int CompareTo(SteamNetworkingPOPID other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SteamNetworkingPOPID other) { }
+	public bool Equals(SteamNetworkingPOPID other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SteamNetworkingPOPID x, SteamNetworkingPOPID y) { }
 
@@ -22,6 +22,6 @@ public struct SteamNetworkingPOPID : IEquatable<SteamNetworkingPOPID>, IComparab
 
 	public static bool op_Inequality(SteamNetworkingPOPID x, SteamNetworkingPOPID y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -15,7 +15,7 @@ public static class UQueryExtensions
 	private static UQueryExtensions() { }
 
 	[Extension]
-	public static VisualElement Q(VisualElement e, string name = null, String[] classes) { }
+	public static VisualElement Q(VisualElement e, string name = null, string[] classes) { }
 
 	[Extension]
 	public static T Q(VisualElement e, string name = null, string className = null) { }
@@ -24,7 +24,7 @@ public static class UQueryExtensions
 	public static VisualElement Q(VisualElement e, string name = null, string className = null) { }
 
 	[Extension]
-	public static UQueryBuilder<T> Query(VisualElement e, string name = null, String[] classes) { }
+	public static UQueryBuilder<T> Query(VisualElement e, string name = null, string[] classes) { }
 
 	[Extension]
 	public static UQueryBuilder<T> Query(VisualElement e, string name = null, string className = null) { }

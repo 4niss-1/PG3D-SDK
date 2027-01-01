@@ -6,17 +6,17 @@ internal sealed class PlayerEffectConfig : ScriptableObject
 	private static PlayerEffectConfig _instance; //Field offset: 0x0
 	[SerializeField]
 	private List<PlayerEffectSettings> _listPlayerEffects; //Field offset: 0x18
-	internal Dictionary<String, PlayerEffectSettings> dictionaryPlayerEffects; //Field offset: 0x20
+	internal Dictionary<string, PlayerEffectSettings> dictionaryPlayerEffects; //Field offset: 0x20
 
 	internal static PlayerEffectConfig Instance
 	{
-		internal get { } //Length: 273
+		 get { } //Length: 273
 	}
 
 	public PlayerEffectConfig() { }
 
 	internal static PlayerEffectConfig get_Instance() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
 }

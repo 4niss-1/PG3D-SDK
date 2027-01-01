@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Comparers;
 
-internal class DecimalEqualityComparer : IEqualityComparer<Decimal>
+internal class DecimalEqualityComparer : IEqualityComparer<decimal>
 {
 
 	public DecimalEqualityComparer() { }
 
-	public override bool Equals(decimal x, decimal y) { }
+	public bool Equals(decimal x, decimal y) { }
 
-	public override int GetHashCode(decimal obj) { }
+	public int GetHashCode(decimal obj) { }
 
 }

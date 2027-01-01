@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum FontWeight : int
+public enum FontWeight
 {
 	Thin = 100,
 	ExtraLight = 200,

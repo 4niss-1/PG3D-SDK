@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_5ced08ef0cb4a5f41d65 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/CollectionChangeEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.ComponentModel"sv, "class"sv, "CollectionChangeEventHandler"sv, "public sealed class CollectionChangeEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.ComponentModel.CollectionChangeEventHandler"sv, "method"sv, "CollectionChangeEventHandler"sv, "public CollectionChangeEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.CollectionChangeEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(object sender, CollectionChangeEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.CollectionChangeEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.CollectionChangeEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, CollectionChangeEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel"sv, "property"sv, "CollectionChangeEventHandler"sv, "public delegate CollectionChangeEventHandler"sv, ""sv, 3, -1},
+    {"System.ComponentModel.CollectionChangeEventHandler"sv, "method"sv, "CollectionChangeEventHandler"sv, "public CollectionChangeEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.ComponentModel.CollectionChangeEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object sender, CollectionChangeEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.CollectionChangeEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.CollectionChangeEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, CollectionChangeEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

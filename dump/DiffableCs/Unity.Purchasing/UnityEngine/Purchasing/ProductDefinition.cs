@@ -16,7 +16,7 @@ public class ProductDefinition
 	private bool <enabled>k__BackingField; //Field offset: 0x2C
 	private readonly List<PayoutDefinition> m_Payouts; //Field offset: 0x30
 
-	public internal string catalogListingId
+	public string catalogListingId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,7 +24,7 @@ public class ProductDefinition
 		internal set { } //Length: 13
 	}
 
-	public private bool enabled
+	public bool enabled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,7 +32,7 @@ public class ProductDefinition
 		private set { } //Length: 4
 	}
 
-	public private string id
+	public string id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ public class ProductDefinition
 		 get { } //Length: 5
 	}
 
-	public internal string storeSpecificId
+	public string storeSpecificId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -53,7 +53,7 @@ public class ProductDefinition
 		internal set { } //Length: 13
 	}
 
-	public private ProductType type
+	public ProductType type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -70,7 +70,7 @@ public class ProductDefinition
 	public ProductDefinition(string id, ProductType type) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_catalogListingId() { }
@@ -89,7 +89,7 @@ public class ProductDefinition
 	[CompilerGenerated]
 	public ProductType get_type() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	internal void set_catalogListingId(string value) { }
@@ -108,6 +108,6 @@ public class ProductDefinition
 
 	internal void SetPayouts(IEnumerable<PayoutDefinition> newPayouts) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

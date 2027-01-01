@@ -5,7 +5,7 @@ internal sealed class TrainingFinger : MonoBehaviour
 	public float AngleX; //Field offset: 0x20
 	public float AngleY; //Field offset: 0x24
 	public Vector3 initialPosition; //Field offset: 0x28
-	private RectTransform 丟丝一丄丕丈东丕丐; //Field offset: 0x38
+	private RectTransform 丄丈下上丘丐丆丘丄; //Field offset: 0x38
 
 	public TrainingFinger() { }
 

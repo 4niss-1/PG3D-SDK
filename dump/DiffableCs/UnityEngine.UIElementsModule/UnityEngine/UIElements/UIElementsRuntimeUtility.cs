@@ -19,12 +19,12 @@ internal static class UIElementsRuntimeUtility
 
 	}
 
-	internal sealed class CreateRuntimePanelDelegate : MulticastDelegate
+	public delegate CreateRuntimePanelDelegate
 	{
 
-		public CreateRuntimePanelDelegate(object object, IntPtr method) { }
+		public CreateRuntimePanelDelegate(object object, nint method) { }
 
-		public override BaseRuntimePanel Invoke(ScriptableObject ownerObject) { }
+		public virtual BaseRuntimePanel Invoke(ScriptableObject ownerObject) { }
 
 	}
 
@@ -43,10 +43,10 @@ internal static class UIElementsRuntimeUtility
 	private static int currentOverlayIndex; //Field offset: 0x38
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static object <activeEventSystem>k__BackingField; //Field offset: 0x40
+	private static Object <activeEventSystem>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Nullable<Boolean> <overrideUseDefaultEventSystem>k__BackingField; //Field offset: 0x48
+	private static Nullable<bool> <overrideUseDefaultEventSystem>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static bool <autoUpdateEventSystem>k__BackingField; //Field offset: 0x4A
@@ -61,10 +61,10 @@ internal static class UIElementsRuntimeUtility
 		 remove { } //Length: 257
 	}
 
-	internal static object activeEventSystem
+	internal static Object activeEventSystem
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 110
 	}
@@ -72,25 +72,25 @@ internal static class UIElementsRuntimeUtility
 	internal static bool autoUpdateEventSystem
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	internal static DefaultEventSystem defaultEventSystem
 	{
-		internal get { } //Length: 199
+		 get { } //Length: 199
 	}
 
-	internal static Nullable<Boolean> overrideUseDefaultEventSystem
+	internal static Nullable<bool> overrideUseDefaultEventSystem
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		internal set { } //Length: 85
+		 set { } //Length: 85
 	}
 
 	internal static bool useDefaultEventSystem
 	{
-		internal get { } //Length: 306
+		 get { } //Length: 306
 	}
 
 	private static UIElementsRuntimeUtility() { }
@@ -117,7 +117,7 @@ internal static class UIElementsRuntimeUtility
 	internal static Vector2 FlipY(Vector2 p, float displayHeight) { }
 
 	[CompilerGenerated]
-	internal static object get_activeEventSystem() { }
+	internal static Object get_activeEventSystem() { }
 
 	[CompilerGenerated]
 	internal static bool get_autoUpdateEventSystem() { }
@@ -125,7 +125,7 @@ internal static class UIElementsRuntimeUtility
 	internal static DefaultEventSystem get_defaultEventSystem() { }
 
 	[CompilerGenerated]
-	internal static Nullable<Boolean> get_overrideUseDefaultEventSystem() { }
+	internal static Nullable<bool> get_overrideUseDefaultEventSystem() { }
 
 	internal static bool get_useDefaultEventSystem() { }
 
@@ -141,15 +141,15 @@ internal static class UIElementsRuntimeUtility
 
 	internal static void MarkPotentiallyEmpty(PanelSettings settings) { }
 
-	internal static Vector2 MultiDisplayBottomLeftToPanelPosition(Vector2 position, out Nullable<Int32>& targetDisplay) { }
+	internal static Vector2 MultiDisplayBottomLeftToPanelPosition(Vector2 position, out Nullable<int> targetDisplay) { }
 
-	internal static Vector2 MultiDisplayToLocalScreenPosition(Vector2 position, out Nullable<Int32>& targetDisplay) { }
+	internal static Vector2 MultiDisplayToLocalScreenPosition(Vector2 position, out Nullable<int> targetDisplay) { }
 
 	internal static Vector2 PanelToScreenBottomLeftPosition(Vector2 panelPosition, int targetDisplay) { }
 
 	private static void RegisterCachedPanelInternal(int instanceID, IPanel panel) { }
 
-	public static void RegisterEventSystem(object eventSystem) { }
+	public static void RegisterEventSystem(Object eventSystem) { }
 
 	[CompilerGenerated]
 	public static void remove_onCreatePanel(Action<BaseRuntimePanel> value) { }
@@ -173,10 +173,10 @@ internal static class UIElementsRuntimeUtility
 	internal static Vector2 ScreenBottomLeftToPanelPosition(Vector2 position, int targetDisplay) { }
 
 	[CompilerGenerated]
-	private static void set_activeEventSystem(object value) { }
+	private static void set_activeEventSystem(Object value) { }
 
 	[CompilerGenerated]
-	internal static void set_overrideUseDefaultEventSystem(Nullable<Boolean> value) { }
+	internal static void set_overrideUseDefaultEventSystem(Nullable<bool> value) { }
 
 	internal static void SetPanelOrderingDirty() { }
 
@@ -184,7 +184,7 @@ internal static class UIElementsRuntimeUtility
 
 	private static void SortPanels() { }
 
-	public static void UnregisterEventSystem(object eventSystem) { }
+	public static void UnregisterEventSystem(Object eventSystem) { }
 
 	internal static void UpdateEventSystem() { }
 

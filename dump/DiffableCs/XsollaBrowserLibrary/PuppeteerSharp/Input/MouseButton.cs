@@ -1,7 +1,7 @@
 namespace PuppeteerSharp.Input;
 
 [JsonConverter(typeof(StringEnumConverter), new IL2CPP_TYPE_OBJECT[] {True})]
-internal enum MouseButton : int
+internal enum MouseButton
 {
 	None = 0,
 	Left = 1,

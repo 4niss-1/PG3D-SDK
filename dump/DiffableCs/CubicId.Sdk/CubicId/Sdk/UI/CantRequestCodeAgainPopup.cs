@@ -6,7 +6,7 @@ public sealed class CantRequestCodeAgainPopup : Popup
 
 	public CantRequestCodeAgainPopup() { }
 
-	public virtual void ButtonOkClick() { }
+	public override void ButtonOkClick() { }
 
 	private void OnEnable() { }
 

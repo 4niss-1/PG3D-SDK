@@ -7,9 +7,9 @@ internal class BaseAttackTurretRocket : PGBehaviour
 	[SerializeField]
 	private float lifetime; //Field offset: 0x54
 	public float splashRadius; //Field offset: 0x58
-	internal bool 丑丈丗丟下三丅丙专; //Field offset: 0x5C
-	internal bool 不丒丈丅业丞丝丄业; //Field offset: 0x5D
-	internal FortEquipObject 丟丛专与丛丏专丈丐; //Field offset: 0x60
+	internal bool 丟专万不丟七丙丑丙; //Field offset: 0x5C
+	internal bool 一且七不业丛与丑丛; //Field offset: 0x5D
+	internal FortEquipObject 丆丌业丐丙丄丟丂丙; //Field offset: 0x60
 	[Header("Использовать точечное нанесение урона или по зоне")]
 	public bool usePointDamage; //Field offset: 0x68
 	[Header("Использовать ли эффект взрыва")]
@@ -23,9 +23,9 @@ internal class BaseAttackTurretRocket : PGBehaviour
 	public float objectAfterDestroyLifetime; //Field offset: 0x88
 	[Header("Настройки эффектов")]
 	[HideInInspector]
-	public 世丆业三下丟一丙丈 typeDead; //Field offset: 0x8C
+	public 丈且丙丄下世丄世七 typeDead; //Field offset: 0x8C
 	[HideInInspector]
-	internal 万丅上丏丈世丙丝丗 丗世三一丌丆丛丁丈; //Field offset: 0x90
+	internal 且丝世丝丑丄下东丑 一与业世东丙万丐丐; //Field offset: 0x90
 	[HideInInspector]
 	public float poisonDamageMultipier; //Field offset: 0x94
 	[HideInInspector]
@@ -33,46 +33,46 @@ internal class BaseAttackTurretRocket : PGBehaviour
 	[HideInInspector]
 	public float poisonHitsDelay; //Field offset: 0x9C
 	[HideInInspector]
-	internal 万丅上丏丈世丙丝丗 七下且丄丕丌丛一丆; //Field offset: 0xA0
+	internal 且丝世丝丑丄下东丑 专一丈丘与与丒丌上; //Field offset: 0xA0
 	[HideInInspector]
 	public float poisonAreaDamageMultipier; //Field offset: 0xA4
 	[HideInInspector]
 	public float poisonAreaHitsDelay; //Field offset: 0xA8
-	protected float 丌丄丞丌丄丆不东一; //Field offset: 0xAC
+	protected float 不世丞世东丞丈一丄; //Field offset: 0xAC
 
-	protected float 东丏丈且一丏丏世不
+	protected float 丒不丅丟丁丝业丞丂
 	{
 		 get { } //Length: 133
 	}
 
 	public BaseAttackTurretRocket() { }
 
-	private void OnCollisionEnter(Collision 丐不丌丗丛万丏且专) { }
+	private void OnCollisionEnter(Collision 丆七丁上丙三丁丒丝) { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
 	private void Update() { }
 
-	protected float 万丏丞丆丈丝丞丕东() { }
+	protected virtual void 丂丕上万三丛丏丑东(Collider 丆丘丒丘与丝丗丗万) { }
 
-	internal override void 万丗丛不丐丂丌丁丑(float 专丆丘丅丗丐丆万一) { }
+	internal virtual void 七丅丁且丟丄丐丐丗(FortEquipObject 丗下三与丐不世七不, bool 丑世丒东丛丁丅万一, bool 丟专万不丟七丙丑丙, bool 一且七不业丛与丑丛) { }
 
-	internal override void 三丐丙丄丁丒下业丁(FortEquipObject 丝丟丅三丈七业专不, bool 世丕丌业丅丂丗丅且, bool 丑丈丗丟下三丅丙专, bool 不丒丈丅业丞丝丄业) { }
+	private void 丌且丄丂丑丙丏业七() { }
 
-	internal void 专丁丑丟丝丙丄丌丄(float 丝丑丄丝丂且丂与一) { }
+	internal void 不丗丛丆且丈丗上丐(丈且丙丄下世丄世七 丆业东丄丈下不丝丅, 且丝世丝丑丄下东丑 一与业世东丙万丐丐, int 与丈下丅丌上丘下丕, float 且丐丂丄专丞丆与丞, float 上丁丘下丐七丂丕丈) { }
 
-	internal override bool 丗丐丙丅丛世且丗丁(Player_move_c 且丈丂下万专丆丅丅) { }
+	internal virtual void 丕丞丙丐丑世不丞丆(float 丛七一丁业丏丁三三) { }
 
-	internal void 丕世业丅世上丝且与(世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛, 万丅上丏丈世丙丝丗 丗世三一丌丆丛丁丈, int 丑丅且与七丛丘丟丙, float 丙世丐万丆丅丆不不, float 下万七不东不丑丂万) { }
+	internal void 世丞东丄丆下丅一丄(float 专东业且丘丘东业世) { }
 
-	protected override void 世丌丝丘丞不专世丒(Collider 丑丙与与万不世丈三) { }
+	protected virtual void 丘三与一与丐丄丏下(Collision 丆七丁上丙三丁丒丝) { }
 
-	private void 世丟三丄丏丂上丏丞() { }
+	internal void 丘专万丐与丈丕七丏(且丝世丝丑丄下东丑 一与业世东丙万丐丐, float 丆丄丐业丁丆三丟业) { }
 
-	protected override void 业丒丈业丐丙丅丑丙(Vector3 七万丁丞丒丒丘丛万) { }
+	protected virtual void 业丂丘与不万专万不(Vector3 丘丘丒下且七下丄丁) { }
 
-	internal void 丝丏下丘丙丅业丄东(万丅上丏丈世丙丝丗 丗世三一丌丆丛丁丈, float 丂专丄丆丆丆丂世丏) { }
+	protected float 丛丑一不下上丄丏丐() { }
 
-	protected override void 丞万上丈丌丞不万丏(Collision 丐不丌丗丛万丏且专) { }
+	internal virtual bool 丝三三丗丘专丆专下(Player_move_c 丘丂三丕与丛东一业) { }
 
 }

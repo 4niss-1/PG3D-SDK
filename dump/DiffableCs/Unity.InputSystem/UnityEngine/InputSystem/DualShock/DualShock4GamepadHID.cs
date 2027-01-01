@@ -3,7 +3,7 @@ namespace UnityEngine.InputSystem.DualShock;
 [InputControlLayout(stateType = typeof(DualShock4HIDInputReport), hideInUI = True, isNoisy = True)]
 public class DualShock4GamepadHID : DualShockGamepad, IEventPreProcessor, IInputStateCallbackReceiver
 {
-	public struct DualShock4HIDGenericInputReport
+	internal struct DualShock4HIDGenericInputReport
 	{
 		public byte leftStickX; //Field offset: 0x0
 		public byte leftStickY; //Field offset: 0x1
@@ -34,8 +34,8 @@ public class DualShock4GamepadHID : DualShockGamepad, IEventPreProcessor, IInput
 	private ButtonControl <rightTriggerButton>k__BackingField; //Field offset: 0x290
 	[CompilerGenerated]
 	private ButtonControl <playStationButton>k__BackingField; //Field offset: 0x298
-	private Nullable<Single> m_LowFrequencyMotorSpeed; //Field offset: 0x2A0
-	private Nullable<Single> m_HighFrequenceyMotorSpeed; //Field offset: 0x2A8
+	private Nullable<float> m_LowFrequencyMotorSpeed; //Field offset: 0x2A0
+	private Nullable<float> m_HighFrequenceyMotorSpeed; //Field offset: 0x2A8
 	private Nullable<Color> m_LightBarColor; //Field offset: 0x2B0
 
 	public ButtonControl leftTriggerButton
@@ -43,7 +43,7 @@ public class DualShock4GamepadHID : DualShockGamepad, IEventPreProcessor, IInput
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl playStationButton
@@ -51,7 +51,7 @@ public class DualShock4GamepadHID : DualShockGamepad, IEventPreProcessor, IInput
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl rightTriggerButton
@@ -59,12 +59,12 @@ public class DualShock4GamepadHID : DualShockGamepad, IEventPreProcessor, IInput
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public DualShock4GamepadHID() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public ButtonControl get_leftTriggerButton() { }
@@ -75,17 +75,17 @@ public class DualShock4GamepadHID : DualShockGamepad, IEventPreProcessor, IInput
 	[CompilerGenerated]
 	public ButtonControl get_rightTriggerButton() { }
 
-	public override bool GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
+	public bool GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
 
-	public override void OnNextUpdate() { }
+	public void OnNextUpdate() { }
 
-	public override void OnStateEvent(InputEventPtr eventPtr) { }
+	public void OnStateEvent(InputEventPtr eventPtr) { }
 
-	public virtual void PauseHaptics() { }
+	public override void PauseHaptics() { }
 
-	public virtual void ResetHaptics() { }
+	public override void ResetHaptics() { }
 
-	public virtual void ResumeHaptics() { }
+	public override void ResumeHaptics() { }
 
 	[CompilerGenerated]
 	protected void set_leftTriggerButton(ButtonControl value) { }
@@ -96,12 +96,12 @@ public class DualShock4GamepadHID : DualShockGamepad, IEventPreProcessor, IInput
 	[CompilerGenerated]
 	protected void set_rightTriggerButton(ButtonControl value) { }
 
-	public virtual void SetLightBarColor(Color color) { }
+	public override void SetLightBarColor(Color color) { }
 
-	public virtual void SetMotorSpeeds(float lowFrequency, float highFrequency) { }
+	public override void SetMotorSpeeds(float lowFrequency, float highFrequency) { }
 
 	public bool SetMotorSpeedsAndLightBarColor(float lowFrequency, float highFrequency, Color color) { }
 
-	private override bool UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent(InputEventPtr eventPtr) { }
+	private bool UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent(InputEventPtr eventPtr) { }
 
 }

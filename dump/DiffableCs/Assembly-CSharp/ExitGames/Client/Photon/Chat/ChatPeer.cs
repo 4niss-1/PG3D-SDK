@@ -4,11 +4,11 @@ public class ChatPeer : PhotonPeer
 {
 	public const string NameServerHost; //Field offset: 0x0
 	public const string NameServerHttp; //Field offset: 0x0
-	private static readonly Dictionary<ConnectionProtocol, Int32> ProtocolToNameServerPort; //Field offset: 0x0
+	private static readonly Dictionary<ConnectionProtocol, int> ProtocolToNameServerPort; //Field offset: 0x0
 
-	internal override bool IsProtocolSecure
+	internal virtual bool IsProtocolSecure
 	{
-		internal get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	public string NameServerAddress
@@ -27,7 +27,7 @@ public class ChatPeer : PhotonPeer
 
 	public bool Connect() { }
 
-	internal override bool get_IsProtocolSecure() { }
+	internal virtual bool get_IsProtocolSecure() { }
 
 	public string get_NameServerAddress() { }
 

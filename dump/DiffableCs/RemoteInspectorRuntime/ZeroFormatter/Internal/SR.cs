@@ -16,6 +16,6 @@ internal static class SR
 	public const string Arg_HTCapacityOverflow; //Field offset: 0x0
 	public const string Argument_AddingDuplicate; //Field offset: 0x0
 
-	public static string Format(string f, Object[] args) { }
+	public static string Format(string f, object[] args) { }
 
 }

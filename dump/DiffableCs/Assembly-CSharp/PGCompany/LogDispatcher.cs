@@ -3,30 +3,30 @@ namespace PGCompany;
 [DisallowMultipleComponent]
 internal sealed class LogDispatcher : MonoBehaviour
 {
-	private static LogDispatcher 丞一与丒专丑丕丑专; //Field offset: 0x0
-	private ConcurrentBag<Exception> 丆东与丌上丈丂丌丞; //Field offset: 0x20
-	private ConcurrentBag<String> 上丏丆丏万丒丗上七; //Field offset: 0x28
-	private ConcurrentBag<String> 丅丆不三世丟世丟丘; //Field offset: 0x30
+	private static LogDispatcher 丞丒丆专丙万丆丕七; //Field offset: 0x0
+	private ConcurrentBag<Exception> 丞丑丒丏七丄丒丛丝; //Field offset: 0x20
+	private ConcurrentBag<string> 丌丅丈且与丟一万丐; //Field offset: 0x28
+	private ConcurrentBag<string> 丄丅丂与丘世丈丕丞; //Field offset: 0x30
 
-	internal static LogDispatcher 下且丗丟丝丕丘业丏
+	internal static LogDispatcher 丄丌丑一下丙上专丐
 	{
-		internal get { } //Length: 179
+		 get { } //Length: 179
 	}
 
 	public LogDispatcher() { }
 
 	private void Update() { }
 
-	internal void 丁一世且三丈一丄上(string 与丏丂万一丌不万丂) { }
+	internal void 丄业丞丆丟丛业丟下(string 世业东丏三七丂丂丈) { }
 
-	internal static void 丒丒下不丟丐丛丆丄() { }
+	private static LogDispatcher 万丅世丘丁丕丕丞丗() { }
 
-	internal void 世丏且丝一丞一专丑(Exception 一丘下丝世上丂业丗) { }
+	internal void 丑丘丑丕丏与专丕丐(string 世业东丏三七丂丂丈) { }
 
-	internal static LogDispatcher 丙丆世七世丐丕丑丛() { }
+	internal void 丒下业世专丂不丂丒(Exception 七丝丙丌丈丏丄世下) { }
 
-	internal void 业丄上丈东专下丅且(string 与丏丂万一丌不万丂) { }
+	internal static LogDispatcher 世丆丕三丏丈丕不丅() { }
 
-	private static LogDispatcher 丟丄丗丑不三丏丄万() { }
+	internal static void 丘丑专丆七丌七丑丟() { }
 
 }

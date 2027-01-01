@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Nearby.Message;
 
 public class PutOption : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

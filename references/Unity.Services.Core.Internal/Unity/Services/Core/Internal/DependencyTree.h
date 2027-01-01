@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Internal/Unity/Services/Core/Internal/DependencyTree.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Unity.Services.Core.Internal"sv, "class"sv, "DependencyTree"sv, "internal class DependencyTree"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Internal.DependencyTree"sv, "field"sv, "PackageTypeHashToInstance"sv, "public readonly Dictionary<Int32, IInitializablePackage> PackageTypeHashToInstance; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Unity.Services.Core.Internal.DependencyTree"sv, "field"sv, "ComponentTypeHashToPackageTypeHash"sv, "public readonly Dictionary<Int32, Int32> ComponentTypeHashToPackageTypeHash; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Unity.Services.Core.Internal.DependencyTree"sv, "field"sv, "PackageTypeHashToComponentTypeHashDependencies"sv, "public readonly Dictionary<Int32, List`1<Int32>> PackageTypeHashToComponentTypeHashDependencies; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Unity.Services.Core.Internal.DependencyTree"sv, "field"sv, "ComponentTypeHashToInstance"sv, "public readonly Dictionary<Int32, IServiceComponent> ComponentTypeHashToInstance; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"Unity.Services.Core.Internal.DependencyTree"sv, "field"sv, "PackageTypeHashToInstance"sv, "public readonly Dictionary<int, IInitializablePackage> PackageTypeHashToInstance; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Unity.Services.Core.Internal.DependencyTree"sv, "field"sv, "ComponentTypeHashToPackageTypeHash"sv, "public readonly Dictionary<int, int> ComponentTypeHashToPackageTypeHash; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Unity.Services.Core.Internal.DependencyTree"sv, "field"sv, "PackageTypeHashToComponentTypeHashDependencies"sv, "public readonly Dictionary<int, List<int>> PackageTypeHashToComponentTypeHashDependencies; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"Unity.Services.Core.Internal.DependencyTree"sv, "field"sv, "ComponentTypeHashToInstance"sv, "public readonly Dictionary<int, IServiceComponent> ComponentTypeHashToInstance; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Unity.Services.Core.Internal.DependencyTree"sv, "method"sv, "DependencyTree"sv, "internal DependencyTree() { }"sv, ""sv, 10, -1},
-    {"Unity.Services.Core.Internal.DependencyTree"sv, "method"sv, "DependencyTree"sv, "internal DependencyTree(Dictionary<Int32, IInitializablePackage> packageToInstance, Dictionary<Int32, Int32> componentToPackage, Dictionary<Int32, List`1<Int32>> packageToComponentDependencies, Dictionary<Int32, IServiceComponent> componentToInstance) { }"sv, ""sv, 12, -1},
+    {"Unity.Services.Core.Internal.DependencyTree"sv, "method"sv, "DependencyTree"sv, "internal DependencyTree(Dictionary<int, IInitializablePackage> packageToInstance, Dictionary<int, int> componentToPackage, Dictionary<int, List<int>> packageToComponentDependencies, Dictionary<int, IServiceComponent> componentToInstance) { }"sv, ""sv, 12, -1},
 }};
 }

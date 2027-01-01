@@ -1,11 +1,11 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class RenderTextureParameter : VolumeParameter<RenderTexture>
+public class RenderTextureParameter
 {
 
 	public RenderTextureParameter(RenderTexture value, bool overrideState = false) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

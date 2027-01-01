@@ -14,13 +14,13 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"PGCompany.LogFullInfoWindow"sv, "field"sv, "scrollView"sv, "internal UIScrollView scrollView; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PGCompany.LogFullInfoWindow"sv, "field"sv, "table"sv, "internal UITable table; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"PGCompany.LogFullInfoWindow"sv, "field"sv, "toggleComponent"sv, "internal DebugToggleComponent toggleComponent; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
-    {"PGCompany.LogFullInfoWindow"sv, "field"sv, "与丙下丟丝丙丌丏丁"sv, "private bool 与丙下丟丝丙丌丏丁; //Field offset: 0x78"sv, ""sv, 15, 120},
-    {"PGCompany.LogFullInfoWindow"sv, "field"sv, "丝世三丌丈丘丈与上"sv, "private 丅与丟与万丄且下世 丝世三丌丈丘丈与上; //Field offset: 0x80"sv, ""sv, 16, 128},
-    {"PGCompany.LogFullInfoWindow"sv, "field"sv, "上丙与丟丑丈丄丞万"sv, "private 丁业一专丝丌世丞万 上丙与丟丑丈丄丞万; //Field offset: 0x88"sv, ""sv, 17, 136},
+    {"PGCompany.LogFullInfoWindow"sv, "field"sv, "丒丛丈且不一丏东丙"sv, "private bool 丒丛丈且不一丏东丙; //Field offset: 0x78"sv, ""sv, 15, 120},
+    {"PGCompany.LogFullInfoWindow"sv, "field"sv, "丆万丝丈丈世丈丅丏"sv, "private 与专上丏丗与丙上不 丆万丝丈丈世丈丅丏; //Field offset: 0x80"sv, ""sv, 16, 128},
+    {"PGCompany.LogFullInfoWindow"sv, "field"sv, "丘一丑业丝下丂世丕"sv, "private 丗丌丒专丐上丏七万 丘一丑业丝下丂世丕; //Field offset: 0x88"sv, ""sv, 17, 136},
     {"PGCompany.LogFullInfoWindow"sv, "method"sv, "LogFullInfoWindow"sv, "public LogFullInfoWindow() { }"sv, ""sv, 19, -1},
     {"PGCompany.LogFullInfoWindow"sv, "method"sv, "Close"sv, "public void Close() { }"sv, ""sv, 21, -1},
     {"PGCompany.LogFullInfoWindow"sv, "method"sv, "SaveToBuffer"sv, "public void SaveToBuffer() { }"sv, ""sv, 23, -1},
-    {"PGCompany.LogFullInfoWindow"sv, "method"sv, "Setup"sv, "public void Setup(丅与丟与万丄且下世 业丝丕万丆丙丘丝丐) { }"sv, ""sv, 25, -1},
+    {"PGCompany.LogFullInfoWindow"sv, "method"sv, "Setup"sv, "public void Setup(与专上丏丗与丙上不 下丙不丞一上七一丟) { }"sv, ""sv, 25, -1},
     {"PGCompany.LogFullInfoWindow"sv, "method"sv, "SetVisibleStack"sv, "public void SetVisibleStack() { }"sv, ""sv, 27, -1},
 }};
 }

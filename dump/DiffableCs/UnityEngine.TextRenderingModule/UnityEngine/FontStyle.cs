@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum FontStyle : int
+public enum FontStyle
 {
 	Normal = 0,
 	Bold = 1,

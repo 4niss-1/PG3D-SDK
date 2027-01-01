@@ -5,12 +5,12 @@ namespace System.Text.RegularExpressions;
 internal struct RegexFCD
 {
 	private readonly List<RegexFC> _fcStack; //Field offset: 0x0
-	private ValueListBuilder<Int32> _intStack; //Field offset: 0x8
+	private ValueListBuilder<int> _intStack; //Field offset: 0x8
 	private bool _skipAllChildren; //Field offset: 0x28
 	private bool _skipchild; //Field offset: 0x29
 	private bool _failed; //Field offset: 0x2A
 
-	private RegexFCD(Span<Int32> intStack) { }
+	private RegexFCD(Span<int> intStack) { }
 
 	private static int AnchorFromType(int type) { }
 

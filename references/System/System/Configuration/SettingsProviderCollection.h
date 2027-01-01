@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Configuration.SettingsProviderCollection"sv, "property"sv, "Item"sv, "public SettingsProvider Item"sv, ""sv, 7, -1},
     {"System.Configuration.SettingsProviderCollection.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 9, -1},
     {"System.Configuration.SettingsProviderCollection"sv, "method"sv, "SettingsProviderCollection"sv, "public SettingsProviderCollection() { }"sv, ""sv, 12, -1},
-    {"System.Configuration.SettingsProviderCollection"sv, "method"sv, "Add"sv, "public virtual void Add(ProviderBase provider) { }"sv, ""sv, 14, -1},
+    {"System.Configuration.SettingsProviderCollection"sv, "method"sv, "Add"sv, "public override void Add(ProviderBase provider) { }"sv, ""sv, 14, -1},
     {"System.Configuration.SettingsProviderCollection"sv, "method"sv, "get_Item"sv, "public SettingsProvider get_Item(string name) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [Flags]
-public enum DynamicAtlasFilters : int
+public enum DynamicAtlasFilters
 {
 	None = 0,
 	Readability = 1,

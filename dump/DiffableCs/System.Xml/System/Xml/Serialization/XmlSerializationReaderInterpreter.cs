@@ -26,7 +26,7 @@ internal class XmlSerializationReaderInterpreter : XmlSerializationReader
 	}
 
 	private static readonly XmlQualifiedName AnyType; //Field offset: 0x0
-	private static readonly Object[] empty_array; //Field offset: 0x8
+	private static readonly object[] empty_array; //Field offset: 0x8
 	private XmlMapping _typeMap; //Field offset: 0xD0
 	private SerializationFormat _format; //Field offset: 0xD8
 
@@ -54,23 +54,23 @@ internal class XmlSerializationReaderInterpreter : XmlSerializationReader
 
 	private object GetValueFromXmlString(string value, TypeData typeData, XmlTypeMapping typeMap) { }
 
-	protected virtual void InitCallbacks() { }
+	protected override void InitCallbacks() { }
 
 	private object InitializeList(TypeData listType) { }
 
-	protected virtual void InitIDs() { }
+	protected override void InitIDs() { }
 
 	private bool IsReadOnly(XmlTypeMapMember member, TypeData memType, object ob, bool isValueList) { }
 
-	protected override void ProcessUnknownAttribute(object target) { }
+	protected virtual void ProcessUnknownAttribute(object target) { }
 
-	protected override void ProcessUnknownElement(object target) { }
+	protected virtual void ProcessUnknownElement(object target) { }
 
 	private void ReadAttributeMembers(ClassMap map, object ob, bool isValueList) { }
 
-	protected override object ReadClassInstance(XmlTypeMapping typeMap, bool isNullable, bool checkType) { }
+	protected virtual object ReadClassInstance(XmlTypeMapping typeMap, bool isNullable, bool checkType) { }
 
-	protected override void ReadClassInstanceMembers(XmlTypeMapping typeMap, object ob) { }
+	protected virtual void ReadClassInstanceMembers(XmlTypeMapping typeMap, object ob) { }
 
 	private object ReadEncodedObject(XmlTypeMapping typeMap) { }
 
@@ -82,9 +82,9 @@ internal class XmlSerializationReaderInterpreter : XmlSerializationReader
 
 	private void ReadMembers(ClassMap map, object ob, bool isValueList, bool readBySoapOrder) { }
 
-	protected override object ReadMessage(XmlMembersMapping typeMap) { }
+	protected virtual object ReadMessage(XmlMembersMapping typeMap) { }
 
-	protected override object ReadObject(XmlTypeMapping typeMap, bool isNullable, bool checkType) { }
+	protected virtual object ReadObject(XmlTypeMapping typeMap, bool isNullable, bool checkType) { }
 
 	private object ReadObjectElement(XmlTypeMapElementInfo elem) { }
 

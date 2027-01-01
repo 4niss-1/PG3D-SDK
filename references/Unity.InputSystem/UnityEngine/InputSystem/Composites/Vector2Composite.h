@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_60a2c2ee2bf16f402b82 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Composites/Vector2Composite.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"UnityEngine.InputSystem.Composites"sv, "class"sv, "Vector2Composite"sv, "public class Vector2Composite : InputBindingComposite<Vector2>"sv, "[DisplayName(\"Up/Down/Left/Right Composite\")] [DisplayStringFormat(\"{up}/{left}/{down}/{right}\")]"sv, 5, -1},
-    {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "enum"sv, "Mode"sv, "internal enum Mode : int"sv, ""sv, 7, -1},
+    {"UnityEngine.InputSystem.Composites"sv, "class"sv, "Vector2Composite"sv, "public class Vector2Composite"sv, "[DisplayName(\"Up/Down/Left/Right Composite\")] [DisplayStringFormat(\"{up}/{left}/{down}/{right}\")]"sv, 5, -1},
+    {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "enum"sv, "Mode"sv, "public enum Mode"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.Composites.Vector2Composite.Mode"sv, "enum_value"sv, "Analog"sv, "Analog = 2,"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.Composites.Vector2Composite.Mode"sv, "enum_value"sv, "DigitalNormalized"sv, "DigitalNormalized = 0,"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.Composites.Vector2Composite.Mode"sv, "enum_value"sv, "Digital"sv, "Digital = 1,"sv, ""sv, 11, -1},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "field"sv, "normalize"sv, "public bool normalize; //Field offset: 0x20"sv, "[Obsolete(\"Use Mode.DigitalNormalized with 'mode' instead\")]"sv, 23, 32},
     {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "field"sv, "mode"sv, "public Mode mode; //Field offset: 0x24"sv, ""sv, 24, 36},
     {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "method"sv, "Vector2Composite"sv, "public Vector2Composite() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "method"sv, "EvaluateMagnitude"sv, "public virtual float EvaluateMagnitude(ref InputBindingCompositeContext context) { }"sv, ""sv, 28, -1},
-    {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "method"sv, "ReadValue"sv, "public virtual Vector2 ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "method"sv, "EvaluateMagnitude"sv, "public override float EvaluateMagnitude(ref InputBindingCompositeContext context) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.InputSystem.Composites.Vector2Composite"sv, "method"sv, "ReadValue"sv, "public override Vector2 ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 30, -1},
 }};
 }

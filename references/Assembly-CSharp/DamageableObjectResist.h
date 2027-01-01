@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/DamageableObjectResi
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "DamageableObjectResist"sv, "internal abstract class DamageableObjectResist : PGBehaviour"sv, ""sv, 3, -1},
     {"DamageableObjectResist"sv, "method"sv, "DamageableObjectResist"sv, "protected DamageableObjectResist() { }"sv, ""sv, 6, -1},
-    {"DamageableObjectResist"sv, "method"sv, "下丅丒万丌丈丆丞丟"sv, "internal abstract float 下丅丒万丌丈丆丞丟(专东与丐丛丈丌丏丙 丑丛下丐世丗丗丑丂) { }"sv, ""sv, 8, -1},
+    {"DamageableObjectResist"sv, "method"sv, "万上丘世三一丘与丕"sv, "internal abstract float 万上丘世三一丘与丕(丙丁丒丆万丕丝丕丞 一丛丗下且丏丙丝万) { }"sv, ""sv, 8, -1},
 }};
 }

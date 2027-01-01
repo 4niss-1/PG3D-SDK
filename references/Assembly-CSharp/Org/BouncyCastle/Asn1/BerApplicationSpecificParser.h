@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Asn1.BerApplicationSpecificParser"sv, "field"sv, "tag"sv, "private readonly int tag; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Asn1.BerApplicationSpecificParser"sv, "field"sv, "parser"sv, "private readonly Asn1StreamParser parser; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Asn1.BerApplicationSpecificParser"sv, "method"sv, "BerApplicationSpecificParser"sv, "internal BerApplicationSpecificParser(int tag, Asn1StreamParser parser) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Asn1.BerApplicationSpecificParser"sv, "method"sv, "ReadObject"sv, "public override IAsn1Convertible ReadObject() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.BerApplicationSpecificParser"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.BerApplicationSpecificParser"sv, "method"sv, "ReadObject"sv, "public IAsn1Convertible ReadObject() { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Asn1.BerApplicationSpecificParser"sv, "method"sv, "ToAsn1Object"sv, "public Asn1Object ToAsn1Object() { }"sv, ""sv, 12, -1},
 }};
 }

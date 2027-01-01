@@ -19,7 +19,7 @@ internal struct Utf8JsonReader
 
 	}
 
-	private ReadOnlySpan<Byte> _buffer; //Field offset: 0x0
+	private ReadOnlySpan<byte> _buffer; //Field offset: 0x0
 	private readonly bool _isFinalBlock; //Field offset: 0x10
 	private readonly bool _isInputSequence; //Field offset: 0x11
 	private long _lineNumber; //Field offset: 0x18
@@ -37,9 +37,9 @@ internal struct Utf8JsonReader
 	private bool _trailingCommaBeforeComment; //Field offset: 0x5A
 	private SequencePosition _nextPosition; //Field offset: 0x60
 	private SequencePosition _currentPosition; //Field offset: 0x70
-	private readonly ReadOnlySequence<Byte> _sequence; //Field offset: 0x80
+	private readonly ReadOnlySequence<byte> _sequence; //Field offset: 0x80
 	[CompilerGenerated]
-	private ReadOnlySpan<Byte> <ValueSpan>k__BackingField; //Field offset: 0x98
+	private ReadOnlySpan<byte> <ValueSpan>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
 	private long <TokenStartIndex>k__BackingField; //Field offset: 0xA8
 	[CompilerGenerated]
@@ -47,7 +47,7 @@ internal struct Utf8JsonReader
 	[CompilerGenerated]
 	private bool <ValueIsEscaped>k__BackingField; //Field offset: 0xB1
 	[CompilerGenerated]
-	private ReadOnlySequence<Byte> <ValueSequence>k__BackingField; //Field offset: 0xB8
+	private ReadOnlySequence<byte> <ValueSequence>k__BackingField; //Field offset: 0xB8
 
 	public long BytesConsumed
 	{
@@ -61,7 +61,7 @@ internal struct Utf8JsonReader
 		 get { } //Length: 135
 	}
 
-	public private bool HasValueSequence
+	public bool HasValueSequence
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -72,15 +72,15 @@ internal struct Utf8JsonReader
 
 	internal bool IsInArray
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private bool IsLastSpan
 	{
-		private get { } //Length: 22
+		 get { } //Length: 22
 	}
 
-	public private long TokenStartIndex
+	public long TokenStartIndex
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -95,7 +95,7 @@ internal struct Utf8JsonReader
 		 get { } //Length: 5
 	}
 
-	public private bool ValueIsEscaped
+	public bool ValueIsEscaped
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -104,13 +104,13 @@ internal struct Utf8JsonReader
 		private set { } //Length: 7
 	}
 
-	private ReadOnlySequence<Byte> ValueSequence
+	private ReadOnlySequence<byte> ValueSequence
 	{
 		[CompilerGenerated]
-		private set { } //Length: 37
+		 set { } //Length: 37
 	}
 
-	public private ReadOnlySpan<Byte> ValueSpan
+	public ReadOnlySpan<byte> ValueSpan
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -119,35 +119,35 @@ internal struct Utf8JsonReader
 		private set { } //Length: 1079
 	}
 
-	public Utf8JsonReader(ReadOnlySpan<Byte> jsonData, JsonReaderOptions options = null) { }
+	public Utf8JsonReader(ReadOnlySpan<byte> jsonData, JsonReaderOptions options = null) { }
 
-	public Utf8JsonReader(ReadOnlySpan<Byte> jsonData, bool isFinalBlock, JsonReaderState state) { }
+	public Utf8JsonReader(ReadOnlySpan<byte> jsonData, bool isFinalBlock, JsonReaderState state) { }
 
 	private PartialStateForRollback CaptureState() { }
 
-	private bool CheckLiteral(ReadOnlySpan<Byte> span, ReadOnlySpan<Byte> literal) { }
+	private bool CheckLiteral(ReadOnlySpan<byte> span, ReadOnlySpan<byte> literal) { }
 
-	private bool CheckLiteralMultiSegment(ReadOnlySpan<Byte> span, ReadOnlySpan<Byte> literal, out int consumed) { }
+	private bool CheckLiteralMultiSegment(ReadOnlySpan<byte> span, ReadOnlySpan<byte> literal, out int consumed) { }
 
 	private bool ConsumeComment() { }
 
-	private ConsumeNumberResult ConsumeDecimalDigits(ref ReadOnlySpan<Byte>& data, ref int i) { }
+	private ConsumeNumberResult ConsumeDecimalDigits(ref ReadOnlySpan<byte> data, ref int i) { }
 
-	private ConsumeNumberResult ConsumeDecimalDigitsMultiSegment(ref ReadOnlySpan<Byte>& data, ref int i, in PartialStateForRollback rollBackState) { }
+	private ConsumeNumberResult ConsumeDecimalDigitsMultiSegment(ref ReadOnlySpan<byte> data, ref int i, in PartialStateForRollback rollBackState) { }
 
-	private ConsumeNumberResult ConsumeIntegerDigits(ref ReadOnlySpan<Byte>& data, ref int i) { }
+	private ConsumeNumberResult ConsumeIntegerDigits(ref ReadOnlySpan<byte> data, ref int i) { }
 
-	private ConsumeNumberResult ConsumeIntegerDigitsMultiSegment(ref ReadOnlySpan<Byte>& data, ref int i) { }
+	private ConsumeNumberResult ConsumeIntegerDigitsMultiSegment(ref ReadOnlySpan<byte> data, ref int i) { }
 
-	private bool ConsumeLiteral(ReadOnlySpan<Byte> literal, JsonTokenType tokenType) { }
+	private bool ConsumeLiteral(ReadOnlySpan<byte> literal, JsonTokenType tokenType) { }
 
-	private bool ConsumeLiteralMultiSegment(ReadOnlySpan<Byte> literal, JsonTokenType tokenType) { }
+	private bool ConsumeLiteralMultiSegment(ReadOnlySpan<byte> literal, JsonTokenType tokenType) { }
 
-	private bool ConsumeMultiLineComment(ReadOnlySpan<Byte> localBuffer, int previousConsumed) { }
+	private bool ConsumeMultiLineComment(ReadOnlySpan<byte> localBuffer, int previousConsumed) { }
 
-	private ConsumeNumberResult ConsumeNegativeSign(ref ReadOnlySpan<Byte>& data, ref int i) { }
+	private ConsumeNumberResult ConsumeNegativeSign(ref ReadOnlySpan<byte> data, ref int i) { }
 
-	private ConsumeNumberResult ConsumeNegativeSignMultiSegment(ref ReadOnlySpan<Byte>& data, ref int i, in PartialStateForRollback rollBackState) { }
+	private ConsumeNumberResult ConsumeNegativeSignMultiSegment(ref ReadOnlySpan<byte> data, ref int i, in PartialStateForRollback rollBackState) { }
 
 	private ConsumeTokenResult ConsumeNextToken(byte marker) { }
 
@@ -173,17 +173,17 @@ internal struct Utf8JsonReader
 
 	private bool ConsumePropertyNameMultiSegment() { }
 
-	private ConsumeNumberResult ConsumeSign(ref ReadOnlySpan<Byte>& data, ref int i) { }
+	private ConsumeNumberResult ConsumeSign(ref ReadOnlySpan<byte> data, ref int i) { }
 
-	private ConsumeNumberResult ConsumeSignMultiSegment(ref ReadOnlySpan<Byte>& data, ref int i, in PartialStateForRollback rollBackState) { }
+	private ConsumeNumberResult ConsumeSignMultiSegment(ref ReadOnlySpan<byte> data, ref int i, in PartialStateForRollback rollBackState) { }
 
-	private bool ConsumeSingleLineComment(ReadOnlySpan<Byte> localBuffer, int previousConsumed) { }
+	private bool ConsumeSingleLineComment(ReadOnlySpan<byte> localBuffer, int previousConsumed) { }
 
 	private bool ConsumeString() { }
 
-	private bool ConsumeStringAndValidate(ReadOnlySpan<Byte> data, int idx) { }
+	private bool ConsumeStringAndValidate(ReadOnlySpan<byte> data, int idx) { }
 
-	private bool ConsumeStringAndValidateMultiSegment(ReadOnlySpan<Byte> data, int idx) { }
+	private bool ConsumeStringAndValidateMultiSegment(ReadOnlySpan<byte> data, int idx) { }
 
 	private bool ConsumeStringMultiSegment() { }
 
@@ -193,19 +193,19 @@ internal struct Utf8JsonReader
 
 	private bool ConsumeValueMultiSegment(byte marker) { }
 
-	private ConsumeNumberResult ConsumeZero(ref ReadOnlySpan<Byte>& data, ref int i) { }
+	private ConsumeNumberResult ConsumeZero(ref ReadOnlySpan<byte> data, ref int i) { }
 
-	private ConsumeNumberResult ConsumeZeroMultiSegment(ref ReadOnlySpan<Byte>& data, ref int i, in PartialStateForRollback rollBackState) { }
+	private ConsumeNumberResult ConsumeZeroMultiSegment(ref ReadOnlySpan<byte> data, ref int i, in PartialStateForRollback rollBackState) { }
 
 	private void EndArray() { }
 
 	private void EndObject() { }
 
-	private int FindLineSeparator(ReadOnlySpan<Byte> localBuffer) { }
+	private int FindLineSeparator(ReadOnlySpan<byte> localBuffer) { }
 
-	private int FindLineSeparatorMultiSegment(ReadOnlySpan<Byte> localBuffer, ref int dangerousLineSeparatorBytesConsumed) { }
+	private int FindLineSeparatorMultiSegment(ReadOnlySpan<byte> localBuffer, ref int dangerousLineSeparatorBytesConsumed) { }
 
-	private static int FindMismatch(ReadOnlySpan<Byte> span, ReadOnlySpan<Byte> literal) { }
+	private static int FindMismatch(ReadOnlySpan<byte> span, ReadOnlySpan<byte> literal) { }
 
 	[IsReadOnly]
 	public long get_BytesConsumed() { }
@@ -234,9 +234,9 @@ internal struct Utf8JsonReader
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public ReadOnlySpan<Byte> get_ValueSpan() { }
+	public ReadOnlySpan<byte> get_ValueSpan() { }
 
-	private JsonException GetInvalidLiteralMultiSegment(ReadOnlySpan<Byte> span) { }
+	private JsonException GetInvalidLiteralMultiSegment(ReadOnlySpan<byte> span) { }
 
 	private bool GetNextSpan() { }
 
@@ -270,10 +270,10 @@ internal struct Utf8JsonReader
 	private void set_ValueIsEscaped(bool value) { }
 
 	[CompilerGenerated]
-	private void set_ValueSequence(ReadOnlySequence<Byte> value) { }
+	private void set_ValueSequence(ReadOnlySequence<byte> value) { }
 
 	[CompilerGenerated]
-	private void set_ValueSpan(ReadOnlySpan<Byte> value) { }
+	private void set_ValueSpan(ReadOnlySpan<byte> value) { }
 
 	private bool SkipAllComments(ref byte marker, ExceptionResource resource) { }
 
@@ -287,15 +287,15 @@ internal struct Utf8JsonReader
 
 	private bool SkipCommentMultiSegment(out int tailBytesToIgnore) { }
 
-	private bool SkipMultiLineComment(ReadOnlySpan<Byte> localBuffer, out int idx) { }
+	private bool SkipMultiLineComment(ReadOnlySpan<byte> localBuffer, out int idx) { }
 
-	private bool SkipMultiLineCommentMultiSegment(ReadOnlySpan<Byte> localBuffer) { }
+	private bool SkipMultiLineCommentMultiSegment(ReadOnlySpan<byte> localBuffer) { }
 
 	private bool SkipOrConsumeCommentMultiSegmentWithRollback() { }
 
-	private bool SkipSingleLineComment(ReadOnlySpan<Byte> localBuffer, out int idx) { }
+	private bool SkipSingleLineComment(ReadOnlySpan<byte> localBuffer, out int idx) { }
 
-	private bool SkipSingleLineCommentMultiSegment(ReadOnlySpan<Byte> localBuffer, out int tailBytesToSkip) { }
+	private bool SkipSingleLineCommentMultiSegment(ReadOnlySpan<byte> localBuffer, out int tailBytesToSkip) { }
 
 	private void SkipWhiteSpace() { }
 
@@ -305,19 +305,19 @@ internal struct Utf8JsonReader
 
 	private void StartObject() { }
 
-	private void ThrowInvalidLiteral(ReadOnlySpan<Byte> span) { }
+	private void ThrowInvalidLiteral(ReadOnlySpan<byte> span) { }
 
-	private void ThrowOnDangerousLineSeparator(ReadOnlySpan<Byte> localBuffer) { }
+	private void ThrowOnDangerousLineSeparator(ReadOnlySpan<byte> localBuffer) { }
 
-	private void ThrowOnDangerousLineSeparatorMultiSegment(ReadOnlySpan<Byte> localBuffer, ref int dangerousLineSeparatorBytesConsumed) { }
+	private void ThrowOnDangerousLineSeparatorMultiSegment(ReadOnlySpan<byte> localBuffer, ref int dangerousLineSeparatorBytesConsumed) { }
 
-	private bool TryGetNumber(ReadOnlySpan<Byte> data, out int consumed) { }
+	private bool TryGetNumber(ReadOnlySpan<byte> data, out int consumed) { }
 
-	private bool TryGetNumberMultiSegment(ReadOnlySpan<Byte> data, out int consumed) { }
+	private bool TryGetNumberMultiSegment(ReadOnlySpan<byte> data, out int consumed) { }
 
 	private void UpdateBitStackOnEndToken() { }
 
-	private bool ValidateHexDigits(ReadOnlySpan<Byte> data, int idx) { }
+	private bool ValidateHexDigits(ReadOnlySpan<byte> data, int idx) { }
 
 	private bool ValidateStateAtEndOfData() { }
 

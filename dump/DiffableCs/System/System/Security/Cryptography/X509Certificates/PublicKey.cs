@@ -2,7 +2,7 @@ namespace System.Security.Cryptography.X509Certificates;
 
 public sealed class PublicKey
 {
-	private static Byte[] Empty; //Field offset: 0x0
+	private static byte[] Empty; //Field offset: 0x0
 	private AsnEncodedData _keyValue; //Field offset: 0x10
 	private AsnEncodedData _params; //Field offset: 0x18
 	private Oid _oid; //Field offset: 0x20
@@ -31,9 +31,9 @@ public sealed class PublicKey
 
 	public PublicKey(Oid oid, AsnEncodedData parameters, AsnEncodedData keyValue) { }
 
-	internal static DSA DecodeDSA(Byte[] rawPublicKey, Byte[] rawParameters) { }
+	internal static DSA DecodeDSA(byte[] rawPublicKey, byte[] rawParameters) { }
 
-	internal static RSA DecodeRSA(Byte[] rawPublicKey) { }
+	internal static RSA DecodeRSA(byte[] rawPublicKey) { }
 
 	public AsnEncodedData get_EncodedKeyValue() { }
 
@@ -43,6 +43,6 @@ public sealed class PublicKey
 
 	public Oid get_Oid() { }
 
-	private static Byte[] GetUnsignedBigInteger(Byte[] integer) { }
+	private static byte[] GetUnsignedBigInteger(byte[] integer) { }
 
 }

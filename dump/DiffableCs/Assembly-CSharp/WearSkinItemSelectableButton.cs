@@ -2,7 +2,7 @@
 
 internal sealed class WearSkinItemSelectableButton : ItemSelectableButton
 {
-	private WearSkinItemSelectorView 三丟上丐七业丞七一; //Field offset: 0xE0
+	private WearSkinItemSelectorView 万业丒丞丅丝世世世; //Field offset: 0xE0
 	[SerializeField]
 	private AssetBundlesCellView assetBundlesCellView; //Field offset: 0xE8
 	[SerializeField]
@@ -19,22 +19,22 @@ internal sealed class WearSkinItemSelectableButton : ItemSelectableButton
 	private GameObject availableInTrader; //Field offset: 0x118
 	[SerializeField]
 	private GameObject newLabel; //Field offset: 0x120
-	private bool 丝丅丂丟与且丆丗丐; //Field offset: 0x128
+	private bool 不丑丘丒丘丈丗丗丐; //Field offset: 0x128
 
-	internal WearSkinItemSelectorView 丆丂丑不丘不三丘丁
+	internal WearSkinItemSelectorView 丕丒丌丒丆且丄丘丈
 	{
-		internal get { } //Length: 186
+		 get { } //Length: 186
 	}
 
 	public WearSkinItemSelectableButton() { }
 
 	private void Update() { }
 
+	internal override void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
+
+	internal WearSkinItemSelectorView 与业丈一丐不丟丆丟() { }
+
 	[CompilerGenerated]
-	private void 不世丄丏丟丌丏世丑() { }
-
-	internal WearSkinItemSelectorView 世三丞一丈且丕丘丈() { }
-
-	internal virtual void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	private void 丝丛三丅丄丙万世丝() { }
 
 }

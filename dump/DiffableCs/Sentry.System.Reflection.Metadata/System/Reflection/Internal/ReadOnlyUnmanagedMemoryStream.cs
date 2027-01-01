@@ -2,62 +2,62 @@ namespace System.Reflection.Internal;
 
 internal sealed class ReadOnlyUnmanagedMemoryStream : Stream
 {
-	private readonly Byte* _data; //Field offset: 0x28
+	private readonly byte* _data; //Field offset: 0x28
 	private readonly int _length; //Field offset: 0x30
 	private int _position; //Field offset: 0x34
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 5
 		 set { } //Length: 23
 	}
 
-	public ReadOnlyUnmanagedMemoryStream(Byte* data, int length) { }
+	public ReadOnlyUnmanagedMemoryStream(byte* data, int length) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
-
-	[NullableContext(1)]
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
-
-	public virtual int ReadByte() { }
-
-	public virtual long Seek(long offset, SeekOrigin origin) { }
-
-	public virtual void set_Position(long value) { }
-
-	public virtual void SetLength(long value) { }
+	public override long get_Position() { }
 
 	[NullableContext(1)]
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
+
+	public override int ReadByte() { }
+
+	public override long Seek(long offset, SeekOrigin origin) { }
+
+	public override void set_Position(long value) { }
+
+	public override void SetLength(long value) { }
+
+	[NullableContext(1)]
+	public override void Write(byte[] buffer, int offset, int count) { }
 
 }

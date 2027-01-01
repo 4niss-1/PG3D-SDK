@@ -5,6 +5,6 @@ internal sealed class SafeLibraryHandle : SafeHandleZeroOrMinusOneIsInvalid
 
 	internal SafeLibraryHandle() { }
 
-	protected virtual bool ReleaseHandle() { }
+	protected override bool ReleaseHandle() { }
 
 }

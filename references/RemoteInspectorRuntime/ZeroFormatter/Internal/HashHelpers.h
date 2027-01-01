@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Internal/HashHelpers.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"ZeroFormatter.Internal"sv, "class"sv, "HashHelpers"sv, "internal static class HashHelpers"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Internal.HashHelpers"sv, "field"sv, "primes"sv, "public static readonly Int32[] primes; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Internal.HashHelpers"sv, "field"sv, "primes"sv, "public static readonly int[] primes; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ZeroFormatter.Internal.HashHelpers"sv, "field"sv, "MaxPrimeArrayLength"sv, "public const int MaxPrimeArrayLength; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"ZeroFormatter.Internal.HashHelpers"sv, "method"sv, "HashHelpers"sv, "private static HashHelpers() { }"sv, ""sv, 8, -1},
     {"ZeroFormatter.Internal.HashHelpers"sv, "method"sv, "ExpandPrime"sv, "public static int ExpandPrime(int oldSize) { }"sv, ""sv, 10, -1},

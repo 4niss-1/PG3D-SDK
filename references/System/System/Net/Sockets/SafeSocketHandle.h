@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Net.Sockets.SafeSocketHandle"sv, "field"sv, "threads_stacktraces"sv, "private Dictionary<Thread, StackTrace> threads_stacktraces; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"System.Net.Sockets.SafeSocketHandle"sv, "field"sv, "in_cleanup"sv, "private bool in_cleanup; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"System.Net.Sockets.SafeSocketHandle"sv, "method"sv, "SafeSocketHandle"sv, "private static SafeSocketHandle() { }"sv, ""sv, 12, -1},
-    {"System.Net.Sockets.SafeSocketHandle"sv, "method"sv, "SafeSocketHandle"sv, "public SafeSocketHandle(IntPtr preexistingHandle, bool ownsHandle) { }"sv, ""sv, 14, -1},
+    {"System.Net.Sockets.SafeSocketHandle"sv, "method"sv, "SafeSocketHandle"sv, "public SafeSocketHandle(nint preexistingHandle, bool ownsHandle) { }"sv, ""sv, 14, -1},
     {"System.Net.Sockets.SafeSocketHandle"sv, "method"sv, "SafeSocketHandle"sv, "internal SafeSocketHandle() { }"sv, ""sv, 16, -1},
     {"System.Net.Sockets.SafeSocketHandle"sv, "method"sv, "RegisterForBlockingSyscall"sv, "public void RegisterForBlockingSyscall() { }"sv, ""sv, 18, -1},
-    {"System.Net.Sockets.SafeSocketHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 20, -1},
+    {"System.Net.Sockets.SafeSocketHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 20, -1},
     {"System.Net.Sockets.SafeSocketHandle"sv, "method"sv, "UnRegisterForBlockingSyscall"sv, "public void UnRegisterForBlockingSyscall() { }"sv, ""sv, 22, -1},
 }};
 }

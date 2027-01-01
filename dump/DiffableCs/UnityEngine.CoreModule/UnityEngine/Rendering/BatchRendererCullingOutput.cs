@@ -21,7 +21,7 @@ internal struct BatchRendererCullingOutput
 	public ulong sceneCullingMask; //Field offset: 0x90
 	public BatchCullingOutputDrawCommands* drawCommands; //Field offset: 0x98
 	public uint brgId; //Field offset: 0xA0
-	public IntPtr occlusionBuffer; //Field offset: 0xA8
-	public IntPtr customCullingResult; //Field offset: 0xB0
+	public nint occlusionBuffer; //Field offset: 0xA8
+	public nint customCullingResult; //Field offset: 0xB0
 
 }

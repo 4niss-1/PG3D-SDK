@@ -2,7 +2,7 @@ namespace Sentry.Protocol;
 
 [Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 [NullableContext(1)]
-internal class SentryAttributes : Dictionary<String, SentryAttribute>, ISentryJsonSerializable
+internal class SentryAttributes : ISentryJsonSerializable
 {
 
 	public SentryAttributes(int capacity) { }
@@ -11,6 +11,6 @@ internal class SentryAttributes : Dictionary<String, SentryAttribute>, ISentryJs
 
 	internal void SetDefaultAttributes(SentryOptions options, SdkVersion sdk) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

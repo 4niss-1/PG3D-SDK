@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.UIElements.Layout.LayoutHandle.Undefined"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 11, -1},
     {"UnityEngine.UIElements.Layout.LayoutHandle"sv, "method"sv, "LayoutHandle"sv, "internal LayoutHandle(int index, int version) { }"sv, ""sv, 14, -1},
     {"UnityEngine.UIElements.Layout.LayoutHandle"sv, "method"sv, "Equals"sv, "public bool Equals(LayoutHandle other) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.UIElements.Layout.LayoutHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.UIElements.Layout.LayoutHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 18, -1},
     {"UnityEngine.UIElements.Layout.LayoutHandle"sv, "method"sv, "get_Undefined"sv, "public static LayoutHandle get_Undefined() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.UIElements.Layout.LayoutHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.UIElements.Layout.LayoutHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 22, -1},
 }};
 }

@@ -1,10 +1,10 @@
 namespace System.Net;
 
-internal sealed class HeaderParser : MulticastDelegate
+internal delegate HeaderParser
 {
 
-	public HeaderParser(object object, IntPtr method) { }
+	public HeaderParser(object object, nint method) { }
 
-	public override String[] Invoke(string value) { }
+	public virtual string[] Invoke(string value) { }
 
 }

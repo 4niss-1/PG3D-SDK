@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal enum FtpLoginState : byte
+internal enum FtpLoginState
 {
 	NotLoggedIn = 0,
 	LoggedIn = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_32da3ffd3c8e876ee1c4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ExceptionResource.cs"sv;
 inline constexpr std::array<Declaration, 52> declarations{{
-    {"System"sv, "enum"sv, "ExceptionResource"sv, "internal enum ExceptionResource : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "ExceptionResource"sv, "internal enum ExceptionResource"sv, ""sv, 3, -1},
     {"System.ExceptionResource"sv, "enum_value"sv, "Argument_ImplementIComparable"sv, "Argument_ImplementIComparable = 0,"sv, ""sv, 5, -1},
     {"System.ExceptionResource"sv, "enum_value"sv, "Argument_InvalidType"sv, "Argument_InvalidType = 1,"sv, ""sv, 6, -1},
     {"System.ExceptionResource"sv, "enum_value"sv, "Argument_InvalidArgumentForComparison"sv, "Argument_InvalidArgumentForComparison = 2,"sv, ""sv, 7, -1},

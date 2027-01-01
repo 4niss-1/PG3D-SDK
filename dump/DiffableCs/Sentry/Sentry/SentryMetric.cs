@@ -24,7 +24,7 @@ public abstract class SentryMetric
 	internal SentryAttributes Attributes
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string Name
@@ -107,7 +107,7 @@ public abstract class SentryMetric
 	[CompilerGenerated]
 	public void set_Type(SentryMetricType value) { }
 
-	abstract void WriteMetricValueTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	private protected abstract void WriteMetricValueTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 	internal void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 

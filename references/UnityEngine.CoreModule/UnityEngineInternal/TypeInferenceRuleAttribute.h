@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngineInternal.TypeInferenceRuleAttribute"sv, "field"sv, "_rule"sv, "private readonly string _rule; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"UnityEngineInternal.TypeInferenceRuleAttribute"sv, "method"sv, "TypeInferenceRuleAttribute"sv, "public TypeInferenceRuleAttribute(TypeInferenceRules rule) { }"sv, ""sv, 8, -1},
     {"UnityEngineInternal.TypeInferenceRuleAttribute"sv, "method"sv, "TypeInferenceRuleAttribute"sv, "public TypeInferenceRuleAttribute(string rule) { }"sv, ""sv, 10, -1},
-    {"UnityEngineInternal.TypeInferenceRuleAttribute"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 12, -1},
+    {"UnityEngineInternal.TypeInferenceRuleAttribute"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Jobs/IJobForExtensions.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Unity.Jobs"sv, "class"sv, "IJobForExtensions"sv, "public static class IJobForExtensions"sv, "[Extension]"sv, 4, -1},
-    {"Unity.Jobs.IJobForExtensions"sv, "struct"sv, "ForJobStruct"sv, "public struct ForJobStruct"sv, ""sv, 6, -1},
-    {"Unity.Jobs.IJobForExtensions.ForJobStruct"sv, "class"sv, "ExecuteJobFunction"sv, "internal sealed class ExecuteJobFunction : MulticastDelegate"sv, ""sv, 8, -1},
-    {"Unity.Jobs.IJobForExtensions.ForJobStruct.ExecuteJobFunction"sv, "method"sv, "ExecuteJobFunction"sv, "public ExecuteJobFunction(object object, IntPtr method) { }"sv, ""sv, 11, -1},
-    {"Unity.Jobs.IJobForExtensions.ForJobStruct.ExecuteJobFunction"sv, "method"sv, "Invoke"sv, "public override void Invoke(ref T data, IntPtr additionalPtr, IntPtr bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }"sv, ""sv, 13, -1},
-    {"Unity.Jobs.IJobForExtensions.ForJobStruct"sv, "field"sv, "jobReflectionData"sv, "internal static readonly SharedStatic<IntPtr> jobReflectionData; //Field offset: 0x0"sv, ""sv, 17, 0},
-    {"Unity.Jobs.IJobForExtensions.ForJobStruct"sv, "method"sv, "ForJobStruct`1"sv, "private static ForJobStruct`1() { }"sv, ""sv, 19, -1},
-    {"Unity.Jobs.IJobForExtensions.ForJobStruct"sv, "method"sv, "Execute"sv, "public static void Execute(ref T jobData, IntPtr additionalPtr, IntPtr bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }"sv, ""sv, 21, -1},
-    {"Unity.Jobs.IJobForExtensions.ForJobStruct"sv, "method"sv, "Initialize"sv, "internal static void Initialize() { }"sv, "[BurstDiscard]"sv, 24, -1},
-    {"Unity.Jobs.IJobForExtensions"sv, "method"sv, "GetReflectionData"sv, "private static IntPtr GetReflectionData() { }"sv, ""sv, 29, -1},
+    {"Unity.Jobs.IJobForExtensions"sv, "struct"sv, "ForJobStruct`1"sv, "internal struct ForJobStruct`1"sv, ""sv, 6, -1},
+    {"Unity.Jobs.IJobForExtensions.ForJobStruct`1"sv, "property"sv, "ExecuteJobFunction"sv, "public delegate ExecuteJobFunction"sv, ""sv, 8, -1},
+    {"Unity.Jobs.IJobForExtensions.ForJobStruct`1.ExecuteJobFunction"sv, "method"sv, "ExecuteJobFunction"sv, "public ExecuteJobFunction(object object, nint method) { }"sv, ""sv, 11, -1},
+    {"Unity.Jobs.IJobForExtensions.ForJobStruct`1.ExecuteJobFunction"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(ref T data, nint additionalPtr, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }"sv, ""sv, 13, -1},
+    {"Unity.Jobs.IJobForExtensions.ForJobStruct`1"sv, "field"sv, "jobReflectionData"sv, "internal static readonly SharedStatic<nint> jobReflectionData; //Field offset: 0x0"sv, ""sv, 17, 0},
+    {"Unity.Jobs.IJobForExtensions.ForJobStruct`1"sv, "method"sv, "ForJobStruct`1"sv, "private static ForJobStruct`1() { }"sv, ""sv, 19, -1},
+    {"Unity.Jobs.IJobForExtensions.ForJobStruct`1"sv, "method"sv, "Execute"sv, "public static void Execute(ref T jobData, nint additionalPtr, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }"sv, ""sv, 21, -1},
+    {"Unity.Jobs.IJobForExtensions.ForJobStruct`1"sv, "method"sv, "Initialize"sv, "internal static void Initialize() { }"sv, "[BurstDiscard]"sv, 24, -1},
+    {"Unity.Jobs.IJobForExtensions"sv, "method"sv, "GetReflectionData"sv, "private static nint GetReflectionData() { }"sv, ""sv, 29, -1},
     {"Unity.Jobs.IJobForExtensions"sv, "method"sv, "ScheduleParallelByRef"sv, "public static JobHandle ScheduleParallelByRef(ref T jobData, int arrayLength, int innerloopBatchCount, JobHandle dependency) { }"sv, "[Extension]"sv, 32, -1},
 }};
 }

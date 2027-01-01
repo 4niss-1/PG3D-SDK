@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3e7c8fc98b529fce8bd2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/FileState.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "FileState"sv, "public enum FileState : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "FileState"sv, "public enum FileState"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"Unity.IO.LowLevel.Unsafe.FileState"sv, "enum_value"sv, "Absent"sv, "Absent = 0,"sv, ""sv, 6, -1},
     {"Unity.IO.LowLevel.Unsafe.FileState"sv, "enum_value"sv, "Exists"sv, "Exists = 1,"sv, ""sv, 7, -1},
 }};

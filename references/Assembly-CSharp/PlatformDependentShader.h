@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "PlatformDependentShader"sv, "internal sealed class PlatformDependentShader : MonoBehaviour"sv, ""sv, 3, -1},
     {"PlatformDependentShader"sv, "field"sv, "MobileShaders"sv, "private Shader[] MobileShaders; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PlatformDependentShader"sv, "field"sv, "PCShaders"sv, "private Shader[] PCShaders; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PlatformDependentShader"sv, "field"sv, "丗丛与丝丂丟业上丗"sv, "private Renderer 丗丛与丝丂丟业上丗; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PlatformDependentShader"sv, "field"sv, "世丐不世不东万丘丈"sv, "private Renderer 世丐不世不东万丘丈; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"PlatformDependentShader"sv, "method"sv, "PlatformDependentShader"sv, "public PlatformDependentShader() { }"sv, ""sv, 11, -1},
-    {"PlatformDependentShader"sv, "method"sv, "Apply"sv, "public void Apply(bool 三上万丆下丂丂上丛) { }"sv, ""sv, 13, -1},
+    {"PlatformDependentShader"sv, "method"sv, "Apply"sv, "public void Apply(bool 丘万丝丟三丆与丆丏) { }"sv, ""sv, 13, -1},
     {"PlatformDependentShader"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 15, -1},
-    {"PlatformDependentShader"sv, "method"sv, "丑万上专专丑丅万下"sv, "private void 丑万上专专丑丅万下(Shader[] 丝丟丁丙丁丏丗丗丕) { }"sv, ""sv, 17, -1},
+    {"PlatformDependentShader"sv, "method"sv, "世业专丌丙三丏与丑"sv, "private void 世业专丌丙三丏与丑(Shader[] 丑丟丗丐丞七万丞丅) { }"sv, ""sv, 17, -1},
 }};
 }

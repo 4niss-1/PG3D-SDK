@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2f2b0d53ef7d54715114 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TextProcessingElementType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"TMPro"sv, "enum"sv, "TextProcessingElementType"sv, "internal enum TextProcessingElementType : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "TextProcessingElementType"sv, "internal enum TextProcessingElementType"sv, ""sv, 3, -1},
     {"TMPro.TextProcessingElementType"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"TMPro.TextProcessingElementType"sv, "enum_value"sv, "TextCharacterElement"sv, "TextCharacterElement = 1,"sv, ""sv, 6, -1},
     {"TMPro.TextProcessingElementType"sv, "enum_value"sv, "TextMarkupElement"sv, "TextMarkupElement = 2,"sv, ""sv, 7, -1},

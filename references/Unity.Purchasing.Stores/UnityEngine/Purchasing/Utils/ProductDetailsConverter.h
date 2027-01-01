@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Purchasing.Utils"sv, "class"sv, "ProductDetailsConverter"sv, "internal class ProductDetailsConverter : IProductDetailsConverter"sv, "[Nullable(0)] [NullableContext(1)] [Preserve]"sv, 6, -1},
     {"UnityEngine.Purchasing.Utils.ProductDetailsConverter"sv, "method"sv, "ProductDetailsConverter"sv, "public ProductDetailsConverter() { }"sv, ""sv, 9, -1},
     {"UnityEngine.Purchasing.Utils.ProductDetailsConverter"sv, "method"sv, "BuildProductDescription"sv, "internal static ProductDescription BuildProductDescription(AndroidJavaObject productDetails, ProductType productType = 3) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Purchasing.Utils.ProductDetailsConverter"sv, "method"sv, "ConvertOnQueryProductDetailsResponse"sv, "public override List<ProductDescription> ConvertOnQueryProductDetailsResponse(IEnumerable<AndroidJavaObject> productDetails, IReadOnlyCollection<ProductDefinition> productDefinitions) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Purchasing.Utils.ProductDetailsConverter"sv, "method"sv, "ConvertOnQueryProductDetailsResponse"sv, "public List<ProductDescription> ConvertOnQueryProductDetailsResponse(IEnumerable<AndroidJavaObject> productDetails, IReadOnlyCollection<ProductDefinition> productDefinitions) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.Utils.ProductDetailsConverter"sv, "method"sv, "ConvertToProductDescription"sv, "public ProductDescription ConvertToProductDescription(AndroidJavaObject productDetails, ProductType productType) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Purchasing.Utils.ProductDetailsConverter"sv, "method"sv, "GetProductId"sv, "public string GetProductId(AndroidJavaObject productDetails) { }"sv, ""sv, 17, -1},
 }};

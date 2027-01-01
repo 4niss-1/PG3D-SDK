@@ -2,7 +2,7 @@ namespace PuppeteerSharp.Messaging;
 
 internal class AccessibilityGetFullAXTreeResponse
 {
-	internal class AXTreeNode
+	public class AXTreeNode
 	{
 		[CompilerGenerated]
 		private AXTreePropertyValue <Role>k__BackingField; //Field offset: 0x10
@@ -29,7 +29,7 @@ internal class AccessibilityGetFullAXTreeResponse
 
 	}
 
-	internal class AXTreePropertyValue
+	public class AXTreePropertyValue
 	{
 		[CompilerGenerated]
 		private JToken <Value>k__BackingField; //Field offset: 0x10

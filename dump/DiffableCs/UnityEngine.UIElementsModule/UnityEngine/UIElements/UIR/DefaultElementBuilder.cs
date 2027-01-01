@@ -6,16 +6,16 @@ internal class DefaultElementBuilder : BaseElementBuilder
 
 	public DefaultElementBuilder(RenderTreeManager renderTreeManager) { }
 
-	protected virtual void DrawVisualElementBackground(MeshGenerationContext mgc) { }
+	protected override void DrawVisualElementBackground(MeshGenerationContext mgc) { }
 
-	protected virtual void DrawVisualElementBorder(MeshGenerationContext mgc) { }
+	protected override void DrawVisualElementBorder(MeshGenerationContext mgc) { }
 
-	protected virtual void DrawVisualElementStencilMask(MeshGenerationContext mgc) { }
+	protected override void DrawVisualElementStencilMask(MeshGenerationContext mgc) { }
 
 	private static void GenerateStencilClipEntryForRoundedRectBackground(MeshGenerationContext mgc) { }
 
-	public virtual bool RequiresStencilMask(VisualElement ve) { }
+	public override bool RequiresStencilMask(VisualElement ve) { }
 
-	public virtual void ScheduleMeshGenerationJobs(MeshGenerationContext mgc) { }
+	public override void ScheduleMeshGenerationJobs(MeshGenerationContext mgc) { }
 
 }

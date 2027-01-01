@@ -11,9 +11,9 @@ public class TableEntry : IMetadataCollection
 	internal TableEntryData Data
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public string Key
@@ -32,7 +32,7 @@ public class TableEntry : IMetadataCollection
 		 get { } //Length: 27
 	}
 
-	public override IList<IMetadata> MetadataEntries
+	public IList<IMetadata> MetadataEntries
 	{
 		 get { } //Length: 36
 	}
@@ -42,7 +42,7 @@ public class TableEntry : IMetadataCollection
 		 get { } //Length: 86
 	}
 
-	public internal LocalizationTable Table
+	public LocalizationTable Table
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -52,7 +52,7 @@ public class TableEntry : IMetadataCollection
 
 	public TableEntry() { }
 
-	public override void AddMetadata(IMetadata md) { }
+	public void AddMetadata(IMetadata md) { }
 
 	public void AddSharedMetadata(SharedTableCollectionMetadata md) { }
 
@@ -60,7 +60,7 @@ public class TableEntry : IMetadataCollection
 
 	public void AddTagMetadata() { }
 
-	public override bool Contains(IMetadata md) { }
+	public bool Contains(IMetadata md) { }
 
 	[CompilerGenerated]
 	internal TableEntryData get_Data() { }
@@ -71,22 +71,22 @@ public class TableEntry : IMetadataCollection
 
 	public string get_LocalizedValue() { }
 
-	public override IList<IMetadata> get_MetadataEntries() { }
+	public IList<IMetadata> get_MetadataEntries() { }
 
 	public SharedTableEntry get_SharedEntry() { }
 
 	[CompilerGenerated]
 	public LocalizationTable get_Table() { }
 
-	public override TObject GetMetadata() { }
+	public TObject GetMetadata() { }
 
-	public override void GetMetadatas(IList<TObject> foundItems) { }
+	public void GetMetadatas(IList<TObject> foundItems) { }
 
-	public override IList<TObject> GetMetadatas() { }
+	public IList<TObject> GetMetadatas() { }
 
 	public bool HasTagMetadata() { }
 
-	public override bool RemoveMetadata(IMetadata md) { }
+	public bool RemoveMetadata(IMetadata md) { }
 
 	public void RemoveSharedMetadata(SharedTableEntryMetadata md) { }
 
@@ -102,6 +102,6 @@ public class TableEntry : IMetadataCollection
 	[CompilerGenerated]
 	internal void set_Table(LocalizationTable value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

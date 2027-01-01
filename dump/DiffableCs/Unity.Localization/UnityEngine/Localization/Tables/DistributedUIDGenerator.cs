@@ -37,7 +37,7 @@ public class DistributedUIDGenerator : IKeyGenerator
 
 	private static int GetMachineId() { }
 
-	public override long GetNextKey() { }
+	public long GetNextKey() { }
 
 	public void set_MachineId(int value) { }
 

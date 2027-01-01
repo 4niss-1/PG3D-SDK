@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum AttachmentType : int
+public enum AttachmentType
 {
 	Default = 0,
 	Minidump = 1,

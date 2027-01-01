@@ -4,23 +4,23 @@ internal sealed class StorePromotionInfo : StorePromotionInfoUIAbstract
 {
 	[SerializeField]
 	private StorePromotionInfoPanel storePromotionInfoPanel; //Field offset: 0x88
-	private Color 丘不丞且与丝一一三; //Field offset: 0x90
-	private bool 专丂七丏丄丌丝丄丅; //Field offset: 0xA0
-	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0xA8
-	private 丑丅丁丏丕下七下丝 丐不与世七丒丑七与; //Field offset: 0xB0
+	private Color 丑丛下丂丄丐专丅丟; //Field offset: 0x90
+	private bool 三东丄丌丈专丈一东; //Field offset: 0xA0
+	private IDisposable 上专上丗丄一世丞专; //Field offset: 0xA8
+	private 不丕丌丈且上丁丘丆 丒世世丛东七丈一丛; //Field offset: 0xB0
 
 	public StorePromotionInfo() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 一丁七丏丌丘丘专一(InappRememberedBonus 丅丆丏丄七丂丑世七) { }
+	internal override void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七, object 七上业丄丙七三丏下 = null, 业丁丕丐丟丘万万丏 万七丆丛丅世且万不 = 0) { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丅东下七世丛丞万七 = 0) { }
+	private void 丙且三上丆丆丛丈丐(InappRememberedBonus 丛且丈丕丅上下世不) { }
 
-	internal virtual void 业与丙万丝上东世丌() { }
+	internal override void 丞丝三专专丐丁丗丁() { }
 
 }

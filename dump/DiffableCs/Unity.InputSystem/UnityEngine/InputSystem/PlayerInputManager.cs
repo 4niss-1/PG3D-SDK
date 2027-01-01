@@ -4,14 +4,14 @@ namespace UnityEngine.InputSystem;
 [HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/PlayerInputManager.html")]
 public class PlayerInputManager : MonoBehaviour
 {
-	internal class PlayerJoinedEvent : UnityEvent<PlayerInput>
+	public class PlayerJoinedEvent
 	{
 
 		public PlayerJoinedEvent() { }
 
 	}
 
-	internal class PlayerLeftEvent : UnityEvent<PlayerInput>
+	public class PlayerLeftEvent
 	{
 
 		public PlayerLeftEvent() { }
@@ -52,8 +52,8 @@ public class PlayerInputManager : MonoBehaviour
 	private bool m_UnpairedDeviceUsedDelegateHooked; //Field offset: 0x79
 	private Action<CallbackContext> m_JoinActionDelegate; //Field offset: 0x80
 	private Action<InputControl, InputEventPtr> m_UnpairedDeviceUsedDelegate; //Field offset: 0x88
-	private CallbackArray<Action`1<PlayerInput>> m_PlayerJoinedCallbacks; //Field offset: 0x90
-	private CallbackArray<Action`1<PlayerInput>> m_PlayerLeftCallbacks; //Field offset: 0xE0
+	private CallbackArray<Action<PlayerInput>> m_PlayerJoinedCallbacks; //Field offset: 0x90
+	private CallbackArray<Action<PlayerInput>> m_PlayerLeftCallbacks; //Field offset: 0xE0
 
 	public event Action<PlayerInput> onPlayerJoined
 	{
@@ -72,7 +72,7 @@ public class PlayerInputManager : MonoBehaviour
 		 get { } //Length: 4
 	}
 
-	public private static PlayerInputManager instance
+	public static PlayerInputManager instance
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -107,9 +107,9 @@ public class PlayerInputManager : MonoBehaviour
 		 get { } //Length: 4
 	}
 
-	internal static String[] messages
+	internal static string[] messages
 	{
-		internal get { } //Length: 155
+		 get { } //Length: 155
 	}
 
 	public PlayerNotifications notificationBehavior
@@ -177,7 +177,7 @@ public class PlayerInputManager : MonoBehaviour
 
 	public int get_maxPlayerCount() { }
 
-	internal static String[] get_messages() { }
+	internal static string[] get_messages() { }
 
 	public PlayerNotifications get_notificationBehavior() { }
 

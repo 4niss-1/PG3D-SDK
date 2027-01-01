@@ -10,14 +10,14 @@ internal class PurchasedProductInfo : IPurchasedProductInfo
 	[Nullable(2)]
 	private SubscriptionInfo <subscriptionInfo>k__BackingField; //Field offset: 0x18
 
-	public override string productId
+	public string productId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[Nullable(2)]
-	public private override SubscriptionInfo subscriptionInfo
+	public SubscriptionInfo subscriptionInfo
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -30,11 +30,11 @@ internal class PurchasedProductInfo : IPurchasedProductInfo
 	public PurchasedProductInfo(string productId, string receipt, ProductType productType, IAppleTransactionSubscriptionInfo subscriptionInfo) { }
 
 	[CompilerGenerated]
-	public override string get_productId() { }
+	public string get_productId() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override SubscriptionInfo get_subscriptionInfo() { }
+	public SubscriptionInfo get_subscriptionInfo() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]

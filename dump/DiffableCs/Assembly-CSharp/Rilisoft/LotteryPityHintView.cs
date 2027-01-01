@@ -9,6 +9,6 @@ internal sealed class LotteryPityHintView : LotteryPityViewBase
 
 	public LotteryPityHintView() { }
 
-	protected virtual void 与东世三与丞丒三东(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }
+	protected override void 与丟上丒丕丝世不丞(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 与丆与万下丗丝丌丒 下上丞丐专三丁三丕) { }
 
 }

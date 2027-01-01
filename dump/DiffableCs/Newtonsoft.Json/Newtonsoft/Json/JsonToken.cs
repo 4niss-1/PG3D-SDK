@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-public enum JsonToken : int
+public enum JsonToken
 {
 	None = 0,
 	StartObject = 1,

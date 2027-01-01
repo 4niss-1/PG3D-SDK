@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Metadata/PreloadAssetTableMetadata.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Localization.Metadata"sv, "class"sv, "PreloadAssetTableMetadata"sv, "public class PreloadAssetTableMetadata : IMetadata"sv, "[Metadata(AllowedTypes = 10, MenuItem = \"Preload Assets\")]"sv, 4, -1},
-    {"UnityEngine.Localization.Metadata.PreloadAssetTableMetadata"sv, "enum"sv, "PreloadBehaviour"sv, "internal enum PreloadBehaviour : int"sv, ""sv, 6, -1},
+    {"UnityEngine.Localization.Metadata.PreloadAssetTableMetadata"sv, "enum"sv, "PreloadBehaviour"sv, "public enum PreloadBehaviour"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Metadata.PreloadAssetTableMetadata.PreloadBehaviour"sv, "enum_value"sv, "NoPreload"sv, "NoPreload = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.Localization.Metadata.PreloadAssetTableMetadata.PreloadBehaviour"sv, "enum_value"sv, "PreloadAll"sv, "PreloadAll = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.Localization.Metadata.PreloadAssetTableMetadata"sv, "field"sv, "m_PreloadBehaviour"sv, "private PreloadBehaviour m_PreloadBehaviour; //Field offset: 0x10"sv, "[SerializeField]"sv, 13, 16},

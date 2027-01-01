@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.UIElements.Layout.LayoutCacheData"sv, "field"sv, "CachedLayout"sv, "public LayoutCachedMeasurement CachedLayout; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.UIElements.Layout.LayoutCacheData"sv, "method"sv, "LayoutCacheData"sv, "private static LayoutCacheData() { }"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.Layout.LayoutCacheData"sv, "method"sv, "ClearCachedMeasurements"sv, "public void ClearCachedMeasurements() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.Layout.LayoutCacheData"sv, "method"sv, "ClearCachedMeasurements"sv, "private static void ClearCachedMeasurements(Void* LayoutCacheData) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.Layout.LayoutCacheData"sv, "method"sv, "ClearCachedMeasurements"sv, "private static void ClearCachedMeasurements(void* LayoutCacheData) { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.Layout.LayoutCacheData"sv, "method"sv, "MeasurementCacheCount"sv, "public int MeasurementCacheCount() { }"sv, "[IsReadOnly]"sv, 16, -1},
-    {"UnityEngine.UIElements.Layout.LayoutCacheData"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[IsReadOnly]"sv, 19, -1},
+    {"UnityEngine.UIElements.Layout.LayoutCacheData"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[IsReadOnly]"sv, 19, -1},
 }};
 }

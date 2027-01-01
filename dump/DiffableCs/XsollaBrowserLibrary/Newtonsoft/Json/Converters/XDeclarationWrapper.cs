@@ -10,25 +10,25 @@ internal class XDeclarationWrapper : XObjectWrapper, IXmlDeclaration, IXmlNode
 	internal XDeclaration Declaration
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override string Encoding
+	public string Encoding
 	{
 		 get { } //Length: 27
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public override string Standalone
+	public string Standalone
 	{
 		 get { } //Length: 27
 	}
 
-	public override string Version
+	public string Version
 	{
 		 get { } //Length: 27
 	}
@@ -38,12 +38,12 @@ internal class XDeclarationWrapper : XObjectWrapper, IXmlDeclaration, IXmlNode
 	[CompilerGenerated]
 	internal XDeclaration get_Declaration() { }
 
-	public override string get_Encoding() { }
+	public string get_Encoding() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public override string get_Standalone() { }
+	public string get_Standalone() { }
 
-	public override string get_Version() { }
+	public string get_Version() { }
 
 }

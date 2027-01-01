@@ -2,8 +2,8 @@
 
 public class TestControlSpeedrun : MonoBehaviour
 {
-	private SettingsToggleButtons 上丙与丟丑丈丄丞万; //Field offset: 0x20
-	private bool 万专丄丙三丒一丌丑; //Field offset: 0x28
+	private SettingsToggleButtons 丘一丑业丝下丂世丕; //Field offset: 0x20
+	private bool 丞上丅丛丌丒丏丅丘; //Field offset: 0x28
 
 	public TestControlSpeedrun() { }
 

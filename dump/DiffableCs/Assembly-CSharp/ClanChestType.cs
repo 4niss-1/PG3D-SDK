@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum ClanChestType : int
+public enum ClanChestType
 {
 	None = 0,
 	Retention = 100,

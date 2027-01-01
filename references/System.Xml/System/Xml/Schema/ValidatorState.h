@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c442882e0f285b019445 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/ValidatorState.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"System.Xml.Schema"sv, "enum"sv, "ValidatorState"sv, "internal enum ValidatorState : int"sv, ""sv, 3, -1},
+    {"System.Xml.Schema"sv, "enum"sv, "ValidatorState"sv, "internal enum ValidatorState"sv, ""sv, 3, -1},
     {"System.Xml.Schema.ValidatorState"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Xml.Schema.ValidatorState"sv, "enum_value"sv, "Start"sv, "Start = 1,"sv, ""sv, 6, -1},
     {"System.Xml.Schema.ValidatorState"sv, "enum_value"sv, "TopLevelAttribute"sv, "TopLevelAttribute = 2,"sv, ""sv, 7, -1},

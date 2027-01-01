@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_8e592bacbc8cf4c2faa1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Futures/FutureCallback`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.Futures"sv, "class"sv, "FutureCallback"sv, "public sealed class FutureCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.Futures.FutureCallback"sv, "method"sv, "FutureCallback`1"sv, "public FutureCallback`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.Futures.FutureCallback"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(IFuture<T> future, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.Futures.FutureCallback"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.Futures.FutureCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(IFuture<T> future) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.Futures"sv, "property"sv, "FutureCallback`1"sv, "public delegate FutureCallback`1"sv, ""sv, 3, -1},
+    {"BestHTTP.Futures.FutureCallback`1"sv, "method"sv, "FutureCallback`1"sv, "public FutureCallback`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.Futures.FutureCallback`1"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(IFuture<T> future, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.Futures.FutureCallback`1"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.Futures.FutureCallback`1"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(IFuture<T> future) { }"sv, ""sv, 12, -1},
 }};
 }

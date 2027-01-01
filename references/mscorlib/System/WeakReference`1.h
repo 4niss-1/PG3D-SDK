@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_5cfd02784dd60b68e00d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/WeakReference`1.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System"sv, "class"sv, "WeakReference"sv, "public sealed class WeakReference : ISerializable"sv, ""sv, 3, -1},
-    {"System.WeakReference"sv, "field"sv, "handle"sv, "private GCHandle handle; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.WeakReference"sv, "field"sv, "trackResurrection"sv, "private bool trackResurrection; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"System.WeakReference"sv, "method"sv, "WeakReference`1"sv, "public WeakReference`1(T target) { }"sv, ""sv, 8, -1},
-    {"System.WeakReference"sv, "method"sv, "WeakReference`1"sv, "public WeakReference`1(T target, bool trackResurrection) { }"sv, ""sv, 10, -1},
-    {"System.WeakReference"sv, "method"sv, "WeakReference`1"sv, "private WeakReference`1(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 12, -1},
-    {"System.WeakReference"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 14, -1},
-    {"System.WeakReference"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 16, -1},
-    {"System.WeakReference"sv, "method"sv, "SetTarget"sv, "public void SetTarget(T target) { }"sv, ""sv, 18, -1},
-    {"System.WeakReference"sv, "method"sv, "TryGetTarget"sv, "public bool TryGetTarget(out T target) { }"sv, ""sv, 20, -1},
+    {"System"sv, "class"sv, "WeakReference`1"sv, "public sealed class WeakReference`1 : ISerializable"sv, ""sv, 3, -1},
+    {"System.WeakReference`1"sv, "field"sv, "handle"sv, "private GCHandle handle; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.WeakReference`1"sv, "field"sv, "trackResurrection"sv, "private bool trackResurrection; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.WeakReference`1"sv, "method"sv, "WeakReference`1"sv, "public WeakReference`1(T target) { }"sv, ""sv, 8, -1},
+    {"System.WeakReference`1"sv, "method"sv, "WeakReference`1"sv, "public WeakReference`1(T target, bool trackResurrection) { }"sv, ""sv, 10, -1},
+    {"System.WeakReference`1"sv, "method"sv, "WeakReference`1"sv, "private WeakReference`1(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 12, -1},
+    {"System.WeakReference`1"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 14, -1},
+    {"System.WeakReference`1"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 16, -1},
+    {"System.WeakReference`1"sv, "method"sv, "SetTarget"sv, "public void SetTarget(T target) { }"sv, ""sv, 18, -1},
+    {"System.WeakReference`1"sv, "method"sv, "TryGetTarget"sv, "public bool TryGetTarget(out T target) { }"sv, ""sv, 20, -1},
 }};
 }

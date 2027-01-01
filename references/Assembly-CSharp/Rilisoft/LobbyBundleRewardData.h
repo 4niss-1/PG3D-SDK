@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyBundle
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyBundleRewardData"sv, "public class LobbyBundleRewardData"sv, ""sv, 3, -1},
     {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "BundleId"sv, "public string BundleId; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
-    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "CoinsRewardBase"sv, "internal 丅丂丈丄丆丟专丟万 CoinsRewardBase; //Field offset: 0x18"sv, ""sv, 7, 24},
-    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "GemsRewardBase"sv, "internal 丅丂丈丄丆丟专丟万 GemsRewardBase; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "ItemsIds"sv, "public List<String> ItemsIds; //Field offset: 0x28"sv, "[SerializeField]"sv, 10, 40},
-    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "Real"sv, "internal 丘东丏不丟七丌一一 Real; //Field offset: 0x30"sv, ""sv, 11, 48},
-    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "WeaponPrefabNames"sv, "public List<String> WeaponPrefabNames; //Field offset: 0x38"sv, "[SerializeField]"sv, 13, 56},
+    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "CoinsRewardBase"sv, "internal 丝且世丝丐业丏丂丟 CoinsRewardBase; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "GemsRewardBase"sv, "internal 丝且世丝丐业丏丂丟 GemsRewardBase; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "ItemsIds"sv, "public List<string> ItemsIds; //Field offset: 0x28"sv, "[SerializeField]"sv, 10, 40},
+    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "Real"sv, "internal 丕万丑丗丏丟万东丟 Real; //Field offset: 0x30"sv, ""sv, 11, 48},
+    {"Rilisoft.LobbyBundleRewardData"sv, "field"sv, "WeaponPrefabNames"sv, "public List<string> WeaponPrefabNames; //Field offset: 0x38"sv, "[SerializeField]"sv, 13, 56},
     {"Rilisoft.LobbyBundleRewardData"sv, "method"sv, "LobbyBundleRewardData"sv, "public LobbyBundleRewardData() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -11,6 +11,6 @@ public struct jvalue
 	public long j; //Field offset: 0x0
 	public float f; //Field offset: 0x0
 	public double d; //Field offset: 0x0
-	public IntPtr l; //Field offset: 0x0
+	public nint l; //Field offset: 0x0
 
 }

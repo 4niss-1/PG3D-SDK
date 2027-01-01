@@ -18,12 +18,12 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Firebase.Crashlytics.Impl"sv, "field"sv, "SetCrashlyticsCollectionEnabledString"sv, "private static readonly string SetCrashlyticsCollectionEnabledString; //Field offset: 0x30"sv, ""sv, 11, 48},
     {"Firebase.Crashlytics.Impl"sv, "method"sv, "Impl"sv, "private static Impl() { }"sv, ""sv, 13, -1},
     {"Firebase.Crashlytics.Impl"sv, "method"sv, "Impl"sv, "public Impl() { }"sv, ""sv, 15, -1},
-    {"Firebase.Crashlytics.Impl"sv, "method"sv, "IsSDKInitialized"sv, "public override bool IsSDKInitialized() { }"sv, ""sv, 17, -1},
-    {"Firebase.Crashlytics.Impl"sv, "method"sv, "Log"sv, "public override void Log(string message) { }"sv, ""sv, 19, -1},
-    {"Firebase.Crashlytics.Impl"sv, "method"sv, "LogException"sv, "public override void LogException(Exception exception) { }"sv, ""sv, 21, -1},
-    {"Firebase.Crashlytics.Impl"sv, "method"sv, "LogExceptionAsFatal"sv, "public override void LogExceptionAsFatal(Exception exception) { }"sv, ""sv, 23, -1},
+    {"Firebase.Crashlytics.Impl"sv, "method"sv, "IsSDKInitialized"sv, "public virtual bool IsSDKInitialized() { }"sv, ""sv, 17, -1},
+    {"Firebase.Crashlytics.Impl"sv, "method"sv, "Log"sv, "public virtual void Log(string message) { }"sv, ""sv, 19, -1},
+    {"Firebase.Crashlytics.Impl"sv, "method"sv, "LogException"sv, "public virtual void LogException(Exception exception) { }"sv, ""sv, 21, -1},
+    {"Firebase.Crashlytics.Impl"sv, "method"sv, "LogExceptionAsFatal"sv, "public virtual void LogExceptionAsFatal(Exception exception) { }"sv, ""sv, 23, -1},
     {"Firebase.Crashlytics.Impl"sv, "method"sv, "Make"sv, "public static Impl Make() { }"sv, ""sv, 25, -1},
-    {"Firebase.Crashlytics.Impl"sv, "method"sv, "SetCustomKey"sv, "public override void SetCustomKey(string key, string value) { }"sv, ""sv, 27, -1},
-    {"Firebase.Crashlytics.Impl"sv, "method"sv, "SetUserId"sv, "public override void SetUserId(string identifier) { }"sv, ""sv, 29, -1},
+    {"Firebase.Crashlytics.Impl"sv, "method"sv, "SetCustomKey"sv, "public virtual void SetCustomKey(string key, string value) { }"sv, ""sv, 27, -1},
+    {"Firebase.Crashlytics.Impl"sv, "method"sv, "SetUserId"sv, "public virtual void SetUserId(string identifier) { }"sv, ""sv, 29, -1},
 }};
 }

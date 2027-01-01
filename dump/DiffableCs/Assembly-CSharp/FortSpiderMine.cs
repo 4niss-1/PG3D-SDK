@@ -2,50 +2,50 @@
 
 internal class FortSpiderMine : FortTrap
 {
-	private enum 世丕丝七丝丈专丄专 : int
+	private enum 丗丁丈丘且丆三上七
 	{
 		None = 0,
 		Walk = 1,
 	}
 
-	private Transform 丈丂世丙丕丆七业业; //Field offset: 0xF8
-	private NavMeshAgent 一丅三且丏丝丞丈丌; //Field offset: 0x100
-	private float 丙丂丑丙丏丄三丄丅; //Field offset: 0x108
-	private float 七丅万不三丆与丆丁; //Field offset: 0x10C
-	private Animation 丝上上丑丝丏业丆与; //Field offset: 0x110
-	private 世丕丝七丝丈专丄专 丛且丙丂丈不丐丄业; //Field offset: 0x118
+	private Transform 七丁世丐丐三一丝丗; //Field offset: 0xF8
+	private NavMeshAgent 业业与丘不且丂丏丑; //Field offset: 0x100
+	private float 一丘丅丒上丕丅专丁; //Field offset: 0x108
+	private float 丙丐业上七丙专丘上; //Field offset: 0x10C
+	private Animation 万丅丙一下丁丌丑丆; //Field offset: 0x110
+	private 丗丁丈丘且丆三上七 与丝丝不丅世丏三三; //Field offset: 0x118
 
-	public float 丌丁丗丁与丂下万丒
+	public float 丏丛业东丂丏丑一丁
 	{
 		 get { } //Length: 132
 	}
 
 	public FortSpiderMine() { }
 
-	public virtual void Activate() { }
+	public override void Activate() { }
 
 	private void Awake() { }
 
-	public virtual void Deactivate() { }
+	public override void Deactivate() { }
 
-	public virtual void DetectedTarget() { }
+	public override void DetectedTarget() { }
 
-	public virtual void DetectTargets() { }
+	public override void DetectTargets() { }
 
 	public float get_damageRadius() { }
 
 	private void SetTarget() { }
 
-	public virtual void StartDeactivate() { }
+	public override void StartDeactivate() { }
 
-	private void 丂丆且丅丙丕丆下丙() { }
+	private void 丂丆丕丝丘丈丘丁丘(Vector3 丟丑与三一东丘丏与) { }
 
-	private void 丂丛东业上万上丌三() { }
+	private void 七下丂三丒丌丑丄丕() { }
 
-	private void 三东丌丗不下上上丞(Vector3 丕丛一不丈三业业业) { }
+	private void 丗丛丟丆丄丄下丄下() { }
 
-	private void 丙丂世丕丄丗东丅丝() { }
+	private void 世丏丂丟下丕东丝且() { }
 
-	private void 丝丅丆丆丁丅丈丞丙() { }
+	private void 东七丆丕丏万丙丞丌() { }
 
 }

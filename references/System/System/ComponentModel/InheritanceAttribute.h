@@ -19,10 +19,10 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "InheritanceAttribute"sv, "private static InheritanceAttribute() { }"sv, ""sv, 19, -1},
     {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "InheritanceAttribute"sv, "public InheritanceAttribute() { }"sv, ""sv, 21, -1},
     {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "InheritanceAttribute"sv, "public InheritanceAttribute(InheritanceLevel inheritanceLevel) { }"sv, ""sv, 23, -1},
-    {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, ""sv, 25, -1},
+    {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, ""sv, 25, -1},
     {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "get_InheritanceLevel"sv, "public InheritanceLevel get_InheritanceLevel() { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 30, -1},
-    {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 32, -1},
-    {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 34, -1},
+    {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 30, -1},
+    {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 32, -1},
+    {"System.ComponentModel.InheritanceAttribute"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 34, -1},
 }};
 }

@@ -46,7 +46,7 @@ inline constexpr std::array<Declaration, 44> declarations{{
     {"Xsolla.Inventory.XsollaInventory.<>c__DisplayClass5_0"sv, "method"sv, "<GetTimeLimitedItems>b__0"sv, "internal void <GetTimeLimitedItems>b__0(Error error) { }"sv, ""sv, 67, -1},
     {"Xsolla.Inventory.XsollaInventory.<>c__DisplayClass5_0"sv, "method"sv, "<GetTimeLimitedItems>b__1"sv, "internal void <GetTimeLimitedItems>b__1() { }"sv, ""sv, 69, -1},
     {"Xsolla.Inventory.XsollaInventory"sv, "property"sv, "BaseUrl"sv, "private static string BaseUrl"sv, ""sv, 74, -1},
-    {"Xsolla.Inventory.XsollaInventory.BaseUrl"sv, "accessor"sv, "get"sv, "private get { } //Length: 72"sv, ""sv, 76, -1},
+    {"Xsolla.Inventory.XsollaInventory.BaseUrl"sv, "accessor"sv, "get"sv, "get { } //Length: 72"sv, ""sv, 76, -1},
     {"Xsolla.Inventory.XsollaInventory"sv, "method"sv, "ConsumeInventoryItem"sv, "public static void ConsumeInventoryItem(ConsumeItem item, Action onSuccess, Action<Error> onError, string platform = null) { }"sv, ""sv, 79, -1},
     {"Xsolla.Inventory.XsollaInventory"sv, "method"sv, "get_BaseUrl"sv, "private static string get_BaseUrl() { }"sv, ""sv, 81, -1},
     {"Xsolla.Inventory.XsollaInventory"sv, "method"sv, "GetInventoryItems"sv, "public static void GetInventoryItems(Action<InventoryItems> onSuccess, Action<Error> onError, int limit = 50, int offset = 0, string locale = null, string platform = null) { }"sv, ""sv, 83, -1},

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing.Utils"sv, "class"sv, "GoogleProductDetailsReader"sv, "internal class GoogleProductDetailsReader : IGoogleProductDetailsReader"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Utils.GoogleProductDetailsReader"sv, "method"sv, "GoogleProductDetailsReader"sv, "internal GoogleProductDetailsReader() { }"sv, "[Preserve]"sv, 7, -1},
-    {"UnityEngine.Purchasing.Utils.GoogleProductDetailsReader"sv, "method"sv, "GetProductId"sv, "public override string GetProductId(AndroidJavaObject productDetails) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.Utils.GoogleProductDetailsReader"sv, "method"sv, "GetProductId"sv, "public string GetProductId(AndroidJavaObject productDetails) { }"sv, ""sv, 9, -1},
 }};
 }

@@ -5,19 +5,19 @@ namespace Sentry;
 public class ByteAttachmentContent : IAttachmentContent
 {
 	[CompilerGenerated]
-	private readonly Byte[] <Bytes>k__BackingField; //Field offset: 0x10
+	private readonly byte[] <Bytes>k__BackingField; //Field offset: 0x10
 
-	internal Byte[] Bytes
+	internal byte[] Bytes
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public ByteAttachmentContent(Byte[] bytes) { }
+	public ByteAttachmentContent(byte[] bytes) { }
 
 	[CompilerGenerated]
-	internal Byte[] get_Bytes() { }
+	internal byte[] get_Bytes() { }
 
-	public override Stream GetStream() { }
+	public Stream GetStream() { }
 
 }

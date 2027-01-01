@@ -4,10 +4,10 @@ namespace Unity.Collections;
 public static class CollectionHelper
 {
 	[BurstCompile]
-	internal struct DummyJob : IJob
+	public struct DummyJob : IJob
 	{
 
-		public override void Execute() { }
+		public void Execute() { }
 
 	}
 

@@ -8,9 +8,9 @@ namespace System.Diagnostics.CodeAnalysis;
 internal sealed class MemberNotNullAttribute : Attribute
 {
 	[CompilerGenerated]
-	private readonly String[] <Members>k__BackingField; //Field offset: 0x10
+	private readonly string[] <Members>k__BackingField; //Field offset: 0x10
 
-	public String[] Members
+	public string[] Members
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,9 +18,9 @@ internal sealed class MemberNotNullAttribute : Attribute
 
 	public MemberNotNullAttribute(string member) { }
 
-	public MemberNotNullAttribute(String[] members) { }
+	public MemberNotNullAttribute(string[] members) { }
 
 	[CompilerGenerated]
-	public String[] get_Members() { }
+	public string[] get_Members() { }
 
 }

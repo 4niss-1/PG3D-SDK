@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Asn1.TeleTrust;
 
 public class TeleTrusTNamedCurves
 {
-	public class BrainpoolP160r1Holder : X9ECParametersHolder
+	internal class BrainpoolP160r1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -10,11 +10,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP160r1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP160t1Holder : X9ECParametersHolder
+	internal class BrainpoolP160t1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -22,11 +22,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP160t1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP192r1Holder : X9ECParametersHolder
+	internal class BrainpoolP192r1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -34,11 +34,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP192r1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP192t1Holder : X9ECParametersHolder
+	internal class BrainpoolP192t1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -46,11 +46,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP192t1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP224r1Holder : X9ECParametersHolder
+	internal class BrainpoolP224r1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -58,11 +58,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP224r1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP224t1Holder : X9ECParametersHolder
+	internal class BrainpoolP224t1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -70,11 +70,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP224t1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP256r1Holder : X9ECParametersHolder
+	internal class BrainpoolP256r1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -82,11 +82,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP256r1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP256t1Holder : X9ECParametersHolder
+	internal class BrainpoolP256t1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -94,11 +94,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP256t1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP320r1Holder : X9ECParametersHolder
+	internal class BrainpoolP320r1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -106,11 +106,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP320r1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP320t1Holder : X9ECParametersHolder
+	internal class BrainpoolP320t1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -118,11 +118,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP320t1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP384r1Holder : X9ECParametersHolder
+	internal class BrainpoolP384r1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -130,11 +130,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP384r1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP384t1Holder : X9ECParametersHolder
+	internal class BrainpoolP384t1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -142,11 +142,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP384t1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP512r1Holder : X9ECParametersHolder
+	internal class BrainpoolP512r1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -154,11 +154,11 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP512r1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class BrainpoolP512t1Holder : X9ECParametersHolder
+	internal class BrainpoolP512t1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -166,7 +166,7 @@ public class TeleTrusTNamedCurves
 
 		private BrainpoolP512t1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 

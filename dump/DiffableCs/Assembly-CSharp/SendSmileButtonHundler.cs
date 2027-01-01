@@ -2,7 +2,7 @@
 
 public class SendSmileButtonHundler : MonoBehaviour
 {
-	private string 丅丘东丝丐且业丄丕; //Field offset: 0x20
+	private string 上丟专丝丑一东丂与; //Field offset: 0x20
 	public SmilesPanelUi smilesPanelUi; //Field offset: 0x28
 
 	public SendSmileButtonHundler() { }

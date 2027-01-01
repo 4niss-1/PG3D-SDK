@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/System/Text/RegularExpression
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Text.RegularExpressions"sv, "class"sv, "RegexRunnerFactory"sv, "public abstract class RegexRunnerFactory"sv, ""sv, 3, -1},
     {"System.Text.RegularExpressions.RegexRunnerFactory"sv, "method"sv, "RegexRunnerFactory"sv, "protected RegexRunnerFactory() { }"sv, ""sv, 6, -1},
-    {"System.Text.RegularExpressions.RegexRunnerFactory"sv, "method"sv, "CreateInstance"sv, "protected private abstract RegexRunner CreateInstance() { }"sv, ""sv, 8, -1},
+    {"System.Text.RegularExpressions.RegexRunnerFactory"sv, "method"sv, "CreateInstance"sv, "protected internal abstract RegexRunner CreateInstance() { }"sv, ""sv, 8, -1},
 }};
 }

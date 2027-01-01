@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 [Flags]
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal enum PseudoStates : int
+internal enum PseudoStates
 {
 	None = 0,
 	Active = 1,

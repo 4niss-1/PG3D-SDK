@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_38d3bf63d88b3d56bde7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/DictionaryEntryFormatter`3.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "DictionaryEntryFormatter"sv, "internal class DictionaryEntryFormatter : Formatter<TTypeResolver, DictionaryEntry`3<TTypeResolver, TKey, TValue>>"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
-    {"ZeroFormatter.Formatters.DictionaryEntryFormatter"sv, "method"sv, "DictionaryEntryFormatter`3"sv, "public DictionaryEntryFormatter`3() { }"sv, "[Preserve]"sv, 8, -1},
-    {"ZeroFormatter.Formatters.DictionaryEntryFormatter"sv, "method"sv, "Deserialize"sv, "public virtual DictionaryEntry<TTypeResolver, TKey, TValue> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Formatters.DictionaryEntryFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 12, -1},
-    {"ZeroFormatter.Formatters.DictionaryEntryFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, DictionaryEntry<TTypeResolver, TKey, TValue> value) { }"sv, ""sv, 14, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "DictionaryEntryFormatter`3"sv, "internal class DictionaryEntryFormatter`3"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
+    {"ZeroFormatter.Formatters.DictionaryEntryFormatter`3"sv, "method"sv, "DictionaryEntryFormatter`3"sv, "public DictionaryEntryFormatter`3() { }"sv, "[Preserve]"sv, 8, -1},
+    {"ZeroFormatter.Formatters.DictionaryEntryFormatter`3"sv, "method"sv, "Deserialize"sv, "public override DictionaryEntry<TTypeResolver, TKey, TValue> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Formatters.DictionaryEntryFormatter`3"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Formatters.DictionaryEntryFormatter`3"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, DictionaryEntry<TTypeResolver, TKey, TValue> value) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace AppsFlyerSDK;
 
-public enum AppsFlyerAutoLogPurchaseRevenueOptions : int
+public enum AppsFlyerAutoLogPurchaseRevenueOptions
 {
 	AppsFlyerAutoLogPurchaseRevenueOptionsDisabled = 0,
 	AppsFlyerAutoLogPurchaseRevenueOptionsAutoRenewableSubscriptions = 1,

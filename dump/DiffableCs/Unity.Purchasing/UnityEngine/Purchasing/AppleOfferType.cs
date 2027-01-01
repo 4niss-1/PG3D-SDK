@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-internal enum AppleOfferType : int
+internal enum AppleOfferType
 {
 	Introductory = 1,
 	Promotional = 2,

@@ -1,11 +1,11 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class LensDistortionRenderer : PostProcessEffectRenderer<LensDistortion>
+internal sealed class LensDistortionRenderer
 {
 
 	public LensDistortionRenderer() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 }

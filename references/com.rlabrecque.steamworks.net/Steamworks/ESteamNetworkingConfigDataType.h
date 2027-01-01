@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d774c2431c9806452c6e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamNetworkingConfigDataType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamNetworkingConfigDataType"sv, "public enum ESteamNetworkingConfigDataType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamNetworkingConfigDataType"sv, "public enum ESteamNetworkingConfigDataType"sv, ""sv, 3, -1},
     {"Steamworks.ESteamNetworkingConfigDataType"sv, "enum_value"sv, "k_ESteamNetworkingConfig_Int32"sv, "k_ESteamNetworkingConfig_Int32 = 1,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamNetworkingConfigDataType"sv, "enum_value"sv, "k_ESteamNetworkingConfig_Int64"sv, "k_ESteamNetworkingConfig_Int64 = 2,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamNetworkingConfigDataType"sv, "enum_value"sv, "k_ESteamNetworkingConfig_Float"sv, "k_ESteamNetworkingConfig_Float = 3,"sv, ""sv, 7, -1},

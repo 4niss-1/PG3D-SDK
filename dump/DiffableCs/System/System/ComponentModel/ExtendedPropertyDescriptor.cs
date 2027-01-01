@@ -5,22 +5,22 @@ internal sealed class ExtendedPropertyDescriptor : PropertyDescriptor
 	private readonly ReflectPropertyDescriptor _extenderInfo; //Field offset: 0x88
 	private readonly IExtenderProvider _provider; //Field offset: 0x90
 
-	public virtual Type ComponentType
+	public override Type ComponentType
 	{
 		 get { } //Length: 45
 	}
 
-	public virtual string DisplayName
+	public override string DisplayName
 	{
 		 get { } //Length: 376
 	}
 
-	public virtual bool IsReadOnly
+	public override bool IsReadOnly
 	{
 		 get { } //Length: 231
 	}
 
-	public virtual Type PropertyType
+	public override Type PropertyType
 	{
 		 get { } //Length: 43
 	}
@@ -29,22 +29,22 @@ internal sealed class ExtendedPropertyDescriptor : PropertyDescriptor
 
 	public ExtendedPropertyDescriptor(PropertyDescriptor extender, Attribute[] attributes) { }
 
-	public virtual bool CanResetValue(object comp) { }
+	public override bool CanResetValue(object comp) { }
 
-	public virtual Type get_ComponentType() { }
+	public override Type get_ComponentType() { }
 
-	public virtual string get_DisplayName() { }
+	public override string get_DisplayName() { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	public virtual Type get_PropertyType() { }
+	public override Type get_PropertyType() { }
 
-	public virtual object GetValue(object comp) { }
+	public override object GetValue(object comp) { }
 
-	public virtual void ResetValue(object comp) { }
+	public override void ResetValue(object comp) { }
 
-	public virtual void SetValue(object component, object value) { }
+	public override void SetValue(object component, object value) { }
 
-	public virtual bool ShouldSerializeValue(object comp) { }
+	public override bool ShouldSerializeValue(object comp) { }
 
 }

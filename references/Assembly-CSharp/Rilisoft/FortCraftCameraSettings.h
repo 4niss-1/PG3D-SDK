@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "_toggleCommon"sv, "private UIToggle _toggleCommon; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "_toggleHight"sv, "private UIToggle _toggleHight; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "_toggleLow"sv, "private UIToggle _toggleLow; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "丝丏且东丘七丙丑丑"sv, "private 下丘丒业与丘丕丏东 丝丏且东丘七丙丑丑; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"Rilisoft.FortCraftCameraSettings"sv, "field"sv, "丂丐丐丕专丈丗一万"sv, "private 丗丕丏丞不丗丗与一 丂丐丐丕专丈丗一万; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "FortCraftCameraSettings"sv, "public FortCraftCameraSettings() { }"sv, ""sv, 13, -1},
     {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丄丈上丌丘丒丟丈丐"sv, "private void 丄丈上丌丘丒丟丈丐() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丅东丅三丈丘与丆一"sv, "private void 丅东丅三丈丘与丆一() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丑丅万丌丑丈丟万七"sv, "private void 丑丅万丌丑丈丟万七() { }"sv, ""sv, 23, -1},
-    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丛东万且世且丒丂丏"sv, "private void 丛东万且世且丒丂丏(下丘丒业与丘丕丏东 一丁上丗不一丂不与) { }"sv, ""sv, 25, -1},
+    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丈丈丈丅丈丂下丟丛"sv, "private void 丈丈丈丅丈丂下丟丛(丗丕丏丞不丗丗与一 丆东一丆业三三七丒) { }"sv, ""sv, 19, -1},
+    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "不万丗丛与三丆七不"sv, "private void 不万丗丛与三丆七不() { }"sv, ""sv, 21, -1},
+    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "与丅丕丑丗丛世丙丌"sv, "private void 与丅丕丑丗丛世丙丌() { }"sv, ""sv, 23, -1},
+    {"Rilisoft.FortCraftCameraSettings"sv, "method"sv, "丙丏丝东丕丅丟专三"sv, "private void 丙丏丝东丕丅丟专三() { }"sv, ""sv, 25, -1},
 }};
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Timeline.AnimationPreviewUpdateCallback"sv, "field"sv, "m_Graph"sv, "private PlayableGraph m_Graph; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"UnityEngine.Timeline.AnimationPreviewUpdateCallback"sv, "field"sv, "m_PreviewComponents"sv, "private List<IAnimationWindowPreview> m_PreviewComponents; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"UnityEngine.Timeline.AnimationPreviewUpdateCallback"sv, "method"sv, "AnimationPreviewUpdateCallback"sv, "public AnimationPreviewUpdateCallback(AnimationPlayableOutput output) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Timeline.AnimationPreviewUpdateCallback"sv, "method"sv, "Evaluate"sv, "public override void Evaluate() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Timeline.AnimationPreviewUpdateCallback"sv, "method"sv, "Evaluate"sv, "public void Evaluate() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Timeline.AnimationPreviewUpdateCallback"sv, "method"sv, "FetchPreviewComponents"sv, "private void FetchPreviewComponents() { }"sv, ""sv, 13, -1},
 }};
 }

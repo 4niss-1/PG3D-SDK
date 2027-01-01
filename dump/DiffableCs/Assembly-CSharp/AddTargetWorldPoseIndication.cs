@@ -3,52 +3,52 @@
 internal class AddTargetWorldPoseIndication : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丁丑丒丘丞专专上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丕丒且丏下丆七丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public AddTargetWorldPoseIndication <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丄丁丑丒丘丞专专上(int <>1__state) { }
+		public 上丕丒且丏下丆七丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[SerializeField]
 	private float _offset; //Field offset: 0x20
-	private WorldPosIndicationItem_Distanced 一下丗业不丗不丅七; //Field offset: 0x28
+	private WorldPosIndicationItem_Distanced 下丞业不下万业丗且; //Field offset: 0x28
 
 	public AddTargetWorldPoseIndication() { }
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(丄丁丑丒丘丞专专上))]
+	[IteratorStateMachine(typeof(上丕丒且丏下丆七丁))]
 	private IEnumerator Start() { }
 
 }

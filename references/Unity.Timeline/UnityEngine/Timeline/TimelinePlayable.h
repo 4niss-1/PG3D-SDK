@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.Timeline.TimelinePlayable"sv, "struct"sv, "TrackCacheManager"sv, "private struct TrackCacheManager : IDisposable"sv, "[IsReadOnly]"sv, 6, -1},
     {"UnityEngine.Timeline.TimelinePlayable.TrackCacheManager"sv, "field"sv, "trackCache"sv, "public readonly HashSet<AnimationTrack> trackCache; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.Timeline.TimelinePlayable.TrackCacheManager"sv, "method"sv, "TrackCacheManager"sv, "public TrackCacheManager(HashSet<AnimationTrack> cache, IReadOnlyList<RuntimeElement> activeRuntimeElements) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Timeline.TimelinePlayable.TrackCacheManager"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Timeline.TimelinePlayable.TrackCacheManager"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Timeline.TimelinePlayable.TrackCacheManager"sv, "method"sv, "GetTrackAssetsFromRuntimeElements"sv, "private void GetTrackAssetsFromRuntimeElements(IReadOnlyList<RuntimeElement> activeRuntimeElements) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "k_CreateTimelineGraphMarker"sv, "private static readonly ProfilerMarker k_CreateTimelineGraphMarker; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "k_CreateTimelineTrackMarker"sv, "private static readonly ProfilerMarker k_CreateTimelineTrackMarker; //Field offset: 0x8"sv, ""sv, 19, 8},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "m_CurrentListOfActiveClips"sv, "private List<RuntimeElement> m_CurrentListOfActiveClips; //Field offset: 0x20"sv, ""sv, 26, 32},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "m_ActiveBit"sv, "private int m_ActiveBit; //Field offset: 0x28"sv, ""sv, 27, 40},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "m_PlayableCache"sv, "private Dictionary<TrackAsset, Playable> m_PlayableCache; //Field offset: 0x30"sv, ""sv, 28, 48},
-    {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "m_EvaluateCallbacks"sv, "private readonly Dictionary<AnimationTrack, List`1<ITimelineEvaluateCallback>> m_EvaluateCallbacks; //Field offset: 0x38"sv, ""sv, 29, 56},
+    {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "m_EvaluateCallbacks"sv, "private readonly Dictionary<AnimationTrack, List<ITimelineEvaluateCallback>> m_EvaluateCallbacks; //Field offset: 0x38"sv, ""sv, 29, 56},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "m_AlwaysEvaluateCallbacks"sv, "private readonly List<ITimelineEvaluateCallback> m_AlwaysEvaluateCallbacks; //Field offset: 0x40"sv, ""sv, 30, 64},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "m_ForceEvaluateNextEvaluate"sv, "private readonly HashSet<ITimelineEvaluateCallback> m_ForceEvaluateNextEvaluate; //Field offset: 0x48"sv, ""sv, 31, 72},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "field"sv, "m_InvokedThisFrame"sv, "private readonly HashSet<ITimelineEvaluateCallback> m_InvokedThisFrame; //Field offset: 0x50"sv, ""sv, 32, 80},
@@ -44,7 +44,7 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.Timeline.TimelinePlayable"sv, "method"sv, "Evaluate"sv, "private void Evaluate(Playable playable, FrameData frameData) { }"sv, ""sv, 57, -1},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "method"sv, "ForAOTCompilationOnly"sv, "private static void ForAOTCompilationOnly() { }"sv, ""sv, 59, -1},
     {"UnityEngine.Timeline.TimelinePlayable"sv, "method"sv, "InvokeOutputCallbacks"sv, "private void InvokeOutputCallbacks(IReadOnlyList<RuntimeElement> activeRuntimeElements) { }"sv, ""sv, 61, -1},
-    {"UnityEngine.Timeline.TimelinePlayable"sv, "method"sv, "PrepareFrame"sv, "public virtual void PrepareFrame(Playable playable, FrameData info) { }"sv, ""sv, 63, -1},
-    {"UnityEngine.Timeline.TimelinePlayable"sv, "method"sv, "TryGetCallbackList"sv, "private bool TryGetCallbackList(AnimationTrack track, out List<ITimelineEvaluateCallback>& list) { }"sv, ""sv, 65, -1},
+    {"UnityEngine.Timeline.TimelinePlayable"sv, "method"sv, "PrepareFrame"sv, "public override void PrepareFrame(Playable playable, FrameData info) { }"sv, ""sv, 63, -1},
+    {"UnityEngine.Timeline.TimelinePlayable"sv, "method"sv, "TryGetCallbackList"sv, "private bool TryGetCallbackList(AnimationTrack track, out List<ITimelineEvaluateCallback> list) { }"sv, ""sv, 65, -1},
 }};
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PatrolModifierContro
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "PatrolModifierController"sv, "internal abstract class PatrolModifierController : PGBehaviour"sv, ""sv, 3, -1},
     {"PatrolModifierController"sv, "method"sv, "PatrolModifierController"sv, "protected PatrolModifierController() { }"sv, ""sv, 6, -1},
-    {"PatrolModifierController"sv, "method"sv, "丂丕丏七丐丁丕下一"sv, "internal abstract void 丂丕丏七丐丁丕下一() { }"sv, ""sv, 8, -1},
-    {"PatrolModifierController"sv, "method"sv, "丈丄专丟丗业且不丘"sv, "internal abstract bool 丈丄专丟丗业且不丘() { }"sv, ""sv, 10, -1},
-    {"PatrolModifierController"sv, "method"sv, "丌丅世丗丆七丏东业"sv, "internal abstract Vector3 丌丅世丗丆七丏东业() { }"sv, ""sv, 12, -1},
-    {"PatrolModifierController"sv, "method"sv, "丘上东世丗丘丞丁且"sv, "internal abstract bool 丘上东世丗丘丞丁且(Vector3 丟丛丕业丆丈三丏丘) { }"sv, ""sv, 14, -1},
+    {"PatrolModifierController"sv, "method"sv, "丄一丁七东丘丄丐万"sv, "internal abstract bool 丄一丁七东丘丄丐万(Vector3 丐丒与七丗东丘丟丅) { }"sv, ""sv, 8, -1},
+    {"PatrolModifierController"sv, "method"sv, "丑与东丘东与丘丝丒"sv, "internal abstract bool 丑与东丘东与丘丝丒() { }"sv, ""sv, 10, -1},
+    {"PatrolModifierController"sv, "method"sv, "世且丙丝与丛丝不丗"sv, "internal abstract void 世且丙丝与丛丝不丗() { }"sv, ""sv, 12, -1},
+    {"PatrolModifierController"sv, "method"sv, "丘且丄东丅业丁丗上"sv, "internal abstract Vector3 丘且丄东丅业丁丗上() { }"sv, ""sv, 14, -1},
 }};
 }

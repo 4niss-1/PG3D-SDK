@@ -11,52 +11,52 @@ internal class BlockExpressionList : IList<Expression>, ICollection<Expression>,
 		public BlockExpressionList <>4__this; //Field offset: 0x20
 		private int <i>5__2; //Field offset: 0x28
 
-		private override Expression System.Collections.Generic.IEnumerator<System.Linq.Expressions.Expression>.Current
+		private Expression System.Collections.Generic.IEnumerator<System.Linq.Expressions.Expression>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <GetEnumerator>d__18(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override Expression System.Collections.Generic.IEnumerator<System.Linq.Expressions.Expression>.get_Current() { }
+		private Expression System.Collections.Generic.IEnumerator<System.Linq.Expressions.Expression>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	private readonly BlockExpression _block; //Field offset: 0x10
 	private readonly Expression _arg0; //Field offset: 0x18
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 42
 	}
 
 	[ExcludeFromCodeCoverage]
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 39
 	}
 
-	public override Expression Item
+	public Expression Item
 	{
 		 get { } //Length: 55
 		[ExcludeFromCodeCoverage]
@@ -66,38 +66,38 @@ internal class BlockExpressionList : IList<Expression>, ICollection<Expression>,
 	internal BlockExpressionList(BlockExpression provider, Expression arg0) { }
 
 	[ExcludeFromCodeCoverage]
-	public override void Add(Expression item) { }
+	public void Add(Expression item) { }
 
 	[ExcludeFromCodeCoverage]
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(Expression item) { }
+	public bool Contains(Expression item) { }
 
-	public override void CopyTo(Expression[] array, int index) { }
+	public void CopyTo(Expression[] array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override Expression get_Item(int index) { }
+	public Expression get_Item(int index) { }
 
 	[IteratorStateMachine(typeof(<GetEnumerator>d__18))]
-	public override IEnumerator<Expression> GetEnumerator() { }
+	public IEnumerator<Expression> GetEnumerator() { }
 
-	public override int IndexOf(Expression item) { }
-
-	[ExcludeFromCodeCoverage]
-	public override void Insert(int index, Expression item) { }
+	public int IndexOf(Expression item) { }
 
 	[ExcludeFromCodeCoverage]
-	public override bool Remove(Expression item) { }
+	public void Insert(int index, Expression item) { }
 
 	[ExcludeFromCodeCoverage]
-	public override void RemoveAt(int index) { }
+	public bool Remove(Expression item) { }
 
 	[ExcludeFromCodeCoverage]
-	public override void set_Item(int index, Expression value) { }
+	public void RemoveAt(int index) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	[ExcludeFromCodeCoverage]
+	public void set_Item(int index, Expression value) { }
+
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

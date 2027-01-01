@@ -6,6 +6,6 @@ internal sealed class OpAssignMethodConversionBinaryExpression : MethodBinaryExp
 
 	internal OpAssignMethodConversionBinaryExpression(ExpressionType nodeType, Expression left, Expression right, Type type, MethodInfo method, LambdaExpression conversion) { }
 
-	internal virtual LambdaExpression GetConversion() { }
+	internal override LambdaExpression GetConversion() { }
 
 }

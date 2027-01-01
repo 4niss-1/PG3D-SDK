@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fd52fc70c046a329fe89 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServices/UnmanagedType.cs"sv;
 inline constexpr std::array<Declaration, 39> declarations{{
-    {"System.Runtime.InteropServices"sv, "enum"sv, "UnmanagedType"sv, "public enum UnmanagedType : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Runtime.InteropServices"sv, "enum"sv, "UnmanagedType"sv, "public enum UnmanagedType"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Runtime.InteropServices.UnmanagedType"sv, "enum_value"sv, "Bool"sv, "Bool = 2,"sv, ""sv, 6, -1},
     {"System.Runtime.InteropServices.UnmanagedType"sv, "enum_value"sv, "I1"sv, "I1 = 3,"sv, ""sv, 7, -1},
     {"System.Runtime.InteropServices.UnmanagedType"sv, "enum_value"sv, "U1"sv, "U1 = 4,"sv, ""sv, 8, -1},

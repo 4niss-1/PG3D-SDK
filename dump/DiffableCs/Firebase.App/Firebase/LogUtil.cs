@@ -2,12 +2,12 @@ namespace Firebase;
 
 internal sealed class LogUtil : IDisposable
 {
-	public sealed class LogMessageDelegate : MulticastDelegate
+	internal delegate LogMessageDelegate
 	{
 
-		public LogMessageDelegate(object object, IntPtr method) { }
+		public LogMessageDelegate(object object, nint method) { }
 
-		public override void Invoke(LogLevel log_level, string message) { }
+		public virtual void Invoke(LogLevel log_level, string message) { }
 
 	}
 
@@ -24,11 +24,11 @@ internal sealed class LogUtil : IDisposable
 
 	internal static PlatformLogLevel ConvertLogLevel(LogLevel logLevel) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public static void InitializeLogging() { }
 

@@ -12,9 +12,9 @@ internal sealed class IEnumerableConverterFactory : JsonConverterFactory
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
 	public IEnumerableConverterFactory() { }
 
-	public virtual bool CanConvert(Type typeToConvert) { }
+	public override bool CanConvert(Type typeToConvert) { }
 
 	[UnconditionalSuppressMessage("ReflectionAnalysis", "IL2026:RequiresUnreferencedCode", Justification = "The ctor is marked RequiresUnreferencedCode.")]
-	public virtual JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }
+	public override JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }
 
 }

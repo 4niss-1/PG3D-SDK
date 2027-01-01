@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudStorage/StreamDownloadTask.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "StreamDownloadTask"sv, "public class StreamDownloadTask : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudStorage.StreamDownloadTask"sv, "class"sv, "StreamDownloadResult"sv, "internal class StreamDownloadResult : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.CloudStorage.StreamDownloadTask"sv, "class"sv, "StreamDownloadResult"sv, "public class StreamDownloadResult : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask.StreamDownloadResult"sv, "property"sv, "BytesTransferred"sv, "public long BytesTransferred"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask.StreamDownloadResult.BytesTransferred"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask.StreamDownloadResult"sv, "property"sv, "Stream"sv, "public InputStream Stream"sv, ""sv, 13, -1},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask.StreamDownloadResult"sv, "method"sv, "get_BytesTransferred"sv, "public long get_BytesTransferred() { }"sv, ""sv, 25, -1},
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask.StreamDownloadResult"sv, "method"sv, "get_Stream"sv, "public InputStream get_Stream() { }"sv, ""sv, 27, -1},
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask.StreamDownloadResult"sv, "method"sv, "get_TotalByteCount"sv, "public long get_TotalByteCount() { }"sv, ""sv, 29, -1},
-    {"HuaweiMobileServices.CloudStorage.StreamDownloadTask"sv, "class"sv, "StreamHandler"sv, "internal class StreamHandler : JavaObjectWrapper"sv, ""sv, 33, -1},
+    {"HuaweiMobileServices.CloudStorage.StreamDownloadTask"sv, "class"sv, "StreamHandler"sv, "public class StreamHandler : JavaObjectWrapper"sv, ""sv, 33, -1},
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask.StreamHandler"sv, "method"sv, "StreamHandler"sv, "public StreamHandler(AndroidJavaObject javaObject) { }"sv, ""sv, 36, -1},
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask.StreamHandler"sv, "method"sv, "ReadStream"sv, "public void ReadStream(StreamDownloadResult state, InputStream stream) { }"sv, ""sv, 38, -1},
     {"HuaweiMobileServices.CloudStorage.StreamDownloadTask"sv, "method"sv, "StreamDownloadTask"sv, "public StreamDownloadTask(AndroidJavaObject javaObject) { }"sv, ""sv, 43, -1},

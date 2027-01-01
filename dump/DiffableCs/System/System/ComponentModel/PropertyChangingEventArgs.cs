@@ -4,13 +4,13 @@ public class PropertyChangingEventArgs : EventArgs
 {
 	private readonly string _propertyName; //Field offset: 0x10
 
-	public override string PropertyName
+	public virtual string PropertyName
 	{
 		 get { } //Length: 5
 	}
 
 	public PropertyChangingEventArgs(string propertyName) { }
 
-	public override string get_PropertyName() { }
+	public virtual string get_PropertyName() { }
 
 }

@@ -6,69 +6,69 @@ internal sealed class FreeplayModeSpawnController : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<专丅不东丆专世丝万> <>9__7_0; //Field offset: 0x8
-		public static Func<专丅不东丆专世丝万, Int32> <>9__7_1; //Field offset: 0x10
+		public static Comparison<业丘丐丂下丑丛不三> <>9__7_0; //Field offset: 0x8
+		public static Func<业丘丐丂下丑丛不三, int> <>9__7_1; //Field offset: 0x10
 		public static Comparison<PlayerSpawnPoint> <>9__9_1; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 下不与丗且丌丟丁丙(PlayerSpawnPoint point1, PlayerSpawnPoint point2) { }
+		internal int 上丂丞世丈丞东一三(业丘丐丂下丑丛不三 x) { }
 
-		internal int 丒七丗丂不上丄丁专(专丅不东丆专世丝万 area, 专丅不东丆专世丝万 inArea) { }
+		internal int 东丌丕丝丕丟丌丐丁(PlayerSpawnPoint point1, PlayerSpawnPoint point2) { }
 
-		internal int 丙丗万丅丕业丄丁丝(专丅不东丆专世丝万 x) { }
+		internal int 丟七上丕丏丘业丟世(业丘丐丂下丑丛不三 area, 业丘丐丂下丑丛不三 inArea) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅业丈丞丁丗丗万丅
+	private sealed class 专丐三东与丘世下丏
 	{
 		public int areaNumber; //Field offset: 0x10
 		public PlayerSpawnPoint pointMaxPlayer; //Field offset: 0x18
 
-		public 丅业丈丞丁丗丗万丅() { }
+		public 专丐三东与丘世下丏() { }
 
-		internal bool 一东丛丛与上丐业世(PlayerSpawnPoint point) { }
+		internal int 丏东专丑上丙三丂上(PlayerSpawnPoint point1, PlayerSpawnPoint point2) { }
 
-		internal int 且一专丐丑万丝丁丅(PlayerSpawnPoint point1, PlayerSpawnPoint point2) { }
+		internal bool 丐丐丏不丟上丐一丒(PlayerSpawnPoint point) { }
 
 	}
 
-	private class 专丅不东丆专世丝万
+	private class 业丘丐丂下丑丛不三
 	{
-		internal int 丈丑丄七且丅丘丘丆; //Field offset: 0x10
-		internal int 三业丆且丘丝与业丟; //Field offset: 0x14
+		internal int 丅不丆丞丘丁业丏万; //Field offset: 0x10
+		internal int 与万东丐丟丑专万丒; //Field offset: 0x14
 
-		public 专丅不东丆专世丝万() { }
+		public 业丘丐丂下丑丛不三() { }
 
 	}
 
-	internal static FreeplayModeSpawnController 下专专丆丞下东丂万; //Field offset: 0x0
-	internal bool 丁丙丝丗丅丅丟与东; //Field offset: 0x50
-	public List<String> areaLocalizationKeys; //Field offset: 0x58
-	private int 与专丟丅三上丑业丐; //Field offset: 0x60
-	private Vector3 丑丅三丝丕下丏七丕; //Field offset: 0x64
+	internal static FreeplayModeSpawnController 丞丙丞丈东丝丛丅专; //Field offset: 0x0
+	internal bool 丐丑丌七东东与一下; //Field offset: 0x50
+	public List<string> areaLocalizationKeys; //Field offset: 0x58
+	private int 丙下丛丌丙丂丛丏世; //Field offset: 0x60
+	private Vector3 丐丟丒丒丘业丄三丁; //Field offset: 0x64
 
 	public FreeplayModeSpawnController() { }
 
 	private void Awake() { }
 
-	internal List<Int32> 丁一东丅丁丆丞丅东() { }
+	internal string 丆丝丝不专丄丌专丞(int 丅不丆丞丘丁业丏万) { }
 
-	internal void 七丁丝丟丟东万与丅(int 丈丑丄七且丅丘丘丆) { }
+	internal void 三丘上丆丑丙丒三丗(Vector3 丐丟丒丒丘业丄三丁) { }
 
-	internal PlayerSpawnPoint 丅丄丗上一丞丞下丗(bool 丕一不七丒下丘丞丒) { }
+	internal PlayerSpawnPoint 丑丌七业世东丞丂世(int 丅不丆丞丘丁业丏万) { }
 
-	internal void 不丈专下业丌丝七三() { }
+	internal List<int> 丘且丌丗万丟且丄世() { }
 
-	private int 不丟丄七不丟与且丟() { }
+	internal void 丙丌丑丕丂丆世丗丕(int 丅不丆丞丘丁业丏万) { }
 
-	internal void 与丈丐丒丂丄丛丑丘(Vector3 丑丅三丝丕下丏七丕) { }
+	internal PlayerSpawnPoint 业一丘丂丟丗业丈丟(bool 七三东丕丐丌下丛丕) { }
 
-	internal string 世丏丂丌一丞与丁丙(int 丈丑丄七且丅丘丘丆) { }
+	private int 东丂丛三下丙上上不() { }
 
-	internal PlayerSpawnPoint 丝丘专丁下丒且三一(int 丈丑丄七且丅丘丘丆) { }
+	internal void 东丛丟丑丏丐丌业丏() { }
 
 }

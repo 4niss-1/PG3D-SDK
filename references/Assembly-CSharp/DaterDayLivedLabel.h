@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DaterDayLivedLabel.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "DaterDayLivedLabel"sv, "public class DaterDayLivedLabel : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DaterDayLivedLabel"sv, "field"sv, "丝不专三丟丘一且丒"sv, "private UILabel 丝不专三丟丘一且丒; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"DaterDayLivedLabel"sv, "field"sv, "一丄丌丛不世丘上三"sv, "private UILabel 一丄丌丛不世丘上三; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DaterDayLivedLabel"sv, "method"sv, "DaterDayLivedLabel"sv, "public DaterDayLivedLabel() { }"sv, ""sv, 7, -1},
     {"DaterDayLivedLabel"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"DaterDayLivedLabel"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 11, -1},
     {"DaterDayLivedLabel"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
     {"DaterDayLivedLabel"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
-    {"DaterDayLivedLabel"sv, "method"sv, "与世丐丕世三丟丕专"sv, "private void 与世丐丕世三丟丕专() { }"sv, ""sv, 17, -1},
-    {"DaterDayLivedLabel"sv, "method"sv, "业业丈一丐丞丁下丒"sv, "private void 业业丈一丐丞丁下丒() { }"sv, ""sv, 19, -1},
+    {"DaterDayLivedLabel"sv, "method"sv, "丌与丈丙丏丝丒丁七"sv, "private void 丌与丈丙丏丝丒丁七() { }"sv, ""sv, 17, -1},
+    {"DaterDayLivedLabel"sv, "method"sv, "丟丅丏下不丈丆丌丁"sv, "private void 丟丅丏下不丈丆丌丁() { }"sv, ""sv, 19, -1},
 }};
 }

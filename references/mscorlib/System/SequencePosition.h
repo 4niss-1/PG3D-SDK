@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.SequencePosition"sv, "field"sv, "_object"sv, "private readonly object _object; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.SequencePosition"sv, "field"sv, "_integer"sv, "private readonly int _integer; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"System.SequencePosition"sv, "method"sv, "SequencePosition"sv, "public SequencePosition(object object, int integer) { }"sv, ""sv, 9, -1},
-    {"System.SequencePosition"sv, "method"sv, "Equals"sv, "public override bool Equals(SequencePosition other) { }"sv, ""sv, 11, -1},
-    {"System.SequencePosition"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 13, -1},
-    {"System.SequencePosition"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 15, -1},
+    {"System.SequencePosition"sv, "method"sv, "Equals"sv, "public bool Equals(SequencePosition other) { }"sv, ""sv, 11, -1},
+    {"System.SequencePosition"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 13, -1},
+    {"System.SequencePosition"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 15, -1},
     {"System.SequencePosition"sv, "method"sv, "GetInteger"sv, "public int GetInteger() { }"sv, ""sv, 17, -1},
     {"System.SequencePosition"sv, "method"sv, "GetObject"sv, "public object GetObject() { }"sv, ""sv, 19, -1},
 }};

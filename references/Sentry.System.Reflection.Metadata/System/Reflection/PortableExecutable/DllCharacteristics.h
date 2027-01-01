@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a00ac0b9fe18abf9204d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/PortableExecutable/DllCharacteristics.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"System.Reflection.PortableExecutable"sv, "enum"sv, "DllCharacteristics"sv, "internal enum DllCharacteristics : ushort"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection.PortableExecutable"sv, "enum"sv, "DllCharacteristics"sv, "internal enum DllCharacteristics"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.PortableExecutable.DllCharacteristics"sv, "enum_value"sv, "ProcessInit"sv, "ProcessInit = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.PortableExecutable.DllCharacteristics"sv, "enum_value"sv, "ProcessTerm"sv, "ProcessTerm = 2,"sv, ""sv, 7, -1},
     {"System.Reflection.PortableExecutable.DllCharacteristics"sv, "enum_value"sv, "ThreadInit"sv, "ThreadInit = 4,"sv, ""sv, 8, -1},

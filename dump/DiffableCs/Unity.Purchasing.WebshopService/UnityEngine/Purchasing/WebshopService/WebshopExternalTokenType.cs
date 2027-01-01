@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.WebshopService;
 
-internal enum WebshopExternalTokenType : int
+internal enum WebshopExternalTokenType
 {
 	AppleAcquisition = 0,
 	AppleServices = 1,

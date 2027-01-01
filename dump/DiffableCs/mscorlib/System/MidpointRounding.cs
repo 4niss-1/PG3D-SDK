@@ -1,6 +1,6 @@
 namespace System;
 
-public enum MidpointRounding : int
+public enum MidpointRounding
 {
 	ToEven = 0,
 	AwayFromZero = 1,

@@ -1,14 +1,14 @@
 namespace BestHTTP.SocketIO.Events;
 
-public sealed class SocketIOCallback : MulticastDelegate
+public delegate SocketIOCallback
 {
 
-	public SocketIOCallback(object object, IntPtr method) { }
+	public SocketIOCallback(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(Socket socket, Packet packet, Object[] args, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(Socket socket, Packet packet, object[] args, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(Socket socket, Packet packet, Object[] args) { }
+	public virtual void Invoke(Socket socket, Packet packet, object[] args) { }
 
 }

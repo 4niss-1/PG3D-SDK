@@ -10,10 +10,10 @@ internal class WebOperation
 		public WebOperation <>4__this; //Field offset: 0x20
 		private ConfiguredTaskAwaiter<WebRequestStream> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -28,10 +28,10 @@ internal class WebOperation
 		private ConfiguredTaskAwaiter<WebRequestStream> <>u__1; //Field offset: 0x40
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -49,7 +49,7 @@ internal class WebOperation
 	private WebCompletionSource<WebRequestStream> requestTask; //Field offset: 0x40
 	private WebCompletionSource<WebRequestStream> requestWrittenTask; //Field offset: 0x48
 	private WebCompletionSource<WebResponseStream> responseTask; //Field offset: 0x50
-	private WebCompletionSource<ValueTuple`2<Boolean, WebOperation>> finishedTask; //Field offset: 0x58
+	private WebCompletionSource<ValueTuple<bool, WebOperation>> finishedTask; //Field offset: 0x58
 	private WebRequestStream writeStream; //Field offset: 0x60
 	private WebResponseStream responseStream; //Field offset: 0x68
 	private ExceptionDispatchInfo disposedInfo; //Field offset: 0x70
@@ -68,7 +68,7 @@ internal class WebOperation
 		 get { } //Length: 85
 	}
 
-	public private WebConnection Connection
+	public WebConnection Connection
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -76,9 +76,9 @@ internal class WebOperation
 		private set { } //Length: 13
 	}
 
-	internal WebCompletionSource<ValueTuple`2<Boolean, WebOperation>> Finished
+	internal WebCompletionSource<ValueTuple<bool, WebOperation>> Finished
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool IsNtlmChallenge
@@ -93,7 +93,7 @@ internal class WebOperation
 		 get { } //Length: 5
 	}
 
-	public private ServicePoint ServicePoint
+	public ServicePoint ServicePoint
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -136,7 +136,7 @@ internal class WebOperation
 	[CompilerGenerated]
 	public WebConnection get_Connection() { }
 
-	internal WebCompletionSource<ValueTuple`2<Boolean, WebOperation>> get_Finished() { }
+	internal WebCompletionSource<ValueTuple<bool, WebOperation>> get_Finished() { }
 
 	[CompilerGenerated]
 	public bool get_IsNtlmChallenge() { }
@@ -172,7 +172,7 @@ internal class WebOperation
 
 	private void SetCanceled() { }
 
-	private ValueTuple<ExceptionDispatchInfo, Boolean> SetDisposed(ref ExceptionDispatchInfo field) { }
+	private ValueTuple<ExceptionDispatchInfo, bool> SetDisposed(ref ExceptionDispatchInfo field) { }
 
 	private void SetError(Exception error) { }
 

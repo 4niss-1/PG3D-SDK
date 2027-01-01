@@ -11,27 +11,27 @@ internal sealed class GraffitiTapReceiver : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丑丌且东丒丞丘丑三() { }
+		internal void 丂且丒专一丂三上丗() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 万三丆丟与丏丅丕丁; //Field offset: 0x0
+	private static Action 丘丞丗丁业丟上丌丈; //Field offset: 0x0
 	[SerializeField]
 	private UISprite graffitiBtnSprite; //Field offset: 0x50
-	private UIButton 丌与丞丞丂不世丌丐; //Field offset: 0x58
-	private bool 万丝七丄丗业业丅丑; //Field offset: 0x60
-	private bool 丞丙东下丈丂丞丑丕; //Field offset: 0x61
-	private bool 七专丏丒与丒丌东丈; //Field offset: 0x62
-	private float 丏丘丄丛丁丙丗且且; //Field offset: 0x64
-	internal Rect 丂业丙业丘丏丐丙丈; //Field offset: 0x68
+	private UIButton 上丂三丞丞与一三丞; //Field offset: 0x58
+	private bool 七丁丒丟丑丟丆丁且; //Field offset: 0x60
+	private bool 万下丂丟丂丌与丌东; //Field offset: 0x61
+	private bool 丞丝丏丝东丑万与三; //Field offset: 0x62
+	private float 万丗专丄丝一东丘丕; //Field offset: 0x64
+	internal Rect 丈丟丛丑丛一三丝下; //Field offset: 0x68
 
-	internal static event Action 万三丆丟与丏丅丕丁
+	internal static event Action 丘丞丗丁业丟上丌丈
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 238
+		 add { } //Length: 238
 		[CompilerGenerated]
-		internal remove { } //Length: 238
+		 remove { } //Length: 238
 	}
 
 	private static GraffitiTapReceiver() { }
@@ -48,18 +48,18 @@ internal sealed class GraffitiTapReceiver : PGBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 丆丙与下七丅丑丌丝(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丁不丑且七丄丏三丑(bool 下上丞丐专三丁三丕) { }
+
+	private void 七丗丘丅专东东丏丗() { }
+
+	private void 丄丝丏丄丛丏丗三一(bool 下上丞丐专三丁三丕) { }
+
+	private void 万丆丄丈专丝丑业丘(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
 	[CompilerGenerated]
-	internal static void 上丏七丒丁与世不东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 且与三丆丁丗丁东不(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丒丒不业丈丈丌丆丏(bool 且专丆丑与丂丟不与) { }
-
-	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
-
-	private void 丕丈丁业丗一丕丛一(bool 且专丆丑与丂丟不与) { }
-
-	private void 丟丑丗丆丘丒丙丄一() { }
+	[CompilerGenerated]
+	internal static void 丟丟丑下丂丞三丝下(Action 丁丗世下七丒丑丏丒) { }
 
 }

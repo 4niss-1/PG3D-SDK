@@ -20,7 +20,7 @@ public struct SqlBoolean : INullable, IComparable, IXmlSerializable
 		 get { } //Length: 7
 	}
 
-	public override bool IsNull
+	public bool IsNull
 	{
 		 get { } //Length: 7
 	}
@@ -47,21 +47,21 @@ public struct SqlBoolean : INullable, IComparable, IXmlSerializable
 
 	public int CompareTo(SqlBoolean value) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public byte get_ByteValue() { }
 
 	public bool get_IsFalse() { }
 
-	public override bool get_IsNull() { }
+	public bool get_IsNull() { }
 
 	public bool get_IsTrue() { }
 
 	public bool get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static XmlQualifiedName GetXsdType(XmlSchemaSet schemaSet) { }
 
@@ -77,12 +77,12 @@ public struct SqlBoolean : INullable, IComparable, IXmlSerializable
 
 	public static SqlBoolean Or(SqlBoolean x, SqlBoolean y) { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

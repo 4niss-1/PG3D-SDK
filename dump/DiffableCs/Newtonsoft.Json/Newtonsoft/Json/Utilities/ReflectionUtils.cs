@@ -11,13 +11,13 @@ internal static class ReflectionUtils
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<ConstructorInfo, Boolean> <>9__11_0; //Field offset: 0x8
+		public static Func<ConstructorInfo, bool> <>9__11_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<MemberInfo, String> <>9__31_0; //Field offset: 0x10
+		public static Func<MemberInfo, string> <>9__31_0; //Field offset: 0x10
 		[Nullable(0)]
 		public static Func<ParameterInfo, Type> <>9__39_0; //Field offset: 0x18
 		[Nullable(0)]
-		public static Func<FieldInfo, Boolean> <>9__41_0; //Field offset: 0x20
+		public static Func<FieldInfo, bool> <>9__41_0; //Field offset: 0x20
 
 		private static <>c() { }
 
@@ -108,7 +108,7 @@ internal static class ReflectionUtils
 
 	public static Type EnsureNotNullableType(Type t) { }
 
-	private static Nullable<Int32> GetAssemblyDelimiterIndex(string fullyQualifiedTypeName) { }
+	private static Nullable<int> GetAssemblyDelimiterIndex(string fullyQualifiedTypeName) { }
 
 	public static T GetAttribute(object attributeProvider, bool inherit) { }
 
@@ -193,6 +193,6 @@ internal static class ReflectionUtils
 
 	public static void SetMemberValue(MemberInfo member, object target, object value) { }
 
-	public static StructMultiKey<String, String> SplitFullyQualifiedTypeName(string fullyQualifiedTypeName) { }
+	public static StructMultiKey<string, string> SplitFullyQualifiedTypeName(string fullyQualifiedTypeName) { }
 
 }

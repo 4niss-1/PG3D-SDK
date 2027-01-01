@@ -7,7 +7,7 @@ internal sealed class NetworkInterpolatedTransform : MonoBehaviour
 	public bool isStartAngel; //Field offset: 0x28
 	public Vector3 correctPlayerPos; //Field offset: 0x2C
 	public Quaternion correctPlayerRot; //Field offset: 0x38
-	private Transform 丟丞世专上丆七丑丟; //Field offset: 0x48
+	private Transform 与且七丒上下丂丁七; //Field offset: 0x48
 
 	public NetworkInterpolatedTransform() { }
 

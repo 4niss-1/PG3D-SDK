@@ -16,18 +16,18 @@ internal class VrsResources : IDisposable
 
 	internal Material visualizationMaterial
 	{
-		internal get { } //Length: 169
+		 get { } //Length: 169
 	}
 
 	internal VrsResources(VrsRenderPipelineRuntimeResources resources) { }
 
 	private void AllocFragmentSizeBuffer() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void DisposeResources() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal Material get_visualizationMaterial() { }
 

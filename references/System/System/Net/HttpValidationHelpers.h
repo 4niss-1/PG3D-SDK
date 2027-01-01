@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/HttpValidationHelpers.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Net"sv, "class"sv, "HttpValidationHelpers"sv, "internal static class HttpValidationHelpers"sv, ""sv, 3, -1},
-    {"System.Net.HttpValidationHelpers"sv, "field"sv, "s_httpTrimCharacters"sv, "private static readonly Char[] s_httpTrimCharacters; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.HttpValidationHelpers"sv, "field"sv, "s_httpTrimCharacters"sv, "private static readonly char[] s_httpTrimCharacters; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.HttpValidationHelpers"sv, "method"sv, "HttpValidationHelpers"sv, "private static HttpValidationHelpers() { }"sv, ""sv, 7, -1},
     {"System.Net.HttpValidationHelpers"sv, "method"sv, "CheckBadHeaderValueChars"sv, "public static string CheckBadHeaderValueChars(string value) { }"sv, ""sv, 9, -1},
     {"System.Net.HttpValidationHelpers"sv, "method"sv, "IsInvalidMethodOrHeaderString"sv, "public static bool IsInvalidMethodOrHeaderString(string stringValue) { }"sv, ""sv, 11, -1},

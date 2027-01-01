@@ -3,34 +3,34 @@ namespace Org.BouncyCastle.Math.EC;
 public abstract class ECPoint
 {
 	protected static ECFieldElement[] EMPTY_ZS; //Field offset: 0x0
-	protected private readonly ECCurve m_curve; //Field offset: 0x10
-	protected private readonly ECFieldElement m_x; //Field offset: 0x18
-	protected private readonly ECFieldElement m_y; //Field offset: 0x20
-	protected private readonly ECFieldElement[] m_zs; //Field offset: 0x28
-	protected private readonly bool m_withCompression; //Field offset: 0x30
-	protected private IDictionary m_preCompTable; //Field offset: 0x38
+	protected internal readonly ECCurve m_curve; //Field offset: 0x10
+	protected internal readonly ECFieldElement m_x; //Field offset: 0x18
+	protected internal readonly ECFieldElement m_y; //Field offset: 0x20
+	protected internal readonly ECFieldElement[] m_zs; //Field offset: 0x28
+	protected internal readonly bool m_withCompression; //Field offset: 0x30
+	protected internal IDictionary m_preCompTable; //Field offset: 0x38
 
-	public override ECFieldElement AffineXCoord
+	public virtual ECFieldElement AffineXCoord
 	{
 		 get { } //Length: 56
 	}
 
-	public override ECFieldElement AffineYCoord
+	public virtual ECFieldElement AffineYCoord
 	{
 		 get { } //Length: 56
 	}
 
-	protected private abstract bool CompressionYTilde
+	protected internal abstract bool CompressionYTilde
 	{
-		private get { } //Length: 0
+		 get { } //Length: 0
 	}
 
-	public override ECCurve Curve
+	public virtual ECCurve Curve
 	{
 		 get { } //Length: 5
 	}
 
-	protected override int CurveCoordinateSystem
+	protected virtual int CurveCoordinateSystem
 	{
 		 get { } //Length: 34
 	}
@@ -45,39 +45,39 @@ public abstract class ECPoint
 		 get { } //Length: 19
 	}
 
-	protected private ECFieldElement RawXCoord
+	protected internal ECFieldElement RawXCoord
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	protected private ECFieldElement RawYCoord
+	protected internal ECFieldElement RawYCoord
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	protected private ECFieldElement[] RawZCoords
+	protected internal ECFieldElement[] RawZCoords
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[Obsolete("Use AffineXCoord, or Normalize() and XCoord, instead")]
-	public override ECFieldElement X
+	public virtual ECFieldElement X
 	{
 		 get { } //Length: 60
 	}
 
-	public override ECFieldElement XCoord
+	public virtual ECFieldElement XCoord
 	{
 		 get { } //Length: 5
 	}
 
 	[Obsolete("Use AffineYCoord, or Normalize() and YCoord, instead")]
-	public override ECFieldElement Y
+	public virtual ECFieldElement Y
 	{
 		 get { } //Length: 60
 	}
 
-	public override ECFieldElement YCoord
+	public virtual ECFieldElement YCoord
 	{
 		 get { } //Length: 5
 	}
@@ -90,59 +90,59 @@ public abstract class ECPoint
 
 	public abstract ECPoint Add(ECPoint b) { }
 
-	protected override void CheckNormalized() { }
+	protected virtual void CheckNormalized() { }
 
-	protected override ECPoint CreateScaledPoint(ECFieldElement sx, ECFieldElement sy) { }
+	protected virtual ECPoint CreateScaledPoint(ECFieldElement sx, ECFieldElement sy) { }
 
 	protected abstract ECPoint Detach() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(ECPoint other) { }
+	public virtual bool Equals(ECPoint other) { }
 
-	public override ECFieldElement get_AffineXCoord() { }
+	public virtual ECFieldElement get_AffineXCoord() { }
 
-	public override ECFieldElement get_AffineYCoord() { }
+	public virtual ECFieldElement get_AffineYCoord() { }
 
-	protected private abstract bool get_CompressionYTilde() { }
+	protected internal abstract bool get_CompressionYTilde() { }
 
-	public override ECCurve get_Curve() { }
+	public virtual ECCurve get_Curve() { }
 
-	protected override int get_CurveCoordinateSystem() { }
+	protected virtual int get_CurveCoordinateSystem() { }
 
 	public bool get_IsCompressed() { }
 
 	public bool get_IsInfinity() { }
 
-	protected private ECFieldElement get_RawXCoord() { }
+	protected internal ECFieldElement get_RawXCoord() { }
 
-	protected private ECFieldElement get_RawYCoord() { }
+	protected internal ECFieldElement get_RawYCoord() { }
 
-	protected private ECFieldElement[] get_RawZCoords() { }
+	protected internal ECFieldElement[] get_RawZCoords() { }
 
-	public override ECFieldElement get_X() { }
+	public virtual ECFieldElement get_X() { }
 
-	public override ECFieldElement get_XCoord() { }
+	public virtual ECFieldElement get_XCoord() { }
 
-	public override ECFieldElement get_Y() { }
+	public virtual ECFieldElement get_Y() { }
 
-	public override ECFieldElement get_YCoord() { }
+	public virtual ECFieldElement get_YCoord() { }
 
 	public ECPoint GetDetachedPoint() { }
 
-	public abstract Byte[] GetEncoded(bool compressed) { }
+	public abstract byte[] GetEncoded(bool compressed) { }
 
-	public override Byte[] GetEncoded() { }
+	public virtual byte[] GetEncoded() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	protected static ECFieldElement[] GetInitialZCoords(ECCurve curve) { }
 
-	public override ECFieldElement GetZCoord(int index) { }
+	public virtual ECFieldElement GetZCoord(int index) { }
 
-	public override ECFieldElement[] GetZCoords() { }
+	public virtual ECFieldElement[] GetZCoords() { }
 
-	public override bool IsNormalized() { }
+	public virtual bool IsNormalized() { }
 
 	public bool IsValid() { }
 
@@ -150,28 +150,28 @@ public abstract class ECPoint
 
 	public abstract ECPoint Negate() { }
 
-	public override ECPoint Normalize() { }
+	public virtual ECPoint Normalize() { }
 
-	internal override ECPoint Normalize(ECFieldElement zInv) { }
+	internal virtual ECPoint Normalize(ECFieldElement zInv) { }
 
-	protected private bool SatisfiesCofactor() { }
+	protected internal bool SatisfiesCofactor() { }
 
 	protected abstract bool SatisfiesCurveEquation() { }
 
-	public override ECPoint ScaleX(ECFieldElement scale) { }
+	public virtual ECPoint ScaleX(ECFieldElement scale) { }
 
-	public override ECPoint ScaleY(ECFieldElement scale) { }
+	public virtual ECPoint ScaleY(ECFieldElement scale) { }
 
 	public abstract ECPoint Subtract(ECPoint b) { }
 
-	public override ECPoint ThreeTimes() { }
+	public virtual ECPoint ThreeTimes() { }
 
-	public override ECPoint TimesPow2(int e) { }
+	public virtual ECPoint TimesPow2(int e) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public abstract ECPoint Twice() { }
 
-	public override ECPoint TwicePlus(ECPoint b) { }
+	public virtual ECPoint TwicePlus(ECPoint b) { }
 
 }

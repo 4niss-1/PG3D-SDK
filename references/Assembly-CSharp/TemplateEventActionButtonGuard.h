@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventActionButtonGuard.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "TemplateEventActionButtonGuard"sv, "internal sealed class TemplateEventActionButtonGuard : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventActionButtonGuard"sv, "field"sv, "七丈不丟丛丘丑东专"sv, "private TemplateEventActionButtonView 七丈不丟丛丘丑东专; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"TemplateEventActionButtonGuard"sv, "field"sv, "东丆专不丏下七万丕"sv, "private TemplateEventActionButtonView 东丆专不丏下七万丕; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"TemplateEventActionButtonGuard"sv, "method"sv, "TemplateEventActionButtonGuard"sv, "public TemplateEventActionButtonGuard() { }"sv, ""sv, 7, -1},
     {"TemplateEventActionButtonGuard"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 9, -1},
-    {"TemplateEventActionButtonGuard"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(TemplateEventActionButtonView 与世丈丟丘丄丛丌丈) { }"sv, ""sv, 11, -1},
+    {"TemplateEventActionButtonGuard"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(TemplateEventActionButtonView 一丆丂丌一丝丅专丏) { }"sv, ""sv, 11, -1},
 }};
 }

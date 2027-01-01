@@ -17,7 +17,7 @@ internal class ClassMap : ObjectMap
 	private XmlTypeMapMember _returnMember; //Field offset: 0x70
 	private bool _ignoreMemberNamespace; //Field offset: 0x78
 	private bool _canBeSimpleType; //Field offset: 0x79
-	private Nullable<Boolean> _isOrderDependentMap; //Field offset: 0x7A
+	private Nullable<bool> _isOrderDependentMap; //Field offset: 0x7A
 
 	public ArrayList AllMembers
 	{

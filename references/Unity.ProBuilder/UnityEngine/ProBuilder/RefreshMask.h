@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_85faa4b26b7d487da2f0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/RefreshMask.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.ProBuilder"sv, "enum"sv, "RefreshMask"sv, "public enum RefreshMask : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.ProBuilder"sv, "enum"sv, "RefreshMask"sv, "public enum RefreshMask"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.ProBuilder.RefreshMask"sv, "enum_value"sv, "UV"sv, "UV = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ProBuilder.RefreshMask"sv, "enum_value"sv, "Colors"sv, "Colors = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.ProBuilder.RefreshMask"sv, "enum_value"sv, "Normals"sv, "Normals = 4,"sv, ""sv, 8, -1},

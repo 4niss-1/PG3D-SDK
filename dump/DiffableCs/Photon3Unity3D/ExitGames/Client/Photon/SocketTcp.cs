@@ -7,18 +7,18 @@ internal class SocketTcp : IPhotonSocket, IDisposable
 
 	public SocketTcp(PeerBase npeer) { }
 
-	public virtual bool Connect() { }
+	public override bool Connect() { }
 
-	public virtual bool Disconnect() { }
+	public override bool Disconnect() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void DnsAndConnect() { }
 
-	public virtual PhotonSocketError Receive(out Byte[] data) { }
+	public override PhotonSocketError Receive(out byte[] data) { }
 
 	public void ReceiveLoop() { }
 
-	public virtual PhotonSocketError Send(Byte[] data, int length) { }
+	public override PhotonSocketError Send(byte[] data, int length) { }
 
 }

@@ -28,7 +28,7 @@ public class NoiseAndGrain : PostEffectsBase
 
 	public NoiseAndGrain() { }
 
-	public virtual bool CheckResources() { }
+	public override bool CheckResources() { }
 
 	private static void DrawNoiseQuadGrid(RenderTexture source, RenderTexture dest, Material fxMaterial, Texture2D noise, int passNr) { }
 

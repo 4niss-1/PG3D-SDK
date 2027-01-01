@@ -8,7 +8,7 @@ internal struct Document
 
 	private DocumentHandle Handle
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public DocumentNameBlobHandle Name

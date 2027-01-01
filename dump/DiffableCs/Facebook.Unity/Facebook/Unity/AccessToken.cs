@@ -9,7 +9,7 @@ public class AccessToken
 	[CompilerGenerated]
 	private DateTime <ExpirationTime>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private IEnumerable<String> <Permissions>k__BackingField; //Field offset: 0x20
+	private IEnumerable<string> <Permissions>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <UserId>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -17,7 +17,7 @@ public class AccessToken
 	[CompilerGenerated]
 	private string <GraphDomain>k__BackingField; //Field offset: 0x40
 
-	public internal static AccessToken CurrentAccessToken
+	public static AccessToken CurrentAccessToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -25,7 +25,7 @@ public class AccessToken
 		internal set { } //Length: 81
 	}
 
-	public private DateTime ExpirationTime
+	public DateTime ExpirationTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,7 +33,7 @@ public class AccessToken
 		private set { } //Length: 5
 	}
 
-	public private string GraphDomain
+	public string GraphDomain
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -41,7 +41,7 @@ public class AccessToken
 		private set { } //Length: 13
 	}
 
-	public private Nullable<DateTime> LastRefresh
+	public Nullable<DateTime> LastRefresh
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -49,7 +49,7 @@ public class AccessToken
 		private set { } //Length: 8
 	}
 
-	public private IEnumerable<String> Permissions
+	public IEnumerable<string> Permissions
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -57,7 +57,7 @@ public class AccessToken
 		private set { } //Length: 13
 	}
 
-	public private string TokenString
+	public string TokenString
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -65,7 +65,7 @@ public class AccessToken
 		private set { } //Length: 13
 	}
 
-	public private string UserId
+	public string UserId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -73,7 +73,7 @@ public class AccessToken
 		private set { } //Length: 13
 	}
 
-	internal AccessToken(string tokenString, string userId, DateTime expirationTime, IEnumerable<String> permissions, Nullable<DateTime> lastRefresh, string graphDomain) { }
+	internal AccessToken(string tokenString, string userId, DateTime expirationTime, IEnumerable<string> permissions, Nullable<DateTime> lastRefresh, string graphDomain) { }
 
 	[CompilerGenerated]
 	public static AccessToken get_CurrentAccessToken() { }
@@ -88,7 +88,7 @@ public class AccessToken
 	public Nullable<DateTime> get_LastRefresh() { }
 
 	[CompilerGenerated]
-	public IEnumerable<String> get_Permissions() { }
+	public IEnumerable<string> get_Permissions() { }
 
 	[CompilerGenerated]
 	public string get_TokenString() { }
@@ -109,7 +109,7 @@ public class AccessToken
 	private void set_LastRefresh(Nullable<DateTime> value) { }
 
 	[CompilerGenerated]
-	private void set_Permissions(IEnumerable<String> value) { }
+	private void set_Permissions(IEnumerable<string> value) { }
 
 	[CompilerGenerated]
 	private void set_TokenString(string value) { }
@@ -119,6 +119,6 @@ public class AccessToken
 
 	internal string ToJson() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

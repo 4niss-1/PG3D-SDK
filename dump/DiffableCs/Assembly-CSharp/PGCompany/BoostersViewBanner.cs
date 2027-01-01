@@ -7,12 +7,12 @@ internal sealed class BoostersViewBanner : BannerWindowWithBack
 
 	public BoostersViewBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void HideSelf() { }
+	public override void HideSelf() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	private void 丌丟丛不丄与丘一专(int 丄三东丂丘丅丅丄一) { }
+	private void 丌丒丂丒下丞丑且丛(int 丒丐丑万丝丗七丕丑) { }
 
 }

@@ -32,7 +32,7 @@ internal static class EventProvider
 	{
 		public EventConsumer handler; //Field offset: 0x0
 		public int priority; //Field offset: 0x8
-		public Nullable<Int32> playerId; //Field offset: 0xC
+		public Nullable<int> playerId; //Field offset: 0xC
 		public HashSet<Type> _types; //Field offset: 0x18
 
 	}
@@ -64,7 +64,7 @@ internal static class EventProvider
 
 	private static void Shutdown() { }
 
-	public static void Subscribe(EventConsumer handler, int priority = 0, Nullable<Int32> playerId = null, Type[] type) { }
+	public static void Subscribe(EventConsumer handler, int priority = 0, Nullable<int> playerId = null, Type[] type) { }
 
 	public static void Unsubscribe(EventConsumer handler) { }
 

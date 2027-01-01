@@ -4,7 +4,7 @@ namespace System.Configuration;
 public abstract class ApplicationSettingsBase : SettingsBase, INotifyPropertyChanged
 {
 
-	public override event PropertyChangedEventHandler PropertyChanged
+	public event PropertyChangedEventHandler PropertyChanged
 	{
 		 add { } //Length: 44
 		 remove { } //Length: 44
@@ -28,28 +28,28 @@ public abstract class ApplicationSettingsBase : SettingsBase, INotifyPropertyCha
 		 remove { } //Length: 44
 	}
 
-	public virtual SettingsContext Context
+	public override SettingsContext Context
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual object Item
+	public override object Item
 	{
 		 get { } //Length: 44
 		 set { } //Length: 44
 	}
 
-	public virtual SettingsPropertyCollection Properties
+	public override SettingsPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual SettingsPropertyValueCollection PropertyValues
+	public override SettingsPropertyValueCollection PropertyValues
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual SettingsProviderCollection Providers
+	public override SettingsProviderCollection Providers
 	{
 		 get { } //Length: 44
 	}
@@ -68,7 +68,7 @@ public abstract class ApplicationSettingsBase : SettingsBase, INotifyPropertyCha
 
 	protected ApplicationSettingsBase(string settingsKey) { }
 
-	public override void add_PropertyChanged(PropertyChangedEventHandler value) { }
+	public void add_PropertyChanged(PropertyChangedEventHandler value) { }
 
 	public void add_SettingChanging(SettingChangingEventHandler value) { }
 
@@ -76,31 +76,31 @@ public abstract class ApplicationSettingsBase : SettingsBase, INotifyPropertyCha
 
 	public void add_SettingsSaving(SettingsSavingEventHandler value) { }
 
-	public virtual SettingsContext get_Context() { }
+	public override SettingsContext get_Context() { }
 
-	public virtual object get_Item(string propertyName) { }
+	public override object get_Item(string propertyName) { }
 
-	public virtual SettingsPropertyCollection get_Properties() { }
+	public override SettingsPropertyCollection get_Properties() { }
 
-	public virtual SettingsPropertyValueCollection get_PropertyValues() { }
+	public override SettingsPropertyValueCollection get_PropertyValues() { }
 
-	public virtual SettingsProviderCollection get_Providers() { }
+	public override SettingsProviderCollection get_Providers() { }
 
 	public string get_SettingsKey() { }
 
 	public object GetPreviousVersion(string propertyName) { }
 
-	protected override void OnPropertyChanged(object sender, PropertyChangedEventArgs e) { }
+	protected virtual void OnPropertyChanged(object sender, PropertyChangedEventArgs e) { }
 
-	protected override void OnSettingChanging(object sender, SettingChangingEventArgs e) { }
+	protected virtual void OnSettingChanging(object sender, SettingChangingEventArgs e) { }
 
-	protected override void OnSettingsLoaded(object sender, SettingsLoadedEventArgs e) { }
+	protected virtual void OnSettingsLoaded(object sender, SettingsLoadedEventArgs e) { }
 
-	protected override void OnSettingsSaving(object sender, CancelEventArgs e) { }
+	protected virtual void OnSettingsSaving(object sender, CancelEventArgs e) { }
 
 	public void Reload() { }
 
-	public override void remove_PropertyChanged(PropertyChangedEventHandler value) { }
+	public void remove_PropertyChanged(PropertyChangedEventHandler value) { }
 
 	public void remove_SettingChanging(SettingChangingEventHandler value) { }
 
@@ -110,12 +110,12 @@ public abstract class ApplicationSettingsBase : SettingsBase, INotifyPropertyCha
 
 	public void Reset() { }
 
-	public virtual void Save() { }
+	public override void Save() { }
 
-	public virtual void set_Item(string propertyName, object value) { }
+	public override void set_Item(string propertyName, object value) { }
 
 	public void set_SettingsKey(string value) { }
 
-	public override void Upgrade() { }
+	public virtual void Upgrade() { }
 
 }

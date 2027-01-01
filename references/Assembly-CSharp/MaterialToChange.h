@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"MaterialToChange"sv, "field"sv, "description"sv, "public string description; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"MaterialToChange"sv, "field"sv, "cicleColors"sv, "public Color[] cicleColors; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"MaterialToChange"sv, "field"sv, "materials"sv, "public Material[] materials; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"MaterialToChange"sv, "field"sv, "cicleLerp"sv, "public Single[] cicleLerp; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"MaterialToChange"sv, "field"sv, "cicleLerp"sv, "public float[] cicleLerp; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"MaterialToChange"sv, "field"sv, "changecolor"sv, "public bool changecolor; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"MaterialToChange"sv, "field"sv, "currentColor"sv, "public Color currentColor; //Field offset: 0x34"sv, "[HideInInspector]"sv, 11, 52},
     {"MaterialToChange"sv, "field"sv, "currentLerp"sv, "public float currentLerp; //Field offset: 0x44"sv, "[HideInInspector]"sv, 13, 68},

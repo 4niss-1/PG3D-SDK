@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Operators"sv, "class"sv, "Asn1VerifierFactory"sv, "public class Asn1VerifierFactory : IVerifierFactory"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "field"sv, "algID"sv, "private readonly AlgorithmIdentifier algID; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "field"sv, "publicKey"sv, "private readonly AsymmetricKeyParameter publicKey; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "property"sv, "AlgorithmDetails"sv, "public override object AlgorithmDetails"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "property"sv, "AlgorithmDetails"sv, "public object AlgorithmDetails"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory.AlgorithmDetails"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "method"sv, "Asn1VerifierFactory"sv, "public Asn1VerifierFactory(string algorithm, AsymmetricKeyParameter publicKey) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "method"sv, "Asn1VerifierFactory"sv, "public Asn1VerifierFactory(AlgorithmIdentifier algorithm, AsymmetricKeyParameter publicKey) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "method"sv, "CreateCalculator"sv, "public override IStreamCalculator CreateCalculator() { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "method"sv, "get_AlgorithmDetails"sv, "public override object get_AlgorithmDetails() { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "method"sv, "CreateCalculator"sv, "public IStreamCalculator CreateCalculator() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactory"sv, "method"sv, "get_AlgorithmDetails"sv, "public object get_AlgorithmDetails() { }"sv, ""sv, 19, -1},
 }};
 }

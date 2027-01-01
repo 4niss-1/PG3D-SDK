@@ -32,13 +32,13 @@ public class StringTableEntry : TableEntry
 
 	public string GetLocalizedString() { }
 
-	public string GetLocalizedString(Object[] args) { }
+	public string GetLocalizedString(object[] args) { }
 
-	public string GetLocalizedString(IList<Object> args) { }
+	public string GetLocalizedString(IList<object> args) { }
 
-	public string GetLocalizedString(IFormatProvider formatProvider, IList<Object> args) { }
+	public string GetLocalizedString(IFormatProvider formatProvider, IList<object> args) { }
 
-	public string GetLocalizedString(IFormatProvider formatProvider, IList<Object> args, PseudoLocale pseudoLocale) { }
+	public string GetLocalizedString(IFormatProvider formatProvider, IList<object> args, PseudoLocale pseudoLocale) { }
 
 	internal FormatCache GetOrCreateFormatCache() { }
 

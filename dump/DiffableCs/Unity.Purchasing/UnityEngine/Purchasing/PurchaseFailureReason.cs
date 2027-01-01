@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum PurchaseFailureReason : int
+public enum PurchaseFailureReason
 {
 	PurchasingUnavailable = 0,
 	ExistingPurchasePending = 1,

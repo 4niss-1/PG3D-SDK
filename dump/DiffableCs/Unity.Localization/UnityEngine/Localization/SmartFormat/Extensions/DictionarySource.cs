@@ -10,13 +10,13 @@ public class DictionarySource : ISource
 
 		public <>c__DisplayClass1_0() { }
 
-		internal bool <TryEvaluateSelector>b__0(KeyValuePair<String, Object> x) { }
+		internal bool <TryEvaluateSelector>b__0(KeyValuePair<string, object> x) { }
 
 	}
 
 
 	public DictionarySource(SmartFormatter formatter) { }
 
-	public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
+	public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
 
 }

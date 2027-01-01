@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal enum XmlSchemaWhiteSpace : int
+internal enum XmlSchemaWhiteSpace
 {
 	Preserve = 0,
 	Replace = 1,

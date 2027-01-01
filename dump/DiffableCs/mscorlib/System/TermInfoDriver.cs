@@ -2,10 +2,10 @@ namespace System;
 
 internal class TermInfoDriver : IConsoleDriver
 {
-	private static Int32* native_terminal_size; //Field offset: 0x0
+	private static int* native_terminal_size; //Field offset: 0x0
 	private static int terminal_size; //Field offset: 0x8
-	private static readonly String[] locations; //Field offset: 0x10
-	private static readonly Int32[] _consoleColorToAnsiCode; //Field offset: 0x18
+	private static readonly string[] locations; //Field offset: 0x10
+	private static readonly int[] _consoleColorToAnsiCode; //Field offset: 0x18
 	private TermInfoReader reader; //Field offset: 0x10
 	private int cursorLeft; //Field offset: 0x18
 	private int cursorTop; //Field offset: 0x1C
@@ -23,7 +23,7 @@ internal class TermInfoDriver : IConsoleDriver
 	private int windowHeight; //Field offset: 0x74
 	private int bufferHeight; //Field offset: 0x78
 	private int bufferWidth; //Field offset: 0x7C
-	private Char[] buffer; //Field offset: 0x80
+	private char[] buffer; //Field offset: 0x80
 	private int readpos; //Field offset: 0x88
 	private int writepos; //Field offset: 0x8C
 	private string keypadXmit; //Field offset: 0x90
@@ -43,21 +43,21 @@ internal class TermInfoDriver : IConsoleDriver
 	private ByteMatcher rootmap; //Field offset: 0xF8
 	private int rl_startx; //Field offset: 0x100
 	private int rl_starty; //Field offset: 0x104
-	private Byte[] control_characters; //Field offset: 0x108
-	private Char[] echobuf; //Field offset: 0x110
+	private byte[] control_characters; //Field offset: 0x108
+	private char[] echobuf; //Field offset: 0x110
 	private int echon; //Field offset: 0x118
 
-	public override bool Initialized
+	public bool Initialized
 	{
 		 get { } //Length: 8
 	}
 
-	public override int WindowHeight
+	public int WindowHeight
 	{
 		 get { } //Length: 44
 	}
 
-	public override int WindowWidth
+	public int WindowWidth
 	{
 		 get { } //Length: 44
 	}
@@ -82,11 +82,11 @@ internal class TermInfoDriver : IConsoleDriver
 
 	private void EchoFlush() { }
 
-	public override bool get_Initialized() { }
+	public bool get_Initialized() { }
 
-	public override int get_WindowHeight() { }
+	public int get_WindowHeight() { }
 
-	public override int get_WindowWidth() { }
+	public int get_WindowWidth() { }
 
 	private void GetCursorPosition() { }
 
@@ -94,7 +94,7 @@ internal class TermInfoDriver : IConsoleDriver
 
 	private void IncrementX() { }
 
-	public override void Init() { }
+	public void Init() { }
 
 	private void InitKeys() { }
 
@@ -106,13 +106,13 @@ internal class TermInfoDriver : IConsoleDriver
 
 	private void QueueEcho(char c) { }
 
-	public int Read(out Char[] dest, int index, int count) { }
+	public int Read(out char[] dest, int index, int count) { }
 
-	public override ConsoleKeyInfo ReadKey(bool intercept) { }
+	public ConsoleKeyInfo ReadKey(bool intercept) { }
 
 	private ConsoleKeyInfo ReadKeyInternal(out bool fresh) { }
 
-	public override string ReadLine() { }
+	public string ReadLine() { }
 
 	public string ReadToEnd() { }
 
@@ -120,7 +120,7 @@ internal class TermInfoDriver : IConsoleDriver
 
 	private static string SearchTerminfo(string term) { }
 
-	public override void SetCursorPosition(int left, int top) { }
+	public void SetCursorPosition(int left, int top) { }
 
 	private static string TryTermInfoDir(string dir, string term) { }
 

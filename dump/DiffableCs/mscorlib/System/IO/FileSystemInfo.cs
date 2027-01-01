@@ -20,7 +20,7 @@ public abstract class FileSystemInfo : MarshalByRefObject, ISerializable
 
 	internal DateTimeOffset CreationTimeCore
 	{
-		internal get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public DateTime CreationTimeUtc
@@ -28,24 +28,24 @@ public abstract class FileSystemInfo : MarshalByRefObject, ISerializable
 		 get { } //Length: 194
 	}
 
-	public override bool Exists
+	public virtual bool Exists
 	{
 		 get { } //Length: 129
 	}
 
 	internal bool ExistsCore
 	{
-		internal get { } //Length: 126
+		 get { } //Length: 126
 	}
 
-	public override string FullName
+	public virtual string FullName
 	{
 		 get { } //Length: 5
 	}
 
 	internal DateTimeOffset LastWriteTimeCore
 	{
-		internal get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public DateTime LastWriteTimeUtc
@@ -55,17 +55,17 @@ public abstract class FileSystemInfo : MarshalByRefObject, ISerializable
 
 	internal long LengthCore
 	{
-		internal get { } //Length: 119
+		 get { } //Length: 119
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 5
 	}
 
 	internal string NormalizedPath
 	{
-		internal get { } //Length: 139
+		 get { } //Length: 139
 	}
 
 	protected FileSystemInfo() { }
@@ -86,11 +86,11 @@ public abstract class FileSystemInfo : MarshalByRefObject, ISerializable
 
 	public DateTime get_CreationTimeUtc() { }
 
-	public override bool get_Exists() { }
+	public virtual bool get_Exists() { }
 
 	internal bool get_ExistsCore() { }
 
-	public override string get_FullName() { }
+	public virtual string get_FullName() { }
 
 	internal DateTimeOffset get_LastWriteTimeCore() { }
 
@@ -98,12 +98,12 @@ public abstract class FileSystemInfo : MarshalByRefObject, ISerializable
 
 	internal long get_LengthCore() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
 	internal string get_NormalizedPath() { }
 
 	[ComVisible(False)]
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal void Init(FILE_FULL_DIR_INFORMATION* info) { }
 
@@ -111,6 +111,6 @@ public abstract class FileSystemInfo : MarshalByRefObject, ISerializable
 
 	public void Refresh() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

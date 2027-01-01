@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "interface"sv, "TlsHandshakeHash"sv, "public interface TlsHandshakeHash : IDigest"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsHandshakeHash"sv, "method"sv, "ForkPrfHash"sv, "public IDigest ForkPrfHash() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsHandshakeHash"sv, "method"sv, "GetFinalHash"sv, "public Byte[] GetFinalHash(byte hashAlgorithm) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsHandshakeHash"sv, "method"sv, "GetFinalHash"sv, "public byte[] GetFinalHash(byte hashAlgorithm) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsHandshakeHash"sv, "method"sv, "Init"sv, "public void Init(TlsContext context) { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsHandshakeHash"sv, "method"sv, "NotifyPrfDetermined"sv, "public TlsHandshakeHash NotifyPrfDetermined() { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsHandshakeHash"sv, "method"sv, "SealHashAlgorithms"sv, "public void SealHashAlgorithms() { }"sv, ""sv, 14, -1},

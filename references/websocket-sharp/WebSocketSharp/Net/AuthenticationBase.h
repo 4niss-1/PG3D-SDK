@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"WebSocketSharp.Net.AuthenticationBase"sv, "method"sv, "ParseParameters"sv, "internal static NameValueCollection ParseParameters(string value) { }"sv, ""sv, 19, -1},
     {"WebSocketSharp.Net.AuthenticationBase"sv, "method"sv, "ToBasicString"sv, "internal abstract string ToBasicString() { }"sv, ""sv, 21, -1},
     {"WebSocketSharp.Net.AuthenticationBase"sv, "method"sv, "ToDigestString"sv, "internal abstract string ToDigestString() { }"sv, ""sv, 23, -1},
-    {"WebSocketSharp.Net.AuthenticationBase"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 25, -1},
+    {"WebSocketSharp.Net.AuthenticationBase"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 25, -1},
 }};
 }

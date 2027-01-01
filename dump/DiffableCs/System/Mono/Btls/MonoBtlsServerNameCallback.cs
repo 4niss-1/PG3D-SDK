@@ -1,11 +1,11 @@
 namespace Mono.Btls;
 
 [UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-internal sealed class MonoBtlsServerNameCallback : MulticastDelegate
+internal delegate MonoBtlsServerNameCallback
 {
 
-	public MonoBtlsServerNameCallback(object object, IntPtr method) { }
+	public MonoBtlsServerNameCallback(object object, nint method) { }
 
-	public override int Invoke() { }
+	public virtual int Invoke() { }
 
 }

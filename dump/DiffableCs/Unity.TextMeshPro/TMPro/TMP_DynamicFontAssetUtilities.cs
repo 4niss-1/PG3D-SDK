@@ -2,7 +2,7 @@ namespace TMPro;
 
 internal class TMP_DynamicFontAssetUtilities
 {
-	internal struct FontReference
+	public struct FontReference
 	{
 		public string familyName; //Field offset: 0x0
 		public string styleName; //Field offset: 0x8
@@ -15,8 +15,8 @@ internal class TMP_DynamicFontAssetUtilities
 	}
 
 	private static TMP_DynamicFontAssetUtilities s_Instance; //Field offset: 0x0
-	private Dictionary<UInt64, FontReference> s_SystemFontLookup; //Field offset: 0x10
-	private String[] s_SystemFontPaths; //Field offset: 0x18
+	private Dictionary<ulong, FontReference> s_SystemFontLookup; //Field offset: 0x10
+	private string[] s_SystemFontPaths; //Field offset: 0x18
 	private uint s_RegularStyleNameHashCode; //Field offset: 0x20
 
 	private static TMP_DynamicFontAssetUtilities() { }

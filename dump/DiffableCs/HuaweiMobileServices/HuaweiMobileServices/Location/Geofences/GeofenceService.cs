@@ -10,7 +10,7 @@ public class GeofenceService : JavaObjectWrapper
 
 	public ITask<Void> CreateGeofenceList(GeofenceRequest geofenceRequest, AndroidPendingIntent pendingIntent) { }
 
-	public ITask<Void> DeleteGeofenceList(List<String> geofenceRequestIds) { }
+	public ITask<Void> DeleteGeofenceList(List<string> geofenceRequestIds) { }
 
 	public ITask<Void> DeleteGeofenceList(AndroidPendingIntent pendingIntent) { }
 

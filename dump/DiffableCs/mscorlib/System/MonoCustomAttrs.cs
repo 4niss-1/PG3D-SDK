@@ -38,11 +38,11 @@ internal static class MonoCustomAttrs
 
 	private static PropertyInfo GetBasePropertyDefinition(RuntimePropertyInfo property) { }
 
-	internal static Object[] GetCustomAttributes(ICustomAttributeProvider obj, Type attributeType, bool inherit) { }
+	internal static object[] GetCustomAttributes(ICustomAttributeProvider obj, Type attributeType, bool inherit) { }
 
-	internal static Object[] GetCustomAttributes(ICustomAttributeProvider obj, bool inherit) { }
+	internal static object[] GetCustomAttributes(ICustomAttributeProvider obj, bool inherit) { }
 
-	internal static Object[] GetCustomAttributesBase(ICustomAttributeProvider obj, Type attributeType, bool inheritedOnly) { }
+	internal static object[] GetCustomAttributesBase(ICustomAttributeProvider obj, Type attributeType, bool inheritedOnly) { }
 
 	internal static IList<CustomAttributeData> GetCustomAttributesData(ICustomAttributeProvider obj, Type attributeType, bool inherit) { }
 
@@ -54,9 +54,9 @@ internal static class MonoCustomAttrs
 
 	internal static Attribute[] GetCustomAttributesInternal(ICustomAttributeProvider obj, Type attributeType, bool pseudoAttrs) { }
 
-	private static Object[] GetPseudoCustomAttributes(Type type) { }
+	private static object[] GetPseudoCustomAttributes(Type type) { }
 
-	internal static Object[] GetPseudoCustomAttributes(ICustomAttributeProvider obj, Type attributeType) { }
+	internal static object[] GetPseudoCustomAttributes(ICustomAttributeProvider obj, Type attributeType) { }
 
 	internal static CustomAttributeData[] GetPseudoCustomAttributesData(ICustomAttributeProvider obj, Type attributeType) { }
 

@@ -16,48 +16,48 @@ public abstract class MemberDescriptor
 	private string description; //Field offset: 0x50
 	private object lockCookie; //Field offset: 0x58
 
-	protected override Attribute[] AttributeArray
+	protected virtual Attribute[] AttributeArray
 	{
 		 get { } //Length: 36
 		 set { } //Length: 193
 	}
 
-	public override AttributeCollection Attributes
+	public virtual AttributeCollection Attributes
 	{
 		 get { } //Length: 229
 	}
 
-	public override string Category
+	public virtual string Category
 	{
 		 get { } //Length: 327
 	}
 
-	public override string Description
+	public virtual string Description
 	{
 		 get { } //Length: 282
 	}
 
-	public override bool DesignTimeOnly
+	public virtual bool DesignTimeOnly
 	{
 		 get { } //Length: 244
 	}
 
-	public override string DisplayName
+	public virtual string DisplayName
 	{
 		 get { } //Length: 293
 	}
 
-	public override bool IsBrowsable
+	public virtual bool IsBrowsable
 	{
 		 get { } //Length: 214
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 67
 	}
 
-	protected override int NameHashCode
+	protected virtual int NameHashCode
 	{
 		 get { } //Length: 4
 	}
@@ -72,11 +72,11 @@ public abstract class MemberDescriptor
 
 	private void CheckAttributesValid() { }
 
-	protected override AttributeCollection CreateAttributeCollection() { }
+	protected virtual AttributeCollection CreateAttributeCollection() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	protected override void FillAttributes(IList attributeList) { }
+	protected virtual void FillAttributes(IList attributeList) { }
 
 	private void FilterAttributesIfNeeded() { }
 
@@ -84,33 +84,33 @@ public abstract class MemberDescriptor
 
 	protected static MethodInfo FindMethod(Type componentClass, string name, Type[] args, Type returnType) { }
 
-	protected override Attribute[] get_AttributeArray() { }
+	protected virtual Attribute[] get_AttributeArray() { }
 
-	public override AttributeCollection get_Attributes() { }
+	public virtual AttributeCollection get_Attributes() { }
 
-	public override string get_Category() { }
+	public virtual string get_Category() { }
 
-	public override string get_Description() { }
+	public virtual string get_Description() { }
 
-	public override bool get_DesignTimeOnly() { }
+	public virtual bool get_DesignTimeOnly() { }
 
-	public override string get_DisplayName() { }
+	public virtual string get_DisplayName() { }
 
-	public override bool get_IsBrowsable() { }
+	public virtual bool get_IsBrowsable() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
-	protected override int get_NameHashCode() { }
+	protected virtual int get_NameHashCode() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	protected override object GetInvocationTarget(Type type, object instance) { }
+	protected virtual object GetInvocationTarget(Type type, object instance) { }
 
 	[Obsolete("This method has been deprecated. Use GetInvocationTarget instead.  http://go.microsoft.com/fwlink/?linkid=14202")]
 	protected static object GetInvokee(Type componentClass, object component) { }
 
 	protected static ISite GetSite(object component) { }
 
-	protected override void set_AttributeArray(Attribute[] value) { }
+	protected virtual void set_AttributeArray(Attribute[] value) { }
 
 }

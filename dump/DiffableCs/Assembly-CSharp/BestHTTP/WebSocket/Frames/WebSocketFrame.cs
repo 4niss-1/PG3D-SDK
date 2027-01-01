@@ -2,7 +2,7 @@ namespace BestHTTP.WebSocket.Frames;
 
 public sealed class WebSocketFrame
 {
-	public static readonly Byte[] NoData; //Field offset: 0x0
+	public static readonly byte[] NoData; //Field offset: 0x0
 	[CompilerGenerated]
 	private WebSocketFrameTypes <Type>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
@@ -10,11 +10,11 @@ public sealed class WebSocketFrame
 	[CompilerGenerated]
 	private byte <Header>k__BackingField; //Field offset: 0x12
 	[CompilerGenerated]
-	private Byte[] <Data>k__BackingField; //Field offset: 0x18
+	private byte[] <Data>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private bool <UseExtensions>k__BackingField; //Field offset: 0x20
 
-	public private Byte[] Data
+	public byte[] Data
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,7 +22,7 @@ public sealed class WebSocketFrame
 		private set { } //Length: 13
 	}
 
-	public private byte Header
+	public byte Header
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -30,7 +30,7 @@ public sealed class WebSocketFrame
 		private set { } //Length: 4
 	}
 
-	public private bool IsFinal
+	public bool IsFinal
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -38,7 +38,7 @@ public sealed class WebSocketFrame
 		private set { } //Length: 4
 	}
 
-	public private WebSocketFrameTypes Type
+	public WebSocketFrameTypes Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -46,7 +46,7 @@ public sealed class WebSocketFrame
 		private set { } //Length: 4
 	}
 
-	public private bool UseExtensions
+	public bool UseExtensions
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -56,20 +56,20 @@ public sealed class WebSocketFrame
 
 	private static WebSocketFrame() { }
 
-	public WebSocketFrame(WebSocket webSocket, WebSocketFrameTypes type, Byte[] data, ulong pos, ulong length, bool isFinal, bool useExtensions) { }
+	public WebSocketFrame(WebSocket webSocket, WebSocketFrameTypes type, byte[] data, ulong pos, ulong length, bool isFinal, bool useExtensions) { }
 
-	public WebSocketFrame(WebSocket webSocket, WebSocketFrameTypes type, Byte[] data, bool isFinal, bool useExtensions) { }
+	public WebSocketFrame(WebSocket webSocket, WebSocketFrameTypes type, byte[] data, bool isFinal, bool useExtensions) { }
 
-	public WebSocketFrame(WebSocket webSocket, WebSocketFrameTypes type, Byte[] data, bool useExtensions) { }
+	public WebSocketFrame(WebSocket webSocket, WebSocketFrameTypes type, byte[] data, bool useExtensions) { }
 
-	public WebSocketFrame(WebSocket webSocket, WebSocketFrameTypes type, Byte[] data) { }
+	public WebSocketFrame(WebSocket webSocket, WebSocketFrameTypes type, byte[] data) { }
 
 	public WebSocketFrame[] Fragment(ushort maxFragmentSize) { }
 
-	public Byte[] Get() { }
+	public byte[] Get() { }
 
 	[CompilerGenerated]
-	public Byte[] get_Data() { }
+	public byte[] get_Data() { }
 
 	[CompilerGenerated]
 	public byte get_Header() { }
@@ -84,7 +84,7 @@ public sealed class WebSocketFrame
 	public bool get_UseExtensions() { }
 
 	[CompilerGenerated]
-	private void set_Data(Byte[] value) { }
+	private void set_Data(byte[] value) { }
 
 	[CompilerGenerated]
 	private void set_Header(byte value) { }

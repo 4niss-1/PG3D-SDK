@@ -1,15 +1,15 @@
 namespace ZeroFormatter.Formatters;
 
-internal class InterfaceEnumerableFormatter : Formatter<TTypeResolver, IEnumerable`1<T>>
+internal class InterfaceEnumerableFormatter`2
 {
 	private readonly Formatter<TTypeResolver, T> formatter; //Field offset: 0x0
 
 	public InterfaceEnumerableFormatter`2() { }
 
-	public virtual IEnumerable<T> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override IEnumerable<T> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, IEnumerable<T> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, IEnumerable<T> value) { }
 
 }

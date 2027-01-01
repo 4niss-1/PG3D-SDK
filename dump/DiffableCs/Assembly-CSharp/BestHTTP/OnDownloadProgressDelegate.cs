@@ -1,14 +1,14 @@
 namespace BestHTTP;
 
-public sealed class OnDownloadProgressDelegate : MulticastDelegate
+public delegate OnDownloadProgressDelegate
 {
 
-	public OnDownloadProgressDelegate(object object, IntPtr method) { }
+	public OnDownloadProgressDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(HTTPRequest originalRequest, long downloaded, long downloadLength, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(HTTPRequest originalRequest, long downloaded, long downloadLength, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(HTTPRequest originalRequest, long downloaded, long downloadLength) { }
+	public virtual void Invoke(HTTPRequest originalRequest, long downloaded, long downloadLength) { }
 
 }

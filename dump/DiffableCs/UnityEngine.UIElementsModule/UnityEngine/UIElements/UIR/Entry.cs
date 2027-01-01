@@ -5,7 +5,7 @@ internal class Entry
 	public EntryType type; //Field offset: 0x10
 	public EntryFlags flags; //Field offset: 0x12
 	public NativeSlice<Vertex> vertices; //Field offset: 0x18
-	public NativeSlice<UInt16> indices; //Field offset: 0x28
+	public NativeSlice<ushort> indices; //Field offset: 0x28
 	public Texture texture; //Field offset: 0x38
 	public float textScale; //Field offset: 0x40
 	public float fontSharpness; //Field offset: 0x44

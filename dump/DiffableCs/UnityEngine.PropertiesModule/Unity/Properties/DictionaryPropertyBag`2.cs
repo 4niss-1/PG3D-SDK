@@ -1,17 +1,17 @@
 namespace Unity.Properties;
 
-public class DictionaryPropertyBag : KeyValueCollectionPropertyBag<Dictionary`2<TKey, TValue>, TKey, TValue>
+public class DictionaryPropertyBag`2
 {
 
-	protected virtual InstantiationKind InstantiationKind
+	protected override InstantiationKind InstantiationKind
 	{
 		 get { } //Length: 6
 	}
 
 	public DictionaryPropertyBag`2() { }
 
-	protected virtual InstantiationKind get_InstantiationKind() { }
+	protected override InstantiationKind get_InstantiationKind() { }
 
-	protected virtual Dictionary<TKey, TValue> Instantiate() { }
+	protected override Dictionary<TKey, TValue> Instantiate() { }
 
 }

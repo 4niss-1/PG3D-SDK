@@ -18,18 +18,18 @@ public sealed class ShouldEnable : Jsonable
 
 	public ShouldEnable() { }
 
-	public static ShouldEnable CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static ShouldEnable CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static ShouldEnable CreateFromJson(string jsonMessage) { }
 
 	[CompilerGenerated]
 	public bool get_BooleanValue() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<ShouldEnable> ListFromJson(List<Object> array) { }
+	public static List<ShouldEnable> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, ShouldEnable> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, ShouldEnable> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_BooleanValue(bool value) { }

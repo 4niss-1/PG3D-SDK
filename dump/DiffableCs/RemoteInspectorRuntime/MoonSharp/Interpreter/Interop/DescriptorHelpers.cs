@@ -7,7 +7,7 @@ internal static class DescriptorHelpers
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<MoonSharpUserDataMetamethodAttribute, String> <>9__7_0; //Field offset: 0x8
+		public static Func<MoonSharpUserDataMetamethodAttribute, string> <>9__7_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -29,40 +29,40 @@ internal static class DescriptorHelpers
 		private Type[] <>7__wrap1; //Field offset: 0x40
 		private int <>7__wrap2; //Field offset: 0x48
 
-		private override Type System.Collections.Generic.IEnumerator<System.Type>.Current
+		private Type System.Collections.Generic.IEnumerator<System.Type>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <GetAllImplementedTypes>d__10(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<Type> System.Collections.Generic.IEnumerable<System.Type>.GetEnumerator() { }
+		private IEnumerator<Type> System.Collections.Generic.IEnumerable<System.Type>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override Type System.Collections.Generic.IEnumerator<System.Type>.get_Current() { }
+		private Type System.Collections.Generic.IEnumerator<System.Type>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -88,10 +88,10 @@ internal static class DescriptorHelpers
 	public static string GetConversionMethodName(Type type) { }
 
 	[Extension]
-	public static List<String> GetMetaNamesFromAttributes(MethodInfo mi) { }
+	public static List<string> GetMetaNamesFromAttributes(MethodInfo mi) { }
 
 	[Extension]
-	public static Nullable<Boolean> GetVisibilityFromAttributes(MemberInfo mi) { }
+	public static Nullable<bool> GetVisibilityFromAttributes(MemberInfo mi) { }
 
 	[Extension]
 	public static bool IsDelegateType(Type t) { }

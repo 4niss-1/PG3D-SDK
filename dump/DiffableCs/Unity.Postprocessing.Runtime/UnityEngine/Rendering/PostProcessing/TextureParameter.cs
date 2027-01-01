@@ -1,11 +1,11 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public sealed class TextureParameter : ParameterOverride<Texture>
+public sealed class TextureParameter
 {
 	public TextureParameterDefault defaultState; //Field offset: 0x20
 
 	public TextureParameter() { }
 
-	public virtual void Interp(Texture from, Texture to, float t) { }
+	public override void Interp(Texture from, Texture to, float t) { }
 
 }

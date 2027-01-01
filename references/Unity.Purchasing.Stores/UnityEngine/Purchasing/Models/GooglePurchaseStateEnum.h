@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Models/GooglePurchaseStateEnum.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.Models"sv, "class"sv, "GooglePurchaseStateEnum"sv, "internal static class GooglePurchaseStateEnum"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnum"sv, "field"sv, "s_Purchased"sv, "private static Nullable<Int32> s_Purchased; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnum"sv, "field"sv, "s_Pending"sv, "private static Nullable<Int32> s_Pending; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnum"sv, "field"sv, "s_Purchased"sv, "private static Nullable<int> s_Purchased; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnum"sv, "field"sv, "s_Pending"sv, "private static Nullable<int> s_Pending; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnum"sv, "method"sv, "GetPurchaseStateJavaObject"sv, "private static AndroidJavaObject GetPurchaseStateJavaObject() { }"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnum"sv, "method"sv, "Pending"sv, "internal static int Pending() { }"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnum"sv, "method"sv, "Purchased"sv, "internal static int Purchased() { }"sv, ""sv, 12, -1},

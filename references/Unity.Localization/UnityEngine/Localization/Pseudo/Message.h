@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"UnityEngine.Localization.Pseudo.Message"sv, "field"sv, "Pool"sv, "internal static readonly ObjectPool<Message> Pool; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"UnityEngine.Localization.Pseudo.Message"sv, "field"sv, "<Original>k__BackingField"sv, "private string <Original>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 20, 16},
     {"UnityEngine.Localization.Pseudo.Message"sv, "field"sv, "<Fragments>k__BackingField"sv, "private List<MessageFragment> <Fragments>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 22, 24},
-    {"UnityEngine.Localization.Pseudo.Message"sv, "property"sv, "Fragments"sv, "public private List<MessageFragment> Fragments"sv, ""sv, 24, -1},
+    {"UnityEngine.Localization.Pseudo.Message"sv, "property"sv, "Fragments"sv, "public List<MessageFragment> Fragments"sv, ""sv, 24, -1},
     {"UnityEngine.Localization.Pseudo.Message.Fragments"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 27, -1},
     {"UnityEngine.Localization.Pseudo.Message.Fragments"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 29, -1},
     {"UnityEngine.Localization.Pseudo.Message"sv, "property"sv, "Length"sv, "public int Length"sv, ""sv, 32, -1},
     {"UnityEngine.Localization.Pseudo.Message.Length"sv, "accessor"sv, "get"sv, "get { } //Length: 331"sv, ""sv, 34, -1},
-    {"UnityEngine.Localization.Pseudo.Message"sv, "property"sv, "Original"sv, "public private string Original"sv, ""sv, 37, -1},
+    {"UnityEngine.Localization.Pseudo.Message"sv, "property"sv, "Original"sv, "public string Original"sv, ""sv, 37, -1},
     {"UnityEngine.Localization.Pseudo.Message.Original"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 40, -1},
     {"UnityEngine.Localization.Pseudo.Message.Original"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 42, -1},
     {"UnityEngine.Localization.Pseudo.Message"sv, "method"sv, "Message"sv, "private static Message() { }"sv, ""sv, 45, -1},
@@ -40,6 +40,6 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"UnityEngine.Localization.Pseudo.Message"sv, "method"sv, "ReplaceFragment"sv, "public void ReplaceFragment(MessageFragment original, MessageFragment replacement) { }"sv, ""sv, 71, -1},
     {"UnityEngine.Localization.Pseudo.Message"sv, "method"sv, "set_Fragments"sv, "private void set_Fragments(List<MessageFragment> value) { }"sv, "[CompilerGenerated]"sv, 74, -1},
     {"UnityEngine.Localization.Pseudo.Message"sv, "method"sv, "set_Original"sv, "private void set_Original(string value) { }"sv, "[CompilerGenerated]"sv, 77, -1},
-    {"UnityEngine.Localization.Pseudo.Message"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 79, -1},
+    {"UnityEngine.Localization.Pseudo.Message"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 79, -1},
 }};
 }

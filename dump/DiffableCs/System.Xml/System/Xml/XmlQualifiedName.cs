@@ -2,12 +2,12 @@ namespace System.Xml;
 
 public class XmlQualifiedName
 {
-	private sealed class HashCodeOfStringDelegate : MulticastDelegate
+	private delegate HashCodeOfStringDelegate
 	{
 
-		public HashCodeOfStringDelegate(object object, IntPtr method) { }
+		public HashCodeOfStringDelegate(object object, nint method) { }
 
-		public override int Invoke(string s, int sLen, long additionalEntropy) { }
+		public virtual int Invoke(string s, int sLen, long additionalEntropy) { }
 
 	}
 
@@ -44,7 +44,7 @@ public class XmlQualifiedName
 
 	internal XmlQualifiedName Clone() { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public bool get_IsEmpty() { }
 
@@ -52,7 +52,7 @@ public class XmlQualifiedName
 
 	public string get_Namespace() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static HashCodeOfStringDelegate GetHashCodeDelegate() { }
 
@@ -70,7 +70,7 @@ public class XmlQualifiedName
 
 	internal void SetNamespace(string ns) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static string ToString(string name, string ns) { }
 

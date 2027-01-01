@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Dynamic/UnaryOperationBinder.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Dynamic"sv, "class"sv, "UnaryOperationBinder"sv, "public abstract class UnaryOperationBinder : DynamicMetaObjectBinder"sv, ""sv, 3, -1},
-    {"System.Dynamic.UnaryOperationBinder"sv, "method"sv, "Bind"sv, "public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 6, -1},
+    {"System.Dynamic.UnaryOperationBinder"sv, "method"sv, "Bind"sv, "public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 6, -1},
     {"System.Dynamic.UnaryOperationBinder"sv, "method"sv, "FallbackUnaryOperation"sv, "public abstract DynamicMetaObject FallbackUnaryOperation(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 8, -1},
     {"System.Dynamic.UnaryOperationBinder"sv, "method"sv, "FallbackUnaryOperation"sv, "public DynamicMetaObject FallbackUnaryOperation(DynamicMetaObject target) { }"sv, ""sv, 10, -1},
 }};

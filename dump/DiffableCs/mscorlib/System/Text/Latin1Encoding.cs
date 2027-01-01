@@ -3,7 +3,7 @@ namespace System.Text;
 internal class Latin1Encoding : EncodingNLS, ISerializable
 {
 	internal static readonly Latin1Encoding s_default; //Field offset: 0x0
-	private static readonly Char[] arrayCharBestFit; //Field offset: 0x8
+	private static readonly char[] arrayCharBestFit; //Field offset: 0x8
 
 	private static Latin1Encoding() { }
 
@@ -11,20 +11,20 @@ internal class Latin1Encoding : EncodingNLS, ISerializable
 
 	internal Latin1Encoding(SerializationInfo info, StreamingContext context) { }
 
-	internal virtual Char[] GetBestFitUnicodeToBytesData() { }
+	internal override char[] GetBestFitUnicodeToBytesData() { }
 
-	internal virtual int GetByteCount(Char* chars, int charCount, EncoderNLS encoder) { }
+	internal override int GetByteCount(char* chars, int charCount, EncoderNLS encoder) { }
 
-	internal virtual int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount, EncoderNLS encoder) { }
+	internal override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, EncoderNLS encoder) { }
 
-	internal virtual int GetCharCount(Byte* bytes, int count, DecoderNLS decoder) { }
+	internal override int GetCharCount(byte* bytes, int count, DecoderNLS decoder) { }
 
-	internal virtual int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount, DecoderNLS decoder) { }
+	internal override int GetChars(byte* bytes, int byteCount, char* chars, int charCount, DecoderNLS decoder) { }
 
-	public virtual int GetMaxByteCount(int charCount) { }
+	public override int GetMaxByteCount(int charCount) { }
 
-	public virtual int GetMaxCharCount(int byteCount) { }
+	public override int GetMaxCharCount(int byteCount) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"AGSScore"sv, "method"sv, "AGSScore"sv, "public AGSScore() { }"sv, ""sv, 10, -1},
     {"AGSScore"sv, "method"sv, "fromArrayList"sv, "public static List<AGSScore> fromArrayList(ArrayList list) { }"sv, ""sv, 12, -1},
     {"AGSScore"sv, "method"sv, "fromHashtable"sv, "public static AGSScore fromHashtable(Hashtable scoreHashTable) { }"sv, ""sv, 14, -1},
-    {"AGSScore"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 16, -1},
+    {"AGSScore"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 16, -1},
 }};
 }

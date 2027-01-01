@@ -14,12 +14,12 @@ internal abstract class WebConnectionStream : Stream
 	[CompilerGenerated]
 	private readonly WebOperation <Operation>k__BackingField; //Field offset: 0x50
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanTimeout
+	public override bool CanTimeout
 	{
 		 get { } //Length: 3
 	}
@@ -27,10 +27,10 @@ internal abstract class WebConnectionStream : Stream
 	internal WebConnection Connection
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 78
 	}
@@ -38,16 +38,16 @@ internal abstract class WebConnectionStream : Stream
 	internal WebOperation Operation
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 78
 		 set { } //Length: 78
 	}
 
-	public virtual int ReadTimeout
+	public override int ReadTimeout
 	{
 		 get { } //Length: 4
 		 set { } //Length: 99
@@ -56,15 +56,15 @@ internal abstract class WebConnectionStream : Stream
 	internal HttpWebRequest Request
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ServicePoint ServicePoint
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
-	public virtual int WriteTimeout
+	public override int WriteTimeout
 	{
 		 get { } //Length: 4
 		 set { } //Length: 99
@@ -72,63 +72,63 @@ internal abstract class WebConnectionStream : Stream
 
 	protected WebConnectionStream(WebConnection cnc, WebOperation operation) { }
 
-	public virtual IAsyncResult BeginRead(Byte[] buffer, int offset, int count, AsyncCallback cb, object state) { }
+	public override IAsyncResult BeginRead(byte[] buffer, int offset, int count, AsyncCallback cb, object state) { }
 
-	public virtual IAsyncResult BeginWrite(Byte[] buffer, int offset, int count, AsyncCallback cb, object state) { }
+	public override IAsyncResult BeginWrite(byte[] buffer, int offset, int count, AsyncCallback cb, object state) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	protected abstract void Close_internal(ref bool disposed) { }
 
-	public virtual int EndRead(IAsyncResult r) { }
+	public override int EndRead(IAsyncResult r) { }
 
-	public virtual void EndWrite(IAsyncResult r) { }
+	public override void EndWrite(IAsyncResult r) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual Task FlushAsync(CancellationToken cancellationToken) { }
+	public override Task FlushAsync(CancellationToken cancellationToken) { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanTimeout() { }
+	public override bool get_CanTimeout() { }
 
 	[CompilerGenerated]
 	internal WebConnection get_Connection() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
 	[CompilerGenerated]
 	internal WebOperation get_Operation() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public virtual int get_ReadTimeout() { }
+	public override int get_ReadTimeout() { }
 
 	[CompilerGenerated]
 	internal HttpWebRequest get_Request() { }
 
 	internal ServicePoint get_ServicePoint() { }
 
-	public virtual int get_WriteTimeout() { }
+	public override int get_WriteTimeout() { }
 
 	protected Exception GetException(Exception e) { }
 
 	internal void InternalClose() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual long Seek(long a, SeekOrigin b) { }
+	public override long Seek(long a, SeekOrigin b) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void set_ReadTimeout(int value) { }
+	public override void set_ReadTimeout(int value) { }
 
-	public virtual void set_WriteTimeout(int value) { }
+	public override void set_WriteTimeout(int value) { }
 
-	public virtual void SetLength(long a) { }
+	public override void SetLength(long a) { }
 
-	protected abstract bool TryReadFromBufferedContent(Byte[] buffer, int offset, int count, out int result) { }
+	protected abstract bool TryReadFromBufferedContent(byte[] buffer, int offset, int count, out int result) { }
 
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void Write(byte[] buffer, int offset, int count) { }
 
 }

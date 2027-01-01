@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6f6cbd0ca06c531aaba1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/InputControlLayoutChange.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.InputSystem"sv, "enum"sv, "InputControlLayoutChange"sv, "public enum InputControlLayoutChange : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem"sv, "enum"sv, "InputControlLayoutChange"sv, "public enum InputControlLayoutChange"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.InputControlLayoutChange"sv, "enum_value"sv, "Added"sv, "Added = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.InputControlLayoutChange"sv, "enum_value"sv, "Removed"sv, "Removed = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.InputControlLayoutChange"sv, "enum_value"sv, "Replaced"sv, "Replaced = 2,"sv, ""sv, 7, -1},

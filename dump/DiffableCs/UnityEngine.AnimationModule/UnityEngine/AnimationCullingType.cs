@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AnimationCullingType : int
+public enum AnimationCullingType
 {
 	AlwaysAnimate = 0,
 	BasedOnRenderers = 1,

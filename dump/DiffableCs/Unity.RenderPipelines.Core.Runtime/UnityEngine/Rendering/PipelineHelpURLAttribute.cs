@@ -14,22 +14,22 @@ public class PipelineHelpURLAttribute : HelpURLAttribute
 	private string pageHash
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private string pageName
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private string pipelineName
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual string URL
+	public override string URL
 	{
 		 get { } //Length: 18
 	}
@@ -45,6 +45,6 @@ public class PipelineHelpURLAttribute : HelpURLAttribute
 	[CompilerGenerated]
 	private string get_pipelineName() { }
 
-	public virtual string get_URL() { }
+	public override string get_URL() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_248e042aeb56a19f8182 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExitGames/Client/GUI/GizmoType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"ExitGames.Client.GUI"sv, "enum"sv, "GizmoType"sv, "public enum GizmoType : int"sv, ""sv, 3, -1},
+    {"ExitGames.Client.GUI"sv, "enum"sv, "GizmoType"sv, "public enum GizmoType"sv, ""sv, 3, -1},
     {"ExitGames.Client.GUI.GizmoType"sv, "enum_value"sv, "WireSphere"sv, "WireSphere = 0,"sv, ""sv, 5, -1},
     {"ExitGames.Client.GUI.GizmoType"sv, "enum_value"sv, "Sphere"sv, "Sphere = 1,"sv, ""sv, 6, -1},
     {"ExitGames.Client.GUI.GizmoType"sv, "enum_value"sv, "WireCube"sv, "WireCube = 2,"sv, ""sv, 7, -1},

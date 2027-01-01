@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements.UIR;
 
 internal static class RenderTreeAtlas
 {
-	internal struct AtlasBlock
+	public struct AtlasBlock
 	{
 		public int width; //Field offset: 0x0
 		public int height; //Field offset: 0x4

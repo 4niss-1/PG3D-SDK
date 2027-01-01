@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"HealthArmorWorldSpace"sv, "field"sv, "weaponSounds"sv, "private WeaponSounds weaponSounds; //Field offset: 0x68"sv, "[SerializeField]"sv, 13, 104},
     {"HealthArmorWorldSpace"sv, "field"sv, "isLerpOn"sv, "private bool isLerpOn; //Field offset: 0x70"sv, "[SerializeField]"sv, 15, 112},
     {"HealthArmorWorldSpace"sv, "field"sv, "lerpSpeed"sv, "private float lerpSpeed; //Field offset: 0x74"sv, "[SerializeField]"sv, 17, 116},
-    {"HealthArmorWorldSpace"sv, "field"sv, "丟丁不丈下丂丙与丆"sv, "private Player_move_c 丟丁不丈下丂丙与丆; //Field offset: 0x78"sv, ""sv, 18, 120},
-    {"HealthArmorWorldSpace"sv, "field"sv, "丈丒丑丞丝丕丁一与"sv, "private Material 丈丒丑丞丝丕丁一与; //Field offset: 0x80"sv, ""sv, 19, 128},
+    {"HealthArmorWorldSpace"sv, "field"sv, "不丒世丂东丈丑上丟"sv, "private Player_move_c 不丒世丂东丈丑上丟; //Field offset: 0x78"sv, ""sv, 18, 120},
+    {"HealthArmorWorldSpace"sv, "field"sv, "世丒上世七丆东不世"sv, "private Material 世丒上世七丆东不世; //Field offset: 0x80"sv, ""sv, 19, 128},
     {"HealthArmorWorldSpace"sv, "method"sv, "HealthArmorWorldSpace"sv, "public HealthArmorWorldSpace() { }"sv, ""sv, 21, -1},
     {"HealthArmorWorldSpace"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 23, -1},
     {"HealthArmorWorldSpace"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 25, -1},
     {"HealthArmorWorldSpace"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 27, -1},
-    {"HealthArmorWorldSpace"sv, "method"sv, "丁丒三丆下上三且丞"sv, "private static float 丁丒三丆下上三且丞(Player_move_c 且丈丂下万专丆丅丅) { }"sv, ""sv, 29, -1},
+    {"HealthArmorWorldSpace"sv, "method"sv, "丏丈不丒专丕丐丄上"sv, "private static float 丏丈不丒专丕丐丄上(Player_move_c 丘丂三丕与丛东一业) { }"sv, ""sv, 29, -1},
 }};
 }

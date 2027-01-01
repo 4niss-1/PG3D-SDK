@@ -1,6 +1,6 @@
 namespace System.Text.Json.Serialization;
 
-internal enum JsonIgnoreCondition : int
+internal enum JsonIgnoreCondition
 {
 	Never = 0,
 	Always = 1,

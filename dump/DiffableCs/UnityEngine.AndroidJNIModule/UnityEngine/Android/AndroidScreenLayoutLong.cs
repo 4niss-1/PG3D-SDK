@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidScreenLayoutLong : int
+public enum AndroidScreenLayoutLong
 {
 	Undefined = 0,
 	No = 16,

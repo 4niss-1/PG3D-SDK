@@ -5,6 +5,6 @@ internal static class ScriptableGeneratorBindings
 {
 
 	[RequiredByNativeCode(GenerateProxy = True)]
-	internal static void InstantiateGeneratorFromObject(object generatorObjectDefinition, ref ControlHeader control, out GeneratorInstance runtimeHandle) { }
+	internal static void InstantiateGeneratorFromObject(Object generatorObjectDefinition, ref ControlHeader control, out GeneratorInstance runtimeHandle) { }
 
 }

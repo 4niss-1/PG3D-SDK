@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8eb00b21623b1cc03572 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/MissingMemberHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "MissingMemberHandling"sv, "internal enum MissingMemberHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "MissingMemberHandling"sv, "internal enum MissingMemberHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.MissingMemberHandling"sv, "enum_value"sv, "Ignore"sv, "Ignore = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.MissingMemberHandling"sv, "enum_value"sv, "Error"sv, "Error = 1,"sv, ""sv, 6, -1},
 }};

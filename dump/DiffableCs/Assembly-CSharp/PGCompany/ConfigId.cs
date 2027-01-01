@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-public enum ConfigId : int
+public enum ConfigId
 {
 	None = 0,
 	Ads = 1,

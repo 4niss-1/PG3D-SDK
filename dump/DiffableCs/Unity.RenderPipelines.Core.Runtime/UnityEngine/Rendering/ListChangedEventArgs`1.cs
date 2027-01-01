@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public sealed class ListChangedEventArgs : EventArgs
+public sealed class ListChangedEventArgs`1 : EventArgs
 {
 	public readonly int index; //Field offset: 0x0
 	public readonly T item; //Field offset: 0x0

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "ByRefUpdater"sv, "internal abstract class ByRefUpdater"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.ByRefUpdater"sv, "field"sv, "ArgumentIndex"sv, "public readonly int ArgumentIndex; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Linq.Expressions.Interpreter.ByRefUpdater"sv, "method"sv, "ByRefUpdater"sv, "public ByRefUpdater(int argumentIndex) { }"sv, ""sv, 7, -1},
-    {"System.Linq.Expressions.Interpreter.ByRefUpdater"sv, "method"sv, "UndefineTemps"sv, "public override void UndefineTemps(InstructionList instructions, LocalVariables locals) { }"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.Interpreter.ByRefUpdater"sv, "method"sv, "UndefineTemps"sv, "public virtual void UndefineTemps(InstructionList instructions, LocalVariables locals) { }"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.Interpreter.ByRefUpdater"sv, "method"sv, "Update"sv, "public abstract void Update(InterpretedFrame frame, object value) { }"sv, ""sv, 11, -1},
 }};
 }

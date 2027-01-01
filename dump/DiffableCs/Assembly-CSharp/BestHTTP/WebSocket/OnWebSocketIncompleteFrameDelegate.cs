@@ -1,14 +1,14 @@
 namespace BestHTTP.WebSocket;
 
-public sealed class OnWebSocketIncompleteFrameDelegate : MulticastDelegate
+public delegate OnWebSocketIncompleteFrameDelegate
 {
 
-	public OnWebSocketIncompleteFrameDelegate(object object, IntPtr method) { }
+	public OnWebSocketIncompleteFrameDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(WebSocket webSocket, WebSocketFrameReader frame, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(WebSocket webSocket, WebSocketFrameReader frame, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(WebSocket webSocket, WebSocketFrameReader frame) { }
+	public virtual void Invoke(WebSocket webSocket, WebSocketFrameReader frame) { }
 
 }

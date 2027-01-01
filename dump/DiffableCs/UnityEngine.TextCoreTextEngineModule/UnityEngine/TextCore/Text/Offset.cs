@@ -37,7 +37,7 @@ internal struct Offset
 
 	public Offset(float left, float right, float top, float bottom) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public float get_bottom() { }
 
@@ -49,7 +49,7 @@ internal struct Offset
 
 	public static Offset get_zero() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(Offset lhs, Offset rhs) { }
 

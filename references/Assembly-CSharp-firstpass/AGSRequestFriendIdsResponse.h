@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/AGSRequestFriendIdsResponse.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "AGSRequestFriendIdsResponse"sv, "public class AGSRequestFriendIdsResponse : AGSRequestResponse"sv, ""sv, 3, -1},
-    {"AGSRequestFriendIdsResponse"sv, "field"sv, "friendIds"sv, "public List<String> friendIds; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AGSRequestFriendIdsResponse"sv, "field"sv, "friendIds"sv, "public List<string> friendIds; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AGSRequestFriendIdsResponse"sv, "method"sv, "AGSRequestFriendIdsResponse"sv, "public AGSRequestFriendIdsResponse() { }"sv, ""sv, 7, -1},
     {"AGSRequestFriendIdsResponse"sv, "method"sv, "FromJSON"sv, "public static AGSRequestFriendIdsResponse FromJSON(string json) { }"sv, ""sv, 9, -1},
     {"AGSRequestFriendIdsResponse"sv, "method"sv, "GetBlankResponseWithError"sv, "public static AGSRequestFriendIdsResponse GetBlankResponseWithError(string error, int userData = 0) { }"sv, ""sv, 11, -1},

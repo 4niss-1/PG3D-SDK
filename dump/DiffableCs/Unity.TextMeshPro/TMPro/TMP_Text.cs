@@ -16,7 +16,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	}
 
-	internal struct CharacterSubstitution
+	protected struct CharacterSubstitution
 	{
 		public int index; //Field offset: 0x0
 		public uint unicode; //Field offset: 0x4
@@ -25,20 +25,20 @@ public abstract class TMP_Text : MaskableGraphic
 
 	}
 
-	internal sealed class MissingCharacterEventCallback : MulticastDelegate
+	public delegate MissingCharacterEventCallback
 	{
 
-		public MissingCharacterEventCallback(object object, IntPtr method) { }
+		public MissingCharacterEventCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(int unicode, int stringIndex, string text, TMP_FontAsset fontAsset, TMP_Text textComponent, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(int unicode, int stringIndex, string text, TMP_FontAsset fontAsset, TMP_Text textComponent, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(int unicode, int stringIndex, string text, TMP_FontAsset fontAsset, TMP_Text textComponent) { }
+		public virtual void Invoke(int unicode, int stringIndex, string text, TMP_FontAsset fontAsset, TMP_Text textComponent) { }
 
 	}
 
-	internal struct SpecialCharacter
+	protected struct SpecialCharacter
 	{
 		public TMP_Character character; //Field offset: 0x0
 		public TMP_FontAsset fontAsset; //Field offset: 0x8
@@ -52,7 +52,7 @@ public abstract class TMP_Text : MaskableGraphic
 	[DefaultMember("Item")]
 	private struct TextBackingContainer
 	{
-		private UInt32[] m_Array; //Field offset: 0x0
+		private uint[] m_Array; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x8
 
 		public int Capacity
@@ -72,7 +72,7 @@ public abstract class TMP_Text : MaskableGraphic
 			 set { } //Length: 91
 		}
 
-		public UInt32[] Text
+		public uint[] Text
 		{
 			 get { } //Length: 4
 		}
@@ -85,7 +85,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 		public uint get_Item(int index) { }
 
-		public UInt32[] get_Text() { }
+		public uint[] get_Text() { }
 
 		public void Resize(int size) { }
 
@@ -95,7 +95,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	}
 
-	public enum TextInputSources : int
+	internal enum TextInputSources
 	{
 		TextInputBox = 0,
 		SetText = 1,
@@ -104,7 +104,7 @@ public abstract class TMP_Text : MaskableGraphic
 	}
 
 	[DebuggerDisplay("Unicode ({unicode})  '{(char)unicode}'")]
-	public struct TextProcessingElement
+	internal struct TextProcessingElement
 	{
 		public TextProcessingElementType elementType; //Field offset: 0x0
 		public uint unicode; //Field offset: 0x4
@@ -114,18 +114,18 @@ public abstract class TMP_Text : MaskableGraphic
 	}
 
 	protected static MaterialReference[] m_materialReferences; //Field offset: 0x0
-	protected static Dictionary<Int32, Int32> m_materialReferenceIndexLookup; //Field offset: 0x8
+	protected static Dictionary<int, int> m_materialReferenceIndexLookup; //Field offset: 0x8
 	protected static TMP_TextProcessingStack<MaterialReference> m_materialReferenceStack; //Field offset: 0x10
 	protected static Color32 s_colorWhite; //Field offset: 0x68
 	[CompilerGenerated]
-	private static Func<Int32, String, TMP_FontAsset> OnFontAssetRequest; //Field offset: 0x70
+	private static Func<int, string, TMP_FontAsset> OnFontAssetRequest; //Field offset: 0x70
 	[CompilerGenerated]
-	private static Func<Int32, String, TMP_SpriteAsset> OnSpriteAssetRequest; //Field offset: 0x78
+	private static Func<int, string, TMP_SpriteAsset> OnSpriteAssetRequest; //Field offset: 0x78
 	[CompilerGenerated]
 	private static MissingCharacterEventCallback OnMissingCharacter; //Field offset: 0x80
-	private static Char[] m_htmlTag; //Field offset: 0x88
+	private static char[] m_htmlTag; //Field offset: 0x88
 	private static RichTextTagAttribute[] m_xmlAttribute; //Field offset: 0x90
-	private static Single[] m_attributeParameterValues; //Field offset: 0x98
+	private static float[] m_attributeParameterValues; //Field offset: 0x98
 	internal static WordWrapState m_SavedWordWrapState; //Field offset: 0xA0
 	internal static WordWrapState m_SavedLineState; //Field offset: 0x458
 	internal static WordWrapState m_SavedEllipsisState; //Field offset: 0x810
@@ -194,7 +194,7 @@ public abstract class TMP_Text : MaskableGraphic
 	protected float m_currentFontSize; //Field offset: 0x218
 	[SerializeField]
 	protected float m_fontSizeBase; //Field offset: 0x21C
-	protected TMP_TextProcessingStack<Single> m_sizeStack; //Field offset: 0x220
+	protected TMP_TextProcessingStack<float> m_sizeStack; //Field offset: 0x220
 	[SerializeField]
 	protected FontWeight m_fontWeight; //Field offset: 0x240
 	protected FontWeight m_FontWeightInternal; //Field offset: 0x244
@@ -231,7 +231,7 @@ public abstract class TMP_Text : MaskableGraphic
 	protected float m_monoSpacing; //Field offset: 0x2E0
 	protected bool m_duoSpace; //Field offset: 0x2E4
 	[SerializeField]
-	 float m_characterHorizontalScale; //Field offset: 0x2E8
+	private protected float m_characterHorizontalScale; //Field offset: 0x2E8
 	[SerializeField]
 	protected float m_wordSpacing; //Field offset: 0x2EC
 	[SerializeField]
@@ -354,7 +354,7 @@ public abstract class TMP_Text : MaskableGraphic
 	protected float m_fontScaleMultiplier; //Field offset: 0x44C
 	protected float tag_LineIndent; //Field offset: 0x450
 	protected float tag_Indent; //Field offset: 0x454
-	protected TMP_TextProcessingStack<Single> m_indentStack; //Field offset: 0x458
+	protected TMP_TextProcessingStack<float> m_indentStack; //Field offset: 0x458
 	protected bool tag_NoParsing; //Field offset: 0x478
 	protected bool m_isTextLayoutPhase; //Field offset: 0x479
 	protected Quaternion m_FXRotation; //Field offset: 0x47C
@@ -393,14 +393,14 @@ public abstract class TMP_Text : MaskableGraphic
 	protected bool m_colorGradientPresetIsTinted; //Field offset: 0x5D8
 	protected float m_tabSpacing; //Field offset: 0x5DC
 	protected float m_spacing; //Field offset: 0x5E0
-	protected TMP_TextProcessingStack<Int32>[] m_TextStyleStacks; //Field offset: 0x5E8
+	protected TMP_TextProcessingStack<int>[] m_TextStyleStacks; //Field offset: 0x5E8
 	protected int m_TextStyleStackDepth; //Field offset: 0x5F0
-	protected TMP_TextProcessingStack<Int32> m_ItalicAngleStack; //Field offset: 0x5F8
+	protected TMP_TextProcessingStack<int> m_ItalicAngleStack; //Field offset: 0x5F8
 	protected int m_ItalicAngle; //Field offset: 0x618
-	protected TMP_TextProcessingStack<Int32> m_actionStack; //Field offset: 0x620
+	protected TMP_TextProcessingStack<int> m_actionStack; //Field offset: 0x620
 	protected float m_padding; //Field offset: 0x640
 	protected float m_baselineOffset; //Field offset: 0x644
-	protected TMP_TextProcessingStack<Single> m_baselineOffsetStack; //Field offset: 0x648
+	protected TMP_TextProcessingStack<float> m_baselineOffsetStack; //Field offset: 0x648
 	protected float m_xAdvance; //Field offset: 0x668
 	protected TMP_TextElementType m_textElementType; //Field offset: 0x66C
 	protected TMP_TextElement m_cached_TextElement; //Field offset: 0x670
@@ -413,7 +413,7 @@ public abstract class TMP_Text : MaskableGraphic
 	protected int m_spriteAnimationID; //Field offset: 0x6D0
 	protected bool m_ignoreActiveState; //Field offset: 0x6D4
 	private TextBackingContainer m_TextBackingArray; //Field offset: 0x6D8
-	private readonly Decimal[] k_Power; //Field offset: 0x6E8
+	private readonly decimal[] k_Power; //Field offset: 0x6E8
 	private static ProfilerMarker k_ParseTextMarker; //Field offset: 0x1710
 	private static ProfilerMarker k_InsertNewLineMarker; //Field offset: 0x1718
 	protected static Vector2 k_LargePositiveVector2; //Field offset: 0x1720
@@ -423,7 +423,7 @@ public abstract class TMP_Text : MaskableGraphic
 	protected static int k_LargePositiveInt; //Field offset: 0x1738
 	protected static int k_LargeNegativeInt; //Field offset: 0x173C
 
-	public static event Func<Int32, String, TMP_FontAsset> OnFontAssetRequest
+	public static event Func<int, string, TMP_FontAsset> OnFontAssetRequest
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -439,7 +439,7 @@ public abstract class TMP_Text : MaskableGraphic
 		 remove { } //Length: 242
 	}
 
-	public override event Action<TMP_TextInfo> OnPreRenderText
+	public virtual event Action<TMP_TextInfo> OnPreRenderText
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -447,7 +447,7 @@ public abstract class TMP_Text : MaskableGraphic
 		 remove { } //Length: 186
 	}
 
-	public static event Func<Int32, String, TMP_SpriteAsset> OnSpriteAssetRequest
+	public static event Func<int, string, TMP_SpriteAsset> OnSpriteAssetRequest
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -467,7 +467,7 @@ public abstract class TMP_Text : MaskableGraphic
 		 set { } //Length: 51
 	}
 
-	public override bool autoSizeTextContainer
+	public virtual bool autoSizeTextContainer
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -498,7 +498,7 @@ public abstract class TMP_Text : MaskableGraphic
 		 set { } //Length: 92
 	}
 
-	public virtual Color color
+	public override Color color
 	{
 		 get { } //Length: 14
 		 set { } //Length: 144
@@ -577,12 +577,12 @@ public abstract class TMP_Text : MaskableGraphic
 		 set { } //Length: 42
 	}
 
-	public override float flexibleHeight
+	public float flexibleHeight
 	{
 		 get { } //Length: 9
 	}
 
-	public override float flexibleWidth
+	public float flexibleWidth
 	{
 		 get { } //Length: 9
 	}
@@ -605,19 +605,19 @@ public abstract class TMP_Text : MaskableGraphic
 		 set { } //Length: 266
 	}
 
-	public override Material[] fontMaterials
+	public virtual Material[] fontMaterials
 	{
 		 get { } //Length: 27
 		 set { } //Length: 85
 	}
 
-	public override Material fontSharedMaterial
+	public virtual Material fontSharedMaterial
 	{
 		 get { } //Length: 8
 		 set { } //Length: 187
 	}
 
-	public override Material[] fontSharedMaterials
+	public virtual Material[] fontSharedMaterials
 	{
 		 get { } //Length: 20
 		 set { } //Length: 85
@@ -739,7 +739,7 @@ public abstract class TMP_Text : MaskableGraphic
 		 get { } //Length: 153
 	}
 
-	public override int layoutPriority
+	public int layoutPriority
 	{
 		 get { } //Length: 7
 	}
@@ -768,7 +768,7 @@ public abstract class TMP_Text : MaskableGraphic
 		 set { } //Length: 51
 	}
 
-	public override Vector4 margin
+	public virtual Vector4 margin
 	{
 		 get { } //Length: 14
 		 set { } //Length: 185
@@ -802,17 +802,17 @@ public abstract class TMP_Text : MaskableGraphic
 		 get { } //Length: 9
 	}
 
-	public override Mesh mesh
+	public virtual Mesh mesh
 	{
 		 get { } //Length: 8
 	}
 
-	public override float minHeight
+	public float minHeight
 	{
 		 get { } //Length: 9
 	}
 
-	public override float minWidth
+	public float minWidth
 	{
 		 get { } //Length: 9
 	}
@@ -864,12 +864,12 @@ public abstract class TMP_Text : MaskableGraphic
 		 get { } //Length: 497
 	}
 
-	public override float preferredHeight
+	public virtual float preferredHeight
 	{
 		 get { } //Length: 30
 	}
 
-	public override float preferredWidth
+	public virtual float preferredWidth
 	{
 		 get { } //Length: 30
 	}
@@ -879,12 +879,12 @@ public abstract class TMP_Text : MaskableGraphic
 		 get { } //Length: 153
 	}
 
-	public override float renderedHeight
+	public virtual float renderedHeight
 	{
 		 get { } //Length: 34
 	}
 
-	public override float renderedWidth
+	public virtual float renderedWidth
 	{
 		 get { } //Length: 34
 	}
@@ -918,7 +918,7 @@ public abstract class TMP_Text : MaskableGraphic
 		 set { } //Length: 85
 	}
 
-	public override string text
+	public virtual string text
 	{
 		 get { } //Length: 243
 		 set { } //Length: 176
@@ -1004,16 +1004,16 @@ public abstract class TMP_Text : MaskableGraphic
 	protected TMP_Text() { }
 
 	[CompilerGenerated]
-	public static void add_OnFontAssetRequest(Func<Int32, String, TMP_FontAsset> value) { }
+	public static void add_OnFontAssetRequest(Func<int, string, TMP_FontAsset> value) { }
 
 	[CompilerGenerated]
 	public static void add_OnMissingCharacter(MissingCharacterEventCallback value) { }
 
 	[CompilerGenerated]
-	public override void add_OnPreRenderText(Action<TMP_TextInfo> value) { }
+	public virtual void add_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
 	[CompilerGenerated]
-	public static void add_OnSpriteAssetRequest(Func<Int32, String, TMP_SpriteAsset> value) { }
+	public static void add_OnSpriteAssetRequest(Func<int, string, TMP_SpriteAsset> value) { }
 
 	private void AddFloatToInternalTextBackingArray(float value, int padding, int precision, ref int writeIndex) { }
 
@@ -1021,46 +1021,46 @@ public abstract class TMP_Text : MaskableGraphic
 
 	protected void AdjustLineOffset(int startIndex, int endIndex, float offset) { }
 
-	protected override Vector2 CalculatePreferredValues(ref float fontSize, Vector2 marginSize, bool isTextAutoSizingEnabled, TextWrappingModes textWrapMode) { }
+	protected virtual Vector2 CalculatePreferredValues(ref float fontSize, Vector2 marginSize, bool isTextAutoSizingEnabled, TextWrappingModes textWrapMode) { }
 
-	public override void ClearMesh(bool uploadGeometry) { }
+	public virtual void ClearMesh(bool uploadGeometry) { }
 
-	public override void ClearMesh() { }
+	public virtual void ClearMesh() { }
 
-	public override void ComputeMarginSize() { }
+	public virtual void ComputeMarginSize() { }
 
-	protected float ConvertToFloat(Char[] chars, int startIndex, int length, out int lastIndex) { }
+	protected float ConvertToFloat(char[] chars, int startIndex, int length, out int lastIndex) { }
 
-	protected float ConvertToFloat(Char[] chars, int startIndex, int length) { }
+	protected float ConvertToFloat(char[] chars, int startIndex, int length) { }
 
-	protected override Material CreateMaterialInstance(Material source) { }
+	protected virtual Material CreateMaterialInstance(Material source) { }
 
-	public virtual void CrossFadeAlpha(float alpha, float duration, bool ignoreTimeScale) { }
+	public override void CrossFadeAlpha(float alpha, float duration, bool ignoreTimeScale) { }
 
-	public virtual void CrossFadeColor(Color targetColor, float duration, bool ignoreTimeScale, bool useAlpha) { }
+	public override void CrossFadeColor(Color targetColor, float duration, bool ignoreTimeScale, bool useAlpha) { }
 
-	protected override void DestroySubMeshObjects() { }
+	protected virtual void DestroySubMeshObjects() { }
 
 	protected void DoMissingGlyphCallback(int unicode, int stringIndex, TMP_FontAsset fontAsset) { }
 
-	protected override void DrawTextHighlight(Vector3 start, Vector3 end, ref int index, Color32 highlightColor) { }
+	protected virtual void DrawTextHighlight(Vector3 start, Vector3 end, ref int index, Color32 highlightColor) { }
 
-	protected override void DrawUnderlineMesh(Vector3 start, Vector3 end, ref int index, float startScale, float endScale, float maxScale, float sdfScale, Color32 underlineColor) { }
+	protected virtual void DrawUnderlineMesh(Vector3 start, Vector3 end, ref int index, float startScale, float endScale, float maxScale, float sdfScale, Color32 underlineColor) { }
 
-	protected override void FillCharacterVertexBuffers(int i, bool isVolumetric) { }
+	protected virtual void FillCharacterVertexBuffers(int i, bool isVolumetric) { }
 
-	protected override void FillCharacterVertexBuffers(int i) { }
+	protected virtual void FillCharacterVertexBuffers(int i) { }
 
-	protected override void FillSpriteVertexBuffers(int i) { }
+	protected virtual void FillSpriteVertexBuffers(int i) { }
 
-	public override void ForceMeshUpdate(bool ignoreActiveState = false, bool forceTextReparsing = false) { }
+	public virtual void ForceMeshUpdate(bool ignoreActiveState = false, bool forceTextReparsing = false) { }
 
 	public TextAlignmentOptions get_alignment() { }
 
 	public float get_alpha() { }
 
 	[CompilerGenerated]
-	public override bool get_autoSizeTextContainer() { }
+	public virtual bool get_autoSizeTextContainer() { }
 
 	public Bounds get_bounds() { }
 
@@ -1070,7 +1070,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public float get_characterWidthAdjustment() { }
 
-	public virtual Color get_color() { }
+	public override Color get_color() { }
 
 	public VertexGradient get_colorGradient() { }
 
@@ -1096,9 +1096,9 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public int get_firstVisibleCharacter() { }
 
-	public override float get_flexibleHeight() { }
+	public float get_flexibleHeight() { }
 
-	public override float get_flexibleWidth() { }
+	public float get_flexibleWidth() { }
 
 	public TMP_FontAsset get_font() { }
 
@@ -1106,11 +1106,11 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public Material get_fontMaterial() { }
 
-	public override Material[] get_fontMaterials() { }
+	public virtual Material[] get_fontMaterials() { }
 
-	public override Material get_fontSharedMaterial() { }
+	public virtual Material get_fontSharedMaterial() { }
 
-	public override Material[] get_fontSharedMaterials() { }
+	public virtual Material[] get_fontSharedMaterials() { }
 
 	public float get_fontSize() { }
 
@@ -1152,7 +1152,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	protected LayoutElement get_layoutElement() { }
 
-	public override int get_layoutPriority() { }
+	public int get_layoutPriority() { }
 
 	public float get_lineSpacing() { }
 
@@ -1162,7 +1162,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public float get_mappingUvLineOffset() { }
 
-	public override Vector4 get_margin() { }
+	public virtual Vector4 get_margin() { }
 
 	public float get_maxHeight() { }
 
@@ -1174,11 +1174,11 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public float get_maxWidth() { }
 
-	public override Mesh get_mesh() { }
+	public virtual Mesh get_mesh() { }
 
-	public override float get_minHeight() { }
+	public float get_minHeight() { }
 
-	public override float get_minWidth() { }
+	public float get_minWidth() { }
 
 	public Color32 get_outlineColor() { }
 
@@ -1196,15 +1196,15 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public float get_pixelsPerUnit() { }
 
-	public override float get_preferredHeight() { }
+	public virtual float get_preferredHeight() { }
 
-	public override float get_preferredWidth() { }
+	public virtual float get_preferredWidth() { }
 
 	public RectTransform get_rectTransform() { }
 
-	public override float get_renderedHeight() { }
+	public virtual float get_renderedHeight() { }
 
-	public override float get_renderedWidth() { }
+	public virtual float get_renderedWidth() { }
 
 	public TextRenderFlags get_renderMode() { }
 
@@ -1216,7 +1216,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public TMP_StyleSheet get_styleSheet() { }
 
-	public override string get_text() { }
+	public virtual string get_text() { }
 
 	public Bounds get_textBounds() { }
 
@@ -1244,29 +1244,29 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public float get_wordWrappingRatios() { }
 
-	private int GetAttributeParameters(Char[] chars, int startIndex, int length, ref Single[] parameters) { }
+	private int GetAttributeParameters(char[] chars, int startIndex, int length, ref float[] parameters) { }
 
-	internal override Rect GetCanvasSpaceClippingRect() { }
+	internal virtual Rect GetCanvasSpaceClippingRect() { }
 
-	protected override Bounds GetCompoundBounds() { }
+	protected virtual Bounds GetCompoundBounds() { }
 
 	protected void GetEllipsisSpecialCharacter(TMP_FontAsset fontAsset) { }
 
 	protected TMP_FontAsset GetFontAssetForWeight(int fontWeight) { }
 
-	private int GetMarkupTagHashCode(UInt32[] styleDefinition, int readIndex) { }
+	private int GetMarkupTagHashCode(uint[] styleDefinition, int readIndex) { }
 
 	private int GetMarkupTagHashCode(TextBackingContainer styleDefinition, int readIndex) { }
 
-	protected override Material GetMaterial(Material mat) { }
+	protected virtual Material GetMaterial(Material mat) { }
 
-	protected override Material[] GetMaterials(Material[] mats) { }
+	protected virtual Material[] GetMaterials(Material[] mats) { }
 
-	protected override float GetPaddingForMaterial(Material mat) { }
+	protected virtual float GetPaddingForMaterial(Material mat) { }
 
-	protected override float GetPaddingForMaterial() { }
+	protected virtual float GetPaddingForMaterial() { }
 
-	public override string GetParsedText() { }
+	public virtual string GetParsedText() { }
 
 	private float GetPreferredHeight(Vector2 margin) { }
 
@@ -1298,13 +1298,13 @@ public abstract class TMP_Text : MaskableGraphic
 
 	protected float GetRenderedWidth(bool onlyVisibleCharacters) { }
 
-	protected override Material[] GetSharedMaterials() { }
+	protected virtual Material[] GetSharedMaterials() { }
 
 	protected void GetSpecialCharacters(TMP_FontAsset fontAsset) { }
 
 	private TMP_Style GetStyle(int hashCode) { }
 
-	private int GetStyleHashCode(ref UInt32[] text, int index, out int closeIndex) { }
+	private int GetStyleHashCode(ref uint[] text, int index, out int closeIndex) { }
 
 	private int GetStyleHashCode(ref TextBackingContainer text, int index, out int closeIndex) { }
 
@@ -1312,25 +1312,25 @@ public abstract class TMP_Text : MaskableGraphic
 
 	protected Bounds GetTextBounds(bool onlyVisibleCharacters) { }
 
-	protected override Vector3[] GetTextContainerLocalCorners() { }
+	protected virtual Vector3[] GetTextContainerLocalCorners() { }
 
 	internal TMP_TextElement GetTextElement(uint unicode, TMP_FontAsset fontAsset, FontStyles fontStyle, FontWeight fontWeight, out bool isUsingAlternativeTypeface) { }
 
-	public override TMP_TextInfo GetTextInfo(string text) { }
+	public virtual TMP_TextInfo GetTextInfo(string text) { }
 
 	protected void GetUnderlineSpecialCharacter(TMP_FontAsset fontAsset) { }
 
 	private uint GetUTF16(TextBackingContainer text, int i) { }
 
-	private uint GetUTF16(UInt32[] text, int i) { }
+	private uint GetUTF16(uint[] text, int i) { }
 
 	private uint GetUTF32(TextBackingContainer text, int i) { }
 
-	private uint GetUTF32(UInt32[] text, int i) { }
+	private uint GetUTF32(uint[] text, int i) { }
 
-	protected Color32 HexCharsToColor(Char[] hexChars, int tagCount) { }
+	protected Color32 HexCharsToColor(char[] hexChars, int tagCount) { }
 
-	protected Color32 HexCharsToColor(Char[] hexChars, int startIndex, int length) { }
+	protected Color32 HexCharsToColor(char[] hexChars, int startIndex, int length) { }
 
 	protected uint HexToInt(char hex) { }
 
@@ -1344,15 +1344,15 @@ public abstract class TMP_Text : MaskableGraphic
 
 	private void InsertOpeningTextStyle(TMP_Style style, ref TextProcessingElement[] charBuffer, ref int writeIndex) { }
 
-	private void InsertTextStyleInTextProcessingArray(ref TextProcessingElement[] charBuffer, ref int writeIndex, UInt32[] styleDefinition) { }
+	private void InsertTextStyleInTextProcessingArray(ref TextProcessingElement[] charBuffer, ref int writeIndex, uint[] styleDefinition) { }
 
-	protected override void InternalCrossFadeAlpha(float alpha, float duration, bool ignoreTimeScale) { }
+	protected virtual void InternalCrossFadeAlpha(float alpha, float duration, bool ignoreTimeScale) { }
 
-	protected override void InternalCrossFadeColor(Color targetColor, float duration, bool ignoreTimeScale, bool useAlpha) { }
+	protected virtual void InternalCrossFadeColor(Color targetColor, float duration, bool ignoreTimeScale, bool useAlpha) { }
 
 	private string InternalTextBackingArrayToString() { }
 
-	internal override void InternalUpdate() { }
+	internal virtual void InternalUpdate() { }
 
 	internal bool IsSelfOrLinkedAncestor(TMP_Text targetTextComponent) { }
 
@@ -1362,7 +1362,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	protected void LoadDefaultSettings() { }
 
-	protected override void LoadFontAsset() { }
+	protected virtual void LoadFontAsset() { }
 
 	protected Vector2 PackUV(float x, float y, float scale) { }
 
@@ -1372,7 +1372,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	private void PopulateTextBackingArray(string sourceText) { }
 
-	private void PopulateTextBackingArray(Char[] sourceText, int start, int length) { }
+	private void PopulateTextBackingArray(char[] sourceText, int start, int length) { }
 
 	private void PopulateTextBackingArray(string sourceText, int start, int length) { }
 
@@ -1383,24 +1383,24 @@ public abstract class TMP_Text : MaskableGraphic
 	internal void ReleaseLinkedTextComponent(TMP_Text targetTextComponent) { }
 
 	[CompilerGenerated]
-	public static void remove_OnFontAssetRequest(Func<Int32, String, TMP_FontAsset> value) { }
+	public static void remove_OnFontAssetRequest(Func<int, string, TMP_FontAsset> value) { }
 
 	[CompilerGenerated]
 	public static void remove_OnMissingCharacter(MissingCharacterEventCallback value) { }
 
 	[CompilerGenerated]
-	public override void remove_OnPreRenderText(Action<TMP_TextInfo> value) { }
+	public virtual void remove_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
 	[CompilerGenerated]
-	public static void remove_OnSpriteAssetRequest(Func<Int32, String, TMP_SpriteAsset> value) { }
+	public static void remove_OnSpriteAssetRequest(Func<int, string, TMP_SpriteAsset> value) { }
 
 	private void ReplaceClosingStyleTag(ref TextProcessingElement[] charBuffer, ref int writeIndex) { }
 
-	private bool ReplaceOpeningStyleTag(ref UInt32[] sourceText, int srcIndex, out int srcOffset, ref TextProcessingElement[] charBuffer, ref int writeIndex) { }
+	private bool ReplaceOpeningStyleTag(ref uint[] sourceText, int srcIndex, out int srcOffset, ref TextProcessingElement[] charBuffer, ref int writeIndex) { }
 
 	private bool ReplaceOpeningStyleTag(ref TextBackingContainer sourceText, int srcIndex, out int srcOffset, ref TextProcessingElement[] charBuffer, ref int writeIndex) { }
 
-	protected void ReplaceTagWithCharacter(Int32[] chars, int insertionIndex, int tagLength, char c) { }
+	protected void ReplaceTagWithCharacter(int[] chars, int insertionIndex, int tagLength, char c) { }
 
 	private void ResizeInternalArray(ref T[] array) { }
 
@@ -1410,9 +1410,9 @@ public abstract class TMP_Text : MaskableGraphic
 
 	internal int RestoreWordWrappingState(ref WordWrapState state) { }
 
-	protected override void SaveGlyphVertexInfo(float padding, float style_padding, Color32 vertexColor) { }
+	protected virtual void SaveGlyphVertexInfo(float padding, float style_padding, Color32 vertexColor) { }
 
-	protected override void SaveSpriteVertexInfo(Color32 vertexColor) { }
+	protected virtual void SaveSpriteVertexInfo(Color32 vertexColor) { }
 
 	internal void SaveWordWrappingState(ref WordWrapState state, int index, int count) { }
 
@@ -1421,7 +1421,7 @@ public abstract class TMP_Text : MaskableGraphic
 	public void set_alpha(float value) { }
 
 	[CompilerGenerated]
-	public override void set_autoSizeTextContainer(bool value) { }
+	public virtual void set_autoSizeTextContainer(bool value) { }
 
 	public void set_characterHorizontalScale(float value) { }
 
@@ -1429,7 +1429,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public void set_characterWidthAdjustment(float value) { }
 
-	public virtual void set_color(Color value) { }
+	public override void set_color(Color value) { }
 
 	public void set_colorGradient(VertexGradient value) { }
 
@@ -1459,11 +1459,11 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public void set_fontMaterial(Material value) { }
 
-	public override void set_fontMaterials(Material[] value) { }
+	public virtual void set_fontMaterials(Material[] value) { }
 
-	public override void set_fontSharedMaterial(Material value) { }
+	public virtual void set_fontSharedMaterial(Material value) { }
 
-	public override void set_fontSharedMaterials(Material[] value) { }
+	public virtual void set_fontSharedMaterials(Material[] value) { }
 
 	public void set_fontSize(float value) { }
 
@@ -1505,7 +1505,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public void set_mappingUvLineOffset(float value) { }
 
-	public override void set_margin(Vector4 value) { }
+	public virtual void set_margin(Vector4 value) { }
 
 	public void set_maxVisibleCharacters(int value) { }
 
@@ -1535,7 +1535,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public void set_styleSheet(TMP_StyleSheet value) { }
 
-	public override void set_text(string value) { }
+	public virtual void set_text(string value) { }
 
 	public void set_textPreprocessor(ITextPreprocessor value) { }
 
@@ -1557,35 +1557,35 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public void set_wordWrappingRatios(float value) { }
 
-	protected override void SetActiveSubMeshes(bool state) { }
+	protected virtual void SetActiveSubMeshes(bool state) { }
 
-	internal override int SetArraySizes(TextProcessingElement[] unicodeChars) { }
+	internal virtual int SetArraySizes(TextProcessingElement[] unicodeChars) { }
 
-	public void SetCharArray(Char[] sourceText, int start, int length) { }
+	public void SetCharArray(char[] sourceText, int start, int length) { }
 
-	public void SetCharArray(Char[] sourceText) { }
+	public void SetCharArray(char[] sourceText) { }
 
-	protected override void SetCulling() { }
+	protected virtual void SetCulling() { }
 
-	protected override void SetFaceColor(Color32 color) { }
+	protected virtual void SetFaceColor(Color32 color) { }
 
-	protected override void SetFontBaseMaterial(Material mat) { }
+	protected virtual void SetFontBaseMaterial(Material mat) { }
 
-	protected override void SetOutlineColor(Color32 color) { }
+	protected virtual void SetOutlineColor(Color32 color) { }
 
-	protected override void SetOutlineThickness(float thickness) { }
+	protected virtual void SetOutlineThickness(float thickness) { }
 
-	protected override void SetShaderDepth() { }
+	protected virtual void SetShaderDepth() { }
 
-	protected override void SetSharedMaterial(Material mat) { }
+	protected virtual void SetSharedMaterial(Material mat) { }
 
-	protected override void SetSharedMaterials(Material[] materials) { }
+	protected virtual void SetSharedMaterials(Material[] materials) { }
 
 	public void SetText(string sourceText, float arg0, float arg1) { }
 
-	public void SetText(Char[] sourceText, int start, int length) { }
+	public void SetText(char[] sourceText, int start, int length) { }
 
-	public void SetText(Char[] sourceText) { }
+	public void SetText(char[] sourceText) { }
 
 	private void SetText(StringBuilder sourceText, int start, int length) { }
 
@@ -1612,23 +1612,23 @@ public abstract class TMP_Text : MaskableGraphic
 
 	private void SetTextInternal(string sourceText) { }
 
-	protected void SetTextSortingOrder(Int32[] order) { }
+	protected void SetTextSortingOrder(int[] order) { }
 
 	protected void SetTextSortingOrder(VertexSortingOrder order) { }
 
 	protected void SetVertexColorGradient(TMP_ColorGradient gradient) { }
 
-	public override void SetVertices(Vector3[] vertices) { }
+	public virtual void SetVertices(Vector3[] vertices) { }
 
-	internal override void UpdateCulling() { }
+	internal virtual void UpdateCulling() { }
 
-	public override void UpdateGeometry(Mesh mesh, int index) { }
+	public virtual void UpdateGeometry(Mesh mesh, int index) { }
 
-	public override void UpdateMeshPadding() { }
+	public virtual void UpdateMeshPadding() { }
 
-	public override void UpdateVertexData(TMP_VertexDataUpdateFlags flags) { }
+	public virtual void UpdateVertexData(TMP_VertexDataUpdateFlags flags) { }
 
-	public override void UpdateVertexData() { }
+	public virtual void UpdateVertexData() { }
 
 	internal bool ValidateHtmlTag(TextProcessingElement[] chars, int startIndex, out int endIndex) { }
 

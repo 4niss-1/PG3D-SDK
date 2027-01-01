@@ -12,14 +12,14 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "field"sv, "<pageName>k__BackingField"sv, "private readonly string <pageName>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
     {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "field"sv, "<pageHash>k__BackingField"sv, "private readonly string <pageHash>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 10, 48},
     {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "property"sv, "pageHash"sv, "private string pageHash"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute.pageHash"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute.pageHash"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
     {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "property"sv, "pageName"sv, "private string pageName"sv, ""sv, 18, -1},
-    {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute.pageName"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "property"sv, "URL"sv, "public virtual string URL"sv, ""sv, 24, -1},
+    {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute.pageName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "property"sv, "URL"sv, "public override string URL"sv, ""sv, 24, -1},
     {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute.URL"sv, "accessor"sv, "get"sv, "get { } //Length: 18"sv, ""sv, 26, -1},
     {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "method"sv, "CurrentPipelineHelpURLAttribute"sv, "public CurrentPipelineHelpURLAttribute(string pageName, string pageHash = \"\") { }"sv, ""sv, 29, -1},
     {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "method"sv, "get_pageHash"sv, "private string get_pageHash() { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "method"sv, "get_pageName"sv, "private string get_pageName() { }"sv, "[CompilerGenerated]"sv, 35, -1},
-    {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "method"sv, "get_URL"sv, "public virtual string get_URL() { }"sv, ""sv, 37, -1},
+    {"UnityEngine.Rendering.CurrentPipelineHelpURLAttribute"sv, "method"sv, "get_URL"sv, "public override string get_URL() { }"sv, ""sv, 37, -1},
 }};
 }

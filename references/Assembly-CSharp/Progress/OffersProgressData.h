@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Progress/OffersProgressData.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Progress"sv, "class"sv, "OffersProgressData"sv, "internal class OffersProgressData"sv, ""sv, 3, -1},
-    {"Progress.OffersProgressData"sv, "field"sv, "Offers"sv, "internal Dictionary<String, OfferProgress> Offers; //Field offset: 0x10"sv, "[JsonProperty(\"o\")]"sv, 6, 16},
+    {"Progress.OffersProgressData"sv, "field"sv, "Offers"sv, "internal Dictionary<string, OfferProgress> Offers; //Field offset: 0x10"sv, "[JsonProperty(\"o\")]"sv, 6, 16},
     {"Progress.OffersProgressData"sv, "field"sv, "Adaptive"sv, "internal AdaptiveProgress Adaptive; //Field offset: 0x18"sv, "[JsonProperty(\"ad\")]"sv, 8, 24},
     {"Progress.OffersProgressData"sv, "field"sv, "DailyTier"sv, "internal DailyTierProgress DailyTier; //Field offset: 0x20"sv, "[JsonProperty(\"dt\")]"sv, 10, 32},
     {"Progress.OffersProgressData"sv, "field"sv, "StarterPack"sv, "internal StarterPackProgress StarterPack; //Field offset: 0x28"sv, "[JsonProperty(\"sp\")]"sv, 12, 40},

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamPartyBeaconLocationData : int
+public enum ESteamPartyBeaconLocationData
 {
 	k_ESteamPartyBeaconLocationDataInvalid = 0,
 	k_ESteamPartyBeaconLocationDataName = 1,

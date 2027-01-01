@@ -2,7 +2,7 @@
 
 public class PeriodicBlinkerBehavior : PGBehaviour
 {
-	internal class ColoringParams
+	public class ColoringParams
 	{
 		public Renderer Target; //Field offset: 0x10
 		public Color Max; //Field offset: 0x18
@@ -18,10 +18,10 @@ public class PeriodicBlinkerBehavior : PGBehaviour
 
 	}
 
-	private static readonly int 专丑丑丘丆世丙丟丕; //Field offset: 0x0
+	private static readonly int 丛一丒丌专丗丐不丆; //Field offset: 0x0
 	[SerializeField]
 	private ColoringParams[] transforms; //Field offset: 0x50
-	private Single[] 万东不丗丄丌专丞丒; //Field offset: 0x58
+	private float[] 上丞丈丘丈丕丞万丈; //Field offset: 0x58
 
 	private static PeriodicBlinkerBehavior() { }
 
@@ -33,6 +33,6 @@ public class PeriodicBlinkerBehavior : PGBehaviour
 
 	private void Update() { }
 
-	private void 专丙丗东东业丛丛丌() { }
+	private void 丛丛丆不世丟丂丆万() { }
 
 }

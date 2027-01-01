@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PuppeteerSharp.Media"sv, "class"sv, "ScreenOrientationType"sv, "internal class ScreenOrientationType"sv, ""sv, 3, -1},
     {"PuppeteerSharp.Media.ScreenOrientationType"sv, "property"sv, "LandscapePrimary"sv, "internal static string LandscapePrimary"sv, ""sv, 6, -1},
-    {"PuppeteerSharp.Media.ScreenOrientationType.LandscapePrimary"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.Media.ScreenOrientationType.LandscapePrimary"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"PuppeteerSharp.Media.ScreenOrientationType"sv, "property"sv, "PortraitPrimary"sv, "internal static string PortraitPrimary"sv, ""sv, 11, -1},
-    {"PuppeteerSharp.Media.ScreenOrientationType.PortraitPrimary"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 13, -1},
+    {"PuppeteerSharp.Media.ScreenOrientationType.PortraitPrimary"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
     {"PuppeteerSharp.Media.ScreenOrientationType"sv, "method"sv, "get_LandscapePrimary"sv, "internal static string get_LandscapePrimary() { }"sv, ""sv, 16, -1},
     {"PuppeteerSharp.Media.ScreenOrientationType"sv, "method"sv, "get_PortraitPrimary"sv, "internal static string get_PortraitPrimary() { }"sv, ""sv, 18, -1},
 }};

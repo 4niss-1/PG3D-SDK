@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-internal enum LoadReason : int
+internal enum LoadReason
 {
 	InvalidReason = 0,
 	LoadImported = 1,

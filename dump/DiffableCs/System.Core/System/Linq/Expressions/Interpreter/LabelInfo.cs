@@ -24,12 +24,12 @@ internal sealed class LabelInfo
 
 	private bool HasDefinitions
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	private bool HasMultipleDefinitions
 	{
-		private get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal LabelInfo(LabelTarget node) { }

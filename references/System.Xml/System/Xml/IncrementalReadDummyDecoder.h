@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/IncrementalReadDummyDecoder.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml"sv, "class"sv, "IncrementalReadDummyDecoder"sv, "internal class IncrementalReadDummyDecoder : IncrementalReadDecoder"sv, ""sv, 3, -1},
-    {"System.Xml.IncrementalReadDummyDecoder"sv, "property"sv, "IsFull"sv, "internal virtual bool IsFull"sv, ""sv, 6, -1},
-    {"System.Xml.IncrementalReadDummyDecoder.IsFull"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Xml.IncrementalReadDummyDecoder"sv, "property"sv, "IsFull"sv, "internal override bool IsFull"sv, ""sv, 6, -1},
+    {"System.Xml.IncrementalReadDummyDecoder.IsFull"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.Xml.IncrementalReadDummyDecoder"sv, "method"sv, "IncrementalReadDummyDecoder"sv, "public IncrementalReadDummyDecoder() { }"sv, ""sv, 11, -1},
-    {"System.Xml.IncrementalReadDummyDecoder"sv, "method"sv, "Decode"sv, "internal virtual int Decode(Char[] chars, int startPos, int len) { }"sv, ""sv, 13, -1},
-    {"System.Xml.IncrementalReadDummyDecoder"sv, "method"sv, "get_IsFull"sv, "internal virtual bool get_IsFull() { }"sv, ""sv, 15, -1},
+    {"System.Xml.IncrementalReadDummyDecoder"sv, "method"sv, "Decode"sv, "internal override int Decode(char[] chars, int startPos, int len) { }"sv, ""sv, 13, -1},
+    {"System.Xml.IncrementalReadDummyDecoder"sv, "method"sv, "get_IsFull"sv, "internal override bool get_IsFull() { }"sv, ""sv, 15, -1},
 }};
 }

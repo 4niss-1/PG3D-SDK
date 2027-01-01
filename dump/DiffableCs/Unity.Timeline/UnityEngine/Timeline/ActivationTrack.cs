@@ -5,7 +5,7 @@ namespace UnityEngine.Timeline;
 [TrackClipType(typeof(ActivationPlayableAsset))]
 public class ActivationTrack : TrackAsset
 {
-	internal enum PostPlaybackState : int
+	public enum PostPlaybackState
 	{
 		Active = 0,
 		Inactive = 1,
@@ -25,15 +25,15 @@ public class ActivationTrack : TrackAsset
 
 	public ActivationTrack() { }
 
-	internal virtual bool CanCompileClips() { }
+	internal override bool CanCompileClips() { }
 
-	public virtual Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount) { }
+	public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount) { }
 
-	public virtual void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
+	public override void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
 
 	public PostPlaybackState get_postPlaybackState() { }
 
-	protected virtual void OnCreateClip(TimelineClip clip) { }
+	protected override void OnCreateClip(TimelineClip clip) { }
 
 	public void set_postPlaybackState(PostPlaybackState value) { }
 

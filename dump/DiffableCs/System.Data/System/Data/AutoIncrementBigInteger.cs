@@ -6,51 +6,51 @@ internal sealed class AutoIncrementBigInteger : AutoIncrementValue
 	private long _seed; //Field offset: 0x28
 	private BigInteger _step; //Field offset: 0x30
 
-	internal virtual object Current
+	internal override object Current
 	{
-		internal get { } //Length: 69
-		internal set { } //Length: 119
+		 get { } //Length: 69
+		 set { } //Length: 119
 	}
 
-	internal virtual Type DataType
+	internal override Type DataType
 	{
-		internal get { } //Length: 77
+		 get { } //Length: 77
 	}
 
-	internal virtual long Seed
+	internal override long Seed
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 254
+		 get { } //Length: 5
+		 set { } //Length: 254
 	}
 
-	internal virtual long Step
+	internal override long Step
 	{
-		internal get { } //Length: 96
-		internal set { } //Length: 464
+		 get { } //Length: 96
+		 set { } //Length: 464
 	}
 
 	public AutoIncrementBigInteger() { }
 
 	private bool BoundaryCheck(BigInteger value) { }
 
-	internal virtual object get_Current() { }
+	internal override object get_Current() { }
 
-	internal virtual Type get_DataType() { }
+	internal override Type get_DataType() { }
 
-	internal virtual long get_Seed() { }
+	internal override long get_Seed() { }
 
-	internal virtual long get_Step() { }
+	internal override long get_Step() { }
 
-	internal virtual void MoveAfter() { }
+	internal override void MoveAfter() { }
 
-	internal virtual void set_Current(object value) { }
+	internal override void set_Current(object value) { }
 
-	internal virtual void set_Seed(long value) { }
+	internal override void set_Seed(long value) { }
 
-	internal virtual void set_Step(long value) { }
+	internal override void set_Step(long value) { }
 
-	internal virtual void SetCurrent(object value, IFormatProvider formatProvider) { }
+	internal override void SetCurrent(object value, IFormatProvider formatProvider) { }
 
-	internal virtual void SetCurrentAndIncrement(object value) { }
+	internal override void SetCurrentAndIncrement(object value) { }
 
 }

@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(double val) { }"sv, ""sv, 13, -1},
     {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(int val) { }"sv, ""sv, 15, -1},
     {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(string val) { }"sv, ""sv, 17, -1},
-    {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(long val, Dictionary<String, String> metadata) { }"sv, ""sv, 19, -1},
-    {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(double val, Dictionary<String, String> metadata) { }"sv, ""sv, 21, -1},
-    {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(int val, Dictionary<String, String> metadata) { }"sv, ""sv, 23, -1},
-    {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(string val, Dictionary<String, String> metadata) { }"sv, ""sv, 25, -1},
+    {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(long val, Dictionary<string, string> metadata) { }"sv, ""sv, 19, -1},
+    {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(double val, Dictionary<string, string> metadata) { }"sv, ""sv, 21, -1},
+    {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(int val, Dictionary<string, string> metadata) { }"sv, ""sv, 23, -1},
+    {"AGSSyncableNumber"sv, "method"sv, "Set"sv, "public void Set(string val, Dictionary<string, string> metadata) { }"sv, ""sv, 25, -1},
 }};
 }

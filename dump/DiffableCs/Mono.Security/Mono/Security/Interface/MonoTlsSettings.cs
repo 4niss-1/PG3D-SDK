@@ -14,11 +14,11 @@ public sealed class MonoTlsSettings
 	[CompilerGenerated]
 	private object <UserSettings>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private String[] <CertificateSearchPaths>k__BackingField; //Field offset: 0x40
+	private string[] <CertificateSearchPaths>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	private bool <SendCloseNotify>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private String[] <ClientCertificateIssuers>k__BackingField; //Field offset: 0x50
+	private string[] <ClientCertificateIssuers>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private bool <DisallowUnauthenticatedCertificateRequest>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
@@ -28,7 +28,7 @@ public sealed class MonoTlsSettings
 	private bool cloned; //Field offset: 0x70
 	private bool checkCertName; //Field offset: 0x71
 	private bool checkCertRevocationStatus; //Field offset: 0x72
-	private Nullable<Boolean> useServicePointManagerCallback; //Field offset: 0x73
+	private Nullable<bool> useServicePointManagerCallback; //Field offset: 0x73
 	private bool skipSystemValidators; //Field offset: 0x75
 	private bool callbackNeedsChain; //Field offset: 0x76
 	private ICertificateValidator certificateValidator; //Field offset: 0x78
@@ -38,12 +38,12 @@ public sealed class MonoTlsSettings
 		 get { } //Length: 5
 	}
 
-	internal String[] CertificateSearchPaths
+	internal string[] CertificateSearchPaths
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public Nullable<DateTime> CertificateValidationTime
@@ -60,7 +60,7 @@ public sealed class MonoTlsSettings
 		 get { } //Length: 5
 	}
 
-	public String[] ClientCertificateIssuers
+	public string[] ClientCertificateIssuers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -117,9 +117,9 @@ public sealed class MonoTlsSettings
 	internal bool SendCloseNotify
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public X509CertificateCollection TrustAnchors
@@ -138,7 +138,7 @@ public sealed class MonoTlsSettings
 		 set { } //Length: 13
 	}
 
-	public Nullable<Boolean> UseServicePointManagerCallback
+	public Nullable<bool> UseServicePointManagerCallback
 	{
 		 get { } //Length: 5
 		 set { } //Length: 5
@@ -158,7 +158,7 @@ public sealed class MonoTlsSettings
 	public bool get_CallbackNeedsCertificateChain() { }
 
 	[CompilerGenerated]
-	internal String[] get_CertificateSearchPaths() { }
+	internal string[] get_CertificateSearchPaths() { }
 
 	[CompilerGenerated]
 	public Nullable<DateTime> get_CertificateValidationTime() { }
@@ -166,7 +166,7 @@ public sealed class MonoTlsSettings
 	public ICertificateValidator get_CertificateValidator() { }
 
 	[CompilerGenerated]
-	public String[] get_ClientCertificateIssuers() { }
+	public string[] get_ClientCertificateIssuers() { }
 
 	[CompilerGenerated]
 	public MonoLocalCertificateSelectionCallback get_ClientCertificateSelectionCallback() { }
@@ -194,16 +194,16 @@ public sealed class MonoTlsSettings
 	[CompilerGenerated]
 	public object get_UserSettings() { }
 
-	public Nullable<Boolean> get_UseServicePointManagerCallback() { }
+	public Nullable<bool> get_UseServicePointManagerCallback() { }
 
 	[CompilerGenerated]
-	internal void set_CertificateSearchPaths(String[] value) { }
+	internal void set_CertificateSearchPaths(string[] value) { }
 
 	[CompilerGenerated]
 	public void set_CertificateValidationTime(Nullable<DateTime> value) { }
 
 	[CompilerGenerated]
-	public void set_ClientCertificateIssuers(String[] value) { }
+	public void set_ClientCertificateIssuers(string[] value) { }
 
 	[CompilerGenerated]
 	public void set_ClientCertificateSelectionCallback(MonoLocalCertificateSelectionCallback value) { }
@@ -229,6 +229,6 @@ public sealed class MonoTlsSettings
 	[CompilerGenerated]
 	public void set_UserSettings(object value) { }
 
-	public void set_UseServicePointManagerCallback(Nullable<Boolean> value) { }
+	public void set_UseServicePointManagerCallback(Nullable<bool> value) { }
 
 }

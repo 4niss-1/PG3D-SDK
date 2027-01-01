@@ -112,7 +112,7 @@ inline constexpr std::array<Declaration, 106> declarations{{
     {"ExitGames.Client.Photon.TrafficStatsGameLevel"sv, "method"sv, "set_SendOutgoingCommandsCalls"sv, "public void set_SendOutgoingCommandsCalls(int value) { }"sv, "[CompilerGenerated]"sv, 277, -1},
     {"ExitGames.Client.Photon.TrafficStatsGameLevel"sv, "method"sv, "TimeForEventCallback"sv, "internal void TimeForEventCallback(byte code, int time) { }"sv, ""sv, 279, -1},
     {"ExitGames.Client.Photon.TrafficStatsGameLevel"sv, "method"sv, "TimeForResponseCallback"sv, "internal void TimeForResponseCallback(byte code, int time) { }"sv, ""sv, 281, -1},
-    {"ExitGames.Client.Photon.TrafficStatsGameLevel"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 283, -1},
+    {"ExitGames.Client.Photon.TrafficStatsGameLevel"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 283, -1},
     {"ExitGames.Client.Photon.TrafficStatsGameLevel"sv, "method"sv, "ToStringVitalStats"sv, "public string ToStringVitalStats() { }"sv, ""sv, 285, -1},
 }};
 }

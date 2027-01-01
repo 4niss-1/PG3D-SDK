@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Btls/MonoBtlsBio.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Mono.Btls"sv, "class"sv, "MonoBtlsBio"sv, "internal class MonoBtlsBio : MonoBtlsObject"sv, ""sv, 3, -1},
-    {"Mono.Btls.MonoBtlsBio"sv, "class"sv, "BoringBioHandle"sv, "private class BoringBioHandle : MonoBtlsHandle"sv, ""sv, 5, -1},
-    {"Mono.Btls.MonoBtlsBio.BoringBioHandle"sv, "method"sv, "BoringBioHandle"sv, "public BoringBioHandle(IntPtr handle) { }"sv, ""sv, 8, -1},
-    {"Mono.Btls.MonoBtlsBio.BoringBioHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 10, -1},
-    {"Mono.Btls.MonoBtlsBio"sv, "property"sv, "Handle"sv, "protected private BoringBioHandle Handle"sv, ""sv, 15, -1},
-    {"Mono.Btls.MonoBtlsBio.Handle"sv, "accessor"sv, "get"sv, "private get { } //Length: 117"sv, ""sv, 17, -1},
+    {"Mono.Btls.MonoBtlsBio"sv, "class"sv, "BoringBioHandle"sv, "protected internal class BoringBioHandle : MonoBtlsHandle"sv, ""sv, 5, -1},
+    {"Mono.Btls.MonoBtlsBio.BoringBioHandle"sv, "method"sv, "BoringBioHandle"sv, "public BoringBioHandle(nint handle) { }"sv, ""sv, 8, -1},
+    {"Mono.Btls.MonoBtlsBio.BoringBioHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 10, -1},
+    {"Mono.Btls.MonoBtlsBio"sv, "property"sv, "Handle"sv, "protected internal BoringBioHandle Handle"sv, ""sv, 15, -1},
+    {"Mono.Btls.MonoBtlsBio.Handle"sv, "accessor"sv, "get"sv, "get { } //Length: 117"sv, ""sv, 17, -1},
     {"Mono.Btls.MonoBtlsBio"sv, "method"sv, "MonoBtlsBio"sv, "internal MonoBtlsBio(BoringBioHandle handle) { }"sv, ""sv, 20, -1},
-    {"Mono.Btls.MonoBtlsBio"sv, "method"sv, "get_Handle"sv, "protected private BoringBioHandle get_Handle() { }"sv, ""sv, 22, -1},
-    {"Mono.Btls.MonoBtlsBio"sv, "method"sv, "mono_btls_bio_free"sv, "private static void mono_btls_bio_free(IntPtr handle) { }"sv, ""sv, 24, -1},
+    {"Mono.Btls.MonoBtlsBio"sv, "method"sv, "get_Handle"sv, "protected internal BoringBioHandle get_Handle() { }"sv, ""sv, 22, -1},
+    {"Mono.Btls.MonoBtlsBio"sv, "method"sv, "mono_btls_bio_free"sv, "private static void mono_btls_bio_free(nint handle) { }"sv, ""sv, 24, -1},
 }};
 }

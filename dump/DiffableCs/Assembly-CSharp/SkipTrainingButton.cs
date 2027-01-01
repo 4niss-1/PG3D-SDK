@@ -3,24 +3,24 @@
 public class SkipTrainingButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 不丘上三且三丗丘丙; //Field offset: 0x0
+	private static Action 丄不不丂丆丙丞丄与; //Field offset: 0x0
 
-	internal static event Action 不丘上三且三丗丘丙
+	internal static event Action 丄不不丂丆丙丞丄与
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public SkipTrainingButton() { }
 
-	protected override void OnClick() { }
+	protected virtual void OnClick() { }
 
 	[CompilerGenerated]
-	internal static void 丏不丛丄且丁下不丕(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 与七丄丂且世丈不丝(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丟丅丗丅丌丁上业丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 业世丝丂丞业丆丙与(Action 丁丗世下七丒丑丏丒) { }
 
 }

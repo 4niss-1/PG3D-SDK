@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"USPViewComponentOldPrice"sv, "field"sv, "strikePadding"sv, "private int strikePadding; //Field offset: 0x88"sv, "[SerializeField]"sv, 23, 136},
     {"USPViewComponentOldPrice"sv, "field"sv, "iconGap"sv, "private int iconGap; //Field offset: 0x8C"sv, "[SerializeField]"sv, 25, 140},
     {"USPViewComponentOldPrice"sv, "method"sv, "USPViewComponentOldPrice"sv, "public USPViewComponentOldPrice() { }"sv, ""sv, 27, -1},
-    {"USPViewComponentOldPrice"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 29, -1},
-    {"USPViewComponentOldPrice"sv, "method"sv, "丗丑万丂上丅丟丐世"sv, "private void 丗丑万丂上丅丟丐世() { }"sv, ""sv, 31, -1},
+    {"USPViewComponentOldPrice"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 29, -1},
+    {"USPViewComponentOldPrice"sv, "method"sv, "专丙丄丁一与丝七丐"sv, "private void 专丙丄丁一与丝七丐() { }"sv, ""sv, 31, -1},
 }};
 }

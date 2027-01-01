@@ -3,22 +3,22 @@ namespace Mono.Security;
 internal sealed class BitConverterLE
 {
 
-	internal static Byte[] GetBytes(int value) { }
+	internal static byte[] GetBytes(int value) { }
 
-	internal static Byte[] GetBytes(float value) { }
+	internal static byte[] GetBytes(float value) { }
 
-	internal static Byte[] GetBytes(double value) { }
+	internal static byte[] GetBytes(double value) { }
 
-	private static Byte[] GetUIntBytes(Byte* bytes) { }
+	private static byte[] GetUIntBytes(byte* bytes) { }
 
-	private static Byte[] GetULongBytes(Byte* bytes) { }
+	private static byte[] GetULongBytes(byte* bytes) { }
 
-	internal static double ToDouble(Byte[] value, int startIndex) { }
+	internal static double ToDouble(byte[] value, int startIndex) { }
 
-	internal static float ToSingle(Byte[] value, int startIndex) { }
+	internal static float ToSingle(byte[] value, int startIndex) { }
 
-	private static void UIntFromBytes(Byte* dst, Byte[] src, int startIndex) { }
+	private static void UIntFromBytes(byte* dst, byte[] src, int startIndex) { }
 
-	private static void ULongFromBytes(Byte* dst, Byte[] src, int startIndex) { }
+	private static void ULongFromBytes(byte* dst, byte[] src, int startIndex) { }
 
 }

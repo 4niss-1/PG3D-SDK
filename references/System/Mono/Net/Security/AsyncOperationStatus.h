@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c23e3902d32468e8daf5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Net/Security/AsyncOperationStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Mono.Net.Security"sv, "enum"sv, "AsyncOperationStatus"sv, "internal enum AsyncOperationStatus : int"sv, ""sv, 3, -1},
+    {"Mono.Net.Security"sv, "enum"sv, "AsyncOperationStatus"sv, "internal enum AsyncOperationStatus"sv, ""sv, 3, -1},
     {"Mono.Net.Security.AsyncOperationStatus"sv, "enum_value"sv, "Initialize"sv, "Initialize = 0,"sv, ""sv, 5, -1},
     {"Mono.Net.Security.AsyncOperationStatus"sv, "enum_value"sv, "Continue"sv, "Continue = 1,"sv, ""sv, 6, -1},
     {"Mono.Net.Security.AsyncOperationStatus"sv, "enum_value"sv, "ReadDone"sv, "ReadDone = 2,"sv, ""sv, 7, -1},

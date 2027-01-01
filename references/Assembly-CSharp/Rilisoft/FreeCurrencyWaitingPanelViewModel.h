@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FreeCurrenc
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft"sv, "class"sv, "FreeCurrencyWaitingPanelViewModel"sv, "internal sealed class FreeCurrencyWaitingPanelViewModel : MonoBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.FreeCurrencyWaitingPanelViewModel"sv, "field"sv, "_loadingSpinner"sv, "private UITexture _loadingSpinner; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"Rilisoft.FreeCurrencyWaitingPanelViewModel"sv, "property"sv, "丞丕上世一丐与与丐"sv, "internal UITexture 丞丕上世一丐与与丐"sv, ""sv, 8, -1},
-    {"Rilisoft.FreeCurrencyWaitingPanelViewModel.丞丕上世一丐与与丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"Rilisoft.FreeCurrencyWaitingPanelViewModel"sv, "property"sv, "丝丆丘丛丁世丁丂一"sv, "internal UITexture 丝丆丘丛丁世丁丂一"sv, ""sv, 8, -1},
+    {"Rilisoft.FreeCurrencyWaitingPanelViewModel.丝丆丘丛丁世丁丂一"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"Rilisoft.FreeCurrencyWaitingPanelViewModel"sv, "method"sv, "FreeCurrencyWaitingPanelViewModel"sv, "public FreeCurrencyWaitingPanelViewModel() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.FreeCurrencyWaitingPanelViewModel"sv, "method"sv, "丟丞丐万万丘丟丂丝"sv, "internal UITexture 丟丞丐万万丘丟丂丝() { }"sv, ""sv, 15, -1},
+    {"Rilisoft.FreeCurrencyWaitingPanelViewModel"sv, "method"sv, "世一七一丏丁三万三"sv, "internal UITexture 世一七一丏丁三万三() { }"sv, ""sv, 15, -1},
 }};
 }

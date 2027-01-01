@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_741cb23903c6594629f4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Authentication/SslProtocols.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Security.Authentication"sv, "enum"sv, "SslProtocols"sv, "public enum SslProtocols : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Security.Authentication"sv, "enum"sv, "SslProtocols"sv, "public enum SslProtocols"sv, "[Flags]"sv, 4, -1},
     {"System.Security.Authentication.SslProtocols"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Security.Authentication.SslProtocols"sv, "enum_value"sv, "Ssl2"sv, "Ssl2 = 12,"sv, ""sv, 7, -1},
     {"System.Security.Authentication.SslProtocols"sv, "enum_value"sv, "Ssl3"sv, "Ssl3 = 48,"sv, ""sv, 8, -1},

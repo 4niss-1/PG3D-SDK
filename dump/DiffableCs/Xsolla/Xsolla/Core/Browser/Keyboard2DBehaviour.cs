@@ -16,8 +16,8 @@ internal class Keyboard2DBehaviour : MonoBehaviour
 	}
 
 	private static readonly List<KeyCode> SystemKeys; //Field offset: 0x0
-	private static readonly Dictionary<KeyCode, String> ModificationKeys; //Field offset: 0x8
-	private static readonly Dictionary<KeyCode, String> NumpadKeys; //Field offset: 0x10
+	private static readonly Dictionary<KeyCode, string> ModificationKeys; //Field offset: 0x8
+	private static readonly Dictionary<KeyCode, string> NumpadKeys; //Field offset: 0x10
 	private static readonly List<KeyCode> AllKeyCodes; //Field offset: 0x18
 	private IXsollaBrowserKeyboardInput keyboardInput; //Field offset: 0x20
 	[CompilerGenerated]

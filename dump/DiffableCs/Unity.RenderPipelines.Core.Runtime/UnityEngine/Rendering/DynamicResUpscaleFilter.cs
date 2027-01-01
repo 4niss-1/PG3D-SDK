@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum DynamicResUpscaleFilter : byte
+public enum DynamicResUpscaleFilter
 {
 	Bilinear = 0,
 	CatmullRom = 1,

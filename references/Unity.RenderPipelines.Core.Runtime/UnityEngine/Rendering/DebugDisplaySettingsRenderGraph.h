@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "DebugDisplaySettingsRenderGraph"sv, "internal class DebugDisplaySettingsRenderGraph : IDebugDisplaySettingsData, IDebugDisplaySettingsQuery"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph"sv, "class"sv, "SettingsPanel"sv, "private class SettingsPanel : DebugDisplaySettingsPanel"sv, "[DisplayInfo(name = \"Rendering\", order = 10)]"sv, 6, -1},
     {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph.SettingsPanel"sv, "method"sv, "SettingsPanel"sv, "public SettingsPanel(DebugDisplaySettingsRenderGraph _) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph"sv, "property"sv, "AreAnySettingsActive"sv, "public override bool AreAnySettingsActive"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph"sv, "property"sv, "AreAnySettingsActive"sv, "public bool AreAnySettingsActive"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph.AreAnySettingsActive"sv, "accessor"sv, "get"sv, "get { } //Length: 490"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph"sv, "method"sv, "DebugDisplaySettingsRenderGraph"sv, "public DebugDisplaySettingsRenderGraph() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph"sv, "method"sv, "get_AreAnySettingsActive"sv, "public override bool get_AreAnySettingsActive() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph"sv, "method"sv, "UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel"sv, "private override IDebugDisplaySettingsPanelDisposable UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph"sv, "method"sv, "get_AreAnySettingsActive"sv, "public bool get_AreAnySettingsActive() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.DebugDisplaySettingsRenderGraph"sv, "method"sv, "UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel"sv, "private IDebugDisplaySettingsPanelDisposable UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel() { }"sv, ""sv, 23, -1},
 }};
 }

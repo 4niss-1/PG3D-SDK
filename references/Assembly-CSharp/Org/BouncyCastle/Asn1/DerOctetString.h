@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn1/DerOctetString.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "DerOctetString"sv, "public class DerOctetString : Asn1OctetString"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Asn1.DerOctetString"sv, "method"sv, "DerOctetString"sv, "public DerOctetString(Byte[] str) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Asn1.DerOctetString"sv, "method"sv, "DerOctetString"sv, "public DerOctetString(byte[] str) { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Asn1.DerOctetString"sv, "method"sv, "DerOctetString"sv, "public DerOctetString(Asn1Encodable obj) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Asn1.DerOctetString"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.DerOctetString"sv, "method"sv, "Encode"sv, "internal static void Encode(DerOutputStream derOut, Byte[] bytes, int offset, int length) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.DerOctetString"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Asn1.DerOctetString"sv, "method"sv, "Encode"sv, "internal static void Encode(DerOutputStream derOut, byte[] bytes, int offset, int length) { }"sv, ""sv, 12, -1},
 }};
 }

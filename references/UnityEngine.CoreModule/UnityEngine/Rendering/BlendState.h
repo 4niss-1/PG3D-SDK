@@ -20,8 +20,8 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering.BlendState"sv, "field"sv, "m_SeparateMRTBlendStates"sv, "private byte m_SeparateMRTBlendStates; //Field offset: 0x40"sv, ""sv, 13, 64},
     {"UnityEngine.Rendering.BlendState"sv, "field"sv, "m_AlphaToMask"sv, "private byte m_AlphaToMask; //Field offset: 0x41"sv, ""sv, 14, 65},
     {"UnityEngine.Rendering.BlendState"sv, "field"sv, "m_Padding"sv, "private short m_Padding; //Field offset: 0x42"sv, ""sv, 15, 66},
-    {"UnityEngine.Rendering.BlendState"sv, "method"sv, "Equals"sv, "public override bool Equals(BlendState other) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.BlendState"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.BlendState"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.BlendState"sv, "method"sv, "Equals"sv, "public bool Equals(BlendState other) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.BlendState"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.BlendState"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 21, -1},
 }};
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"NumberVersionLabel"sv, "field"sv, "prefixLocKey"sv, "public string prefixLocKey; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"NumberVersionLabel"sv, "method"sv, "NumberVersionLabel"sv, "public NumberVersionLabel() { }"sv, ""sv, 7, -1},
     {"NumberVersionLabel"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 9, -1},
-    {"NumberVersionLabel"sv, "method"sv, "丙不专上丄不专丏丟"sv, "private static string 丙不专上丄不专丏丟() { }"sv, ""sv, 11, -1},
+    {"NumberVersionLabel"sv, "method"sv, "丗丏下世丞丄世丞丝"sv, "private static string 丗丏下世丞丄世丞丝() { }"sv, ""sv, 11, -1},
 }};
 }

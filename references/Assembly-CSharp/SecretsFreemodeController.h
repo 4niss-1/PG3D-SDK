@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SecretsFreemodeController.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "SecretsFreemodeController"sv, "internal sealed class SecretsFreemodeController : PGBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"SecretsFreemodeController"sv, "field"sv, "下专专丆丞下东丂万"sv, "internal static SecretsFreemodeController 下专专丆丞下东丂万; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"SecretsFreemodeController"sv, "field"sv, "丞丙丞丈东丝丛丅专"sv, "internal static SecretsFreemodeController 丞丙丞丈东丝丛丅专; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"SecretsFreemodeController"sv, "field"sv, "secretPoints"sv, "public FreemodeSecretPoint[] secretPoints; //Field offset: 0x50"sv, ""sv, 7, 80},
-    {"SecretsFreemodeController"sv, "field"sv, "七东丐且丄专业丅丏"sv, "private string 七东丐且丄专业丅丏; //Field offset: 0x58"sv, ""sv, 8, 88},
-    {"SecretsFreemodeController"sv, "field"sv, "丅万丐丁丟上丅且一"sv, "private bool 丅万丐丁丟上丅且一; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"SecretsFreemodeController"sv, "field"sv, "丞与上且丗一丈丟不"sv, "private bool 丞与上且丗一丈丟不; //Field offset: 0x61"sv, ""sv, 10, 97},
-    {"SecretsFreemodeController"sv, "field"sv, "业丝业丈三且七丞世"sv, "private Vector3 业丝业丈三且七丞世; //Field offset: 0x64"sv, ""sv, 11, 100},
+    {"SecretsFreemodeController"sv, "field"sv, "万丏丘丕东丒丙世万"sv, "private string 万丏丘丕东丒丙世万; //Field offset: 0x58"sv, ""sv, 8, 88},
+    {"SecretsFreemodeController"sv, "field"sv, "丁丟丟万丌丆丑丝业"sv, "private bool 丁丟丟万丌丆丑丝业; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"SecretsFreemodeController"sv, "field"sv, "三丂且业丁丅不且丑"sv, "private bool 三丂且业丁丅不且丑; //Field offset: 0x61"sv, ""sv, 10, 97},
+    {"SecretsFreemodeController"sv, "field"sv, "东丌下一业丗七东丏"sv, "private Vector3 东丌下一业丗七东丏; //Field offset: 0x64"sv, ""sv, 11, 100},
     {"SecretsFreemodeController"sv, "method"sv, "SecretsFreemodeController"sv, "public SecretsFreemodeController() { }"sv, ""sv, 13, -1},
     {"SecretsFreemodeController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"SecretsFreemodeController"sv, "method"sv, "GetCurrentSecretCount"sv, "public int GetCurrentSecretCount() { }"sv, ""sv, 17, -1},
     {"SecretsFreemodeController"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 19, -1},
     {"SecretsFreemodeController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 21, -1},
     {"SecretsFreemodeController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 23, -1},
-    {"SecretsFreemodeController"sv, "method"sv, "一丛世丛丕丆专丕丗"sv, "private void 一丛世丛丕丆专丕丗() { }"sv, ""sv, 25, -1},
-    {"SecretsFreemodeController"sv, "method"sv, "下一丐丅丏丆丏丆专"sv, "internal int 下一丐丅丏丆丏丆专() { }"sv, ""sv, 27, -1},
-    {"SecretsFreemodeController"sv, "method"sv, "专上丈且东丕上丅丄"sv, "internal void 专上丈且东丕上丅丄(FreemodeSecret 一丟专丄上下丝丟丕) { }"sv, ""sv, 29, -1},
+    {"SecretsFreemodeController"sv, "method"sv, "丌一丙与丆专不万下"sv, "internal void 丌一丙与丆专不万下(FreemodeSecret 一丑丈三丂丑下丌下) { }"sv, ""sv, 25, -1},
+    {"SecretsFreemodeController"sv, "method"sv, "丏下丂丗业业下丄丕"sv, "private void 丏下丂丗业业下丄丕() { }"sv, ""sv, 27, -1},
+    {"SecretsFreemodeController"sv, "method"sv, "专丆丕丘丌丐丛一且"sv, "internal int 专丆丕丘丌丐丛一且() { }"sv, ""sv, 29, -1},
 }};
 }

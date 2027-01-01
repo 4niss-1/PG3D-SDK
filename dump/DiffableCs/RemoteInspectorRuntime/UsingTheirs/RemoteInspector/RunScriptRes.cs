@@ -7,7 +7,7 @@ public class RunScriptRes : BaseResponse
 	private string <resultText>k__BackingField; //Field offset: 0x18
 
 	[Index(1)]
-	public override string resultText
+	public virtual string resultText
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,9 +18,9 @@ public class RunScriptRes : BaseResponse
 	public RunScriptRes() { }
 
 	[CompilerGenerated]
-	public override string get_resultText() { }
+	public virtual string get_resultText() { }
 
 	[CompilerGenerated]
-	public override void set_resultText(string value) { }
+	public virtual void set_resultText(string value) { }
 
 }

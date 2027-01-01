@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry.Unity"sv, "class"sv, "UnityScopeIntegration"sv, "internal class UnityScopeIntegration : ISdkIntegration"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Unity.UnityScopeIntegration"sv, "field"sv, "_application"sv, "private readonly IApplication _application; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Sentry.Unity.UnityScopeIntegration"sv, "method"sv, "UnityScopeIntegration"sv, "public UnityScopeIntegration(IApplication application) { }"sv, ""sv, 9, -1},
-    {"Sentry.Unity.UnityScopeIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions options) { }"sv, ""sv, 11, -1},
+    {"Sentry.Unity.UnityScopeIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions options) { }"sv, ""sv, 11, -1},
 }};
 }

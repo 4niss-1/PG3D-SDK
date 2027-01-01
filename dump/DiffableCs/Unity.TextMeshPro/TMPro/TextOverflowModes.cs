@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum TextOverflowModes : int
+public enum TextOverflowModes
 {
 	Overflow = 0,
 	Ellipsis = 1,

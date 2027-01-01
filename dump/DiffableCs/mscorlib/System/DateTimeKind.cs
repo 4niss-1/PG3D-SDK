@@ -1,6 +1,6 @@
 namespace System;
 
-public enum DateTimeKind : int
+public enum DateTimeKind
 {
 	Unspecified = 0,
 	Utc = 1,

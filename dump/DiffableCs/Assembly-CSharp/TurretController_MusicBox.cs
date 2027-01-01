@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal sealed class TurretController_MusicBox : TurretController, 丂丘东丈三丏专丈专
+internal sealed class TurretController_MusicBox : TurretController, 业丐丌专七丞丙丘丌
 {
 	[CompilerGenerated]
-	private sealed class 丅丅丑一丛丌丕三且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丈丌专丄丁不丈上 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,36 +12,36 @@ internal sealed class TurretController_MusicBox : TurretController, 丂丘东丈
 		private float <closestTarget>5__3; //Field offset: 0x30
 		private IEnumerator<Transform> <>7__wrap3; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅丅丑一丛丌丕三且(int <>1__state) { }
+		public 丗丈丌专丄丁不丈上(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
@@ -49,25 +49,25 @@ internal sealed class TurretController_MusicBox : TurretController, 丂丘东丈
 	public AudioClip musicDater; //Field offset: 0x1C8
 	public Transform tower; //Field offset: 0x1D0
 	public Transform gun; //Field offset: 0x1D8
-	private bool 世丈丝丗丌丅七且丘; //Field offset: 0x1E0
+	private bool 丆丄丗专丂丑与丛丛; //Field offset: 0x1E0
 
 	public TurretController_MusicBox() { }
 
-	public virtual bool OnEventFired(byte 且丗丈丌丕丆与不丘, Object[] 丗丐一丕丏丌丕且丐) { }
+	public override bool OnEventFired(byte 丌丑丟丏丙丞专一万, object[] 不丈丘丙丐丆丅一丆) { }
 
-	[IteratorStateMachine(typeof(丅丅丑一丛丌丕三且))]
-	protected virtual IEnumerator 丁丘且丐上丟东丒丏() { }
+	[IteratorStateMachine(typeof(丗丈丌专丄丁不丈上))]
+	protected override IEnumerator 丁与丌丟丅丒上丑丑() { }
 
-	protected virtual void 丆丁一不专专世丅万() { }
+	protected override void 丄丑不丆丝业东丁丆() { }
 
-	protected virtual void 丐上丐丘世丘丄丞丆() { }
+	protected override void 丈丙丁上与丂丑丝与() { }
 
-	private void 丐丌丛丝与丟且丏丟(bool 丐一世丙丄一丟上丘) { }
+	protected override void 下丑专丙丝下丐丄丘() { }
 
-	protected virtual void 丐丐与丆丏业上丘丘() { }
+	private void 丒三丈不丌专丈丈丒(bool 丌丅世丄丁丟丗下业) { }
 
-	protected virtual void 东丕下丛专丄丞丆丏(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	protected override void 世世丏丌丘丕下专丂() { }
 
-	protected virtual void 丝丁东万丌丟丄丝丄() { }
+	protected override void 丝与丟七丙东不东三(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
 }

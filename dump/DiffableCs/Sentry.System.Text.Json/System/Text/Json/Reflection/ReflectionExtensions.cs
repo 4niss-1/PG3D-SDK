@@ -7,7 +7,7 @@ internal static class ReflectionExtensions
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Type, ICollection`1<Type>> <>9__33_0; //Field offset: 0x8
+		public static Func<Type, ICollection<Type>> <>9__33_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -22,7 +22,7 @@ internal static class ReflectionExtensions
 	private static ReflectionExtensions() { }
 
 	[Extension]
-	public static object CreateInstanceNoWrapExceptions(Type type, Type[] parameterTypes, Object[] parameters) { }
+	public static object CreateInstanceNoWrapExceptions(Type type, Type[] parameterTypes, object[] parameters) { }
 
 	private static string GetBaseNameFromGenericType(Type genericType) { }
 

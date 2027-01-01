@@ -8,13 +8,13 @@ public interface IAeadBlockCipher
 		 get { } //Length: 0
 	}
 
-	public int DoFinal(Byte[] outBytes, int outOff) { }
+	public int DoFinal(byte[] outBytes, int outOff) { }
 
 	public string get_AlgorithmName() { }
 
 	public int GetBlockSize() { }
 
-	public Byte[] GetMac() { }
+	public byte[] GetMac() { }
 
 	public int GetOutputSize(int len) { }
 
@@ -26,11 +26,11 @@ public interface IAeadBlockCipher
 
 	public void ProcessAadByte(byte input) { }
 
-	public void ProcessAadBytes(Byte[] inBytes, int inOff, int len) { }
+	public void ProcessAadBytes(byte[] inBytes, int inOff, int len) { }
 
-	public int ProcessByte(byte input, Byte[] outBytes, int outOff) { }
+	public int ProcessByte(byte input, byte[] outBytes, int outOff) { }
 
-	public int ProcessBytes(Byte[] inBytes, int inOff, int len, Byte[] outBytes, int outOff) { }
+	public int ProcessBytes(byte[] inBytes, int inOff, int len, byte[] outBytes, int outOff) { }
 
 	public void Reset() { }
 

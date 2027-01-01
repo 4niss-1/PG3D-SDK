@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerMarkerData"sv, "field"sv, "reserved0"sv, "private readonly byte reserved0; //Field offset: 0x1"sv, ""sv, 6, 1},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerMarkerData"sv, "field"sv, "reserved1"sv, "private readonly ushort reserved1; //Field offset: 0x2"sv, ""sv, 7, 2},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerMarkerData"sv, "field"sv, "Size"sv, "public uint Size; //Field offset: 0x4"sv, ""sv, 8, 4},
-    {"Unity.Profiling.LowLevel.Unsafe.ProfilerMarkerData"sv, "field"sv, "Ptr"sv, "public Void* Ptr; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"Unity.Profiling.LowLevel.Unsafe.ProfilerMarkerData"sv, "field"sv, "Ptr"sv, "public void* Ptr; //Field offset: 0x8"sv, ""sv, 9, 8},
 }};
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/AppleFirebaseAnalyticsClient.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "AppleFirebaseAnalyticsClient"sv, "internal class AppleFirebaseAnalyticsClient : IFirebaseAnalyticsClient, IFirebaseDefaultAppState"sv, "[Preserve]"sv, 4, -1},
-    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "property"sv, "IsDefaultAppConfigured"sv, "public override bool IsDefaultAppConfigured"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "property"sv, "IsDefaultAppConfigured"sv, "public bool IsDefaultAppConfigured"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient.IsDefaultAppConfigured"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 9, -1},
     {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "AppleFirebaseAnalyticsClient"sv, "public AppleFirebaseAnalyticsClient() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "FetchAppIdAsync"sv, "public override Task<String> FetchAppIdAsync() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "FetchAppInstanceIdAsync"sv, "public override Task<String> FetchAppInstanceIdAsync() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "FetchSessionIdAsync"sv, "public override Task<ValueTuple`2<String, Boolean>> FetchSessionIdAsync() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "get_IsDefaultAppConfigured"sv, "public override bool get_IsDefaultAppConfigured() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "FetchAppIdAsync"sv, "public Task<string> FetchAppIdAsync() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "FetchAppInstanceIdAsync"sv, "public Task<string> FetchAppInstanceIdAsync() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "FetchSessionIdAsync"sv, "public Task<ValueTuple<string, bool>> FetchSessionIdAsync() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Purchasing.AppleFirebaseAnalyticsClient"sv, "method"sv, "get_IsDefaultAppConfigured"sv, "public bool get_IsDefaultAppConfigured() { }"sv, ""sv, 20, -1},
 }};
 }

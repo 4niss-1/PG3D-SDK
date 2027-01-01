@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_13b3b11f3d79088d5186 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/Util/BundleSource.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.ResourceManagement.Util"sv, "enum"sv, "BundleSource"sv, "internal enum BundleSource : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.ResourceManagement.Util"sv, "enum"sv, "BundleSource"sv, "internal enum BundleSource"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.ResourceManagement.Util.BundleSource"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.ResourceManagement.Util.BundleSource"sv, "enum_value"sv, "Local"sv, "Local = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.ResourceManagement.Util.BundleSource"sv, "enum_value"sv, "Cache"sv, "Cache = 2,"sv, ""sv, 8, -1},

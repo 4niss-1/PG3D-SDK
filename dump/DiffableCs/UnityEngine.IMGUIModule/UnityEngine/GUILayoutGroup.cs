@@ -25,22 +25,22 @@ internal class GUILayoutGroup : GUILayoutEntry
 	protected int m_MarginTop; //Field offset: 0x88
 	protected int m_MarginBottom; //Field offset: 0x8C
 
-	public virtual int marginBottom
+	public override int marginBottom
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual int marginLeft
+	public override int marginLeft
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual int marginRight
+	public override int marginRight
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual int marginTop
+	public override int marginTop
 	{
 		 get { } //Length: 7
 	}
@@ -51,21 +51,21 @@ internal class GUILayoutGroup : GUILayoutEntry
 
 	public void Add(GUILayoutEntry e) { }
 
-	public virtual void ApplyOptions(GUILayoutOption[] options) { }
+	public override void ApplyOptions(GUILayoutOption[] options) { }
 
-	protected virtual void ApplyStyleSettings(GUIStyle style) { }
+	protected override void ApplyStyleSettings(GUIStyle style) { }
 
-	public virtual void CalcHeight() { }
+	public override void CalcHeight() { }
 
-	public virtual void CalcWidth() { }
+	public override void CalcWidth() { }
 
-	public virtual int get_marginBottom() { }
+	public override int get_marginBottom() { }
 
-	public virtual int get_marginLeft() { }
+	public override int get_marginLeft() { }
 
-	public virtual int get_marginRight() { }
+	public override int get_marginRight() { }
 
-	public virtual int get_marginTop() { }
+	public override int get_marginTop() { }
 
 	public Rect GetLast() { }
 
@@ -73,10 +73,10 @@ internal class GUILayoutGroup : GUILayoutEntry
 
 	public void ResetCursor() { }
 
-	public virtual void SetHorizontal(float x, float width) { }
+	public override void SetHorizontal(float x, float width) { }
 
-	public virtual void SetVertical(float y, float height) { }
+	public override void SetVertical(float y, float height) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_878aa139e9bbf57aa90b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Interface/CipherSuiteCode.cs"sv;
 inline constexpr std::array<Declaration, 267> declarations{{
-    {"Mono.Security.Interface"sv, "enum"sv, "CipherSuiteCode"sv, "public enum CipherSuiteCode : ushort"sv, "[CLSCompliant(False)]"sv, 4, -1},
+    {"Mono.Security.Interface"sv, "enum"sv, "CipherSuiteCode"sv, "public enum CipherSuiteCode"sv, "[CLSCompliant(False)]"sv, 4, -1},
     {"Mono.Security.Interface.CipherSuiteCode"sv, "enum_value"sv, "TLS_NULL_WITH_NULL_NULL"sv, "TLS_NULL_WITH_NULL_NULL = 0,"sv, ""sv, 6, -1},
     {"Mono.Security.Interface.CipherSuiteCode"sv, "enum_value"sv, "TLS_RSA_WITH_NULL_MD5"sv, "TLS_RSA_WITH_NULL_MD5 = 1,"sv, ""sv, 7, -1},
     {"Mono.Security.Interface.CipherSuiteCode"sv, "enum_value"sv, "TLS_RSA_WITH_NULL_SHA"sv, "TLS_RSA_WITH_NULL_SHA = 2,"sv, ""sv, 8, -1},

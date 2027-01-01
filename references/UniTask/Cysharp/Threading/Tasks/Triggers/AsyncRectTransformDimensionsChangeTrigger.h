@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e8d24744284076c9ea19 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncRectTransformDimensionsChangeTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncRectTransformDimensionsChangeTrigger"sv, "public sealed class AsyncRectTransformDimensionsChangeTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncRectTransformDimensionsChangeTrigger"sv, "public sealed class AsyncRectTransformDimensionsChangeTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncRectTransformDimensionsChangeTrigger"sv, "method"sv, "AsyncRectTransformDimensionsChangeTrigger"sv, "public AsyncRectTransformDimensionsChangeTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncRectTransformDimensionsChangeTrigger"sv, "method"sv, "GetOnRectTransformDimensionsChangeAsyncHandler"sv, "public IAsyncOnRectTransformDimensionsChangeHandler GetOnRectTransformDimensionsChangeAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncRectTransformDimensionsChangeTrigger"sv, "method"sv, "GetOnRectTransformDimensionsChangeAsyncHandler"sv, "public IAsyncOnRectTransformDimensionsChangeHandler GetOnRectTransformDimensionsChangeAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

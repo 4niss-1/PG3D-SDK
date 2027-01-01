@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.UIElements"sv, "struct"sv, "TempMeshAllocator"sv, "public struct TempMeshAllocator"sv, "[NativeContainer] [NativeContainerIsReadOnly]"sv, 5, -1},
     {"UnityEngine.UIElements.TempMeshAllocator"sv, "field"sv, "m_Handle"sv, "private GCHandle m_Handle; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.UIElements.TempMeshAllocator"sv, "method"sv, "AllocateTempMesh"sv, "public void AllocateTempMesh(int vertexCount, int indexCount, out NativeSlice<Vertex>& vertices, out NativeSlice<UInt16>& indices) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.TempMeshAllocator"sv, "method"sv, "AllocateTempMesh"sv, "public void AllocateTempMesh(int vertexCount, int indexCount, out NativeSlice<Vertex> vertices, out NativeSlice<ushort> indices) { }"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.TempMeshAllocator"sv, "method"sv, "Create"sv, "internal static void Create(GCHandle handle, out TempMeshAllocator allocator) { }"sv, ""sv, 11, -1},
 }};
 }

@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.Schema.ChameleonKey"sv, "field"sv, "originalSchema"sv, "internal XmlSchema originalSchema; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Xml.Schema.ChameleonKey"sv, "field"sv, "hashCode"sv, "private int hashCode; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Xml.Schema.ChameleonKey"sv, "method"sv, "ChameleonKey"sv, "public ChameleonKey(string ns, XmlSchema originalSchema) { }"sv, ""sv, 10, -1},
-    {"System.Xml.Schema.ChameleonKey"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 12, -1},
-    {"System.Xml.Schema.ChameleonKey"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"System.Xml.Schema.ChameleonKey"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.ChameleonKey"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
 }};
 }

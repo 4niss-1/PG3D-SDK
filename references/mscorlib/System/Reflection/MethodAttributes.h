@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b6cf2d3e45bf269f99fe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/MethodAttributes.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
-    {"System.Reflection"sv, "enum"sv, "MethodAttributes"sv, "public enum MethodAttributes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "MethodAttributes"sv, "public enum MethodAttributes"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.MethodAttributes"sv, "enum_value"sv, "MemberAccessMask"sv, "MemberAccessMask = 7,"sv, ""sv, 6, -1},
     {"System.Reflection.MethodAttributes"sv, "enum_value"sv, "PrivateScope"sv, "PrivateScope = 0,"sv, ""sv, 7, -1},
     {"System.Reflection.MethodAttributes"sv, "enum_value"sv, "Private"sv, "Private = 1,"sv, ""sv, 8, -1},

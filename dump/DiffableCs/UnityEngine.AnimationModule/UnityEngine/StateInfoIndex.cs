@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal enum StateInfoIndex : int
+internal enum StateInfoIndex
 {
 	CurrentState = 0,
 	NextState = 1,

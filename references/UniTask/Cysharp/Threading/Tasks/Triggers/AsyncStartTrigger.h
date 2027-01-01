@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b354bea55aa3189ce766 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncStartTrigger.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncStartTrigger"sv, "public sealed class AsyncStartTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncStartTrigger"sv, "public sealed class AsyncStartTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncStartTrigger"sv, "field"sv, "called"sv, "private bool called; //Field offset: 0x48"sv, ""sv, 6, 72},
     {"Cysharp.Threading.Tasks.Triggers.AsyncStartTrigger"sv, "method"sv, "AsyncStartTrigger"sv, "public AsyncStartTrigger() { }"sv, ""sv, 8, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncStartTrigger"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 10, -1},

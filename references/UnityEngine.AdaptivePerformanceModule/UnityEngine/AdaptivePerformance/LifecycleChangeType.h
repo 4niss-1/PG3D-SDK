@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_07125ab96285f72e8f2f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/LifecycleChangeType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.AdaptivePerformance"sv, "enum"sv, "LifecycleChangeType"sv, "public enum LifecycleChangeType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.AdaptivePerformance"sv, "enum"sv, "LifecycleChangeType"sv, "public enum LifecycleChangeType"sv, ""sv, 3, -1},
     {"UnityEngine.AdaptivePerformance.LifecycleChangeType"sv, "enum_value"sv, "Created"sv, "Created = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AdaptivePerformance.LifecycleChangeType"sv, "enum_value"sv, "Destroyed"sv, "Destroyed = 1,"sv, ""sv, 6, -1},
 }};

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ac20101f6dd58e1298c5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/StencilOp.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "StencilOp"sv, "public enum StencilOp : int"sv, "[NativeHeader(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "StencilOp"sv, "public enum StencilOp"sv, "[NativeHeader(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 4, -1},
     {"UnityEngine.Rendering.StencilOp"sv, "enum_value"sv, "Keep"sv, "Keep = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.StencilOp"sv, "enum_value"sv, "Zero"sv, "Zero = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.StencilOp"sv, "enum_value"sv, "Replace"sv, "Replace = 2,"sv, ""sv, 8, -1},

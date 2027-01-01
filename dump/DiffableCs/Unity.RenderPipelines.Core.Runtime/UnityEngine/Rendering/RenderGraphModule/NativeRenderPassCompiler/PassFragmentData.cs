@@ -11,7 +11,7 @@ internal struct PassFragmentData
 
 	public PassFragmentData(in ResourceHandle handle, AccessFlags flags, int mipLevel, int depthSlice) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool SameSubResource(in PassFragmentData x, in PassFragmentData y) { }
 

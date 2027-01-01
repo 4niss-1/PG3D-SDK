@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LogFileToggle.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "LogFileToggle"sv, "internal sealed class LogFileToggle : PGBehaviour"sv, ""sv, 3, -1},
-    {"LogFileToggle"sv, "field"sv, "东丁丄丏丆丐丕丅上"sv, "private string 东丁丄丏丆丐丕丅上; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"LogFileToggle"sv, "field"sv, "万丄东且东丌丟世丗"sv, "private string 万丄东且东丌丟世丗; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"LogFileToggle"sv, "field"sv, "label"sv, "private UILabel label; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
-    {"LogFileToggle"sv, "property"sv, "丐丂丏与东丗专一丗"sv, "internal string 丐丂丏与东丗专一丗"sv, ""sv, 9, -1},
-    {"LogFileToggle.丐丂丏与东丗专一丗"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
-    {"LogFileToggle.丐丂丏与东丗专一丗"sv, "accessor"sv, "set"sv, "internal set { } //Length: 148"sv, ""sv, 12, -1},
+    {"LogFileToggle"sv, "property"sv, "丑不丐丕且下丒东丙"sv, "internal string 丑不丐丕且下丒东丙"sv, ""sv, 9, -1},
+    {"LogFileToggle.丑不丐丕且下丒东丙"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
+    {"LogFileToggle.丑不丐丕且下丒东丙"sv, "accessor"sv, "set"sv, "set { } //Length: 148"sv, ""sv, 12, -1},
     {"LogFileToggle"sv, "method"sv, "LogFileToggle"sv, "public LogFileToggle() { }"sv, ""sv, 15, -1},
-    {"LogFileToggle"sv, "method"sv, "与且丂丝与丌七丅丌"sv, "internal void 与且丂丝与丌七丅丌(string 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 17, -1},
-    {"LogFileToggle"sv, "method"sv, "丗世丆丝丝丂世且业"sv, "internal string 丗世丆丝丝丂世且业() { }"sv, ""sv, 19, -1},
+    {"LogFileToggle"sv, "method"sv, "七丄丟丛丞三丌丐与"sv, "internal string 七丄丟丛丞三丌丐与() { }"sv, ""sv, 17, -1},
+    {"LogFileToggle"sv, "method"sv, "万丐丟丌东丗丅丌且"sv, "internal void 万丐丟丌东丗丅丌且(string 丁丗世下七丒丑丏丒) { }"sv, ""sv, 19, -1},
 }};
 }

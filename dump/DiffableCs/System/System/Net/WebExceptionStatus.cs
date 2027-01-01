@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public enum WebExceptionStatus : int
+public enum WebExceptionStatus
 {
 	Success = 0,
 	NameResolutionFailure = 1,

@@ -18,13 +18,13 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "CustomAttributeTypedArgument"sv, "public CustomAttributeTypedArgument(object value) { }"sv, ""sv, 24, -1},
     {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "CustomAttributeTypedArgument"sv, "public CustomAttributeTypedArgument(Type argumentType, object value) { }"sv, ""sv, 26, -1},
     {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "CanonicalizeValue"sv, "private static object CanonicalizeValue(object value) { }"sv, ""sv, 28, -1},
-    {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 30, -1},
+    {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 30, -1},
     {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "get_ArgumentType"sv, "public Type get_ArgumentType() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 34, -1},
     {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "get_Value"sv, "public object get_Value() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 38, -1},
-    {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 40, -1},
+    {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 40, -1},
     {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(CustomAttributeTypedArgument left, CustomAttributeTypedArgument right) { }"sv, ""sv, 42, -1},
     {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(CustomAttributeTypedArgument left, CustomAttributeTypedArgument right) { }"sv, ""sv, 44, -1},
-    {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 46, -1},
+    {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 46, -1},
     {"System.Reflection.CustomAttributeTypedArgument"sv, "method"sv, "ToString"sv, "internal string ToString(bool typed) { }"sv, ""sv, 48, -1},
 }};
 }

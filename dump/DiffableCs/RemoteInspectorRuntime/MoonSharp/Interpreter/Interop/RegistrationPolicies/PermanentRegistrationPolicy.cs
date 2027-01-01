@@ -5,8 +5,8 @@ internal class PermanentRegistrationPolicy : IRegistrationPolicy
 
 	public PermanentRegistrationPolicy() { }
 
-	public override bool AllowTypeAutoRegistration(Type type) { }
+	public bool AllowTypeAutoRegistration(Type type) { }
 
-	public override IUserDataDescriptor HandleRegistration(IUserDataDescriptor newDescriptor, IUserDataDescriptor oldDescriptor) { }
+	public IUserDataDescriptor HandleRegistration(IUserDataDescriptor newDescriptor, IUserDataDescriptor oldDescriptor) { }
 
 }

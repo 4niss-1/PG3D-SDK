@@ -11,22 +11,22 @@ internal class XsollaWebCallbacks : MonoBehaviour
 	private event Action OnPaymentCancel
 	{
 		[CompilerGenerated]
-		private add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		private remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	private event Action OnPaymentStatusUpdate
 	{
 		[CompilerGenerated]
-		private add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		private remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	private static XsollaWebCallbacks Instance
 	{
-		private get { } //Length: 254
+		 get { } //Length: 254
 	}
 
 	public XsollaWebCallbacks() { }

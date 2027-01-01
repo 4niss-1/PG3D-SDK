@@ -35,7 +35,7 @@ inline constexpr std::array<Declaration, 57> declarations{{
     {"System.Net.HttpListenerResponse"sv, "property"sv, "ContentType"sv, "public string ContentType"sv, ""sv, 35, -1},
     {"System.Net.HttpListenerResponse.ContentType"sv, "accessor"sv, "set"sv, "set { } //Length: 215"sv, ""sv, 37, -1},
     {"System.Net.HttpListenerResponse"sv, "property"sv, "ForceCloseChunked"sv, "internal bool ForceCloseChunked"sv, ""sv, 40, -1},
-    {"System.Net.HttpListenerResponse.ForceCloseChunked"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 42, -1},
+    {"System.Net.HttpListenerResponse.ForceCloseChunked"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 42, -1},
     {"System.Net.HttpListenerResponse"sv, "property"sv, "Headers"sv, "public WebHeaderCollection Headers"sv, ""sv, 45, -1},
     {"System.Net.HttpListenerResponse.Headers"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 47, -1},
     {"System.Net.HttpListenerResponse"sv, "property"sv, "OutputStream"sv, "public Stream OutputStream"sv, ""sv, 50, -1},
@@ -49,7 +49,7 @@ inline constexpr std::array<Declaration, 57> declarations{{
     {"System.Net.HttpListenerResponse"sv, "method"sv, "HttpListenerResponse"sv, "internal HttpListenerResponse(HttpListenerContext context) { }"sv, ""sv, 68, -1},
     {"System.Net.HttpListenerResponse"sv, "method"sv, "Close"sv, "private void Close(bool force) { }"sv, ""sv, 70, -1},
     {"System.Net.HttpListenerResponse"sv, "method"sv, "Close"sv, "public void Close() { }"sv, ""sv, 72, -1},
-    {"System.Net.HttpListenerResponse"sv, "method"sv, "Close"sv, "public void Close(Byte[] responseEntity, bool willBlock) { }"sv, ""sv, 74, -1},
+    {"System.Net.HttpListenerResponse"sv, "method"sv, "Close"sv, "public void Close(byte[] responseEntity, bool willBlock) { }"sv, ""sv, 74, -1},
     {"System.Net.HttpListenerResponse"sv, "method"sv, "CookieToClientString"sv, "private static string CookieToClientString(Cookie cookie) { }"sv, ""sv, 76, -1},
     {"System.Net.HttpListenerResponse"sv, "method"sv, "FormatHeaders"sv, "private static string FormatHeaders(WebHeaderCollection headers) { }"sv, ""sv, 78, -1},
     {"System.Net.HttpListenerResponse"sv, "method"sv, "get_ContentEncoding"sv, "public Encoding get_ContentEncoding() { }"sv, ""sv, 80, -1},
@@ -64,6 +64,6 @@ inline constexpr std::array<Declaration, 57> declarations{{
     {"System.Net.HttpListenerResponse"sv, "method"sv, "set_ContentType"sv, "public void set_ContentType(string value) { }"sv, ""sv, 98, -1},
     {"System.Net.HttpListenerResponse"sv, "method"sv, "set_SendChunked"sv, "public void set_SendChunked(bool value) { }"sv, ""sv, 100, -1},
     {"System.Net.HttpListenerResponse"sv, "method"sv, "set_StatusCode"sv, "public void set_StatusCode(int value) { }"sv, ""sv, 102, -1},
-    {"System.Net.HttpListenerResponse"sv, "method"sv, "System.IDisposable.Dispose"sv, "private override void System.IDisposable.Dispose() { }"sv, ""sv, 104, -1},
+    {"System.Net.HttpListenerResponse"sv, "method"sv, "System.IDisposable.Dispose"sv, "private void System.IDisposable.Dispose() { }"sv, ""sv, 104, -1},
 }};
 }

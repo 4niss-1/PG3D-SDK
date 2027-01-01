@@ -6,7 +6,7 @@ public abstract class Expression
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ConstructorInfo, Boolean> <>9__358_0; //Field offset: 0x8
+		public static Func<ConstructorInfo, bool> <>9__358_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -16,37 +16,37 @@ public abstract class Expression
 
 	}
 
-	public class BinaryExpressionProxy
+	internal class BinaryExpressionProxy
 	{
 
 	}
 
-	public class BlockExpressionProxy
+	internal class BlockExpressionProxy
 	{
 
 	}
 
-	public class CatchBlockProxy
+	internal class CatchBlockProxy
 	{
 
 	}
 
-	public class ConditionalExpressionProxy
+	internal class ConditionalExpressionProxy
 	{
 
 	}
 
-	public class ConstantExpressionProxy
+	internal class ConstantExpressionProxy
 	{
 
 	}
 
-	public class DebugInfoExpressionProxy
+	internal class DebugInfoExpressionProxy
 	{
 
 	}
 
-	public class DefaultExpressionProxy
+	internal class DefaultExpressionProxy
 	{
 
 	}
@@ -58,116 +58,116 @@ public abstract class Expression
 
 	}
 
-	public class GotoExpressionProxy
+	internal class GotoExpressionProxy
 	{
 
 	}
 
-	public class IndexExpressionProxy
+	internal class IndexExpressionProxy
 	{
 
 	}
 
-	public class InvocationExpressionProxy
+	internal class InvocationExpressionProxy
 	{
 
 	}
 
-	public class LabelExpressionProxy
+	internal class LabelExpressionProxy
 	{
 
 	}
 
-	public class LambdaExpressionProxy
+	internal class LambdaExpressionProxy
 	{
 
 	}
 
-	public class ListInitExpressionProxy
+	internal class ListInitExpressionProxy
 	{
 
 	}
 
-	public class LoopExpressionProxy
+	internal class LoopExpressionProxy
 	{
 
 	}
 
-	public class MemberExpressionProxy
+	internal class MemberExpressionProxy
 	{
 
 	}
 
-	public class MemberInitExpressionProxy
+	internal class MemberInitExpressionProxy
 	{
 
 	}
 
-	public class MethodCallExpressionProxy
+	internal class MethodCallExpressionProxy
 	{
 
 	}
 
-	public class NewArrayExpressionProxy
+	internal class NewArrayExpressionProxy
 	{
 
 	}
 
-	public class NewExpressionProxy
+	internal class NewExpressionProxy
 	{
 
 	}
 
-	public class ParameterExpressionProxy
+	internal class ParameterExpressionProxy
 	{
 
 	}
 
-	public class RuntimeVariablesExpressionProxy
+	internal class RuntimeVariablesExpressionProxy
 	{
 
 	}
 
-	public class SwitchCaseProxy
+	internal class SwitchCaseProxy
 	{
 
 	}
 
-	public class SwitchExpressionProxy
+	internal class SwitchExpressionProxy
 	{
 
 	}
 
-	public class TryExpressionProxy
+	internal class TryExpressionProxy
 	{
 
 	}
 
-	public class TypeBinaryExpressionProxy
+	internal class TypeBinaryExpressionProxy
 	{
 
 	}
 
-	public class UnaryExpressionProxy
+	internal class UnaryExpressionProxy
 	{
 
 	}
 
 	private static readonly CacheDict<Type, MethodInfo> s_lambdaDelegateCache; //Field offset: 0x0
-	private static CacheDict<Type, Func`5<Expression, String, Boolean, ReadOnlyCollection`1<ParameterExpression>, LambdaExpression>> s_lambdaFactories; //Field offset: 0x8
+	private static CacheDict<Type, Func<Expression, string, bool, ReadOnlyCollection<ParameterExpression>, LambdaExpression>> s_lambdaFactories; //Field offset: 0x8
 	private static ConditionalWeakTable<Expression, ExtensionInfo> s_legacyCtorSupportTable; //Field offset: 0x10
 
-	public override bool CanReduce
+	public virtual bool CanReduce
 	{
 		 get { } //Length: 3
 	}
 
-	public override ExpressionType NodeType
+	public virtual ExpressionType NodeType
 	{
 		 get { } //Length: 234
 	}
 
-	public override Type Type
+	public virtual Type Type
 	{
 		 get { } //Length: 235
 	}
@@ -176,7 +176,7 @@ public abstract class Expression
 
 	protected Expression() { }
 
-	protected private override Expression Accept(ExpressionVisitor visitor) { }
+	protected internal virtual Expression Accept(ExpressionVisitor visitor) { }
 
 	public static BinaryExpression Add(Expression left, Expression right, MethodInfo method) { }
 
@@ -306,11 +306,11 @@ public abstract class Expression
 
 	private static MethodInfo FindMethod(Type type, string methodName, Type[] typeArgs, Expression[] args, BindingFlags flags) { }
 
-	public override bool get_CanReduce() { }
+	public virtual bool get_CanReduce() { }
 
-	public override ExpressionType get_NodeType() { }
+	public virtual ExpressionType get_NodeType() { }
 
-	public override Type get_Type() { }
+	public virtual Type get_Type() { }
 
 	private static BinaryExpression GetComparisonOperator(ExpressionType binaryType, string opName, Expression left, Expression right, bool liftToNull) { }
 
@@ -524,7 +524,7 @@ public abstract class Expression
 
 	public static UnaryExpression Quote(Expression expression) { }
 
-	public override Expression Reduce() { }
+	public virtual Expression Reduce() { }
 
 	public Expression ReduceAndCheck() { }
 
@@ -554,7 +554,7 @@ public abstract class Expression
 
 	public static UnaryExpression Throw(Expression value, Type type) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static TryExpression TryFinally(Expression body, Expression finally) { }
 
@@ -572,15 +572,15 @@ public abstract class Expression
 
 	private static void Validate(Type type, bool allowByRef) { }
 
-	private static void ValidateAccessor(Expression instance, MethodInfo method, ParameterInfo[] indexes, ref ReadOnlyCollection<Expression>& arguments, string paramName) { }
+	private static void ValidateAccessor(Expression instance, MethodInfo method, ParameterInfo[] indexes, ref ReadOnlyCollection<Expression> arguments, string paramName) { }
 
-	private static void ValidateAccessorArgumentTypes(MethodInfo method, ParameterInfo[] indexes, ref ReadOnlyCollection<Expression>& arguments, string paramName) { }
+	private static void ValidateAccessorArgumentTypes(MethodInfo method, ParameterInfo[] indexes, ref ReadOnlyCollection<Expression> arguments, string paramName) { }
 
 	private static void ValidateAnonymousTypeMember(ref MemberInfo member, out Type memberType, string paramName, int index) { }
 
 	private static void ValidateArgumentCount(MethodBase method, ExpressionType nodeKind, int count, ParameterInfo[] pis) { }
 
-	private static void ValidateArgumentTypes(MethodBase method, ExpressionType nodeKind, ref ReadOnlyCollection<Expression>& arguments, string methodParamName) { }
+	private static void ValidateArgumentTypes(MethodBase method, ExpressionType nodeKind, ref ReadOnlyCollection<Expression> arguments, string methodParamName) { }
 
 	private static void ValidateCallInstanceType(Type instanceType, MethodInfo method) { }
 
@@ -592,7 +592,7 @@ public abstract class Expression
 
 	private static void ValidateGotoType(Type expectedType, ref Expression value, string paramName) { }
 
-	private static void ValidateIndexedProperty(Expression instance, PropertyInfo indexer, string paramName, ref ReadOnlyCollection<Expression>& argList) { }
+	private static void ValidateIndexedProperty(Expression instance, PropertyInfo indexer, string paramName, ref ReadOnlyCollection<Expression> argList) { }
 
 	private static void ValidateLambdaArgs(Type delegateType, ref Expression body, ReadOnlyCollection<ParameterExpression> parameters, string paramName) { }
 
@@ -600,7 +600,7 @@ public abstract class Expression
 
 	private static void ValidateMethodInfo(MethodInfo method, string paramName) { }
 
-	private static void ValidateNewArgs(ConstructorInfo constructor, ref ReadOnlyCollection<Expression>& arguments, ref ReadOnlyCollection<MemberInfo>& members) { }
+	private static void ValidateNewArgs(ConstructorInfo constructor, ref ReadOnlyCollection<Expression> arguments, ref ReadOnlyCollection<MemberInfo> members) { }
 
 	private static Expression ValidateOneArgument(MethodBase method, ExpressionType nodeKind, Expression arg, ParameterInfo pi, string methodParamName, string argumentParamName) { }
 
@@ -624,6 +624,6 @@ public abstract class Expression
 
 	private static void VerifyOpTrueFalse(ExpressionType nodeType, Type left, MethodInfo opTrue, string paramName) { }
 
-	protected private override Expression VisitChildren(ExpressionVisitor visitor) { }
+	protected internal virtual Expression VisitChildren(ExpressionVisitor visitor) { }
 
 }

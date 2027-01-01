@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2e33e410c880ac837c59 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/VertexAttribute.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "VertexAttribute"sv, "public enum VertexAttribute : int"sv, "[MovedFrom(\"UnityEngine.Experimental.Rendering\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "VertexAttribute"sv, "public enum VertexAttribute"sv, "[MovedFrom(\"UnityEngine.Experimental.Rendering\")]"sv, 4, -1},
     {"UnityEngine.Rendering.VertexAttribute"sv, "enum_value"sv, "Position"sv, "Position = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.VertexAttribute"sv, "enum_value"sv, "Normal"sv, "Normal = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.VertexAttribute"sv, "enum_value"sv, "Tangent"sv, "Tangent = 2,"sv, ""sv, 8, -1},

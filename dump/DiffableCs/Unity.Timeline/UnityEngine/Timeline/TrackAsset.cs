@@ -25,40 +25,40 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 		private int <>l__initialThreadId; //Field offset: 0x38
 		public TrackAsset <>4__this; //Field offset: 0x40
 
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 19
+			 get { } //Length: 19
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 78
+			 get { } //Length: 78
 		}
 
 		[DebuggerHidden]
 		public <get_outputs>d__69(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
+		private IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -79,7 +79,7 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	}
 
-	public enum Versions : int
+	internal enum Versions
 	{
 		Initial = 0,
 		RotationAsEuler = 1,
@@ -128,11 +128,11 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 	private DiscreteTime m_End; //Field offset: 0x68
 	private bool m_CacheSorted; //Field offset: 0x70
 	private bool m_BlendsValid; //Field offset: 0x71
-	private Nullable<Boolean> m_SupportsNotifications; //Field offset: 0x72
+	private Nullable<bool> m_SupportsNotifications; //Field offset: 0x72
 	private IEnumerable<TrackAsset> m_ChildTrackCache; //Field offset: 0x78
 	[HideInInspector]
 	[SerializeField]
-	protected private List<TimelineClip> m_Clips; //Field offset: 0x80
+	protected internal List<TimelineClip> m_Clips; //Field offset: 0x80
 	[HideInInspector]
 	[SerializeField]
 	private MarkerList m_Markers; //Field offset: 0x88
@@ -140,31 +140,31 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 	internal static event Action<TimelineClip, GameObject, Playable> OnClipPlayableCreate
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
 	internal static event Action<TrackAsset, GameObject, Playable> OnTrackAnimationPlayableCreate
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
 	internal bool blendsValid
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal TimelineClip[] clips
 	{
-		internal get { } //Length: 199
+		 get { } //Length: 199
 	}
 
-	public internal override AnimationClip curves
+	public AnimationClip curves
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 13
@@ -172,11 +172,11 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	internal string customPlayableTypename
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	public virtual double duration
+	public sealed override double duration
 	{
 		 get { } //Length: 159
 	}
@@ -191,12 +191,12 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 		 get { } //Length: 75
 	}
 
-	public override bool hasCurves
+	public bool hasCurves
 	{
 		 get { } //Length: 128
 	}
 
-	public override bool isEmpty
+	public virtual bool isEmpty
 	{
 		 get { } //Length: 154
 	}
@@ -228,13 +228,13 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 		 get { } //Length: 432
 	}
 
-	public virtual IEnumerable<PlayableBinding> outputs
+	public override IEnumerable<PlayableBinding> outputs
 	{
 		[IteratorStateMachine(typeof(<get_outputs>d__69))]
 		 get { } //Length: 113
 	}
 
-	public internal PlayableAsset parent
+	public PlayableAsset parent
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 13
@@ -247,7 +247,7 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	internal List<ScriptableObject> subTracksObjects
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool supportsNotifications
@@ -260,24 +260,24 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 		 get { } //Length: 414
 	}
 
-	private override object UnityEngine.Timeline.ICurvesOwner.asset
+	private Object UnityEngine.Timeline.ICurvesOwner.asset
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override object UnityEngine.Timeline.ICurvesOwner.assetOwner
+	private Object UnityEngine.Timeline.ICurvesOwner.assetOwner
 	{
-		private get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	private override string UnityEngine.Timeline.ICurvesOwner.defaultCurvesName
+	private string UnityEngine.Timeline.ICurvesOwner.defaultCurvesName
 	{
-		private get { } //Length: 44
+		 get { } //Length: 44
 	}
 
-	private override TrackAsset UnityEngine.Timeline.ICurvesOwner.targetTrack
+	private TrackAsset UnityEngine.Timeline.ICurvesOwner.targetTrack
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private void __internalAwake() { }
@@ -298,15 +298,15 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	internal void AddMarker(ScriptableObject e) { }
 
-	protected private override int CalculateItemsHash() { }
+	protected internal virtual int CalculateItemsHash() { }
 
-	internal override bool CanCompileClips() { }
+	internal virtual bool CanCompileClips() { }
 
 	private bool CanCompileNotifications() { }
 
 	private bool CanCreateMixerRecursive() { }
 
-	public override bool CanCreateTrackMixer() { }
+	public virtual bool CanCreateTrackMixer() { }
 
 	internal void ClearClipsInternal() { }
 
@@ -314,7 +314,7 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	internal void ClearSubTracksInternal() { }
 
-	internal override Playable CompileClips(PlayableGraph graph, GameObject go, IList<TimelineClip> timelineClips, IntervalTree<RuntimeElement> tree) { }
+	internal virtual Playable CompileClips(PlayableGraph graph, GameObject go, IList<TimelineClip> timelineClips, IntervalTree<RuntimeElement> tree) { }
 
 	internal void ConfigureTrackAnimation(IntervalTree<RuntimeElement> tree, GameObject go, Playable blend) { }
 
@@ -330,7 +330,7 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	internal TimelineClip CreateClipOfType(Type requestedType) { }
 
-	public override void CreateCurves(string curvesClipName) { }
+	public void CreateCurves(string curvesClipName) { }
 
 	public TimelineClip CreateDefaultClip() { }
 
@@ -338,19 +338,19 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	public T CreateMarker(double time) { }
 
-	internal override Playable CreateMixerPlayableGraph(PlayableGraph graph, GameObject go, IntervalTree<RuntimeElement> tree) { }
+	internal virtual Playable CreateMixerPlayableGraph(PlayableGraph graph, GameObject go, IntervalTree<RuntimeElement> tree) { }
 
 	internal TimelineClip CreateNewClipContainerInternal() { }
 
 	private Playable CreateNotificationsPlayable(PlayableGraph graph, Playable mixerPlayable, GameObject go, Playable timelinePlayable) { }
 
-	public virtual Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
+	public sealed override Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
 
-	protected override Playable CreatePlayable(PlayableGraph graph, GameObject gameObject, TimelineClip clip) { }
+	protected virtual Playable CreatePlayable(PlayableGraph graph, GameObject gameObject, TimelineClip clip) { }
 
 	internal Playable CreatePlayableGraph(PlayableGraph graph, GameObject go, IntervalTree<RuntimeElement> tree, Playable timelinePlayable) { }
 
-	public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount) { }
+	public virtual Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount) { }
 
 	public bool DeleteClip(TimelineClip clip) { }
 
@@ -362,25 +362,25 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	private void GatherNotifications(List<IMarker> markers) { }
 
-	public override void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
+	public virtual void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
 
 	internal bool get_blendsValid() { }
 
 	internal TimelineClip[] get_clips() { }
 
-	public override AnimationClip get_curves() { }
+	public AnimationClip get_curves() { }
 
 	internal string get_customPlayableTypename() { }
 
-	public virtual double get_duration() { }
+	public sealed override double get_duration() { }
 
 	public double get_end() { }
 
 	public bool get_hasClips() { }
 
-	public override bool get_hasCurves() { }
+	public bool get_hasCurves() { }
 
-	public override bool get_isEmpty() { }
+	public virtual bool get_isEmpty() { }
 
 	public bool get_isSubTrack() { }
 
@@ -393,7 +393,7 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 	public bool get_mutedInHierarchy() { }
 
 	[IteratorStateMachine(typeof(<get_outputs>d__69))]
-	public virtual IEnumerable<PlayableBinding> get_outputs() { }
+	public override IEnumerable<PlayableBinding> get_outputs() { }
 
 	public PlayableAsset get_parent() { }
 
@@ -413,7 +413,7 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	private int GetClipsHash() { }
 
-	internal override void GetEvaluationTime(out double outStart, out double outDuration) { }
+	internal virtual void GetEvaluationTime(out double outStart, out double outDuration) { }
 
 	internal GameObject GetGameObjectBinding(PlayableDirector director) { }
 
@@ -427,11 +427,11 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	internal double GetNotificationDuration() { }
 
-	internal override void GetSequenceTime(out double outStart, out double outDuration) { }
+	internal virtual void GetSequenceTime(out double outStart, out double outDuration) { }
 
 	private int GetTimeRangeHash() { }
 
-	internal override int Hash() { }
+	internal virtual int Hash() { }
 
 	private bool HasNotifications() { }
 
@@ -441,15 +441,15 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	internal void MoveLastTrackBefore(TrackAsset asset) { }
 
-	protected override void OnAfterTrackDeserialize() { }
+	protected virtual void OnAfterTrackDeserialize() { }
 
-	protected override void OnBeforeTrackSerialize() { }
+	protected virtual void OnBeforeTrackSerialize() { }
 
 	internal void OnClipMove(ITimelineClipAsset clip) { }
 
-	protected override void OnCreateClip(TimelineClip clip) { }
+	protected virtual void OnCreateClip(TimelineClip clip) { }
 
-	internal override void OnUpgradeFromVersion(int oldVersion) { }
+	internal virtual void OnUpgradeFromVersion(int oldVersion) { }
 
 	[CompilerGenerated]
 	internal static void remove_OnClipPlayableCreate(Action<TimelineClip, GameObject, Playable> value) { }
@@ -475,17 +475,17 @@ public abstract class TrackAsset : PlayableAsset, ISerializationCallbackReceiver
 
 	internal void SortClips() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
-	private override object UnityEngine.Timeline.ICurvesOwner.get_asset() { }
+	private Object UnityEngine.Timeline.ICurvesOwner.get_asset() { }
 
-	private override object UnityEngine.Timeline.ICurvesOwner.get_assetOwner() { }
+	private Object UnityEngine.Timeline.ICurvesOwner.get_assetOwner() { }
 
-	private override string UnityEngine.Timeline.ICurvesOwner.get_defaultCurvesName() { }
+	private string UnityEngine.Timeline.ICurvesOwner.get_defaultCurvesName() { }
 
-	private override TrackAsset UnityEngine.Timeline.ICurvesOwner.get_targetTrack() { }
+	private TrackAsset UnityEngine.Timeline.ICurvesOwner.get_targetTrack() { }
 
 	private void UpdateChildTrackCache() { }
 

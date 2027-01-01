@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct Translate : IEquatable<Translate>
 {
-	public class PropertyBag : ContainerPropertyBag<Translate>
+	internal class PropertyBag
 	{
-		private class XProperty : Property<Translate, Length>
+		private class XProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct Translate : IEquatable<Translate>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct Translate : IEquatable<Translate>
 			public XProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Length GetValue(ref Translate container) { }
+			public override Length GetValue(ref Translate container) { }
 
-			public virtual void SetValue(ref Translate container, Length value) { }
+			public override void SetValue(ref Translate container, Length value) { }
 
 		}
 
-		private class YProperty : Property<Translate, Length>
+		private class YProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct Translate : IEquatable<Translate>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,18 +63,18 @@ public struct Translate : IEquatable<Translate>
 			public YProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Length GetValue(ref Translate container) { }
+			public override Length GetValue(ref Translate container) { }
 
-			public virtual void SetValue(ref Translate container, Length value) { }
+			public override void SetValue(ref Translate container, Length value) { }
 
 		}
 
-		private class ZProperty : Property<Translate, Single>
+		private class ZProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -83,13 +83,13 @@ public struct Translate : IEquatable<Translate>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -98,14 +98,14 @@ public struct Translate : IEquatable<Translate>
 			public ZProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual float GetValue(ref Translate container) { }
+			public override float GetValue(ref Translate container) { }
 
-			public virtual void SetValue(ref Translate container, float value) { }
+			public override void SetValue(ref Translate container, float value) { }
 
 		}
 
@@ -145,9 +145,9 @@ public struct Translate : IEquatable<Translate>
 
 	internal Translate(Vector3 v) { }
 
-	public override bool Equals(Translate other) { }
+	public bool Equals(Translate other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public Length get_x() { }
 
@@ -155,7 +155,7 @@ public struct Translate : IEquatable<Translate>
 
 	public float get_z() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Translate None() { }
 
@@ -171,6 +171,6 @@ public struct Translate : IEquatable<Translate>
 
 	public void set_z(float value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

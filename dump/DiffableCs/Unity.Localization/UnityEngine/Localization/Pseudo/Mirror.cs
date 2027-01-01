@@ -7,6 +7,6 @@ public class Mirror : IPseudoLocalizationMethod
 
 	private void MirrorFragment(WritableMessageFragment writableMessageFragment) { }
 
-	public override void Transform(Message message) { }
+	public void Transform(Message message) { }
 
 }

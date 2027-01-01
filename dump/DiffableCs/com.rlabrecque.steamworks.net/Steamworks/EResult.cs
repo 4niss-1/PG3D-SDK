@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EResult : int
+public enum EResult
 {
 	k_EResultNone = 0,
 	k_EResultOK = 1,

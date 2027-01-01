@@ -16,7 +16,7 @@ public class ResourceLocatorInfo
 		 get { } //Length: 169
 	}
 
-	public private IResourceLocation CatalogLocation
+	public IResourceLocation CatalogLocation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,9 +27,9 @@ public class ResourceLocatorInfo
 	internal bool ContentUpdateAvailable
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public IResourceLocation HashLocation
@@ -37,7 +37,7 @@ public class ResourceLocatorInfo
 		 get { } //Length: 110
 	}
 
-	public private string LocalHash
+	public string LocalHash
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ public class ResourceLocatorInfo
 		private set { } //Length: 13
 	}
 
-	public private IResourceLocator Locator
+	public IResourceLocator Locator
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

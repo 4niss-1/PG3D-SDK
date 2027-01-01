@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/JsonConverter.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Newtonsoft.Json"sv, "class"sv, "JsonConverter"sv, "public abstract class JsonConverter"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "property"sv, "CanRead"sv, "public override bool CanRead"sv, ""sv, 8, -1},
+    {"Newtonsoft.Json.JsonConverter"sv, "property"sv, "CanRead"sv, "public virtual bool CanRead"sv, ""sv, 8, -1},
     {"Newtonsoft.Json.JsonConverter.CanRead"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 10, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "property"sv, "CanWrite"sv, "public override bool CanWrite"sv, ""sv, 13, -1},
+    {"Newtonsoft.Json.JsonConverter"sv, "property"sv, "CanWrite"sv, "public virtual bool CanWrite"sv, ""sv, 13, -1},
     {"Newtonsoft.Json.JsonConverter.CanWrite"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 15, -1},
     {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "JsonConverter"sv, "protected JsonConverter() { }"sv, ""sv, 18, -1},
     {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "CanConvert"sv, "public abstract bool CanConvert(Type objectType) { }"sv, ""sv, 20, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "get_CanRead"sv, "public override bool get_CanRead() { }"sv, ""sv, 22, -1},
-    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "get_CanWrite"sv, "public override bool get_CanWrite() { }"sv, ""sv, 24, -1},
+    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "get_CanRead"sv, "public virtual bool get_CanRead() { }"sv, ""sv, 22, -1},
+    {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "get_CanWrite"sv, "public virtual bool get_CanWrite() { }"sv, ""sv, 24, -1},
     {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "ReadJson"sv, "public abstract object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 26, -1},
     {"Newtonsoft.Json.JsonConverter"sv, "method"sv, "WriteJson"sv, "public abstract void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 28, -1},
 }};

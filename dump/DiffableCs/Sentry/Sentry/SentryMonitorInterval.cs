@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum SentryMonitorInterval : int
+public enum SentryMonitorInterval
 {
 	Year = 0,
 	Month = 1,

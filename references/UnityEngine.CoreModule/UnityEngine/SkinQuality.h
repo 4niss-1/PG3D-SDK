@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e17f87ead76e87a5cbc0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/SkinQuality.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "SkinQuality"sv, "public enum SkinQuality : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "SkinQuality"sv, "public enum SkinQuality"sv, ""sv, 3, -1},
     {"UnityEngine.SkinQuality"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.SkinQuality"sv, "enum_value"sv, "Bone1"sv, "Bone1 = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.SkinQuality"sv, "enum_value"sv, "Bone2"sv, "Bone2 = 2,"sv, ""sv, 7, -1},

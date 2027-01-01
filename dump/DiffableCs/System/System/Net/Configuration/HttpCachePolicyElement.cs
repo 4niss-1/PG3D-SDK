@@ -27,14 +27,14 @@ public sealed class HttpCachePolicyElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
 
 	public HttpCachePolicyElement() { }
 
-	protected virtual void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }
+	protected override void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }
 
 	public TimeSpan get_MaximumAge() { }
 
@@ -44,9 +44,9 @@ public sealed class HttpCachePolicyElement : ConfigurationElement
 
 	public HttpRequestCacheLevel get_PolicyLevel() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
-	protected virtual void Reset(ConfigurationElement parentElement) { }
+	protected override void Reset(ConfigurationElement parentElement) { }
 
 	public void set_MaximumAge(TimeSpan value) { }
 

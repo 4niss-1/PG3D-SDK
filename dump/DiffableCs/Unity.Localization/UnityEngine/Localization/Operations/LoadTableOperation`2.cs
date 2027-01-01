@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal class LoadTableOperation : WaitForCurrentOperationAsyncOperationBase<TTable>
+internal class LoadTableOperation`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,20 +15,20 @@ internal class LoadTableOperation : WaitForCurrentOperationAsyncOperationBase<TT
 
 	}
 
-	public static readonly ObjectPool<LoadTableOperation`2<TTable, TEntry>> Pool; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<SharedTableData>> m_LoadTableByGuidAction; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<IList`1<IResourceLocation>>> m_LoadTableResourceAction; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<TTable>> m_TableLoadedAction; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<TTable>> m_CustomTableLoadedAction; //Field offset: 0x0
+	public static readonly ObjectPool<LoadTableOperation<TTable, TEntry>> Pool; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<SharedTableData>> m_LoadTableByGuidAction; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<IList<IResourceLocation>>> m_LoadTableResourceAction; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<TTable>> m_TableLoadedAction; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<TTable>> m_CustomTableLoadedAction; //Field offset: 0x0
 	private LocalizedDatabase<TTable, TEntry> m_Database; //Field offset: 0x0
 	private TableReference m_TableReference; //Field offset: 0x0
 	private AsyncOperationHandle<TTable> m_LoadTableOperation; //Field offset: 0x0
 	private Locale m_SelectedLocale; //Field offset: 0x0
 	private string m_CollectionName; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<AsyncOperationHandle`1<TTable>> <RegisterTableOperation>k__BackingField; //Field offset: 0x0
+	private Action<AsyncOperationHandle<TTable>> <RegisterTableOperation>k__BackingField; //Field offset: 0x0
 
-	public private Action<AsyncOperationHandle`1<TTable>> RegisterTableOperation
+	public Action<AsyncOperationHandle<TTable>> RegisterTableOperation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -44,27 +44,27 @@ internal class LoadTableOperation : WaitForCurrentOperationAsyncOperationBase<TT
 
 	private void DefaultLoadTableByName() { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
 	private void FindTableByName(string collectionName) { }
 
 	[CompilerGenerated]
-	public Action<AsyncOperationHandle`1<TTable>> get_RegisterTableOperation() { }
+	public Action<AsyncOperationHandle<TTable>> get_RegisterTableOperation() { }
 
 	public void Init(LocalizedDatabase<TTable, TEntry> database, TableReference tableReference, Locale locale) { }
 
 	private void LoadTableByGuid(AsyncOperationHandle<SharedTableData> operationHandle) { }
 
-	private void LoadTableResource(AsyncOperationHandle<IList`1<IResourceLocation>> operationHandle) { }
+	private void LoadTableResource(AsyncOperationHandle<IList<IResourceLocation>> operationHandle) { }
 
 	[CompilerGenerated]
-	private void set_RegisterTableOperation(Action<AsyncOperationHandle`1<TTable>> value) { }
+	private void set_RegisterTableOperation(Action<AsyncOperationHandle<TTable>> value) { }
 
 	private void TableLoaded(AsyncOperationHandle<TTable> operationHandle) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private bool TryLoadWithTableProvider() { }
 

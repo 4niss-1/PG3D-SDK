@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f67f62db97493a5325d8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncMouseUpTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseUpTrigger"sv, "public sealed class AsyncMouseUpTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseUpTrigger"sv, "public sealed class AsyncMouseUpTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseUpTrigger"sv, "method"sv, "AsyncMouseUpTrigger"sv, "public AsyncMouseUpTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseUpTrigger"sv, "method"sv, "GetOnMouseUpAsyncHandler"sv, "public IAsyncOnMouseUpHandler GetOnMouseUpAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseUpTrigger"sv, "method"sv, "GetOnMouseUpAsyncHandler"sv, "public IAsyncOnMouseUpHandler GetOnMouseUpAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

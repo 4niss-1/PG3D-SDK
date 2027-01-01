@@ -1,13 +1,13 @@
 namespace UnityEngine.InputSystem.Controls;
 
 [InputControlLayout(hideInUI = True)]
-public class TouchPhaseControl : InputControl<TouchPhase>
+public class TouchPhaseControl
 {
 
 	public TouchPhaseControl() { }
 
-	public virtual TouchPhase ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override TouchPhase ReadUnprocessedValueFromState(void* statePtr) { }
 
-	public virtual void WriteValueIntoState(TouchPhase value, Void* statePtr) { }
+	public override void WriteValueIntoState(TouchPhase value, void* statePtr) { }
 
 }

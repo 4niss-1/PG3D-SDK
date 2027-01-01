@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_ab67e52fcc6c44efed17 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudStorage/SuccessListener`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "SuccessListener"sv, "public class SuccessListener : IOnSuccessListener<TResult>"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudStorage.SuccessListener"sv, "field"sv, "action"sv, "private readonly Action<AndroidJavaObject> action; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"HuaweiMobileServices.CloudStorage.SuccessListener"sv, "method"sv, "SuccessListener`1"sv, "internal SuccessListener`1(Action<AndroidJavaObject> action) { }"sv, ""sv, 7, -1},
-    {"HuaweiMobileServices.CloudStorage.SuccessListener"sv, "method"sv, "onSuccess"sv, "public override void onSuccess(AndroidJavaObject result) { }"sv, ""sv, 9, -1},
+    {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "SuccessListener`1"sv, "public class SuccessListener`1 : IOnSuccessListener<TResult>"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.CloudStorage.SuccessListener`1"sv, "field"sv, "action"sv, "private readonly Action<AndroidJavaObject> action; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"HuaweiMobileServices.CloudStorage.SuccessListener`1"sv, "method"sv, "SuccessListener`1"sv, "internal SuccessListener`1(Action<AndroidJavaObject> action) { }"sv, ""sv, 7, -1},
+    {"HuaweiMobileServices.CloudStorage.SuccessListener`1"sv, "method"sv, "onSuccess"sv, "public void onSuccess(AndroidJavaObject result) { }"sv, ""sv, 9, -1},
 }};
 }

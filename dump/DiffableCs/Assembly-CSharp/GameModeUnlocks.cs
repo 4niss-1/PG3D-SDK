@@ -3,26 +3,26 @@
 internal sealed class GameModeUnlocks : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丆丞丁业丗丈丆专
+	private sealed class 三丝丑上下一丘丒丈
 	{
 		public int savedMinigamesProgress; //Field offset: 0x10
 
-		public 一丆丞丁业丗丈丆专() { }
+		public 三丝丑上下一丘丒丈() { }
 
-		internal bool 丐丐业与专下不丙七(丅丐不丈丐下丒丝丈 miniGame) { }
+		internal bool 丒丟丄丒上丈丘丌且(三丌业丏专七丘三丕 miniGame) { }
 
 	}
 
-	private static Dictionary<丅丐不丈丐下丒丝丈, String> 下万丝不丑丛丗丘三; //Field offset: 0x0
-	private const string 一丘上丈丕丌丂丗丈; //Field offset: 0x0
+	private static Dictionary<三丌业丏专七丘三丕, string> 业丂丆一丝不一丄丘; //Field offset: 0x0
+	private const string 不丙下丏丑业一丟丕; //Field offset: 0x0
 	[SerializeField]
 	private GameObject firstUnlockAnimationTrigger; //Field offset: 0x20
 	[SerializeField]
 	private GameObject lockedSprite; //Field offset: 0x28
-	private UISprite 丙下丞丒一七丗且丕; //Field offset: 0x30
-	private 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万; //Field offset: 0x38
-	private int 且专丆丑与丂丟不与; //Field offset: 0x3C
-	private bool 丈一丝七世丈丝丈丙; //Field offset: 0x40
+	private UISprite 丘七三丒丒上丞丝丁; //Field offset: 0x30
+	private 三丌业丏专七丘三丕 丄东专丂下丁三丕三; //Field offset: 0x38
+	private int 下上丞丐专三丁三丕; //Field offset: 0x3C
+	private bool 丘丄丆丅三丅丂丞丈; //Field offset: 0x40
 
 	private static GameModeUnlocks() { }
 
@@ -30,20 +30,20 @@ internal sealed class GameModeUnlocks : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 一丞世万万丒专丈三() { }
+	private void 七丈丘业下三丟业世() { }
 
-	internal float 丁丗丙东丘世专不与() { }
+	private void 丅丒丐下丝东七下丒() { }
 
-	internal void 七丗丘丟丐东丙丒丂() { }
+	internal void 与丆丙丕丅丞三专东() { }
 
-	private void 万丑一丁丕东东且上(int 丒丂丐丘丂三丅丐丕) { }
+	private void 且丂丄丛丛丅丄丙丕(int 丁丗世下七丒丑丏丒) { }
 
-	private void 与且丒丆东下世丑三() { }
+	internal void 丕丝下下且且丞且世() { }
 
-	internal void 丒丙丝上世丟丙丏丑(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }
+	internal void 丝丐丙丆丁业丗丟世(三丌业丏专七丘三丕 丄东专丂下丁三丕三) { }
 
-	private void 丝丂丕与丗丆丂业丞() { }
+	internal float 丝业丞与一丑万下丛() { }
 
-	private void 丟丙丘丘丗丝三七上() { }
+	private void 丟丑丛丅上三丗业丒() { }
 
 }

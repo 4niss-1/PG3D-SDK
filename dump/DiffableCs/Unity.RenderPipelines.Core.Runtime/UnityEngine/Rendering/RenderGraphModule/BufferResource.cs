@@ -1,23 +1,23 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
 [DebuggerDisplay("BufferResource ({desc.name})")]
-internal class BufferResource : RenderGraphResource<BufferDesc, GraphicsBuffer>
+internal class BufferResource
 {
 
 	public BufferResource() { }
 
-	public virtual void CreateGraphicsResource() { }
+	public override void CreateGraphicsResource() { }
 
-	public virtual int GetDescHashCode() { }
+	public override int GetDescHashCode() { }
 
-	public virtual string GetName() { }
+	public override string GetName() { }
 
-	public virtual void LogCreation(RenderGraphLogger logger) { }
+	public override void LogCreation(RenderGraphLogger logger) { }
 
-	public virtual void LogRelease(RenderGraphLogger logger) { }
+	public override void LogRelease(RenderGraphLogger logger) { }
 
-	public virtual void ReleaseGraphicsResource() { }
+	public override void ReleaseGraphicsResource() { }
 
-	public virtual void UpdateGraphicsResource() { }
+	public override void UpdateGraphicsResource() { }
 
 }

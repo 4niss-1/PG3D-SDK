@@ -35,7 +35,7 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 	private object _annotations; //Field offset: 0x28
 
 	[Nullable(2)]
-	public override JToken First
+	public virtual JToken First
 	{
 		[NullableContext(2)]
 		 get { } //Length: 148
@@ -47,24 +47,24 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 	}
 
 	[Nullable(2)]
-	public override JToken Last
+	public virtual JToken Last
 	{
 		[NullableContext(2)]
 		 get { } //Length: 148
 	}
 
-	private override int Newtonsoft.Json.IJsonLineInfo.LineNumber
+	private int Newtonsoft.Json.IJsonLineInfo.LineNumber
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
-	private override int Newtonsoft.Json.IJsonLineInfo.LinePosition
+	private int Newtonsoft.Json.IJsonLineInfo.LinePosition
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	[Nullable(2)]
-	public internal JToken Next
+	public JToken Next
 	{
 		[NullableContext(2)]
 		 get { } //Length: 5
@@ -73,7 +73,7 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 	}
 
 	[Nullable(2)]
-	public internal JContainer Parent
+	public JContainer Parent
 	{
 		[DebuggerStepThrough]
 		[NullableContext(2)]
@@ -88,7 +88,7 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 	}
 
 	[Nullable(2)]
-	public internal JToken Previous
+	public JToken Previous
 	{
 		[NullableContext(2)]
 		 get { } //Length: 5
@@ -114,7 +114,7 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 
 	public T Annotation() { }
 
-	public override JEnumerable<JToken> Children() { }
+	public virtual JEnumerable<JToken> Children() { }
 
 	internal abstract JToken CloneToken() { }
 
@@ -127,12 +127,12 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 	private static JValue EnsureValue(JToken value) { }
 
 	[NullableContext(2)]
-	public override JToken get_First() { }
+	public virtual JToken get_First() { }
 
 	public abstract bool get_HasValues() { }
 
 	[NullableContext(2)]
-	public override JToken get_Last() { }
+	public virtual JToken get_Last() { }
 
 	[NullableContext(2)]
 	public JToken get_Next() { }
@@ -150,29 +150,29 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 
 	public abstract JTokenType get_Type() { }
 
-	protected override DynamicMetaObject GetMetaObject(Expression parameter) { }
+	protected virtual DynamicMetaObject GetMetaObject(Expression parameter) { }
 
 	private static string GetType(JToken token) { }
 
-	private override int Newtonsoft.Json.IJsonLineInfo.get_LineNumber() { }
+	private int Newtonsoft.Json.IJsonLineInfo.get_LineNumber() { }
 
-	private override int Newtonsoft.Json.IJsonLineInfo.get_LinePosition() { }
+	private int Newtonsoft.Json.IJsonLineInfo.get_LinePosition() { }
 
-	private override bool Newtonsoft.Json.IJsonLineInfo.HasLineInfo() { }
+	private bool Newtonsoft.Json.IJsonLineInfo.HasLineInfo() { }
 
 	public static DateTime op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Int64> op_Explicit(JToken value) { }
+	public static Nullable<long> op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Single> op_Explicit(JToken value) { }
+	public static Nullable<float> op_Explicit(JToken value) { }
 
 	public static decimal op_Explicit(JToken value) { }
 
 	[CLSCompliant(False)]
 	[NullableContext(2)]
-	public static Nullable<UInt32> op_Explicit(JToken value) { }
+	public static Nullable<uint> op_Explicit(JToken value) { }
 
 	public static double op_Explicit(JToken value) { }
 
@@ -188,7 +188,7 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 
 	[CLSCompliant(False)]
 	[NullableContext(2)]
-	public static Nullable<SByte> op_Explicit(JToken value) { }
+	public static Nullable<sbyte> op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
 	public static Nullable<Guid> op_Explicit(JToken value) { }
@@ -206,20 +206,20 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 
 	[CLSCompliant(False)]
 	[NullableContext(2)]
-	public static Nullable<UInt64> op_Explicit(JToken value) { }
+	public static Nullable<ulong> op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Byte> op_Explicit(JToken value) { }
+	public static Nullable<byte> op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Int16> op_Explicit(JToken value) { }
+	public static Nullable<short> op_Explicit(JToken value) { }
 
 	public static bool op_Explicit(JToken value) { }
 
 	public static DateTimeOffset op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Boolean> op_Explicit(JToken value) { }
+	public static Nullable<bool> op_Explicit(JToken value) { }
 
 	public static long op_Explicit(JToken value) { }
 
@@ -230,10 +230,10 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 	public static Nullable<DateTimeOffset> op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Decimal> op_Explicit(JToken value) { }
+	public static Nullable<decimal> op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Double> op_Explicit(JToken value) { }
+	public static Nullable<double> op_Explicit(JToken value) { }
 
 	public static int op_Explicit(JToken value) { }
 
@@ -251,14 +251,14 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 	public static sbyte op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Int32> op_Explicit(JToken value) { }
+	public static Nullable<int> op_Explicit(JToken value) { }
 
 	[NullableContext(2)]
-	public static Nullable<Char> op_Explicit(JToken value) { }
+	public static Nullable<char> op_Explicit(JToken value) { }
 
 	[CLSCompliant(False)]
 	[NullableContext(2)]
-	public static Nullable<UInt16> op_Explicit(JToken value) { }
+	public static Nullable<ushort> op_Explicit(JToken value) { }
 
 	public static JToken ReadFrom(JsonReader reader) { }
 
@@ -282,13 +282,13 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 	[NullableContext(2)]
 	internal void SetLineInfo(IJsonLineInfo lineInfo, JsonLoadSettings settings) { }
 
-	private override IEnumerator<JToken> System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator() { }
+	private IEnumerator<JToken> System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override DynamicMetaObject System.Dynamic.IDynamicMetaObjectProvider.GetMetaObject(Expression parameter) { }
+	private DynamicMetaObject System.Dynamic.IDynamicMetaObjectProvider.GetMetaObject(Expression parameter) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
 	private static BigInteger ToBigInteger(JToken value) { }
 
@@ -306,7 +306,7 @@ internal abstract class JToken : IEnumerable<JToken>, IEnumerable, IJsonLineInfo
 
 	public string ToString(Formatting formatting, JsonConverter[] converters) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static bool ValidateToken(JToken o, JTokenType[] validTypes, bool nullable) { }
 

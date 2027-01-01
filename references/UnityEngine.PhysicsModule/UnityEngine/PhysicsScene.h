@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"UnityEngine.PhysicsScene"sv, "field"sv, "m_version"sv, "private int m_version; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"UnityEngine.PhysicsScene"sv, "method"sv, "BoxCast"sv, "public int BoxCast(Vector3 center, Vector3 halfExtents, Vector3 direction, RaycastHit[] results, Quaternion orientation, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }"sv, ""sv, 10, -1},
     {"UnityEngine.PhysicsScene"sv, "method"sv, "BoxCast"sv, "public bool BoxCast(Vector3 center, Vector3 halfExtents, Vector3 direction, out RaycastHit hitInfo, Quaternion orientation, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.PhysicsScene"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.PhysicsScene"sv, "method"sv, "Equals"sv, "public override bool Equals(PhysicsScene other) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.PhysicsScene"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.PhysicsScene"sv, "method"sv, "Equals"sv, "public bool Equals(PhysicsScene other) { }"sv, ""sv, 16, -1},
     {"UnityEngine.PhysicsScene"sv, "method"sv, "GetDefaultScene"sv, "internal static PhysicsScene GetDefaultScene() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.PhysicsScene"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.PhysicsScene"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 20, -1},
     {"UnityEngine.PhysicsScene"sv, "method"sv, "Internal_BoxCast"sv, "private static bool Internal_BoxCast(PhysicsScene physicsScene, Vector3 center, Vector3 halfExtents, Quaternion orientation, Vector3 direction, out RaycastHit hitInfo, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }"sv, ""sv, 22, -1},
     {"UnityEngine.PhysicsScene"sv, "method"sv, "Internal_BoxCastNonAlloc"sv, "private static int Internal_BoxCastNonAlloc(PhysicsScene physicsScene, Vector3 center, Vector3 halfExtents, Vector3 direction, RaycastHit[] raycastHits, Quaternion orientation, float maxDistance, int mask, QueryTriggerInteraction queryTriggerInteraction) { }"sv, "[FreeFunction(\"Physics::BoxCastNonAlloc\")]"sv, 25, -1},
     {"UnityEngine.PhysicsScene"sv, "method"sv, "Internal_BoxCastNonAlloc_Injected"sv, "private static int Internal_BoxCastNonAlloc_Injected(in PhysicsScene physicsScene, in Vector3 center, in Vector3 halfExtents, in Vector3 direction, ref ManagedSpanWrapper raycastHits, in Quaternion orientation, float maxDistance, int mask, QueryTriggerInteraction queryTriggerInteraction) { }"sv, ""sv, 27, -1},
@@ -39,6 +39,6 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"UnityEngine.PhysicsScene"sv, "method"sv, "Raycast"sv, "public bool Raycast(Vector3 origin, Vector3 direction, out RaycastHit hitInfo, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }"sv, ""sv, 67, -1},
     {"UnityEngine.PhysicsScene"sv, "method"sv, "Raycast"sv, "public bool Raycast(Vector3 origin, Vector3 direction, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }"sv, ""sv, 69, -1},
     {"UnityEngine.PhysicsScene"sv, "method"sv, "SphereCast"sv, "public bool SphereCast(Vector3 origin, float radius, Vector3 direction, out RaycastHit hitInfo, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }"sv, ""sv, 71, -1},
-    {"UnityEngine.PhysicsScene"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 73, -1},
+    {"UnityEngine.PhysicsScene"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 73, -1},
 }};
 }

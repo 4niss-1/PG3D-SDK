@@ -3,13 +3,13 @@
 internal sealed class FirstPurchaseGiftDesctiption : SPViewComponentBase
 {
 	[CompilerGenerated]
-	private sealed class 丆丛丌三丆丟世一丏
+	private sealed class 丂丟丌丏三丈丈丌业
 	{
 		public int promotionIndex; //Field offset: 0x10
 
-		public 丆丛丌三丆丟世一丏() { }
+		public 丂丟丌丏三丈丈丌业() { }
 
-		internal bool 丟专业业丏不三丙七(上东下丑三丂丈丗三 pr) { }
+		internal bool 丝专丞东丛专丘丕七(东丄下丏丙世不不丄 pr) { }
 
 	}
 
@@ -18,6 +18,6 @@ internal sealed class FirstPurchaseGiftDesctiption : SPViewComponentBase
 
 	public FirstPurchaseGiftDesctiption() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
 }

@@ -13,7 +13,7 @@ internal interface IDebugger
 
 	public void RefreshBreakpoints(IEnumerable<SourceRef> refs) { }
 
-	public void SetByteCode(String[] byteCode) { }
+	public void SetByteCode(string[] byteCode) { }
 
 	public void SetDebugService(DebugService debugService) { }
 

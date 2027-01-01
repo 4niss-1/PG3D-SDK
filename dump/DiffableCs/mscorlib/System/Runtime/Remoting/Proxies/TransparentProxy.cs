@@ -8,12 +8,12 @@ internal class TransparentProxy
 
 	private bool IsContextBoundObject
 	{
-		private get { } //Length: 187
+		 get { } //Length: 187
 	}
 
 	private Context TargetContext
 	{
-		private get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	public TransparentProxy() { }
@@ -26,8 +26,8 @@ internal class TransparentProxy
 
 	private bool InCurrentContext() { }
 
-	internal object LoadRemoteFieldNew(IntPtr classPtr, IntPtr fieldPtr) { }
+	internal object LoadRemoteFieldNew(nint classPtr, nint fieldPtr) { }
 
-	internal void StoreRemoteField(IntPtr classPtr, IntPtr fieldPtr, object arg) { }
+	internal void StoreRemoteField(nint classPtr, nint fieldPtr, object arg) { }
 
 }

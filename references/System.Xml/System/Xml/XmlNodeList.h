@@ -11,14 +11,14 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Xml"sv, "class"sv, "XmlNodeList"sv, "public abstract class XmlNodeList : IEnumerable, IDisposable"sv, "[DefaultMember(\"ItemOf\")]"sv, 4, -1},
     {"System.Xml.XmlNodeList"sv, "property"sv, "Count"sv, "public abstract int Count"sv, ""sv, 7, -1},
     {"System.Xml.XmlNodeList.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
-    {"System.Xml.XmlNodeList"sv, "property"sv, "ItemOf"sv, "public override XmlNode ItemOf"sv, ""sv, 12, -1},
+    {"System.Xml.XmlNodeList"sv, "property"sv, "ItemOf"sv, "public virtual XmlNode ItemOf"sv, ""sv, 12, -1},
     {"System.Xml.XmlNodeList.ItemOf"sv, "accessor"sv, "get"sv, "get { } //Length: 20"sv, ""sv, 14, -1},
     {"System.Xml.XmlNodeList"sv, "method"sv, "XmlNodeList"sv, "protected XmlNodeList() { }"sv, ""sv, 17, -1},
     {"System.Xml.XmlNodeList"sv, "method"sv, "get_Count"sv, "public abstract int get_Count() { }"sv, ""sv, 19, -1},
-    {"System.Xml.XmlNodeList"sv, "method"sv, "get_ItemOf"sv, "public override XmlNode get_ItemOf(int i) { }"sv, ""sv, 21, -1},
+    {"System.Xml.XmlNodeList"sv, "method"sv, "get_ItemOf"sv, "public virtual XmlNode get_ItemOf(int i) { }"sv, ""sv, 21, -1},
     {"System.Xml.XmlNodeList"sv, "method"sv, "GetEnumerator"sv, "public abstract IEnumerator GetEnumerator() { }"sv, ""sv, 23, -1},
     {"System.Xml.XmlNodeList"sv, "method"sv, "Item"sv, "public abstract XmlNode Item(int index) { }"sv, ""sv, 25, -1},
-    {"System.Xml.XmlNodeList"sv, "method"sv, "PrivateDisposeNodeList"sv, "protected override void PrivateDisposeNodeList() { }"sv, ""sv, 27, -1},
-    {"System.Xml.XmlNodeList"sv, "method"sv, "System.IDisposable.Dispose"sv, "private override void System.IDisposable.Dispose() { }"sv, ""sv, 29, -1},
+    {"System.Xml.XmlNodeList"sv, "method"sv, "PrivateDisposeNodeList"sv, "protected virtual void PrivateDisposeNodeList() { }"sv, ""sv, 27, -1},
+    {"System.Xml.XmlNodeList"sv, "method"sv, "System.IDisposable.Dispose"sv, "private void System.IDisposable.Dispose() { }"sv, ""sv, 29, -1},
 }};
 }

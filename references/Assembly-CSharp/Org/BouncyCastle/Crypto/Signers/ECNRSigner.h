@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "field"sv, "forSigning"sv, "private bool forSigning; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "field"sv, "key"sv, "private ECKeyParameters key; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "field"sv, "random"sv, "private SecureRandom random; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "property"sv, "AlgorithmName"sv, "public override string AlgorithmName"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "property"sv, "AlgorithmName"sv, "public virtual string AlgorithmName"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Signers.ECNRSigner.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "ECNRSigner"sv, "public ECNRSigner() { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "GenerateSignature"sv, "public override BigInteger[] GenerateSignature(Byte[] message) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "get_AlgorithmName"sv, "public override string get_AlgorithmName() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "Init"sv, "public override void Init(bool forSigning, ICipherParameters parameters) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "VerifySignature"sv, "public override bool VerifySignature(Byte[] message, BigInteger r, BigInteger s) { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "GenerateSignature"sv, "public virtual BigInteger[] GenerateSignature(byte[] message) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "get_AlgorithmName"sv, "public virtual string get_AlgorithmName() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "Init"sv, "public virtual void Init(bool forSigning, ICipherParameters parameters) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Signers.ECNRSigner"sv, "method"sv, "VerifySignature"sv, "public virtual bool VerifySignature(byte[] message, BigInteger r, BigInteger s) { }"sv, ""sv, 22, -1},
 }};
 }

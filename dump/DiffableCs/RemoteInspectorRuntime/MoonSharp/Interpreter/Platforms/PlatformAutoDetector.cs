@@ -6,8 +6,8 @@ internal static class PlatformAutoDetector
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Assembly, IEnumerable`1<Type>> <>9__28_0; //Field offset: 0x8
-		public static Func<Type, Boolean> <>9__28_1; //Field offset: 0x10
+		public static Func<Assembly, IEnumerable<Type>> <>9__28_0; //Field offset: 0x8
+		public static Func<Type, bool> <>9__28_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -19,7 +19,7 @@ internal static class PlatformAutoDetector
 
 	}
 
-	private static Nullable<Boolean> m_IsRunningOnAOT; //Field offset: 0x0
+	private static Nullable<bool> m_IsRunningOnAOT; //Field offset: 0x0
 	private static bool m_AutoDetectionsDone; //Field offset: 0x2
 	[CompilerGenerated]
 	private static bool <IsRunningOnMono>k__BackingField; //Field offset: 0x3
@@ -34,7 +34,7 @@ internal static class PlatformAutoDetector
 	[CompilerGenerated]
 	private static bool <IsUnityIL2CPP>k__BackingField; //Field offset: 0x8
 
-	public private static bool IsPortableFramework
+	public static bool IsPortableFramework
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -47,7 +47,7 @@ internal static class PlatformAutoDetector
 		 get { } //Length: 554
 	}
 
-	public private static bool IsRunningOnClr4
+	public static bool IsRunningOnClr4
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -55,7 +55,7 @@ internal static class PlatformAutoDetector
 		private set { } //Length: 84
 	}
 
-	public private static bool IsRunningOnMono
+	public static bool IsRunningOnMono
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -63,7 +63,7 @@ internal static class PlatformAutoDetector
 		private set { } //Length: 84
 	}
 
-	public private static bool IsRunningOnUnity
+	public static bool IsRunningOnUnity
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -71,7 +71,7 @@ internal static class PlatformAutoDetector
 		private set { } //Length: 84
 	}
 
-	public private static bool IsUnityIL2CPP
+	public static bool IsUnityIL2CPP
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -79,7 +79,7 @@ internal static class PlatformAutoDetector
 		private set { } //Length: 84
 	}
 
-	public private static bool IsUnityNative
+	public static bool IsUnityNative
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79

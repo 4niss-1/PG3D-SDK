@@ -2,10 +2,10 @@
 
 internal class BattleTeammatesEmojiShower : MonoBehaviour
 {
-	internal static BattleTeammatesEmojiShower 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private EmojiChat 丈丏一丂丟丂丅丅丙; //Field offset: 0x20
-	private GameObject 与丘丆一业丝万丌丟; //Field offset: 0x28
-	internal List<EmojiChat> 专丆一专丙一丒世丐; //Field offset: 0x30
+	internal static BattleTeammatesEmojiShower 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private EmojiChat 业丆业丝丞世丈东业; //Field offset: 0x20
+	private GameObject 丅且业丟丌丌丝丘一; //Field offset: 0x28
+	internal List<EmojiChat> 一上丅且万丒丗丗丌; //Field offset: 0x30
 	public List<BattleTeammatePlayerIcon> listTeammatesIcons; //Field offset: 0x38
 
 	public BattleTeammatesEmojiShower() { }
@@ -14,8 +14,8 @@ internal class BattleTeammatesEmojiShower : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 与丁丝专下丈三七专() { }
+	internal void 丅丒丞与三丟丅丐丑(NetworkStartTable 不丄与七丛一丙丕东, string 与丌丈上丛丄丏丄丝) { }
 
-	internal void 且与丛丕丌上丙丌上(NetworkStartTable 丂下与丞丏丟三且业, string 丌东且且丅一丗丙丒) { }
+	private void 下丕上丕丂丕丒丑丛() { }
 
 }

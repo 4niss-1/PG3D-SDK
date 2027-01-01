@@ -11,12 +11,12 @@ public class DsaPublicKeyParameters : DsaKeyParameters
 
 	public DsaPublicKeyParameters(BigInteger y, DsaParameters parameters) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(DsaPublicKeyParameters other) { }
 
 	public BigInteger get_Y() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

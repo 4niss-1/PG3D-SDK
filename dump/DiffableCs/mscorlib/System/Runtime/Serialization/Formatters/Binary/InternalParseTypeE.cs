@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum InternalParseTypeE : int
+internal enum InternalParseTypeE
 {
 	Empty = 0,
 	SerializedStreamHeader = 1,

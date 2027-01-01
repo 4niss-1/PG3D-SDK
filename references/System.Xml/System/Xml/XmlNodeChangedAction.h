@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5629144b603be82bfdf7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/XmlNodeChangedAction.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Xml"sv, "enum"sv, "XmlNodeChangedAction"sv, "public enum XmlNodeChangedAction : int"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "XmlNodeChangedAction"sv, "public enum XmlNodeChangedAction"sv, ""sv, 3, -1},
     {"System.Xml.XmlNodeChangedAction"sv, "enum_value"sv, "Insert"sv, "Insert = 0,"sv, ""sv, 5, -1},
     {"System.Xml.XmlNodeChangedAction"sv, "enum_value"sv, "Remove"sv, "Remove = 1,"sv, ""sv, 6, -1},
     {"System.Xml.XmlNodeChangedAction"sv, "enum_value"sv, "Change"sv, "Change = 2,"sv, ""sv, 7, -1},

@@ -23,13 +23,13 @@ internal class UITKTextJobSystem
 
 		internal void <.cctor>b__25_5(List<GlyphRenderMode> list) { }
 
-		internal List<NativeSlice`1<Vertex>> <.cctor>b__25_6() { }
+		internal List<NativeSlice<Vertex>> <.cctor>b__25_6() { }
 
-		internal void <.cctor>b__25_7(List<NativeSlice`1<Vertex>> list) { }
+		internal void <.cctor>b__25_7(List<NativeSlice<Vertex>> list) { }
 
-		internal List<NativeSlice`1<UInt16>> <.cctor>b__25_8() { }
+		internal List<NativeSlice<ushort>> <.cctor>b__25_8() { }
 
-		internal void <.cctor>b__25_9(List<NativeSlice`1<UInt16>> list) { }
+		internal void <.cctor>b__25_9(List<NativeSlice<ushort>> list) { }
 
 	}
 
@@ -39,7 +39,7 @@ internal class UITKTextJobSystem
 		[ReadOnly]
 		public TempMeshAllocator alloc; //Field offset: 0x8
 
-		public override void Execute(int index) { }
+		public void Execute(int index) { }
 
 	}
 
@@ -49,8 +49,8 @@ internal class UITKTextJobSystem
 		public MeshGenerationNode node; //Field offset: 0x18
 		public List<Material> materials; //Field offset: 0x20
 		public List<GlyphRenderMode> renderModes; //Field offset: 0x28
-		public List<NativeSlice`1<Vertex>> vertices; //Field offset: 0x30
-		public List<NativeSlice`1<UInt16>> indices; //Field offset: 0x38
+		public List<NativeSlice<Vertex>> vertices; //Field offset: 0x30
+		public List<NativeSlice<ushort>> indices; //Field offset: 0x38
 		public bool prepareSuccess; //Field offset: 0x40
 
 		public ManagedJobData() { }
@@ -63,7 +63,7 @@ internal class UITKTextJobSystem
 	{
 		public GCHandle managedJobDataHandle; //Field offset: 0x0
 
-		public override void Execute(int index) { }
+		public void Execute(int index) { }
 
 	}
 
@@ -72,10 +72,10 @@ internal class UITKTextJobSystem
 	private static readonly ProfilerMarker k_PrepareMainThreadMarker; //Field offset: 0x10
 	private static readonly ProfilerMarker k_PrepareJobifiedMarker; //Field offset: 0x18
 	private static ObjectPool<ManagedJobData> s_JobDataPool; //Field offset: 0x20
-	private static ObjectPool<List`1<Material>> s_MaterialsPool; //Field offset: 0x28
-	private static ObjectPool<List`1<GlyphRenderMode>> s_RenderModesPool; //Field offset: 0x30
-	private static ObjectPool<List`1<NativeSlice`1<Vertex>>> s_VerticesPool; //Field offset: 0x38
-	private static ObjectPool<List`1<NativeSlice`1<UInt16>>> s_IndicesPool; //Field offset: 0x40
+	private static ObjectPool<List<Material>> s_MaterialsPool; //Field offset: 0x28
+	private static ObjectPool<List<GlyphRenderMode>> s_RenderModesPool; //Field offset: 0x30
+	private static ObjectPool<List<NativeSlice<Vertex>>> s_VerticesPool; //Field offset: 0x38
+	private static ObjectPool<List<NativeSlice<ushort>>> s_IndicesPool; //Field offset: 0x40
 	private GCHandle textJobDatasHandle; //Field offset: 0x10
 	private List<ManagedJobData> textJobDatas; //Field offset: 0x18
 	private bool hasPendingTextWork; //Field offset: 0x20
@@ -89,7 +89,7 @@ internal class UITKTextJobSystem
 
 	private void AddDrawEntries(MeshGenerationContext mgc, object _) { }
 
-	private static void ConvertMeshInfoToUIRVertex(MeshInfo[] meshInfos, TempMeshAllocator alloc, TextElement visualElement, ref List<Material>& materials, ref List<NativeSlice`1<Vertex>>& verticesArray, ref List<NativeSlice`1<UInt16>>& indicesArray, ref List<GlyphRenderMode>& renderModes) { }
+	private static void ConvertMeshInfoToUIRVertex(MeshInfo[] meshInfos, TempMeshAllocator alloc, TextElement visualElement, ref List<Material> materials, ref List<NativeSlice<Vertex>> verticesArray, ref List<NativeSlice<ushort>> indicesArray, ref List<GlyphRenderMode> renderModes) { }
 
 	internal void GenerateText(MeshGenerationContext mgc, TextElement textElement) { }
 

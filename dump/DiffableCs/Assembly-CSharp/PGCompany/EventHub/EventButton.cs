@@ -16,47 +16,47 @@ public sealed class EventButton : PGBehaviour
 	private UILabel[] _eventName; //Field offset: 0x78
 	[SerializeField]
 	private AssetBundlesStateMonitorView _resourcesMonitorView; //Field offset: 0x80
-	private 七不丌业丅三不丄丑 且丈丏丛丙下七丛丟; //Field offset: 0x88
-	private 不丟与三丑丈三下丐 下丕一丁丌丞丆三丌; //Field offset: 0x90
-	private 丑业丅丛丕丕丂七丙 丙丏丂丕丞业丞丑一; //Field offset: 0x98
-	private 丗丑丆东丑世不丆丛 三专丝丟丂与业丑丂; //Field offset: 0xA0
-	private bool 丘丙丑三丙丕专丏丌; //Field offset: 0xA8
-	private float 丄上丁丒一丙专丂丑; //Field offset: 0xAC
+	private 丏丙一丞东丗丑七丄 且丑专丑七丐丙丄下; //Field offset: 0x88
+	private 丆丕东丁丒丑丙丛与 丈丕与下丝不下丁丂; //Field offset: 0x90
+	private 丞下不上丝七丈专丒 七丞专世且丈丈丝丕; //Field offset: 0x98
+	private 七丂丕下三丈业丑丌 一丁下七丛万一丗下; //Field offset: 0xA0
+	private bool 丈丆七丒丞丝丙丌丄; //Field offset: 0xA8
+	private float 且丕丐与东一丈下丞; //Field offset: 0xAC
 	[CompilerGenerated]
-	private 三一且丆万丏丟三丝 <一东丝丅丝丆上丆不>k__BackingField; //Field offset: 0xB0
+	private 丛丗丆丞七上三三万 <丏业世丗丙且丝丛丞>k__BackingField; //Field offset: 0xB0
 
-	internal 三一且丆万丏丟三丝 丙丗七丝一丘一下丄
+	internal 丛丗丆丞七上三三万 丅业业业下丈丂丄不
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public EventButton() { }
 
 	private void Update() { }
 
-	internal bool 丁丐丛上上不不丐丂() { }
+	internal bool 丅不丌上业丏专丟丅() { }
 
-	private string 丄丒丝万丂丏丘丅上(int 丈万不丑丝一丏丗丅) { }
+	internal void 丅丞与业世七丂万丂(丏丙一丞东丗丑七丄 七上业丄丙七三丏下, 丞下不上丝七丈专丒 丅丝丌丄丂且与丘丕, 丆丕东丁丒丑丙丛与 丂丌业丏丌不丂丗世) { }
 
-	private void 丄丞丙世丂丄丐丈丑() { }
-
-	[CompilerGenerated]
-	internal void 万上东丏丁丐丒专丁(三一且丆万丏丟三丝 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丐三万丂丗丄一上业() { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	private void 专丐上丙下世丄丆丒() { }
-
-	internal bool 丗丆下丟专丘与世万() { }
-
-	internal void 丘丅业丅不丑丟丗丟(七不丌业丅三不丄丑 业丑丞世丝丟丞丂丕, 丑业丅丛丕丕丂七丙 丏七丏丌丌且丌世丂, 不丟与三丑丈三下丐 丏丝三丄下三丆丐丝) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal 三一且丆万丏丟三丝 丙丝丝七丐东专不专() { }
+	internal void 上丝丕业世且世丁丑(丛丗丆丞七上三三万 丁丗世下七丒丑丏丒) { }
+
+	private void 不丞丟专下丁业丏且() { }
+
+	internal bool 与丕丄下丙三且丝丆() { }
+
+	private void 丐丕下丘丟丙丙丙东() { }
+
+	[CompilerGenerated]
+	internal 丛丗丆丞七上三三万 丑上丗丘丁不丁三丙() { }
+
+	private void 丕丏丞丒不丌专下世() { }
+
+	private string 丝丏且丞丐七专丒丙(int 丏且业丟一与上丌丈) { }
 
 }

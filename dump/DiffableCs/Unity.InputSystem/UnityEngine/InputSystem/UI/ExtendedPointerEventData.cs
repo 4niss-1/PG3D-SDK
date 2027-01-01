@@ -125,7 +125,7 @@ public class ExtendedPointerEventData : PointerEventData
 	[CompilerGenerated]
 	public void set_uiToolkitPointerId(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal static int TouchIdFromPointerId(int pointerId) { }
 

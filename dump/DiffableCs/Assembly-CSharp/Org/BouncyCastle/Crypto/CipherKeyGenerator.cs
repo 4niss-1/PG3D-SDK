@@ -2,8 +2,8 @@ namespace Org.BouncyCastle.Crypto;
 
 public class CipherKeyGenerator
 {
-	protected private SecureRandom random; //Field offset: 0x10
-	protected private int strength; //Field offset: 0x18
+	protected internal SecureRandom random; //Field offset: 0x10
+	protected internal int strength; //Field offset: 0x18
 	private bool uninitialised; //Field offset: 0x1C
 	private int defaultStrength; //Field offset: 0x20
 
@@ -16,11 +16,11 @@ public class CipherKeyGenerator
 
 	internal CipherKeyGenerator(int defaultStrength) { }
 
-	protected override Byte[] engineGenerateKey() { }
+	protected virtual byte[] engineGenerateKey() { }
 
-	protected override void engineInit(KeyGenerationParameters parameters) { }
+	protected virtual void engineInit(KeyGenerationParameters parameters) { }
 
-	public Byte[] GenerateKey() { }
+	public byte[] GenerateKey() { }
 
 	public int get_DefaultStrength() { }
 

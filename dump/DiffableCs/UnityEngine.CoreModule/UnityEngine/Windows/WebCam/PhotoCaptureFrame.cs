@@ -5,14 +5,14 @@ namespace UnityEngine.Windows.WebCam;
 [NativeHeader("PlatformDependent/Win/Webcam/PhotoCaptureFrame.h")]
 public sealed class PhotoCaptureFrame : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(PhotoCaptureFrame photoCaptureFrame) { }
+		public static nint ConvertToNative(PhotoCaptureFrame photoCaptureFrame) { }
 
 	}
 
-	private IntPtr m_NativePtr; //Field offset: 0x10
+	private nint m_NativePtr; //Field offset: 0x10
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private int <dataLength>k__BackingField; //Field offset: 0x18
@@ -23,7 +23,7 @@ public sealed class PhotoCaptureFrame : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private CapturePixelFormat <pixelFormat>k__BackingField; //Field offset: 0x20
 
-	public private int dataLength
+	public int dataLength
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -34,29 +34,29 @@ public sealed class PhotoCaptureFrame : IDisposable
 	private bool hasLocationData
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	private CapturePixelFormat pixelFormat
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	internal PhotoCaptureFrame(IntPtr nativePtr) { }
+	internal PhotoCaptureFrame(nint nativePtr) { }
 
 	private void Cleanup() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[NativeConditional("(PLATFORM_WIN || PLATFORM_WINRT) && !PLATFORM_XBOXONE")]
 	[NativeName("Dispose")]
 	[ThreadAndSerializationSafe]
 	private void Dispose_Internal() { }
 
-	private static void Dispose_Internal_Injected(IntPtr _unity_self) { }
+	private static void Dispose_Internal_Injected(nint _unity_self) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[CompilerGenerated]
 	public int get_dataLength() { }
@@ -64,17 +64,17 @@ public sealed class PhotoCaptureFrame : IDisposable
 	[ThreadAndSerializationSafe]
 	private CapturePixelFormat GetCapturePixelFormat() { }
 
-	private static CapturePixelFormat GetCapturePixelFormat_Injected(IntPtr _unity_self) { }
+	private static CapturePixelFormat GetCapturePixelFormat_Injected(nint _unity_self) { }
 
 	[ThreadAndSerializationSafe]
 	private int GetDataLength() { }
 
-	private static int GetDataLength_Injected(IntPtr _unity_self) { }
+	private static int GetDataLength_Injected(nint _unity_self) { }
 
 	[ThreadAndSerializationSafe]
 	private bool GetHasLocationData() { }
 
-	private static bool GetHasLocationData_Injected(IntPtr _unity_self) { }
+	private static bool GetHasLocationData_Injected(nint _unity_self) { }
 
 	[CompilerGenerated]
 	private void set_dataLength(int value) { }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_53276ea8ee1065778dfb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamInputType.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamInputType"sv, "public enum ESteamInputType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamInputType"sv, "public enum ESteamInputType"sv, ""sv, 3, -1},
     {"Steamworks.ESteamInputType"sv, "enum_value"sv, "k_ESteamInputType_Unknown"sv, "k_ESteamInputType_Unknown = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamInputType"sv, "enum_value"sv, "k_ESteamInputType_SteamController"sv, "k_ESteamInputType_SteamController = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamInputType"sv, "enum_value"sv, "k_ESteamInputType_XBox360Controller"sv, "k_ESteamInputType_XBox360Controller = 2,"sv, ""sv, 7, -1},

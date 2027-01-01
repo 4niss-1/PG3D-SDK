@@ -11,17 +11,17 @@ public class EmojiPanel : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丗丌丑下丛丛且丟下(bool <p0>) { }
+		internal void 万不丕丂丝业专丂丟(bool <p0>) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<Boolean> 丌丙东不丄且丕且专; //Field offset: 0x0
-	private const float 且丞下万丟下三丑丈; //Field offset: 0x0
-	private static float 东丝丒丝东丟丂丛丑; //Field offset: 0x8
-	internal float 七丂下丟一丛丆万丞; //Field offset: 0x20
-	internal bool 丐丝丂丐下丗丞丟丌; //Field offset: 0x24
-	internal bool 东丙丅与三上丗下一; //Field offset: 0x25
+	private static Action<bool> 丘丁专丛上世丛丛业; //Field offset: 0x0
+	private const float 丝世丑三丌丁丛专丑; //Field offset: 0x0
+	private static float 丝丟丝丌丄丟丈丐丏; //Field offset: 0x8
+	internal float 业丛丑三丄丁丞丈丙; //Field offset: 0x20
+	internal bool 丕丙丑七三丂七上丝; //Field offset: 0x24
+	internal bool 丟不专丘业且丒不一; //Field offset: 0x25
 	public ButtonHandler emojiShowButton; //Field offset: 0x28
 	public GameObject emojiTable; //Field offset: 0x30
 	public GameObject emojiTableLeft; //Field offset: 0x38
@@ -29,37 +29,37 @@ public class EmojiPanel : MonoBehaviour
 	public GameObject[] emojiButtons; //Field offset: 0x48
 	public UITweener[] emojiTableAnimations; //Field offset: 0x50
 	public UITweener[] emojiTableLeftSideAnimations; //Field offset: 0x58
-	private float 业丐不业且专一丘不; //Field offset: 0x60
-	private float 丌丈丐丗与一三丒丑; //Field offset: 0x64
-	private bool 丁丄丂丞世丈专丐丄; //Field offset: 0x68
-	private bool 七丑丟万丗丛万丟丗; //Field offset: 0x69
+	private float 丟丑丞东一万丈丈专; //Field offset: 0x60
+	private float 专丑丕世一业不丅丈; //Field offset: 0x64
+	private bool 丝丒丘丂丞业丑上与; //Field offset: 0x68
+	private bool 丘业世丌丕丕丟丁丐; //Field offset: 0x69
 
-	internal static event Action<Boolean> 丌丙东不丄且丕且专
+	internal static event Action<bool> 丘丁专丛上世丛丛业
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 257
+		 add { } //Length: 257
 		[CompilerGenerated]
-		internal remove { } //Length: 257
+		 remove { } //Length: 257
 	}
 
-	private GameObject 丄世丏丈世丆且七业
+	private UITweener[] 七一上丛丐丏专七丕
 	{
-		private get { } //Length: 229
+		 get { } //Length: 182
 	}
 
-	internal bool 丈世不专丐丌世世丏
+	internal bool 丆丄丘三丁丘丁丒世
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal bool 丌丑专丛万丝一三丑
+	internal bool 上与丏丆丝丁丄七丘
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private UITweener[] 丞业东丏丐丑世丌丞
+	private GameObject 与丂业不万丕丐丂专
 	{
-		private get { } //Length: 182
+		 get { } //Length: 229
 	}
 
 	private static EmojiPanel() { }
@@ -68,9 +68,9 @@ public class EmojiPanel : MonoBehaviour
 
 	private void Awake() { }
 
-	public void EmojiButtonClick(object 丈丌与东不丁丌丏东 = null, EventArgs 世与丄不丕上世丄丆 = null) { }
+	public void EmojiButtonClick(object 丄世下七丄丏丟下丗 = null, EventArgs 上丙丈下丆丞丕世丒 = null) { }
 
-	public void HideEmojiiTable(bool 丈丏一丒丑丈丄东丗 = false, bool 不丕世业万专丆丆丂 = false) { }
+	public void HideEmojiiTable(bool 丝七丐丄一丒丐下业 = false, bool 丑东丛不与丐丕丝丙 = false) { }
 
 	private void OnDisable() { }
 
@@ -80,30 +80,30 @@ public class EmojiPanel : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 七七东丌丛丛丙下万(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丆与丝与下业一丐上() { }
-
-	private UITweener[] 丆丝丟下丗丅与且且() { }
-
-	private void 三世专丁丐不丝丛丝() { }
-
-	private void 上丒丛世东专不上丕(GameObject 东丂东下丂与下丂与) { }
+	internal bool 一丗丘丞丁丈丁上丆() { }
 
 	[CompilerGenerated]
-	internal static void 与专下丈丏不且世一(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丄丁丑七东丁专丏丈(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	private void 与丟丌丑丂丄下丂与() { }
+	[CompilerGenerated]
+	internal static void 丄丈三丗不丝丘丝业(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	internal bool 丐七丅世丆丘丗丌丒() { }
+	private void 丄专丘丝丂三丙丘业() { }
 
-	private void 丒与且下下三且不丄() { }
+	private void 万丆丄丈专丝丑业丘(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
-	internal bool 丗一丅丈与丁丗丂且() { }
+	internal bool 三丘世丐丕东丏与且() { }
 
-	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	private void 丌且专一且上不一丐(GameObject 七丙丛丕丘七且丒不) { }
 
-	private GameObject 业丗丂丒且丑专且丒() { }
+	private UITweener[] 丏一丈上上一丘丅东() { }
+
+	private GameObject 且丕丙丂东丐丙一丄() { }
+
+	private void 世万万丈丂丆丟专丏() { }
+
+	private void 丘丄丌与丕下丙丙七() { }
+
+	private void 丝丂丐东专七丞专东() { }
 
 }

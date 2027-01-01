@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_be9c45c321e83a9c97e9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HOTweenMicro/Holoville/HOTween/WarningLevel.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Holoville.HOTween"sv, "enum"sv, "WarningLevel"sv, "public enum WarningLevel : int"sv, ""sv, 3, -1},
+    {"Holoville.HOTween"sv, "enum"sv, "WarningLevel"sv, "public enum WarningLevel"sv, ""sv, 3, -1},
     {"Holoville.HOTween.WarningLevel"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Holoville.HOTween.WarningLevel"sv, "enum_value"sv, "Important"sv, "Important = 1,"sv, ""sv, 6, -1},
     {"Holoville.HOTween.WarningLevel"sv, "enum_value"sv, "Verbose"sv, "Verbose = 2,"sv, ""sv, 7, -1},

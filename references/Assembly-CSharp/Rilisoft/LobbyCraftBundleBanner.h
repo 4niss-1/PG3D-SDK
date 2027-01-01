@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyCraftBundleBanner.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyCraftBundleBanner"sv, "public class LobbyCraftBundleBanner : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "丟三三丌七东丄七下"sv, "private LobbyItemsBundle 丟三三丌七东丄七下; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "丅丏丄丌一丁丕丒丄"sv, "private LobbyItemsBundle 丅丏丄丌一丁丕丒丄; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "_rootObject"sv, "private GameObject _rootObject; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "_itemSprite"sv, "private UIBasicSprite _itemSprite; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "field"sv, "_itemNameLabels"sv, "private List<UILabel> _itemNameLabels; //Field offset: 0x38"sv, "[SerializeField]"sv, 11, 56},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 31, -1},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "U_OnClick"sv, "public void U_OnClick() { }"sv, ""sv, 33, -1},
     {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 35, -1},
-    {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 37, -1},
-    {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "东丆与丆且丑上丘丘"sv, "private void 东丆与丆且丑上丘丘(丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }"sv, ""sv, 39, -1},
+    {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 37, -1},
+    {"Rilisoft.LobbyCraftBundleBanner"sv, "method"sv, "东且上丌上世丕万业"sv, "private void 东且上丌上世丕万业(业丘丕一丂万与丑下 丂一丈七丈丂且丂丑) { }"sv, ""sv, 39, -1},
 }};
 }

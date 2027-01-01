@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/IncrementalRea
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml"sv, "class"sv, "IncrementalReadDecoder"sv, "internal abstract class IncrementalReadDecoder"sv, ""sv, 3, -1},
     {"System.Xml.IncrementalReadDecoder"sv, "property"sv, "IsFull"sv, "internal abstract bool IsFull"sv, ""sv, 6, -1},
-    {"System.Xml.IncrementalReadDecoder.IsFull"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 8, -1},
+    {"System.Xml.IncrementalReadDecoder.IsFull"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"System.Xml.IncrementalReadDecoder"sv, "method"sv, "IncrementalReadDecoder"sv, "protected IncrementalReadDecoder() { }"sv, ""sv, 11, -1},
-    {"System.Xml.IncrementalReadDecoder"sv, "method"sv, "Decode"sv, "internal abstract int Decode(Char[] chars, int startPos, int len) { }"sv, ""sv, 13, -1},
+    {"System.Xml.IncrementalReadDecoder"sv, "method"sv, "Decode"sv, "internal abstract int Decode(char[] chars, int startPos, int len) { }"sv, ""sv, 13, -1},
     {"System.Xml.IncrementalReadDecoder"sv, "method"sv, "get_IsFull"sv, "internal abstract bool get_IsFull() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/CustomYieldInstruction.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine"sv, "class"sv, "CustomYieldInstruction"sv, "public abstract class CustomYieldInstruction : IEnumerator"sv, ""sv, 3, -1},
-    {"UnityEngine.CustomYieldInstruction"sv, "property"sv, "Current"sv, "public override object Current"sv, ""sv, 6, -1},
+    {"UnityEngine.CustomYieldInstruction"sv, "property"sv, "Current"sv, "public object Current"sv, ""sv, 6, -1},
     {"UnityEngine.CustomYieldInstruction.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 8, -1},
     {"UnityEngine.CustomYieldInstruction"sv, "property"sv, "keepWaiting"sv, "public abstract bool keepWaiting"sv, ""sv, 11, -1},
     {"UnityEngine.CustomYieldInstruction.keepWaiting"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
     {"UnityEngine.CustomYieldInstruction"sv, "method"sv, "CustomYieldInstruction"sv, "protected CustomYieldInstruction() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.CustomYieldInstruction"sv, "method"sv, "get_Current"sv, "public override object get_Current() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.CustomYieldInstruction"sv, "method"sv, "get_Current"sv, "public object get_Current() { }"sv, ""sv, 18, -1},
     {"UnityEngine.CustomYieldInstruction"sv, "method"sv, "get_keepWaiting"sv, "public abstract bool get_keepWaiting() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.CustomYieldInstruction"sv, "method"sv, "MoveNext"sv, "public override bool MoveNext() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.CustomYieldInstruction"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.CustomYieldInstruction"sv, "method"sv, "MoveNext"sv, "public bool MoveNext() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.CustomYieldInstruction"sv, "method"sv, "Reset"sv, "public virtual void Reset() { }"sv, ""sv, 24, -1},
 }};
 }

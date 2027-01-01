@@ -3,7 +3,7 @@ namespace UnityEngine.LowLevelPhysics2D;
 [IsReadOnly]
 public struct PhysicsShape : IEquatable<PhysicsShape>
 {
-	internal struct ContactFilter
+	public struct ContactFilter
 	{
 		public static PhysicsMask DefaultCategories; //Field offset: 0x0
 		public static PhysicsMask DefaultContacts; //Field offset: 0x8
@@ -23,7 +23,7 @@ public struct PhysicsShape : IEquatable<PhysicsShape>
 	}
 
 	[IsReadOnly]
-	internal struct ContactId
+	public struct ContactId
 	{
 		private readonly int m_IndexId; //Field offset: 0x0
 		private readonly ushort m_WorldId; //Field offset: 0x4
@@ -37,11 +37,11 @@ public struct PhysicsShape : IEquatable<PhysicsShape>
 
 		public bool get_isValid() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal struct MoverData
+	public struct MoverData
 	{
 		[Min(0)]
 		[SerializeField]
@@ -53,7 +53,7 @@ public struct PhysicsShape : IEquatable<PhysicsShape>
 
 	}
 
-	internal enum ShapeType : int
+	public enum ShapeType
 	{
 		Circle = 0,
 		Capsule = 1,
@@ -62,9 +62,9 @@ public struct PhysicsShape : IEquatable<PhysicsShape>
 		ChainSegment = 4,
 	}
 
-	internal struct SurfaceMaterial
+	public struct SurfaceMaterial
 	{
-		internal enum MixingMode : int
+		public enum MixingMode
 		{
 			Average = 0,
 			Mean = 1,
@@ -129,9 +129,9 @@ public struct PhysicsShape : IEquatable<PhysicsShape>
 		 get { } //Length: 55
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(PhysicsShape other) { }
+	public bool Equals(PhysicsShape other) { }
 
 	public object get_callbackTarget() { }
 
@@ -139,8 +139,8 @@ public struct PhysicsShape : IEquatable<PhysicsShape>
 
 	public ShapeType get_shapeType() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

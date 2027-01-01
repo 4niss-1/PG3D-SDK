@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Xsolla/Xsolla/Subscriptions/PlanChar
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Xsolla.Subscriptions"sv, "class"sv, "PlanCharge"sv, "public class PlanCharge"sv, ""sv, 3, -1},
     {"Xsolla.Subscriptions.PlanCharge"sv, "field"sv, "amount"sv, "public float amount; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Xsolla.Subscriptions.PlanCharge"sv, "field"sv, "setup_fee"sv, "public Nullable<Single> setup_fee; //Field offset: 0x14"sv, ""sv, 6, 20},
+    {"Xsolla.Subscriptions.PlanCharge"sv, "field"sv, "setup_fee"sv, "public Nullable<float> setup_fee; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"Xsolla.Subscriptions.PlanCharge"sv, "field"sv, "currency"sv, "public string currency; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Xsolla.Subscriptions.PlanCharge"sv, "method"sv, "PlanCharge"sv, "public PlanCharge() { }"sv, ""sv, 9, -1},
 }};

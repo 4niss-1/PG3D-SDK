@@ -11,21 +11,21 @@ internal class RenderCommands : IBrowserRender
 			public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 			public IPage browserPage; //Field offset: 0x20
 			public GetScreenshot <>4__this; //Field offset: 0x28
-			private TaskAwaiter<Byte[]> <>u__1; //Field offset: 0x30
+			private TaskAwaiter<byte[]> <>u__1; //Field offset: 0x30
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
-		private readonly Action<Byte[]> callback; //Field offset: 0x10
+		private readonly Action<byte[]> callback; //Field offset: 0x10
 
-		public GetScreenshot(Action<Byte[]> callback = null) { }
+		public GetScreenshot(Action<byte[]> callback = null) { }
 
 		[AsyncStateMachine(typeof(<IBrowserCommand-Perform>d__2))]
-		private override Task IBrowserCommand.Perform(IPage browserPage) { }
+		private Task IBrowserCommand.Perform(IPage browserPage) { }
 
 	}
 
@@ -40,29 +40,29 @@ internal class RenderCommands : IBrowserRender
 			public IPage browserPage; //Field offset: 0x28
 			private TaskAwaiter <>u__1; //Field offset: 0x30
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
 		private readonly int Width; //Field offset: 0x10
 		private readonly int Height; //Field offset: 0x14
-		private readonly Action<Int32, Int32> callback; //Field offset: 0x18
+		private readonly Action<int, int> callback; //Field offset: 0x18
 
-		public ViewportCommand(int width, int height, Action<Int32, Int32> callback = null) { }
+		public ViewportCommand(int width, int height, Action<int, int> callback = null) { }
 
 		[AsyncStateMachine(typeof(<IBrowserCommand-Perform>d__4))]
-		private override Task IBrowserCommand.Perform(IPage browserPage) { }
+		private Task IBrowserCommand.Perform(IPage browserPage) { }
 
 	}
 
 
 	public RenderCommands() { }
 
-	private override IBrowserCommand IBrowserRender.GetScreenshot(Action<Byte[]> callback) { }
+	private IBrowserCommand IBrowserRender.GetScreenshot(Action<byte[]> callback) { }
 
-	private override IBrowserCommand IBrowserRender.SetViewport(int Width, int Height, Action<Int32, Int32> callback) { }
+	private IBrowserCommand IBrowserRender.SetViewport(int Width, int Height, Action<int, int> callback) { }
 
 }

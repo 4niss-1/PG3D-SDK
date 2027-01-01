@@ -2,39 +2,39 @@ namespace Rilisoft;
 
 public class LobbyCraftLikeGui : MonoBehaviour
 {
-	internal class 与丑且世七丝三丛丄
+	public class 业丂丛业三七丌丙丕
 	{
-		public int 万丑且丐三上丛丒丑; //Field offset: 0x10
-		public string 万丈一丙丝下三丈丏; //Field offset: 0x18
-		public string 丅丅业丕丆丄专丑丁; //Field offset: 0x20
-		public int 下丅丅丝丅东万与丝; //Field offset: 0x28
+		public int 东丌一上丐七丛丗东; //Field offset: 0x10
+		public string 七丁一丗丘与下丄丑; //Field offset: 0x18
+		public string 丟丂丝与不丒东且三; //Field offset: 0x20
+		public int 世一一业丈下上丌专; //Field offset: 0x28
 
-		public 与丑且世七丝三丛丄() { }
+		public 业丂丛业三七丌丙丕() { }
 
 	}
 
-	private List<与丑且世七丝三丛丄> 丕东上丛丙东丛一丐; //Field offset: 0x20
+	private List<业丂丛业三七丌丙丕> 丕丅业丒七丈与丅丕; //Field offset: 0x20
 	[SerializeField]
 	private BetterWrapContent _wrap; //Field offset: 0x28
 
 	public LobbyCraftLikeGui() { }
 
-	public void ClickToCell(LikeCell 世上丑丅丛七丏七丂) { }
+	public void ClickToCell(LikeCell 世丘丂且丄丗一七世) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	private void 丅丐丟不一万丛丏丗(bool 丈不丝下丈与业丏丒) { }
+	private void 丌东且业丈业且丏上(bool 一万丏东丆丁七丂丑) { }
 
-	private void 万专一丞与丕丗三丆(GameObject 丄丁丅丏丆丛丄世下, int 且丝丐丁丈丟一丅丒) { }
-
-	private void 丗丘东丙丐七丄丁世(List<与丑且世七丝三丛丄> 丈丈上丛七丂丑丗丏) { }
-
-	private void 且上丅丞丂丗不丅丆() { }
+	private void 丏下业丐一上世下丘(GameObject 丂丐丞丝丑东专丐东, int 丝丄丟丂一东不东丅) { }
 
 	[CompilerGenerated]
-	private int 丘丑丆与丅与丈七丐() { }
+	private int 丗下丒下丐与专丗上() { }
+
+	private void 丗丒丁丛丗丝专丕上(List<业丂丛业三七丌丙丕> 丌丂丄上丁一丞不且) { }
+
+	private void 丝丈丛丟丂下丞丒丆() { }
 
 }

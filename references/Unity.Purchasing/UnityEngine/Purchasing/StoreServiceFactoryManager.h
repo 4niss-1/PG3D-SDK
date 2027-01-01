@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "field"sv, "s_Instance"sv, "private static StoreServiceFactoryManager s_Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "field"sv, "m_Factory"sv, "private IStoreServiceFactory m_Factory; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "method"sv, "StoreServiceFactoryManager"sv, "public StoreServiceFactoryManager() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "method"sv, "GetServiceFactory"sv, "public override IStoreServiceFactory GetServiceFactory() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "method"sv, "GetServiceFactory"sv, "public IStoreServiceFactory GetServiceFactory() { }"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "method"sv, "Instance"sv, "internal static StoreServiceFactoryManager Instance() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "method"sv, "ResetStaticsOnLoad"sv, "private static void ResetStaticsOnLoad() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]"sv, 15, -1},
-    {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "method"sv, "SetServiceFactory"sv, "public override void SetServiceFactory(IStoreServiceFactory serviceFactory) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Purchasing.StoreServiceFactoryManager"sv, "method"sv, "SetServiceFactory"sv, "public void SetServiceFactory(IStoreServiceFactory serviceFactory) { }"sv, ""sv, 17, -1},
 }};
 }

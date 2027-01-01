@@ -6,6 +6,6 @@ public abstract class JsonNameTable
 	protected JsonNameTable() { }
 
 	[NullableContext(1)]
-	public abstract string Get(Char[] key, int start, int length) { }
+	public abstract string Get(char[] key, int start, int length) { }
 
 }

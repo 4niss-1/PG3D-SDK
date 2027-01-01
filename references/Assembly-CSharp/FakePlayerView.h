@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"FakePlayerView"sv, "field"sv, "nameLabel"sv, "private UILabel nameLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"FakePlayerView"sv, "field"sv, "widgetLayout"sv, "private WidgetLayout widgetLayout; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"FakePlayerView"sv, "field"sv, "liveTime"sv, "private float liveTime; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"FakePlayerView"sv, "field"sv, "万一下丟丝七丁且七"sv, "private Action<FakePlayerView> 万一下丟丝七丁且七; //Field offset: 0x70"sv, ""sv, 13, 112},
-    {"FakePlayerView"sv, "field"sv, "丒丂与专丁丆专万丙"sv, "private float 丒丂与专丁丆专万丙; //Field offset: 0x78"sv, ""sv, 14, 120},
+    {"FakePlayerView"sv, "field"sv, "丙丆与上下丟丄丙丅"sv, "private Action<FakePlayerView> 丙丆与上下丟丄丙丅; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"FakePlayerView"sv, "field"sv, "丐一丈丅丁丟丌丝丕"sv, "private float 丐一丈丅丁丟丌丝丕; //Field offset: 0x78"sv, ""sv, 14, 120},
     {"FakePlayerView"sv, "method"sv, "FakePlayerView"sv, "public FakePlayerView() { }"sv, ""sv, 16, -1},
     {"FakePlayerView"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
-    {"FakePlayerView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 世丟下丝万丆丂且与, string 不专丆万丅丂丌三丏, Action<FakePlayerView> 七且丏丁专世三丕丕) { }"sv, ""sv, 20, -1},
+    {"FakePlayerView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(int 丘丙丝与专丆东丞丘, string 丌与丈下丝丗业丆丂, Action<FakePlayerView> 丁丈丆下丂丄丕丄一) { }"sv, ""sv, 20, -1},
 }};
 }

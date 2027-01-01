@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8b1d9faad9ad71fd6e3d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/StackFramePropertyState.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Text.Json"sv, "enum"sv, "StackFramePropertyState"sv, "internal enum StackFramePropertyState : byte"sv, ""sv, 3, -1},
+    {"System.Text.Json"sv, "enum"sv, "StackFramePropertyState"sv, "internal enum StackFramePropertyState"sv, ""sv, 3, -1},
     {"System.Text.Json.StackFramePropertyState"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.StackFramePropertyState"sv, "enum_value"sv, "ReadName"sv, "ReadName = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.StackFramePropertyState"sv, "enum_value"sv, "Name"sv, "Name = 2,"sv, ""sv, 7, -1},

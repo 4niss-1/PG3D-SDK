@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Linq.Expressions.Interpreter.ArrayByRefUpdater"sv, "field"sv, "_array"sv, "private readonly LocalDefinition _array; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"System.Linq.Expressions.Interpreter.ArrayByRefUpdater"sv, "field"sv, "_index"sv, "private readonly LocalDefinition _index; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"System.Linq.Expressions.Interpreter.ArrayByRefUpdater"sv, "method"sv, "ArrayByRefUpdater"sv, "public ArrayByRefUpdater(LocalDefinition array, LocalDefinition index, int argumentIndex) { }"sv, ""sv, 8, -1},
-    {"System.Linq.Expressions.Interpreter.ArrayByRefUpdater"sv, "method"sv, "UndefineTemps"sv, "public virtual void UndefineTemps(InstructionList instructions, LocalVariables locals) { }"sv, ""sv, 10, -1},
-    {"System.Linq.Expressions.Interpreter.ArrayByRefUpdater"sv, "method"sv, "Update"sv, "public virtual void Update(InterpretedFrame frame, object value) { }"sv, ""sv, 12, -1},
+    {"System.Linq.Expressions.Interpreter.ArrayByRefUpdater"sv, "method"sv, "UndefineTemps"sv, "public override void UndefineTemps(InstructionList instructions, LocalVariables locals) { }"sv, ""sv, 10, -1},
+    {"System.Linq.Expressions.Interpreter.ArrayByRefUpdater"sv, "method"sv, "Update"sv, "public override void Update(InterpretedFrame frame, object value) { }"sv, ""sv, 12, -1},
 }};
 }

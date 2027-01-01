@@ -7,15 +7,17 @@
 namespace pg3d::sdk_reference::file_15c3c41d86883bc56c0a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventItemContainerData.cs"sv;
-inline constexpr std::array<Declaration, 9> declarations{{
+inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventItemContainerData"sv, "public class GameEventItemContainerData"sv, ""sv, 3, -1},
     {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "ContainerId"sv, "public int ContainerId; //Field offset: 0x10"sv, "[JsonProperty(PropertyName = \"cid\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 6, 16},
-    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "ContentType"sv, "public GameEventItemContainerContentType ContentType; //Field offset: 0x14"sv, "[JsonConverter(typeof(丄丘丆丅丈业下三不))] [JsonProperty(PropertyName = \"ct\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 9, 20},
-    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "DropCategory"sv, "public 世丑专丞丆世与东且 DropCategory; //Field offset: 0x18"sv, "[JsonConverter(typeof(丄丘丆丅丈业下三不))] [JsonProperty(PropertyName = \"dct\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 12, 24},
+    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "ContentType"sv, "public GameEventItemContainerContentType ContentType; //Field offset: 0x14"sv, "[JsonConverter(typeof(东丐丑丅丙七丑丁丐))] [JsonProperty(PropertyName = \"ct\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 9, 20},
+    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "DropCategory"sv, "public 专业丝丛丈丄丟上丛 DropCategory; //Field offset: 0x18"sv, "[JsonConverter(typeof(东丐丑丅丙七丑丁丐))] [JsonProperty(PropertyName = \"dct\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 12, 24},
     {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "DropChance"sv, "public float DropChance; //Field offset: 0x1C"sv, "[JsonProperty(PropertyName = \"dch\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 14, 28},
-    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "DropType"sv, "public GameEventContainerDropType DropType; //Field offset: 0x20"sv, "[JsonConverter(typeof(丄丘丆丅丈业下三不))] [JsonProperty(PropertyName = \"idt\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 17, 32},
-    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "PityWeight"sv, "public Nullable<Single> PityWeight; //Field offset: 0x24"sv, "[JsonProperty(PropertyName = \"pity_weight\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 19, 36},
-    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "Items"sv, "public List<GameEventItemData> Items; //Field offset: 0x30"sv, "[JsonProperty(\"it\")]"sv, 21, 48},
-    {"Rilisoft.GameEventItemContainerData"sv, "method"sv, "GameEventItemContainerData"sv, "public GameEventItemContainerData() { }"sv, ""sv, 23, -1},
+    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "DropType"sv, "public GameEventContainerDropType DropType; //Field offset: 0x20"sv, "[JsonConverter(typeof(东丐丑丅丙七丑丁丐))] [JsonProperty(PropertyName = \"idt\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 17, 32},
+    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "PityWeight"sv, "public Nullable<float> PityWeight; //Field offset: 0x24"sv, "[JsonProperty(PropertyName = \"pity_weight\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 19, 36},
+    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "PityOnly"sv, "public bool PityOnly; //Field offset: 0x2C"sv, "[JsonProperty(PropertyName = \"pity_only\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 21, 44},
+    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "PityHiw"sv, "public bool PityHiw; //Field offset: 0x2D"sv, "[JsonProperty(PropertyName = \"pity_hiw\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 23, 45},
+    {"Rilisoft.GameEventItemContainerData"sv, "field"sv, "Items"sv, "public List<GameEventItemData> Items; //Field offset: 0x30"sv, "[JsonProperty(\"it\")]"sv, 25, 48},
+    {"Rilisoft.GameEventItemContainerData"sv, "method"sv, "GameEventItemContainerData"sv, "public GameEventItemContainerData() { }"sv, ""sv, 27, -1},
 }};
 }

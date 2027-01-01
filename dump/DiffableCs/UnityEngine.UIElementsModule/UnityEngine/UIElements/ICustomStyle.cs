@@ -3,9 +3,9 @@ namespace UnityEngine.UIElements;
 public interface ICustomStyle
 {
 
-	public bool TryGetValue(CustomStyleProperty<Single> property, out float value) { }
+	public bool TryGetValue(CustomStyleProperty<float> property, out float value) { }
 
-	public bool TryGetValue(CustomStyleProperty<Int32> property, out int value) { }
+	public bool TryGetValue(CustomStyleProperty<int> property, out int value) { }
 
 	public bool TryGetValue(CustomStyleProperty<Color> property, out Color value) { }
 
@@ -15,6 +15,6 @@ public interface ICustomStyle
 
 	public bool TryGetValue(CustomStyleProperty<VectorImage> property, out VectorImage value) { }
 
-	public bool TryGetValue(CustomStyleProperty<String> property, out string value) { }
+	public bool TryGetValue(CustomStyleProperty<string> property, out string value) { }
 
 }

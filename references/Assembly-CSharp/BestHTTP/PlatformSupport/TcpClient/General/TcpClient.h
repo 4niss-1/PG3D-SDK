@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 106> declarations{{
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient.<>c__DisplayClass58_0"sv, "field"sv, "mre"sv, "public ManualResetEvent mre; //Field offset: 0x10"sv, ""sv, 19, 16},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient.<>c__DisplayClass58_0"sv, "method"sv, "<>c__DisplayClass58_0"sv, "public <>c__DisplayClass58_0() { }"sv, ""sv, 21, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient.<>c__DisplayClass58_0"sv, "method"sv, "<Connect>b__0"sv, "internal void <Connect>b__0(IAsyncResult res) { }"sv, ""sv, 23, -1},
-    {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "enum"sv, "Properties"sv, "private enum Properties : uint"sv, ""sv, 27, -1},
+    {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "enum"sv, "Properties"sv, "private enum Properties"sv, ""sv, 27, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient.Properties"sv, "enum_value"sv, "LingerState"sv, "LingerState = 1,"sv, ""sv, 29, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient.Properties"sv, "enum_value"sv, "NoDelay"sv, "NoDelay = 2,"sv, ""sv, 30, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient.Properties"sv, "enum_value"sv, "ReceiveBufferSize"sv, "ReceiveBufferSize = 4,"sv, ""sv, 31, -1},
@@ -83,9 +83,9 @@ inline constexpr std::array<Declaration, 106> declarations{{
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "Connect"sv, "public void Connect(IPEndPoint remoteEP) { }"sv, ""sv, 143, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "Connect"sv, "public void Connect(string hostname, int port) { }"sv, ""sv, 145, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "Connect"sv, "public void Connect(IPAddress[] ipAddresses, int port) { }"sv, ""sv, 147, -1},
-    {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 149, -1},
+    {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 149, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "EndConnect"sv, "public void EndConnect(IAsyncResult asyncResult) { }"sv, ""sv, 151, -1},
-    {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 153, -1},
+    {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 153, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "get_Active"sv, "protected bool get_Active() { }"sv, ""sv, 155, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "get_Available"sv, "public int get_Available() { }"sv, ""sv, 157, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "get_Client"sv, "public Socket get_Client() { }"sv, ""sv, 159, -1},
@@ -113,6 +113,6 @@ inline constexpr std::array<Declaration, 106> declarations{{
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "set_SendTimeout"sv, "public void set_SendTimeout(int value) { }"sv, ""sv, 205, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "SetOptions"sv, "private void SetOptions() { }"sv, ""sv, 207, -1},
     {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "SetTcpClient"sv, "internal void SetTcpClient(Socket s) { }"sv, ""sv, 209, -1},
-    {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "System.IDisposable.Dispose"sv, "private override void System.IDisposable.Dispose() { }"sv, ""sv, 211, -1},
+    {"BestHTTP.PlatformSupport.TcpClient.General.TcpClient"sv, "method"sv, "System.IDisposable.Dispose"sv, "private void System.IDisposable.Dispose() { }"sv, ""sv, 211, -1},
 }};
 }

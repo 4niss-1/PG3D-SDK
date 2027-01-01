@@ -3,7 +3,7 @@ namespace PGCompany.Banners;
 public sealed class GMHTournamentMigrationView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丗丂丞不丑丑丘丈专; //Field offset: 0x0
+	private static Action 且丅丛丆专万丐丞上; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _migrationSlide; //Field offset: 0x50
 	[SerializeField]
@@ -25,19 +25,19 @@ public sealed class GMHTournamentMigrationView : PGBehaviour
 	private ItemListUI _migrationFromItems; //Field offset: 0x90
 	[SerializeField]
 	private ItemListUI _migrationToItems; //Field offset: 0x98
-	private bool 七丞业丂丞丟与丕丌; //Field offset: 0xA0
+	private bool 东丆丐丐一丂丅与丆; //Field offset: 0xA0
 
-	internal static event Action 丗丂丞不丑丑丘丈专
+	internal static event Action 且丅丛丆专万丐丞上
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
-	private 丙丅丏丘丆七丛丐一 丄东专丛七不丒丕丑
+	private 丑丗丛且且丟上丞丒 丗丟专丕丈丂专丏丗
 	{
-		private get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	public GMHTournamentMigrationView() { }
@@ -52,18 +52,18 @@ public sealed class GMHTournamentMigrationView : PGBehaviour
 
 	public void U_Hide() { }
 
-	private void 丄专不万丑丆丗世专(int 丄三东丂丘丅丅丄一) { }
+	[CompilerGenerated]
+	internal static void 一丅丙丒七不丒丘丄(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丆三不丛丁丐丑且丄(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 七丏丗下丕且丌上丘(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 与丕丑丝三万丅丛丂() { }
+	private void 丆丁丆东丅万专丘丝() { }
 
-	private 丙丅丏丘丆七丛丐一 丒丛且且丞丁三下一() { }
+	private 丑丗丛且且丟上丞丒 丗上丌一丑与丏丙七() { }
 
-	[CompilerGenerated]
-	internal static void 丗丆丛丘与不丂丅丄(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丘世丗丕世丌世且丄(int 丒丐丑万丝丗七丕丑) { }
 
-	private static void 业业丈一丐丞丁下丒(UILabel 七万丆东丒丂丐丈丂, string 业丂丈丟一丛丑丂世, string 丂丗丆丛丒丆丞丙一) { }
+	private static void 丟丅丏下不丈丆丌丁(UILabel 东丄丗丕丆丅丟丌丑, string 丞七一丗与丛丝上丏, string 丐不丁与丏一丞上一) { }
 
 }

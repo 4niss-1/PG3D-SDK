@@ -1,7 +1,7 @@
 namespace System.Linq;
 
 [DefaultMember("Item")]
-public interface ILookup : IEnumerable<IGrouping`2<TKey, TElement>>, IEnumerable
+public interface ILookup`2 : IEnumerable<IGrouping<TKey, TElement>>, IEnumerable
 {
 
 	public int Count

@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_51fc4ab09b0f3ab1b8f7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/InterfaceDictionaryFormatter`3.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "InterfaceDictionaryFormatter"sv, "internal class InterfaceDictionaryFormatter : Formatter<TTypeResolver, IDictionary`2<TKey, TValue>>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, KeyValuePair`2<TKey, TValue>> formatter; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public virtual bool NoUseDirtyTracker"sv, ""sv, 7, -1},
-    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 9, -1},
-    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter"sv, "method"sv, "InterfaceDictionaryFormatter`3"sv, "public InterfaceDictionaryFormatter`3() { }"sv, ""sv, 12, -1},
-    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter"sv, "method"sv, "Deserialize"sv, "public virtual IDictionary<TKey, TValue> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 14, -1},
-    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public virtual bool get_NoUseDirtyTracker() { }"sv, ""sv, 16, -1},
-    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 18, -1},
-    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, IDictionary<TKey, TValue> value) { }"sv, ""sv, 20, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "InterfaceDictionaryFormatter`3"sv, "internal class InterfaceDictionaryFormatter`3"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter`3"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, KeyValuePair<TKey, TValue>> formatter; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter`3"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 7, -1},
+    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter`3.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 9, -1},
+    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter`3"sv, "method"sv, "InterfaceDictionaryFormatter`3"sv, "public InterfaceDictionaryFormatter`3() { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter`3"sv, "method"sv, "Deserialize"sv, "public override IDictionary<TKey, TValue> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 14, -1},
+    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter`3"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public override bool get_NoUseDirtyTracker() { }"sv, ""sv, 16, -1},
+    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter`3"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 18, -1},
+    {"ZeroFormatter.Formatters.InterfaceDictionaryFormatter`3"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, IDictionary<TKey, TValue> value) { }"sv, ""sv, 20, -1},
 }};
 }

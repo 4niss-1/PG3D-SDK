@@ -16,12 +16,12 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "property"sv, "currentState"sv, "public HapticState currentState"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand.currentState"sv, "accessor"sv, "get"sv, "get { } //Length: 20"sv, ""sv, 12, -1},
     {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "property"sv, "Type"sv, "private static FourCC Type"sv, ""sv, 15, -1},
-    {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand.Type"sv, "accessor"sv, "get"sv, "private get { } //Length: 58"sv, ""sv, 17, -1},
-    {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 20, -1},
+    {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 17, -1},
+    {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 20, -1},
     {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 22, -1},
     {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "method"sv, "Create"sv, "public static GetCurrentHapticStateCommand Create() { }"sv, ""sv, 25, -1},
     {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "method"sv, "get_currentState"sv, "public HapticState get_currentState() { }"sv, ""sv, 27, -1},
     {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "method"sv, "get_Type"sv, "private static FourCC get_Type() { }"sv, ""sv, 29, -1},
-    {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 31, -1},
+    {"UnityEngine.InputSystem.XR.Haptics.GetCurrentHapticStateCommand"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 31, -1},
 }};
 }

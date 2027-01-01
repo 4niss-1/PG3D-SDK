@@ -5,6 +5,6 @@ internal class ScheduledInvocationComparer : IComparer<ScheduledInvocation>
 
 	public ScheduledInvocationComparer() { }
 
-	public override int Compare(ScheduledInvocation x, ScheduledInvocation y) { }
+	public int Compare(ScheduledInvocation x, ScheduledInvocation y) { }
 
 }

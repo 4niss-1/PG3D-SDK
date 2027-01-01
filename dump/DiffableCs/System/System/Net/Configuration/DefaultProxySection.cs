@@ -19,7 +19,7 @@ public sealed class DefaultProxySection : ConfigurationSection
 		 get { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -43,15 +43,15 @@ public sealed class DefaultProxySection : ConfigurationSection
 
 	public ModuleElement get_Module() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public ProxyElement get_Proxy() { }
 
 	public bool get_UseDefaultCredentials() { }
 
-	protected virtual void PostDeserialize() { }
+	protected override void PostDeserialize() { }
 
-	protected virtual void Reset(ConfigurationElement parentElement) { }
+	protected override void Reset(ConfigurationElement parentElement) { }
 
 	public void set_Enabled(bool value) { }
 

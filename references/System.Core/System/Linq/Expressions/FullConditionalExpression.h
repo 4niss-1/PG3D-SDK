@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "FullConditionalExpression"sv, "internal class FullConditionalExpression : ConditionalExpression"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.FullConditionalExpression"sv, "field"sv, "_false"sv, "private readonly Expression _false; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"System.Linq.Expressions.FullConditionalExpression"sv, "method"sv, "FullConditionalExpression"sv, "internal FullConditionalExpression(Expression test, Expression ifTrue, Expression ifFalse) { }"sv, ""sv, 7, -1},
-    {"System.Linq.Expressions.FullConditionalExpression"sv, "method"sv, "GetFalse"sv, "internal virtual Expression GetFalse() { }"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.FullConditionalExpression"sv, "method"sv, "GetFalse"sv, "internal override Expression GetFalse() { }"sv, ""sv, 9, -1},
 }};
 }

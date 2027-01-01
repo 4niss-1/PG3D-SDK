@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "field"sv, "m_ProductsCallback"sv, "private IStoreProductsCallback m_ProductsCallback; //Field offset: 0x20"sv, "[Nullable(2)]"sv, 10, 32},
     {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "method"sv, "GooglePlayStoreFetchProductsService"sv, "internal GooglePlayStoreFetchProductsService(IGooglePlayStoreService googlePlayStoreService, IStoreLocationContext storeLocationContext) { }"sv, "[Preserve]"sv, 13, -1},
     {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "method"sv, "ExtractCurrencyFromProducts"sv, "private void ExtractCurrencyFromProducts(List<ProductDescription> products) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "method"sv, "FetchProducts"sv, "public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "method"sv, "FetchProducts"sv, "public void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "method"sv, "OnFetchProductsFailed"sv, "private void OnFetchProductsFailed(GoogleFetchProductException exception) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "method"sv, "OnProductsFetched"sv, "private void OnProductsFetched(List<ProductDescription> retrievedProducts) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "method"sv, "SetProductsCallback"sv, "public override void SetProductsCallback(IStoreProductsCallback productsCallback) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Purchasing.GooglePlayStoreFetchProductsService"sv, "method"sv, "SetProductsCallback"sv, "public void SetProductsCallback(IStoreProductsCallback productsCallback) { }"sv, ""sv, 23, -1},
 }};
 }

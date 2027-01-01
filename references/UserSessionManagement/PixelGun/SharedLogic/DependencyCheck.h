@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "UserSessionManagement/PixelGun/Share
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PixelGun.SharedLogic"sv, "class"sv, "DependencyCheck"sv, "internal sealed class DependencyCheck : IDependencyCheck"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"PixelGun.SharedLogic.DependencyCheck"sv, "method"sv, "DependencyCheck"sv, "public DependencyCheck() { }"sv, ""sv, 8, -1},
-    {"PixelGun.SharedLogic.DependencyCheck"sv, "method"sv, "PixelGun.SharedLogic.IDependencyCheck.GetILoggerType"sv, "private override Type PixelGun.SharedLogic.IDependencyCheck.GetILoggerType() { }"sv, ""sv, 10, -1},
-    {"PixelGun.SharedLogic.DependencyCheck"sv, "method"sv, "PixelGun.SharedLogic.IDependencyCheck.TestJson"sv, "private override string PixelGun.SharedLogic.IDependencyCheck.TestJson(string jsonString) { }"sv, ""sv, 12, -1},
-    {"PixelGun.SharedLogic.DependencyCheck"sv, "method"sv, "PixelGun.SharedLogic.IDependencyCheck.TryLog"sv, "private override bool PixelGun.SharedLogic.IDependencyCheck.TryLog(object logger, string message, out string explanation) { }"sv, ""sv, 14, -1},
+    {"PixelGun.SharedLogic.DependencyCheck"sv, "method"sv, "PixelGun.SharedLogic.IDependencyCheck.GetILoggerType"sv, "private Type PixelGun.SharedLogic.IDependencyCheck.GetILoggerType() { }"sv, ""sv, 10, -1},
+    {"PixelGun.SharedLogic.DependencyCheck"sv, "method"sv, "PixelGun.SharedLogic.IDependencyCheck.TestJson"sv, "private string PixelGun.SharedLogic.IDependencyCheck.TestJson(string jsonString) { }"sv, ""sv, 12, -1},
+    {"PixelGun.SharedLogic.DependencyCheck"sv, "method"sv, "PixelGun.SharedLogic.IDependencyCheck.TryLog"sv, "private bool PixelGun.SharedLogic.IDependencyCheck.TryLog(object logger, string message, out string explanation) { }"sv, ""sv, 14, -1},
 }};
 }

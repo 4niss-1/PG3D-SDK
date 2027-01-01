@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Sentry.Protocol.DebugMeta"sv, "method"sv, "FromJson"sv, "public static DebugMeta FromJson(JsonElement json) { }"sv, "[NullableContext(1)]"sv, 28, -1},
     {"Sentry.Protocol.DebugMeta"sv, "method"sv, "get_Images"sv, "public List<DebugImage> get_Images() { }"sv, "[CompilerGenerated]"sv, 31, -1},
     {"Sentry.Protocol.DebugMeta"sv, "method"sv, "set_Images"sv, "public void set_Images(List<DebugImage> value) { }"sv, "[CompilerGenerated]"sv, 34, -1},
-    {"Sentry.Protocol.DebugMeta"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, "[NullableContext(1)]"sv, 37, -1},
+    {"Sentry.Protocol.DebugMeta"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, "[NullableContext(1)]"sv, 37, -1},
 }};
 }

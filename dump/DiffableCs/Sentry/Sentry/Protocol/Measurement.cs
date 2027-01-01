@@ -31,6 +31,6 @@ public sealed class Measurement : ISentryJsonSerializable
 	[CompilerGenerated]
 	public object get_Value() { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

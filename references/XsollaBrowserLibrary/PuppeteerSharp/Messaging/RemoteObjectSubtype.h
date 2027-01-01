@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ab30bbc03f1bc74aafac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/RemoteObjectSubtype.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {"PuppeteerSharp.Messaging"sv, "enum"sv, "RemoteObjectSubtype"sv, "internal enum RemoteObjectSubtype : int"sv, "[JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {RemoteObjectSubtype::Other (0)})]"sv, 4, -1},
+    {"PuppeteerSharp.Messaging"sv, "enum"sv, "RemoteObjectSubtype"sv, "internal enum RemoteObjectSubtype"sv, "[JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {RemoteObjectSubtype::Other (0)})]"sv, 4, -1},
     {"PuppeteerSharp.Messaging.RemoteObjectSubtype"sv, "enum_value"sv, "Other"sv, "Other = 0,"sv, ""sv, 6, -1},
     {"PuppeteerSharp.Messaging.RemoteObjectSubtype"sv, "enum_value"sv, "Array"sv, "Array = 1,"sv, ""sv, 7, -1},
     {"PuppeteerSharp.Messaging.RemoteObjectSubtype"sv, "enum_value"sv, "Null"sv, "Null = 2,"sv, ""sv, 8, -1},

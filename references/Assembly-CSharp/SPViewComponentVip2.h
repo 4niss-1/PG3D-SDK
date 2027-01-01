@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"SPViewComponentVip2"sv, "field"sv, "allRewardsListUI_Part2"sv, "private ItemListUI allRewardsListUI_Part2; //Field offset: 0x98"sv, "[SerializeField]"sv, 22, 152},
     {"SPViewComponentVip2"sv, "field"sv, "oldPrice"sv, "private SPViewComponentContentPrice oldPrice; //Field offset: 0xA0"sv, "[SerializeField]"sv, 24, 160},
     {"SPViewComponentVip2"sv, "method"sv, "SPViewComponentVip2"sv, "public SPViewComponentVip2() { }"sv, ""sv, 26, -1},
-    {"SPViewComponentVip2"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 28, -1},
+    {"SPViewComponentVip2"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 28, -1},
 }};
 }

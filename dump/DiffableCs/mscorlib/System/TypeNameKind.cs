@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum TypeNameKind : int
+internal enum TypeNameKind
 {
 	Name = 0,
 	ToString = 1,

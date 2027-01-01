@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"ClanLogoOnFlag"sv, "field"sv, "inRoom"sv, "public bool inRoom; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ClanLogoOnFlag"sv, "field"sv, "flag"sv, "public GameObject flag; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ClanLogoOnFlag"sv, "field"sv, "logo"sv, "public Renderer logo; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"ClanLogoOnFlag"sv, "field"sv, "下丌丕丙丏专丐上上"sv, "private string 下丌丕丙丏专丐上上; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"ClanLogoOnFlag"sv, "field"sv, "丈丌丙下一七丑上丆"sv, "private Texture2D 丈丌丙下一七丑上丆; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"ClanLogoOnFlag"sv, "field"sv, "一七丌一专一上丈丌"sv, "private string 一七丌一专一上丈丌; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"ClanLogoOnFlag"sv, "field"sv, "七丏丌丂与丏丈丌丘"sv, "private Texture2D 七丏丌丂与丏丈丌丘; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"ClanLogoOnFlag"sv, "method"sv, "ClanLogoOnFlag"sv, "public ClanLogoOnFlag() { }"sv, ""sv, 11, -1},
     {"ClanLogoOnFlag"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 13, -1},
     {"ClanLogoOnFlag"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"ClanLogoOnFlag"sv, "method"sv, "三丅丈万丑丙丙丙丏"sv, "private void 三丅丈万丑丙丙丙丏(Texture 专下业不丗丐且丕三) { }"sv, ""sv, 17, -1},
+    {"ClanLogoOnFlag"sv, "method"sv, "丏丆丏不世丝一丒上"sv, "private void 丏丆丏不世丝一丒上(Texture 专丞丞丂丑丏丞丂丗) { }"sv, ""sv, 17, -1},
 }};
 }

@@ -8,6 +8,6 @@ public class DerExternalParser : Asn1Encodable
 
 	public IAsn1Convertible ReadObject() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.IO;
 
-public enum HandleInheritability : int
+public enum HandleInheritability
 {
 	None = 0,
 	Inheritable = 1,

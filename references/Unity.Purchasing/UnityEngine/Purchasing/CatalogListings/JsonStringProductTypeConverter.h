@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_647682310cff360ab22e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/CatalogListings/JsonStringProductTypeConverter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Purchasing.CatalogListings"sv, "class"sv, "JsonStringProductTypeConverter"sv, "internal class JsonStringProductTypeConverter : JsonConverter<CatalogProductType>"sv, "[Nullable(0)] [NullableContext(1)] [Preserve]"sv, 6, -1},
+    {"UnityEngine.Purchasing.CatalogListings"sv, "class"sv, "JsonStringProductTypeConverter"sv, "internal class JsonStringProductTypeConverter"sv, "[Nullable(0)] [NullableContext(1)] [Preserve]"sv, 6, -1},
     {"UnityEngine.Purchasing.CatalogListings.JsonStringProductTypeConverter"sv, "method"sv, "JsonStringProductTypeConverter"sv, "public JsonStringProductTypeConverter() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.CatalogListings.JsonStringProductTypeConverter"sv, "method"sv, "ReadJson"sv, "public virtual CatalogProductType ReadJson(JsonReader reader, Type objectType, CatalogProductType existingValue, bool hasExistingValue, JsonSerializer serializer) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Purchasing.CatalogListings.JsonStringProductTypeConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, CatalogProductType value, JsonSerializer serializer) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Purchasing.CatalogListings.JsonStringProductTypeConverter"sv, "method"sv, "ReadJson"sv, "public override CatalogProductType ReadJson(JsonReader reader, Type objectType, CatalogProductType existingValue, bool hasExistingValue, JsonSerializer serializer) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.CatalogListings.JsonStringProductTypeConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, CatalogProductType value, JsonSerializer serializer) { }"sv, ""sv, 13, -1},
 }};
 }

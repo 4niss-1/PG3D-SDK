@@ -1,6 +1,6 @@
 namespace Xsolla.Subscriptions;
 
-public enum PeriodUnit : int
+public enum PeriodUnit
 {
 	Unknown = 0,
 	Day = 1,

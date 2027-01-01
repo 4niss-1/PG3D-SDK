@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Xsolla.Inventory.TimeLimitedItem"sv, "field"sv, "description"sv, "public string description; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Xsolla.Inventory.TimeLimitedItem"sv, "field"sv, "image_url"sv, "public string image_url; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"Xsolla.Inventory.TimeLimitedItem"sv, "field"sv, "status"sv, "public string status; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"Xsolla.Inventory.TimeLimitedItem"sv, "field"sv, "expired_at"sv, "public Nullable<Int64> expired_at; //Field offset: 0x40"sv, ""sv, 11, 64},
+    {"Xsolla.Inventory.TimeLimitedItem"sv, "field"sv, "expired_at"sv, "public Nullable<long> expired_at; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"Xsolla.Inventory.TimeLimitedItem"sv, "field"sv, "virtual_item_type"sv, "public string virtual_item_type; //Field offset: 0x50"sv, ""sv, 12, 80},
     {"Xsolla.Inventory.TimeLimitedItem"sv, "field"sv, "subscription_class"sv, "public string subscription_class; //Field offset: 0x58"sv, "[JsonProperty(\"class\")]"sv, 14, 88},
     {"Xsolla.Inventory.TimeLimitedItem"sv, "property"sv, "Status"sv, "public SubscriptionStatusType Status"sv, ""sv, 16, -1},

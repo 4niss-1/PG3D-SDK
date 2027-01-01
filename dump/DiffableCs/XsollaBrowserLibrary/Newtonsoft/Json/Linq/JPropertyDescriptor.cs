@@ -5,44 +5,44 @@ namespace Newtonsoft.Json.Linq;
 internal class JPropertyDescriptor : PropertyDescriptor
 {
 
-	public virtual Type ComponentType
+	public override Type ComponentType
 	{
 		 get { } //Length: 77
 	}
 
-	public virtual bool IsReadOnly
+	public override bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	protected virtual int NameHashCode
+	protected override int NameHashCode
 	{
 		 get { } //Length: 4
 	}
 
-	public virtual Type PropertyType
+	public override Type PropertyType
 	{
 		 get { } //Length: 50
 	}
 
 	public JPropertyDescriptor(string name) { }
 
-	public virtual bool CanResetValue(object component) { }
+	public override bool CanResetValue(object component) { }
 
-	public virtual Type get_ComponentType() { }
+	public override Type get_ComponentType() { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	protected virtual int get_NameHashCode() { }
+	protected override int get_NameHashCode() { }
 
-	public virtual Type get_PropertyType() { }
+	public override Type get_PropertyType() { }
 
-	public virtual object GetValue(object component) { }
+	public override object GetValue(object component) { }
 
-	public virtual void ResetValue(object component) { }
+	public override void ResetValue(object component) { }
 
-	public virtual void SetValue(object component, object value) { }
+	public override void SetValue(object component, object value) { }
 
-	public virtual bool ShouldSerializeValue(object component) { }
+	public override bool ShouldSerializeValue(object component) { }
 
 }

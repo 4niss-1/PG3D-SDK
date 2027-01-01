@@ -19,9 +19,9 @@ public static class XsollaToken
 	private static TokenData Instance
 	{
 		[CompilerGenerated]
-		private get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
-		private set { } //Length: 81
+		 set { } //Length: 81
 	}
 
 	public static string RefreshToken

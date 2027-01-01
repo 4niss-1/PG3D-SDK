@@ -1,17 +1,17 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class MemoryByteConverter : JsonConverter<Memory`1<Byte>>
+internal sealed class MemoryByteConverter
 {
 
-	public virtual bool HandleNull
+	public override bool HandleNull
 	{
 		 get { } //Length: 3
 	}
 
 	public MemoryByteConverter() { }
 
-	public virtual bool get_HandleNull() { }
+	public override bool get_HandleNull() { }
 
-	public virtual void Write(Utf8JsonWriter writer, Memory<Byte> value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, Memory<byte> value, JsonSerializerOptions options) { }
 
 }

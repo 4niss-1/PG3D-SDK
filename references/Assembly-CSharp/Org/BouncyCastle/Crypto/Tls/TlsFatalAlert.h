@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "TlsFatalAlert"sv, "public class TlsFatalAlert : IOException"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsFatalAlert"sv, "field"sv, "alertDescription"sv, "private readonly byte alertDescription; //Field offset: 0x90"sv, ""sv, 5, 144},
-    {"Org.BouncyCastle.Crypto.Tls.TlsFatalAlert"sv, "property"sv, "AlertDescription"sv, "public override byte AlertDescription"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsFatalAlert"sv, "property"sv, "AlertDescription"sv, "public virtual byte AlertDescription"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsFatalAlert.AlertDescription"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsFatalAlert"sv, "method"sv, "TlsFatalAlert"sv, "public TlsFatalAlert(byte alertDescription) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsFatalAlert"sv, "method"sv, "TlsFatalAlert"sv, "public TlsFatalAlert(byte alertDescription, Exception alertCause) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsFatalAlert"sv, "method"sv, "get_AlertDescription"sv, "public override byte get_AlertDescription() { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsFatalAlert"sv, "method"sv, "get_AlertDescription"sv, "public virtual byte get_AlertDescription() { }"sv, ""sv, 16, -1},
 }};
 }

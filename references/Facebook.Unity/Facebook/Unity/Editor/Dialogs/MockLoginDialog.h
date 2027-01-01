@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"Facebook.Unity.Editor.Dialogs.MockLoginDialog.<>c__DisplayClass4_1"sv, "method"sv, "<>c__DisplayClass4_1"sv, "public <>c__DisplayClass4_1() { }"sv, ""sv, 23, -1},
     {"Facebook.Unity.Editor.Dialogs.MockLoginDialog.<>c__DisplayClass4_1"sv, "method"sv, "<SendSuccessResult>b__1"sv, "internal void <SendSuccessResult>b__1(IGraphResult permResult) { }"sv, ""sv, 25, -1},
     {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "field"sv, "accessToken"sv, "private string accessToken; //Field offset: 0x48"sv, ""sv, 29, 72},
-    {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "property"sv, "DialogTitle"sv, "protected virtual string DialogTitle"sv, ""sv, 31, -1},
+    {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "property"sv, "DialogTitle"sv, "protected override string DialogTitle"sv, ""sv, 31, -1},
     {"Facebook.Unity.Editor.Dialogs.MockLoginDialog.DialogTitle"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 33, -1},
     {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "method"sv, "MockLoginDialog"sv, "public MockLoginDialog() { }"sv, ""sv, 36, -1},
-    {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "method"sv, "DoGui"sv, "protected virtual void DoGui() { }"sv, ""sv, 38, -1},
-    {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "method"sv, "get_DialogTitle"sv, "protected virtual string get_DialogTitle() { }"sv, ""sv, 40, -1},
-    {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "method"sv, "SendSuccessResult"sv, "protected virtual void SendSuccessResult() { }"sv, ""sv, 42, -1},
+    {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "method"sv, "DoGui"sv, "protected override void DoGui() { }"sv, ""sv, 38, -1},
+    {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "method"sv, "get_DialogTitle"sv, "protected override string get_DialogTitle() { }"sv, ""sv, 40, -1},
+    {"Facebook.Unity.Editor.Dialogs.MockLoginDialog"sv, "method"sv, "SendSuccessResult"sv, "protected override void SendSuccessResult() { }"sv, ""sv, 42, -1},
 }};
 }

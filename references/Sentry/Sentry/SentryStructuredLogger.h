@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SentryStructuredLogger.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Sentry"sv, "class"sv, "SentryStructuredLogger"sv, "public abstract class SentryStructuredLogger"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Sentry.SentryStructuredLogger"sv, "method"sv, "SentryStructuredLogger"sv, "SentryStructuredLogger() { }"sv, ""sv, 8, -1},
-    {"Sentry.SentryStructuredLogger"sv, "method"sv, "CaptureLog"sv, "protected private abstract void CaptureLog(SentryLog log) { }"sv, ""sv, 10, -1},
+    {"Sentry.SentryStructuredLogger"sv, "method"sv, "SentryStructuredLogger"sv, "private protected SentryStructuredLogger() { }"sv, ""sv, 8, -1},
+    {"Sentry.SentryStructuredLogger"sv, "method"sv, "CaptureLog"sv, "protected internal abstract void CaptureLog(SentryLog log) { }"sv, ""sv, 10, -1},
     {"Sentry.SentryStructuredLogger"sv, "method"sv, "Create"sv, "internal static SentryStructuredLogger Create(IHub hub, SentryOptions options, ISystemClock clock) { }"sv, ""sv, 12, -1},
     {"Sentry.SentryStructuredLogger"sv, "method"sv, "Create"sv, "internal static SentryStructuredLogger Create(IHub hub, SentryOptions options, ISystemClock clock, int batchCount, TimeSpan batchInterval) { }"sv, ""sv, 14, -1},
-    {"Sentry.SentryStructuredLogger"sv, "method"sv, "Flush"sv, "protected private abstract void Flush() { }"sv, ""sv, 16, -1},
+    {"Sentry.SentryStructuredLogger"sv, "method"sv, "Flush"sv, "protected internal abstract void Flush() { }"sv, ""sv, 16, -1},
 }};
 }

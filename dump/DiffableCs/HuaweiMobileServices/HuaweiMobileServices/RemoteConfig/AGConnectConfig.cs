@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.RemoteConfig;
 
 public class AGConnectConfig
 {
-	internal static class DEFAULT
+	public static class DEFAULT
 	{
 		private static AndroidJavaClass sJavaClass; //Field offset: 0x0
 
@@ -11,7 +11,7 @@ public class AGConnectConfig
 			 get { } //Length: 130
 		}
 
-		public static Byte[] BYTE_ARRAY_VALUE
+		public static byte[] BYTE_ARRAY_VALUE
 		{
 			 get { } //Length: 130
 		}
@@ -35,7 +35,7 @@ public class AGConnectConfig
 
 		public static bool get_BOOLEAN_VALUE() { }
 
-		public static Byte[] get_BYTE_ARRAY_VALUE() { }
+		public static byte[] get_BYTE_ARRAY_VALUE() { }
 
 		public static double get_DOUBLE_VALUE() { }
 

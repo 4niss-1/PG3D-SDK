@@ -8,7 +8,7 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<InternedString, String> <>9__1_0; //Field offset: 0x8
+			public static Func<InternedString, string> <>9__1_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -18,10 +18,10 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 		}
 
-		internal struct Data
+		public struct Data
 		{
 			public int deviceId; //Field offset: 0x0
-			public String[] usages; //Field offset: 0x8
+			public string[] usages; //Field offset: 0x8
 
 		}
 
@@ -47,21 +47,21 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 	}
 
 	[Flags]
-	private enum Flags : int
+	private enum Flags
 	{
 		Sending = 1,
 		StartSendingOnConnect = 2,
 	}
 
-	internal struct Message
+	public struct Message
 	{
 		public int participantId; //Field offset: 0x0
 		public MessageType type; //Field offset: 0x4
-		public Byte[] data; //Field offset: 0x8
+		public byte[] data; //Field offset: 0x8
 
 	}
 
-	internal enum MessageType : int
+	public enum MessageType
 	{
 		Connect = 0,
 		Disconnect = 1,
@@ -81,7 +81,7 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<InternedString, String> <>9__1_0; //Field offset: 0x8
+			public static Func<InternedString, string> <>9__1_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -91,12 +91,12 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 		}
 
-		internal struct Data
+		public struct Data
 		{
 			public string name; //Field offset: 0x0
 			public string layout; //Field offset: 0x8
 			public int deviceId; //Field offset: 0x10
-			public String[] usages; //Field offset: 0x18
+			public string[] usages; //Field offset: 0x18
 			public InputDeviceDescription description; //Field offset: 0x20
 
 		}
@@ -123,7 +123,7 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 	private static class NewLayoutMsg
 	{
-		internal struct Data
+		public struct Data
 		{
 			public string name; //Field offset: 0x0
 			public string layoutJson; //Field offset: 0x8
@@ -138,7 +138,7 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 	}
 
-	public struct RemoteInputDevice
+	internal struct RemoteInputDevice
 	{
 		public int remoteId; //Field offset: 0x0
 		public int localId; //Field offset: 0x4
@@ -146,7 +146,7 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 	}
 
-	public struct RemoteSender
+	internal struct RemoteSender
 	{
 		public int senderId; //Field offset: 0x0
 		public InternedString[] layouts; //Field offset: 0x8
@@ -177,14 +177,14 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 	}
 
-	public class Subscriber : IDisposable
+	internal class Subscriber : IDisposable
 	{
 		public InputRemoting owner; //Field offset: 0x10
 		public IObserver<Message> observer; //Field offset: 0x18
 
 		public Subscriber() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -195,10 +195,10 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 	internal InputManager manager
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public private bool sending
+	public bool sending
 	{
 		 get { } //Length: 7
 		private set { } //Length: 25
@@ -208,7 +208,7 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 	private static InternedString BuildLayoutNamespace(int senderId) { }
 
-	private static TData DeserializeData(Byte[] data) { }
+	private static TData DeserializeData(byte[] data) { }
 
 	private int FindLocalDeviceId(int remoteDeviceId, int senderIndex) { }
 
@@ -238,7 +238,7 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 	private void SendLayoutChange(string layout, InputControlLayoutChange change) { }
 
-	private static Byte[] SerializeData(TData data) { }
+	private static byte[] SerializeData(TData data) { }
 
 	private void set_sending(bool value) { }
 
@@ -246,13 +246,13 @@ public sealed class InputRemoting : IObservable<Message>, IObserver<Message>
 
 	public void StopSending() { }
 
-	public override IDisposable Subscribe(IObserver<Message> observer) { }
+	public IDisposable Subscribe(IObserver<Message> observer) { }
 
-	private override void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnCompleted() { }
+	private void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnCompleted() { }
 
-	private override void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnError(Exception error) { }
+	private void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnError(Exception error) { }
 
-	private override void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnNext(Message msg) { }
+	private void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnNext(Message msg) { }
 
 	private InputDevice TryGetDeviceByRemoteId(int remoteDeviceId, int senderIndex) { }
 

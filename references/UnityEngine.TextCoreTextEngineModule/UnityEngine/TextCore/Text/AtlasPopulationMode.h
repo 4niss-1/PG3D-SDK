@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_329936398a3312992989 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/AtlasPopulationMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "enum"sv, "AtlasPopulationMode"sv, "public enum AtlasPopulationMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore.Text"sv, "enum"sv, "AtlasPopulationMode"sv, "public enum AtlasPopulationMode"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.Text.AtlasPopulationMode"sv, "enum_value"sv, "Static"sv, "Static = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextCore.Text.AtlasPopulationMode"sv, "enum_value"sv, "Dynamic"sv, "Dynamic = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.Text.AtlasPopulationMode"sv, "enum_value"sv, "DynamicOS"sv, "DynamicOS = 2,"sv, ""sv, 7, -1},

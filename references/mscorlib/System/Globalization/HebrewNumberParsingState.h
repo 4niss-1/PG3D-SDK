@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_256e3a1c9a53148c5f11 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/HebrewNumberParsingState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Globalization"sv, "enum"sv, "HebrewNumberParsingState"sv, "internal enum HebrewNumberParsingState : int"sv, ""sv, 3, -1},
+    {"System.Globalization"sv, "enum"sv, "HebrewNumberParsingState"sv, "internal enum HebrewNumberParsingState"sv, ""sv, 3, -1},
     {"System.Globalization.HebrewNumberParsingState"sv, "enum_value"sv, "InvalidHebrewNumber"sv, "InvalidHebrewNumber = 0,"sv, ""sv, 5, -1},
     {"System.Globalization.HebrewNumberParsingState"sv, "enum_value"sv, "NotHebrewDigit"sv, "NotHebrewDigit = 1,"sv, ""sv, 6, -1},
     {"System.Globalization.HebrewNumberParsingState"sv, "enum_value"sv, "FoundEndOfHebrewNumber"sv, "FoundEndOfHebrewNumber = 2,"sv, ""sv, 7, -1},

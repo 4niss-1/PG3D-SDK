@@ -3,19 +3,19 @@ namespace System.ComponentModel;
 public class LicenseContext : IServiceProvider
 {
 
-	public override LicenseUsageMode UsageMode
+	public virtual LicenseUsageMode UsageMode
 	{
 		 get { } //Length: 3
 	}
 
 	public LicenseContext() { }
 
-	public override LicenseUsageMode get_UsageMode() { }
+	public virtual LicenseUsageMode get_UsageMode() { }
 
-	public override string GetSavedLicenseKey(Type type, Assembly resourceAssembly) { }
+	public virtual string GetSavedLicenseKey(Type type, Assembly resourceAssembly) { }
 
-	public override object GetService(Type type) { }
+	public virtual object GetService(Type type) { }
 
-	public override void SetSavedLicenseKey(Type type, string key) { }
+	public virtual void SetSavedLicenseKey(Type type, string key) { }
 
 }

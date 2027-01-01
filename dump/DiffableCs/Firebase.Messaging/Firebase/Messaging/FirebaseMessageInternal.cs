@@ -10,7 +10,7 @@ internal class FirebaseMessageInternal : IDisposable
 		 get { } //Length: 321
 	}
 
-	public IDictionary<String, String> data
+	public IDictionary<string, string> data
 	{
 		 get { } //Length: 348
 	}
@@ -47,7 +47,7 @@ internal class FirebaseMessageInternal : IDisposable
 
 	internal FirebaseNotificationInternal notification
 	{
-		internal get { } //Length: 392
+		 get { } //Length: 392
 	}
 
 	public bool notification_opened
@@ -75,17 +75,17 @@ internal class FirebaseMessageInternal : IDisposable
 		 get { } //Length: 321
 	}
 
-	internal FirebaseMessageInternal(IntPtr cPtr, bool cMemoryOwn) { }
+	internal FirebaseMessageInternal(nint cPtr, bool cMemoryOwn) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public string get_collapse_key() { }
 
-	public IDictionary<String, String> get_data() { }
+	public IDictionary<string, string> get_data() { }
 
 	public string get_error() { }
 

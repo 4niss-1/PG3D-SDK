@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncPostRenderTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncPostRenderTrigger
 {
 
 	public AsyncPostRenderTrigger() { }

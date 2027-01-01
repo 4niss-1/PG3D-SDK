@@ -13,6 +13,6 @@ internal sealed class TaskHubTaskViewComponentAdView : TaskHubTaskViewComponentB
 
 	public TaskHubTaskViewComponentAdView() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丛丄丌不丝丒上不丈 丏丏丞万丐万下丕丗) { }
+	internal override void 丅丞与业世七丂万丂(不丘专丙丅丅不三丛 下不世丟丌世丆丅丙) { }
 
 }

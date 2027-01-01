@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.Xml.Schema.InteriorNode.RightChild"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 16, -1},
     {"System.Xml.Schema.InteriorNode.RightChild"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 17, -1},
     {"System.Xml.Schema.InteriorNode"sv, "method"sv, "InteriorNode"sv, "protected InteriorNode() { }"sv, ""sv, 20, -1},
-    {"System.Xml.Schema.InteriorNode"sv, "method"sv, "ExpandTree"sv, "public virtual void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 22, -1},
+    {"System.Xml.Schema.InteriorNode"sv, "method"sv, "ExpandTree"sv, "public override void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 22, -1},
     {"System.Xml.Schema.InteriorNode"sv, "method"sv, "ExpandTreeNoRecursive"sv, "protected void ExpandTreeNoRecursive(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 24, -1},
     {"System.Xml.Schema.InteriorNode"sv, "method"sv, "get_LeftChild"sv, "public SyntaxTreeNode get_LeftChild() { }"sv, ""sv, 26, -1},
     {"System.Xml.Schema.InteriorNode"sv, "method"sv, "get_RightChild"sv, "public SyntaxTreeNode get_RightChild() { }"sv, ""sv, 28, -1},

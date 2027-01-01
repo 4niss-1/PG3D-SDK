@@ -6,6 +6,6 @@ internal class LayoutProcessorNative : ILayoutProcessor
 
 	public LayoutProcessorNative() { }
 
-	private override void UnityEngine.UIElements.Layout.ILayoutProcessor.CalculateLayout(LayoutNode node, float parentWidth, float parentHeight, LayoutDirection parentDirection) { }
+	private void UnityEngine.UIElements.Layout.ILayoutProcessor.CalculateLayout(LayoutNode node, float parentWidth, float parentHeight, LayoutDirection parentDirection) { }
 
 }

@@ -2,11 +2,11 @@ namespace HuaweiMobileServices.Scan;
 
 public class HmsScan : JavaObjectWrapper
 {
-	internal class AddressInfo : JavaObjectWrapper
+	public class AddressInfo : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 
-		public String[] GetAddressDetails
+		public string[] GetAddressDetails
 		{
 			 get { } //Length: 87
 		}
@@ -37,7 +37,7 @@ public class HmsScan : JavaObjectWrapper
 
 		public AddressInfo() { }
 
-		public String[] get_GetAddressDetails() { }
+		public string[] get_GetAddressDetails() { }
 
 		public int get_GetAddressType() { }
 
@@ -49,7 +49,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class ContactDetail : JavaObjectWrapper
+	public class ContactDetail : JavaObjectWrapper
 	{
 
 		public IList<AddressInfo> GetAddressesInfos
@@ -62,7 +62,7 @@ public class HmsScan : JavaObjectWrapper
 			 get { } //Length: 87
 		}
 
-		public String[] GetContactLinks
+		public string[] GetContactLinks
 		{
 			 get { } //Length: 87
 		}
@@ -95,7 +95,7 @@ public class HmsScan : JavaObjectWrapper
 
 		public string get_GetCompany() { }
 
-		public String[] get_GetContactLinks() { }
+		public string[] get_GetContactLinks() { }
 
 		public IList<EmailContent> get_GetEmailContents() { }
 
@@ -107,7 +107,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class DriverInfo : JavaObjectWrapper
+	public class DriverInfo : JavaObjectWrapper
 	{
 
 		public string GetAvenue
@@ -214,7 +214,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class EmailContent : JavaObjectWrapper
+	public class EmailContent : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 
@@ -275,7 +275,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class EventInfo : JavaObjectWrapper
+	public class EventInfo : JavaObjectWrapper
 	{
 
 		public string GetAbstractInfo
@@ -333,7 +333,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class EventTime : JavaObjectWrapper
+	public class EventTime : JavaObjectWrapper
 	{
 
 		public int GetDay
@@ -398,7 +398,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class LinkUrl : JavaObjectWrapper
+	public class LinkUrl : JavaObjectWrapper
 	{
 
 		public double GetLinkValue
@@ -421,7 +421,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class LocationCoordinate : JavaObjectWrapper
+	public class LocationCoordinate : JavaObjectWrapper
 	{
 
 		public double GetLatitude
@@ -444,7 +444,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class PeopleName : JavaObjectWrapper
+	public class PeopleName : JavaObjectWrapper
 	{
 
 		public string GetFamilyName
@@ -502,7 +502,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class SmsContent : JavaObjectWrapper
+	public class SmsContent : JavaObjectWrapper
 	{
 
 		public string GetDestPhoneNumber
@@ -525,7 +525,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class TelPhoneNumber : JavaObjectWrapper
+	public class TelPhoneNumber : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 
@@ -586,7 +586,7 @@ public class HmsScan : JavaObjectWrapper
 
 	}
 
-	internal class WiFiConnectionInfo : JavaObjectWrapper
+	public class WiFiConnectionInfo : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 
@@ -774,7 +774,7 @@ public class HmsScan : JavaObjectWrapper
 		 get { } //Length: 87
 	}
 
-	public Byte[] GetOriginValueByte
+	public byte[] GetOriginValueByte
 	{
 		 get { } //Length: 103
 	}
@@ -935,7 +935,7 @@ public class HmsScan : JavaObjectWrapper
 
 	public string get_GetOriginalValue() { }
 
-	public Byte[] get_GetOriginValueByte() { }
+	public byte[] get_GetOriginValueByte() { }
 
 	public int get_GetScanType() { }
 

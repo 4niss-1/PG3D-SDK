@@ -3,49 +3,49 @@ namespace PGCompany;
 internal class SubscriptionOfferBadge : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丒丂丌丌丈丗丘丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丞丘丝不丏东三丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public SubscriptionOfferBadge <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丄丒丂丌丌丈丗丘丅(int <>1__state) { }
+		public 万丞丘丝不丏东三丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly List<SubscriptionOfferBadge> 丌丑丑万丕丅且丌丆; //Field offset: 0x0
+	private static readonly List<SubscriptionOfferBadge> 丅丕万丈丌万丁丁三; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _badgeBody; //Field offset: 0x50
 	[SerializeField]
 	private bool _autoUpdate; //Field offset: 0x58
-	private WaitForSeconds 丕七下丄万三丐丂丁; //Field offset: 0x60
+	private WaitForSeconds 丁丄不上丈丞业丘丁; //Field offset: 0x60
 
 	private static SubscriptionOfferBadge() { }
 
@@ -57,11 +57,11 @@ internal class SubscriptionOfferBadge : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丄丒丂丌丌丈丗丘丅))]
-	private IEnumerator 下丁丕丞丘丟一丈丝() { }
+	[IteratorStateMachine(typeof(万丞丘丝不丏东三丒))]
+	private IEnumerator 丂三专丙丌丆业丞东() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	internal static void 丛丙与丌与丅丗丙丏() { }
+	internal static void 下丝且丄丈丄不世丟() { }
 
 }

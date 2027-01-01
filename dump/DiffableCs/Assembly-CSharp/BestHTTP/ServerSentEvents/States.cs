@@ -1,6 +1,6 @@
 namespace BestHTTP.ServerSentEvents;
 
-public enum States : int
+public enum States
 {
 	Initial = 0,
 	Connecting = 1,

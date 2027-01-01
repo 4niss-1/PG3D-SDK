@@ -10,16 +10,16 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "CreateDelegateInstruction"sv, "internal sealed class CreateDelegateInstruction : Instruction"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "field"sv, "_creator"sv, "private readonly LightDelegateCreator _creator; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "property"sv, "ConsumedStack"sv, "public virtual int ConsumedStack"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "property"sv, "ConsumedStack"sv, "public override int ConsumedStack"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction.ConsumedStack"sv, "accessor"sv, "get"sv, "get { } //Length: 38"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "property"sv, "InstructionName"sv, "public virtual string InstructionName"sv, ""sv, 12, -1},
+    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "property"sv, "InstructionName"sv, "public override string InstructionName"sv, ""sv, 12, -1},
     {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction.InstructionName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "property"sv, "ProducedStack"sv, "public virtual int ProducedStack"sv, ""sv, 17, -1},
+    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "property"sv, "ProducedStack"sv, "public override int ProducedStack"sv, ""sv, 17, -1},
     {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction.ProducedStack"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 19, -1},
     {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "CreateDelegateInstruction"sv, "internal CreateDelegateInstruction(LightDelegateCreator delegateCreator) { }"sv, ""sv, 22, -1},
-    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public virtual int get_ConsumedStack() { }"sv, ""sv, 24, -1},
-    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "get_InstructionName"sv, "public virtual string get_InstructionName() { }"sv, ""sv, 26, -1},
-    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "get_ProducedStack"sv, "public virtual int get_ProducedStack() { }"sv, ""sv, 28, -1},
-    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "Run"sv, "public virtual int Run(InterpretedFrame frame) { }"sv, ""sv, 30, -1},
+    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public override int get_ConsumedStack() { }"sv, ""sv, 24, -1},
+    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "get_InstructionName"sv, "public override string get_InstructionName() { }"sv, ""sv, 26, -1},
+    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "get_ProducedStack"sv, "public override int get_ProducedStack() { }"sv, ""sv, 28, -1},
+    {"System.Linq.Expressions.Interpreter.CreateDelegateInstruction"sv, "method"sv, "Run"sv, "public override int Run(InterpretedFrame frame) { }"sv, ""sv, 30, -1},
 }};
 }

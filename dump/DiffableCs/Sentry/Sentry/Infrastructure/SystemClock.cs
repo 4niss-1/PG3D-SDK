@@ -9,6 +9,6 @@ public sealed class SystemClock : ISystemClock
 
 	private SystemClock() { }
 
-	public override DateTimeOffset GetUtcNow() { }
+	public DateTimeOffset GetUtcNow() { }
 
 }

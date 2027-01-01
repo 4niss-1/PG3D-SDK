@@ -1,6 +1,6 @@
 namespace System.Runtime.InteropServices;
 
-public enum CharSet : int
+public enum CharSet
 {
 	None = 1,
 	Ansi = 2,

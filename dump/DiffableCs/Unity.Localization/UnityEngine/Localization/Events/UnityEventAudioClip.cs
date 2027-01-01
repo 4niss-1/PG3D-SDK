@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Events;
 
-public class UnityEventAudioClip : UnityEvent<AudioClip>
+public class UnityEventAudioClip
 {
 
 	public UnityEventAudioClip() { }

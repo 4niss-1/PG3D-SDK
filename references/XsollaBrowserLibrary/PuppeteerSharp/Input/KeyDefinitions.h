@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Input/KeyDefinitions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PuppeteerSharp.Input"sv, "class"sv, "KeyDefinitions"sv, "internal static class KeyDefinitions"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Input.KeyDefinitions"sv, "field"sv, "Definitions"sv, "private static readonly Dictionary<String, KeyDefinition> Definitions; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PuppeteerSharp.Input.KeyDefinitions"sv, "field"sv, "Definitions"sv, "private static readonly Dictionary<string, KeyDefinition> Definitions; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PuppeteerSharp.Input.KeyDefinitions"sv, "method"sv, "KeyDefinitions"sv, "private static KeyDefinitions() { }"sv, ""sv, 7, -1},
     {"PuppeteerSharp.Input.KeyDefinitions"sv, "method"sv, "Get"sv, "internal static KeyDefinition Get(string key) { }"sv, ""sv, 9, -1},
 }};

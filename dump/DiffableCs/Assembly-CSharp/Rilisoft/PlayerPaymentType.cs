@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-internal enum PlayerPaymentType : int
+internal enum PlayerPaymentType
 {
 	None = 0,
 	All = 1,

@@ -6,27 +6,27 @@ public class DigestRandomGenerator : IRandomGenerator
 	private long stateCounter; //Field offset: 0x10
 	private long seedCounter; //Field offset: 0x18
 	private IDigest digest; //Field offset: 0x20
-	private Byte[] state; //Field offset: 0x28
-	private Byte[] seed; //Field offset: 0x30
+	private byte[] state; //Field offset: 0x28
+	private byte[] seed; //Field offset: 0x30
 
 	public DigestRandomGenerator(IDigest digest) { }
 
-	public override void AddSeedMaterial(Byte[] inSeed) { }
+	public void AddSeedMaterial(byte[] inSeed) { }
 
-	public override void AddSeedMaterial(long rSeed) { }
+	public void AddSeedMaterial(long rSeed) { }
 
 	private void CycleSeed() { }
 
 	private void DigestAddCounter(long seedVal) { }
 
-	private void DigestDoFinal(Byte[] result) { }
+	private void DigestDoFinal(byte[] result) { }
 
-	private void DigestUpdate(Byte[] inSeed) { }
+	private void DigestUpdate(byte[] inSeed) { }
 
 	private void GenerateState() { }
 
-	public override void NextBytes(Byte[] bytes) { }
+	public void NextBytes(byte[] bytes) { }
 
-	public override void NextBytes(Byte[] bytes, int start, int len) { }
+	public void NextBytes(byte[] bytes, int start, int len) { }
 
 }

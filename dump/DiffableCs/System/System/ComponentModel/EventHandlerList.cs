@@ -30,7 +30,7 @@ public sealed class EventHandlerList : IDisposable
 
 	public void AddHandlers(EventHandlerList listToAddFrom) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private ListEntry Find(object key) { }
 

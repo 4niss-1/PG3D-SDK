@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_12617cd3c4345072df88 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/TextureDimension.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "TextureDimension"sv, "public enum TextureDimension : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "TextureDimension"sv, "public enum TextureDimension"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.TextureDimension"sv, "enum_value"sv, "Unknown"sv, "Unknown = -1,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.TextureDimension"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.TextureDimension"sv, "enum_value"sv, "Any"sv, "Any = 1,"sv, ""sv, 7, -1},

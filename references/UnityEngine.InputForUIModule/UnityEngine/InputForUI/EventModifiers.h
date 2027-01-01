@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputForUIModule/UnityEngine/InputForUI/EventModifiers.cs"sv;
 inline constexpr std::array<Declaration, 45> declarations{{
     {"UnityEngine.InputForUI"sv, "struct"sv, "EventModifiers"sv, "internal struct EventModifiers"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
-    {"UnityEngine.InputForUI.EventModifiers"sv, "enum"sv, "Modifiers"sv, "internal enum Modifiers : uint"sv, "[Flags]"sv, 7, -1},
+    {"UnityEngine.InputForUI.EventModifiers"sv, "enum"sv, "Modifiers"sv, "public enum Modifiers"sv, "[Flags]"sv, 7, -1},
     {"UnityEngine.InputForUI.EventModifiers.Modifiers"sv, "enum_value"sv, "LeftShift"sv, "LeftShift = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.InputForUI.EventModifiers.Modifiers"sv, "enum_value"sv, "RightShift"sv, "RightShift = 2,"sv, ""sv, 10, -1},
     {"UnityEngine.InputForUI.EventModifiers.Modifiers"sv, "enum_value"sv, "Shift"sv, "Shift = 3,"sv, ""sv, 11, -1},
@@ -52,6 +52,6 @@ inline constexpr std::array<Declaration, 45> declarations{{
     {"UnityEngine.InputForUI.EventModifiers"sv, "method"sv, "IsPressed"sv, "public bool IsPressed(Modifiers mod) { }"sv, ""sv, 80, -1},
     {"UnityEngine.InputForUI.EventModifiers"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 82, -1},
     {"UnityEngine.InputForUI.EventModifiers"sv, "method"sv, "SetPressed"sv, "public void SetPressed(Modifiers modifier, bool pressed) { }"sv, ""sv, 84, -1},
-    {"UnityEngine.InputForUI.EventModifiers"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 86, -1},
+    {"UnityEngine.InputForUI.EventModifiers"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 86, -1},
 }};
 }

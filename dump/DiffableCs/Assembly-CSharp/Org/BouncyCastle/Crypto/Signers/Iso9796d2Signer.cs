@@ -22,15 +22,15 @@ public class Iso9796d2Signer : ISignerWithRecovery, ISigner
 	private IAsymmetricBlockCipher cipher; //Field offset: 0x18
 	private int trailer; //Field offset: 0x20
 	private int keyBits; //Field offset: 0x24
-	private Byte[] block; //Field offset: 0x28
-	private Byte[] mBuf; //Field offset: 0x30
+	private byte[] block; //Field offset: 0x28
+	private byte[] mBuf; //Field offset: 0x30
 	private int messageLength; //Field offset: 0x38
 	private bool fullMessage; //Field offset: 0x3C
-	private Byte[] recoveredMessage; //Field offset: 0x40
-	private Byte[] preSig; //Field offset: 0x48
-	private Byte[] preBlock; //Field offset: 0x50
+	private byte[] recoveredMessage; //Field offset: 0x40
+	private byte[] preSig; //Field offset: 0x48
+	private byte[] preBlock; //Field offset: 0x50
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 100
 	}
@@ -39,30 +39,30 @@ public class Iso9796d2Signer : ISignerWithRecovery, ISigner
 
 	public Iso9796d2Signer(IAsymmetricBlockCipher cipher, IDigest digest) { }
 
-	public override void BlockUpdate(Byte[] input, int inOff, int length) { }
+	public virtual void BlockUpdate(byte[] input, int inOff, int length) { }
 
-	private void ClearBlock(Byte[] block) { }
+	private void ClearBlock(byte[] block) { }
 
-	public override Byte[] GenerateSignature() { }
+	public virtual byte[] GenerateSignature() { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override Byte[] GetRecoveredMessage() { }
+	public byte[] GetRecoveredMessage() { }
 
-	public override bool HasFullMessage() { }
+	public virtual bool HasFullMessage() { }
 
-	public override void Init(bool forSigning, ICipherParameters parameters) { }
+	public virtual void Init(bool forSigning, ICipherParameters parameters) { }
 
-	private bool IsSameAs(Byte[] a, Byte[] b) { }
+	private bool IsSameAs(byte[] a, byte[] b) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	private bool ReturnFalse(Byte[] block) { }
+	private bool ReturnFalse(byte[] block) { }
 
-	public override void Update(byte input) { }
+	public virtual void Update(byte input) { }
 
-	public override void UpdateWithRecoveredMessage(Byte[] signature) { }
+	public virtual void UpdateWithRecoveredMessage(byte[] signature) { }
 
-	public override bool VerifySignature(Byte[] signature) { }
+	public virtual bool VerifySignature(byte[] signature) { }
 
 }

@@ -6,6 +6,6 @@ internal static class HttpHeadersExtensions
 
 	[Extension]
 	[NullableContext(2)]
-	internal static RedactedHeaders ToRedactedHeaders(Dictionary<String, String> headers) { }
+	internal static RedactedHeaders ToRedactedHeaders(Dictionary<string, string> headers) { }
 
 }

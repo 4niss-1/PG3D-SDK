@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b3d305d2f8fd95cf19f1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/MeshGenerationStatus.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.XR"sv, "enum"sv, "MeshGenerationStatus"sv, "public enum MeshGenerationStatus : int"sv, "[NativeHeader(\"Modules/XR/Subsystems/Meshing/XRMeshBindings.h\")] [RequiredByNativeCode]"sv, 5, -1},
+    {"UnityEngine.XR"sv, "enum"sv, "MeshGenerationStatus"sv, "public enum MeshGenerationStatus"sv, "[NativeHeader(\"Modules/XR/Subsystems/Meshing/XRMeshBindings.h\")] [RequiredByNativeCode]"sv, 5, -1},
     {"UnityEngine.XR.MeshGenerationStatus"sv, "enum_value"sv, "Success"sv, "Success = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.XR.MeshGenerationStatus"sv, "enum_value"sv, "InvalidMeshId"sv, "InvalidMeshId = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.XR.MeshGenerationStatus"sv, "enum_value"sv, "GenerationAlreadyInProgress"sv, "GenerationAlreadyInProgress = 2,"sv, ""sv, 9, -1},

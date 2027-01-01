@@ -11,7 +11,7 @@ internal class StorePromotionSettings
 	[JsonProperty("tp", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string TexturePath; //Field offset: 0x28
 	[JsonProperty("dht", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 不七丛丟丄丒丑与丕 DescriptionHandlerType; //Field offset: 0x30
+	internal 丕丝丏上丅丘丝丁东 DescriptionHandlerType; //Field offset: 0x30
 	[JsonProperty("mpn", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string MainPrefabName; //Field offset: 0x38
 	[JsonProperty("ipn", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
@@ -25,41 +25,41 @@ internal class StorePromotionSettings
 	[JsonProperty("ps", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal StorePromotionPurchaseSettings PurchaseSettings; //Field offset: 0x60
 	[JsonProperty("cst", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丏丐丈与丆专丛丌万 CountStorageType; //Field offset: 0x68
+	internal 与丅与丏丕丒丟上丁 CountStorageType; //Field offset: 0x68
 	[JsonProperty("acc", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 下丅丏下丕丌一丐世 ObtainCurrencyCause; //Field offset: 0x6C
+	internal 丆丕丒万丌丐丝丅一 ObtainCurrencyCause; //Field offset: 0x6C
 	[JsonProperty("scc", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丁丆丅丞丅丄丞丕与 SpendCurrencyCause; //Field offset: 0x70
+	internal 丐七丝业丌丅丄下丑 SpendCurrencyCause; //Field offset: 0x70
 	[JsonProperty("ucc", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 上与丕丄丒丒丞世丁 UpdateCurrencyCause; //Field offset: 0x74
-	[JsonProperty(PropertyName = "its", ItemConverterType = typeof(七丐丞丒业一一三世))]
-	internal List<七丗丛丁丗与三不万> ItemsParams; //Field offset: 0x78
+	internal 丂丅丕丛丁万丏丐丂 UpdateCurrencyCause; //Field offset: 0x74
+	[JsonProperty(PropertyName = "its", ItemConverterType = typeof(丘丞万且丆丌丘且丟))]
+	internal List<丅万丟丂丆丙且一丂> ItemsParams; //Field offset: 0x78
 	[JsonIgnore]
-	internal List<丈丛业一业与丅丘三> Rewards; //Field offset: 0x80
+	internal List<上丐三与下丕丛丈丘> Rewards; //Field offset: 0x80
 	[JsonProperty("st", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丅丂丈丄丆丟专丟万 StartTime; //Field offset: 0x88
+	internal 丝且世丝丐业丏丂丟 StartTime; //Field offset: 0x88
 	[JsonProperty("et", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丅丂丈丄丆丟专丟万 EndTime; //Field offset: 0x90
+	internal 丝且世丝丐业丏丂丟 EndTime; //Field offset: 0x90
 	[JsonProperty("csi", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string ComingSoonIcon; //Field offset: 0x98
 	[JsonProperty("cp", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal decimal ContentPrice; //Field offset: 0xA0
 	[JsonProperty("t", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 上丛丐不丗三世与丑 Tag; //Field offset: 0xB0
+	internal 丒丒下东上业丄丌不 Tag; //Field offset: 0xB0
 	[JsonProperty("cpr", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal IntInterval CollectProgress; //Field offset: 0xB8
 	[JsonProperty("ipna", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string InfoPrefabNameAlternative; //Field offset: 0xC0
 	[JsonProperty("iop", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丞专丝不丒丂万东东 ItemObtainPlace; //Field offset: 0xC8
+	internal 三丑世上与丏丘丟丞 ItemObtainPlace; //Field offset: 0xC8
 	[JsonProperty("ip", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丅丂丈丄丆丟专丟万 Level; //Field offset: 0xCC
+	internal 丝且世丝丐业丏丂丟 Level; //Field offset: 0xCC
 	[JsonProperty("ir")]
-	internal List<丈丛业一业与丅丘三> ItemRewards; //Field offset: 0xD8
+	internal List<上丐三与下丕丛丈丘> ItemRewards; //Field offset: 0xD8
 	[JsonProperty("pt", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丅丂丈丄丆丟专丟万 PresentationTime; //Field offset: 0xE0
+	internal 丝且世丝丐业丏丂丟 PresentationTime; //Field offset: 0xE0
 	[JsonProperty("owc", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丈业七丛丌丂丌东丛 ObtainWeaponCause; //Field offset: 0xE8
+	internal 丒业与东丞世丐丙丁 ObtainWeaponCause; //Field offset: 0xE8
 	[JsonProperty("ms", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string GuiStyleMain; //Field offset: 0xF0
 	[JsonProperty("bs", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
@@ -83,18 +83,18 @@ internal class StorePromotionSettings
 	[JsonProperty("ssv", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string SaleStringValue; //Field offset: 0x140
 	[JsonProperty("oldp", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 七丗丛丁丗与三不万 OldPrice; //Field offset: 0x148
+	internal 丅万丟丂丆丙且一丂 OldPrice; //Field offset: 0x148
 	internal int OldCount; //Field offset: 0x188
 	[JsonProperty("mbpn", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string MiniBannerPrefabName; //Field offset: 0x190
 	[JsonProperty("lba", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal List<丞世世丑七丗专丙下> Lockers; //Field offset: 0x198
+	internal List<丅丑丌丄万丌丅丁丈> Lockers; //Field offset: 0x198
 	[JsonProperty("uec", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丟丅丕丒丕丄不一三 UpdateExperienceCause; //Field offset: 0x1A0
+	internal 且丂丁业丆丆丕下业 UpdateExperienceCause; //Field offset: 0x1A0
 	[JsonProperty("ios", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 专与三丛业丐七丙一 ItemObtainSource; //Field offset: 0x1A8
+	internal 丘丂丒丗丞与不丂一 ItemObtainSource; //Field offset: 0x1A8
 	[JsonProperty("urp", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 万丛丐丁丝东三下不 UniversalRewardParams; //Field offset: 0x1B0
+	internal 丑丌上丄丆丆丞三且 UniversalRewardParams; //Field offset: 0x1B0
 	[JsonProperty("ap", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string AnalyticsPrefix; //Field offset: 0x1B8
 	[JsonProperty("dllc", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
@@ -106,7 +106,7 @@ internal class StorePromotionSettings
 	[JsonProperty("p2i", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal string Pv2SourceId; //Field offset: 0x1D8
 	[JsonProperty("p2n", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal Nullable<Int32> Pv2SourceStep; //Field offset: 0x1E0
+	internal Nullable<int> Pv2SourceStep; //Field offset: 0x1E0
 
 	public StorePromotionSettings() { }
 

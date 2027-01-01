@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6e11e78ab713fe2cc713 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/SocketOptionLevel.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "SocketOptionLevel"sv, "public enum SocketOptionLevel : int"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "SocketOptionLevel"sv, "public enum SocketOptionLevel"sv, ""sv, 3, -1},
     {"System.Net.Sockets.SocketOptionLevel"sv, "enum_value"sv, "Socket"sv, "Socket = 65535,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.SocketOptionLevel"sv, "enum_value"sv, "IP"sv, "IP = 0,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.SocketOptionLevel"sv, "enum_value"sv, "IPv6"sv, "IPv6 = 41,"sv, ""sv, 7, -1},

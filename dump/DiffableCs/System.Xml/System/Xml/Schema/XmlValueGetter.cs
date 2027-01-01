@@ -1,10 +1,10 @@
 namespace System.Xml.Schema;
 
-public sealed class XmlValueGetter : MulticastDelegate
+public delegate XmlValueGetter
 {
 
-	public XmlValueGetter(object object, IntPtr method) { }
+	public XmlValueGetter(object object, nint method) { }
 
-	public override object Invoke() { }
+	public virtual object Invoke() { }
 
 }

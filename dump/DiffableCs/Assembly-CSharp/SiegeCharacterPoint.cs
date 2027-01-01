@@ -10,21 +10,21 @@ public class SiegeCharacterPoint : MonoBehaviour
 	public GameObject loadingInObject; //Field offset: 0x48
 	public string pixelBookID; //Field offset: 0x50
 	public Vector3 headPoint; //Field offset: 0x58
-	private 万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅; //Field offset: 0x68
+	private 东丌不丁万万万丒七 丘丂三丕与丛东一业; //Field offset: 0x68
 	[SerializeField]
 	internal NetworkStartTable table; //Field offset: 0x70
 	public GameObject chooseIndication; //Field offset: 0x78
 
 	public SiegeCharacterPoint() { }
 
-	public void FillFromPlayerSettings(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	public void FillFromPlayerSettings(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
 	public void SetEmpty() { }
 
-	private void 丈丁丈与丅七上专丕(CharacterInterfaceV2 丆万七丑三下与专丝, string 三丞丂丆三业专丂丈, string 与丟三东不丂一丘丑, int 东专丝世世三丙丄丙) { }
+	internal void 三丙丁丟七丘不世丆(NetworkStartTable 不丄与七丛一丙丕东) { }
 
-	internal void 丐三丆丅上世丆丑丛(NetworkStartTable 丂下与丞丏丟三且业) { }
+	private void 丑业丌专丘丙丈丄与(CharacterInterfaceV2 世丁丂丄三丄丈万丌, string 丁三丞丂丞与丝丞丝, string 丞上丈三丛与丝丘丒, int 东上丗业专东丛丟丏) { }
 
-	private void 且丈丐专丏一丙丏丘() { }
+	private void 东与与上且一丙丏专() { }
 
 }

@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/OperationResult.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "OperationResult"sv, "public class OperationResult : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.OperationResult"sv, "property"sv, "Archive"sv, "public override Archive Archive"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.OperationResult"sv, "property"sv, "Archive"sv, "public virtual Archive Archive"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Game.OperationResult.Archive"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.OperationResult"sv, "property"sv, "Difference"sv, "public override Difference Difference"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.Game.OperationResult"sv, "property"sv, "Difference"sv, "public virtual Difference Difference"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.Game.OperationResult.Difference"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.Game.OperationResult"sv, "property"sv, "Different"sv, "public override bool Different"sv, ""sv, 16, -1},
+    {"HuaweiMobileServices.Game.OperationResult"sv, "property"sv, "Different"sv, "public virtual bool Different"sv, ""sv, 16, -1},
     {"HuaweiMobileServices.Game.OperationResult.Different"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 18, -1},
     {"HuaweiMobileServices.Game.OperationResult"sv, "method"sv, "OperationResult"sv, "public OperationResult(AndroidJavaObject javaObject) { }"sv, ""sv, 21, -1},
-    {"HuaweiMobileServices.Game.OperationResult"sv, "method"sv, "get_Archive"sv, "public override Archive get_Archive() { }"sv, ""sv, 23, -1},
-    {"HuaweiMobileServices.Game.OperationResult"sv, "method"sv, "get_Difference"sv, "public override Difference get_Difference() { }"sv, ""sv, 25, -1},
-    {"HuaweiMobileServices.Game.OperationResult"sv, "method"sv, "get_Different"sv, "public override bool get_Different() { }"sv, ""sv, 27, -1},
+    {"HuaweiMobileServices.Game.OperationResult"sv, "method"sv, "get_Archive"sv, "public virtual Archive get_Archive() { }"sv, ""sv, 23, -1},
+    {"HuaweiMobileServices.Game.OperationResult"sv, "method"sv, "get_Difference"sv, "public virtual Difference get_Difference() { }"sv, ""sv, 25, -1},
+    {"HuaweiMobileServices.Game.OperationResult"sv, "method"sv, "get_Different"sv, "public virtual bool get_Different() { }"sv, ""sv, 27, -1},
 }};
 }

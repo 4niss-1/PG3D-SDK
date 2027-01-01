@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_256fa6216e6f9dacba0b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/IEnumerator`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IEnumerator"sv, "public interface IEnumerator : IDisposable, IEnumerator"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.IEnumerator"sv, "property"sv, "Current"sv, "public T Current"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.IEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.IEnumerator"sv, "method"sv, "get_Current"sv, "public T get_Current() { }"sv, ""sv, 11, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IEnumerator`1"sv, "public interface IEnumerator`1 : IDisposable, IEnumerator"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.IEnumerator`1"sv, "property"sv, "Current"sv, "public T Current"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.IEnumerator`1.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.IEnumerator`1"sv, "method"sv, "get_Current"sv, "public T get_Current() { }"sv, ""sv, 11, -1},
 }};
 }

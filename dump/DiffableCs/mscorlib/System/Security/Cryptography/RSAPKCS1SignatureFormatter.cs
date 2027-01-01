@@ -10,10 +10,10 @@ public class RSAPKCS1SignatureFormatter : AsymmetricSignatureFormatter
 
 	public RSAPKCS1SignatureFormatter(AsymmetricAlgorithm key) { }
 
-	public virtual Byte[] CreateSignature(Byte[] rgbHash) { }
+	public override byte[] CreateSignature(byte[] rgbHash) { }
 
-	public virtual void SetHashAlgorithm(string strName) { }
+	public override void SetHashAlgorithm(string strName) { }
 
-	public virtual void SetKey(AsymmetricAlgorithm key) { }
+	public override void SetKey(AsymmetricAlgorithm key) { }
 
 }

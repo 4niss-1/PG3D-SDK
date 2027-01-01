@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal enum PerformanceBottleneck : int
+internal enum PerformanceBottleneck
 {
 	Indeterminate = 0,
 	PresentLimited = 1,

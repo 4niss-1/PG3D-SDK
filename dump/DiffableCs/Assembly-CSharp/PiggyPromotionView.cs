@@ -2,9 +2,9 @@
 
 internal sealed class PiggyPromotionView : MainStorePromotionView
 {
-	private const string 丛七万丕丒且丆丗丂; //Field offset: 0x0
+	private const string 丈丌世丗丞一万丗丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丆与七一丛丁一丆丗; //Field offset: 0xE8
+	private Action 一与丅丐东丕丆丏丑; //Field offset: 0xE8
 	[SerializeField]
 	private UILabel currentLavel; //Field offset: 0xF0
 	[SerializeField]
@@ -47,15 +47,15 @@ internal sealed class PiggyPromotionView : MainStorePromotionView
 	private List<UIRect> rectsToUpdate; //Field offset: 0x188
 	[SerializeField]
 	private GameObject _backContainer; //Field offset: 0x190
-	private PiggyLevelSectionView 丅且一万丏三三业丛; //Field offset: 0x198
-	private List<PiggyLevelSectionView> 丄七丛丌下且丟丛丁; //Field offset: 0x1A0
-	private 丑丏万东丈世丗下丑 下丈丆丄丟七七一一; //Field offset: 0x1A8
-	private SimpleBunner 世丐业丟丘丁丒丞丞; //Field offset: 0x1B0
-	private bool 一专丙万丆丈不丛丆; //Field offset: 0x1B8
-	private bool 丌丒丂丙东丂东丅业; //Field offset: 0x1B9
-	private IDisposable 丅丁上不七上丝不丕; //Field offset: 0x1C0
+	private PiggyLevelSectionView 一丅丏丐丏丕下且丝; //Field offset: 0x198
+	private List<PiggyLevelSectionView> 丆丝丅丙丅丈丘丕七; //Field offset: 0x1A0
+	private 不丒丄丕丁丑丝丌丕 世七不丈丕丐丌丑丒; //Field offset: 0x1A8
+	private SimpleBunner 下万丕万丑丞丛下丅; //Field offset: 0x1B0
+	private bool 万丙丅丆世丕丅东万; //Field offset: 0x1B8
+	private bool 丞东七丙丛丆丁丑丁; //Field offset: 0x1B9
+	private IDisposable 丒丌丆丌业专丞且万; //Field offset: 0x1C0
 
-	public event Action 丆与七一丛丁一丆丗
+	public event Action 一与丅丐东丕丆丏丑
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -63,7 +63,7 @@ internal sealed class PiggyPromotionView : MainStorePromotionView
 		 remove { } //Length: 162
 	}
 
-	public bool 丏丁丁丆业丂世丏丕
+	public bool 丞三专丁丄不丙一丑
 	{
 		 get { } //Length: 131
 	}
@@ -71,7 +71,7 @@ internal sealed class PiggyPromotionView : MainStorePromotionView
 	public PiggyPromotionView() { }
 
 	[CompilerGenerated]
-	public void add_hideRequst(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_hideRequst(Action 丁丗世下七丒丑丏丒) { }
 
 	public bool get_ActiveLastChanceBanner() { }
 
@@ -80,9 +80,9 @@ internal sealed class PiggyPromotionView : MainStorePromotionView
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_hideRequst(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_hideRequst(Action 丁丗世下七丒丑丏丒) { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
 	public bool ShowLastChanceBanner() { }
 
@@ -104,40 +104,40 @@ internal sealed class PiggyPromotionView : MainStorePromotionView
 
 	private void Update() { }
 
-	private void 丁丈丝三下丙丅丐丌() { }
+	private void 一丈丘一丛丆且下丄() { }
 
-	private int 丄万东丛三七一丁丆() { }
+	internal override bool 丆一专丝丒丗丄世一() { }
 
-	private void 丄三丌丗丂丕丒丑三() { }
+	private void 万丐专丆上丄丄丝丁(string 丟丏不丞丄三丏七丛) { }
 
-	private void 丄丛七下上丟不丒丕(int 丄丐丅丙业三丘丒一) { }
+	private int 万丑不东丟丈丌上丕() { }
 
-	private void 丅丁万丛下丏下且专() { }
+	private void 丈丗丁丟丑丈七丑上() { }
 
-	internal bool 丅且丙丕丒丁且丈丌() { }
-
-	private void 丆与丅丏丞丆丏丁丁() { }
+	private void 上七丘丑丐业丂丒丐() { }
 
 	[CompilerGenerated]
-	private bool 上万丒丗丅丌丌万丛(一七丒丑东下丙丛丙 且三业与丅一丐丒丝) { }
+	private void 上与业三丗丌业丙专() { }
 
-	private void 上下丞东丆丒丒丄三() { }
-
-	private Dictionary<Int32, List`1<丈丛业一业与丅丘三>> 与一丏不一万丕丘与(List<丈丛业一业与丅丘三> 丂丅丞一与丆丏丏七) { }
-
-	private void 丐丝丄专丐丄丛丗丐() { }
-
-	internal virtual bool 丒丝专下专丐丛丛专() { }
-
-	private void 丗丗丗丏上丝丄七丗(string 丟丄丑丁丈丟丐不丆) { }
-
-	private void 世丆下丐业丘与不下() { }
+	private bool 丌丑丛世不丛丐丞丑() { }
 
 	[CompilerGenerated]
-	private void 丘丌丗丘丁丂丈丁下() { }
+	private bool 与丄上且三业一专丄(上专下丗丄丘万丟丆 丈丘专丁丒万丄丒丝) { }
 
-	private bool 丙万丒不上万丙万一() { }
+	private Dictionary<int, List<上丐三与下丕丛丈丘>> 丑丏上专丈丗丑丒丂(List<上丐三与下丕丛丈丘> 下丘世丝丝丄且丁丁) { }
 
-	private void 丞丁不丟丟丆上与丛() { }
+	private void 丑丑丏丌七丌且丝下() { }
+
+	private void 丗丗丂东丛丑与业专(int 丌专不丟丐丞不业万) { }
+
+	internal bool 且丗丅丌丒丅业丌专() { }
+
+	private void 丘丏业东丟七丅七世() { }
+
+	private void 丘丛且不丞三丘丌丞() { }
+
+	private void 丘丟不丕下丛上丐丂() { }
+
+	private void 业一丈丞丙丂三世业() { }
 
 }

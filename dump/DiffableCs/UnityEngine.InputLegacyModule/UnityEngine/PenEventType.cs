@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum PenEventType : int
+public enum PenEventType
 {
 	NoContact = 0,
 	PenDown = 1,

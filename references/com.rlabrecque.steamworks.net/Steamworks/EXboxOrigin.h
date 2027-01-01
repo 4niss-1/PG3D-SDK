@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8a3f313b0863bef21226 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EXboxOrigin.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
-    {"Steamworks"sv, "enum"sv, "EXboxOrigin"sv, "public enum EXboxOrigin : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EXboxOrigin"sv, "public enum EXboxOrigin"sv, ""sv, 3, -1},
     {"Steamworks.EXboxOrigin"sv, "enum_value"sv, "k_EXboxOrigin_A"sv, "k_EXboxOrigin_A = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EXboxOrigin"sv, "enum_value"sv, "k_EXboxOrigin_B"sv, "k_EXboxOrigin_B = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EXboxOrigin"sv, "enum_value"sv, "k_EXboxOrigin_X"sv, "k_EXboxOrigin_X = 2,"sv, ""sv, 7, -1},

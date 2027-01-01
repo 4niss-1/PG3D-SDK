@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeHub/TabView.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "TabView"sv, "internal class TabView : SelectableButton"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeHub.TabView"sv, "field"sv, "丗丁丈丌丞且丕丈世"sv, "private Action 丗丁丈丌丞且丕丈世; //Field offset: 0x80"sv, "[CompilerGenerated]"sv, 6, 128},
+    {"PGCompany.GameModeHub.TabView"sv, "field"sv, "丂七业丝丝不丐三丝"sv, "private Action 丂七业丝丝不丐三丝; //Field offset: 0x80"sv, "[CompilerGenerated]"sv, 6, 128},
     {"PGCompany.GameModeHub.TabView"sv, "field"sv, "nameLabel"sv, "private UILabel nameLabel; //Field offset: 0x88"sv, "[SerializeField]"sv, 8, 136},
     {"PGCompany.GameModeHub.TabView"sv, "field"sv, "tabId"sv, "internal string tabId; //Field offset: 0x90"sv, "[SerializeField]"sv, 10, 144},
     {"PGCompany.GameModeHub.TabView"sv, "field"sv, "tabContent"sv, "internal string tabContent; //Field offset: 0x98"sv, "[SerializeField]"sv, 12, 152},
-    {"PGCompany.GameModeHub.TabView"sv, "event"sv, "丗丁丈丌丞且丕丈世"sv, "internal event Action 丗丁丈丌丞且丕丈世"sv, ""sv, 14, -1},
-    {"PGCompany.GameModeHub.TabView.丗丁丈丌丞且丕丈世"sv, "accessor"sv, "add"sv, "internal add { } //Length: 162"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"PGCompany.GameModeHub.TabView.丗丁丈丌丞且丕丈世"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 162"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"PGCompany.GameModeHub.TabView"sv, "event"sv, "丂七业丝丝不丐三丝"sv, "internal event Action 丂七业丝丝不丐三丝"sv, ""sv, 14, -1},
+    {"PGCompany.GameModeHub.TabView.丂七业丝丝不丐三丝"sv, "accessor"sv, "add"sv, "add { } //Length: 162"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"PGCompany.GameModeHub.TabView.丂七业丝丝不丐三丝"sv, "accessor"sv, "remove"sv, "remove { } //Length: 162"sv, "[CompilerGenerated]"sv, 19, -1},
     {"PGCompany.GameModeHub.TabView"sv, "method"sv, "TabView"sv, "public TabView() { }"sv, ""sv, 22, -1},
-    {"PGCompany.GameModeHub.TabView"sv, "method"sv, "下丕丈丑三丟三丐丘"sv, "internal void 下丕丈丑三丟三丐丘(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"PGCompany.GameModeHub.TabView"sv, "method"sv, "丗丆世丗丟丈东丞三"sv, "internal void 丗丆世丗丟丈东丞三(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"PGCompany.GameModeHub.TabView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 丈丁下丕丂丞丆三丞) { }"sv, ""sv, 30, -1},
+    {"PGCompany.GameModeHub.TabView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(string 世丅三丐丈丅三丕丒) { }"sv, ""sv, 24, -1},
+    {"PGCompany.GameModeHub.TabView"sv, "method"sv, "不不丈业丛丟与一不"sv, "internal void 不不丈业丛丟与一不(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"PGCompany.GameModeHub.TabView"sv, "method"sv, "丗丈业丆上丟专三丝"sv, "internal void 丗丈业丆上丟专三丝(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 30, -1},
 }};
 }

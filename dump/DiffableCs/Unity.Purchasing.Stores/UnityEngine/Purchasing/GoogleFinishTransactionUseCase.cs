@@ -38,10 +38,10 @@ internal class GoogleFinishTransactionUseCase : IGoogleFinishTransactionUseCase
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
 		private TaskAwaiter<IGooglePurchase> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -52,7 +52,7 @@ internal class GoogleFinishTransactionUseCase : IGoogleFinishTransactionUseCase
 	internal GoogleFinishTransactionUseCase(IBillingClient billingClient, IGoogleQueryPurchasesUseCase googleQueryPurchasesUseCase) { }
 
 	[AsyncStateMachine(typeof(<FinishTransaction>d__3))]
-	public override Task FinishTransaction(ProductDefinition product, string purchaseToken, Action<IGoogleBillingResult, IGooglePurchase> onTransactionFinished) { }
+	public Task FinishTransaction(ProductDefinition product, string purchaseToken, Action<IGoogleBillingResult, IGooglePurchase> onTransactionFinished) { }
 
 	private void FinishTransactionForPurchase(IGooglePurchase purchase, ProductDefinition product, string purchaseToken, Action<IGoogleBillingResult, IGooglePurchase> onTransactionFinished) { }
 

@@ -2,10 +2,10 @@
 
 internal sealed class VeteranChestBanner : GameEventOpenChestBase
 {
-	public class StateSpec
+	internal class StateSpec
 	{
 		[SerializeField]
-		internal 丟丐丄下丛且丅丈下 State; //Field offset: 0x10
+		internal 丛丒且丛丛一上丑丙 State; //Field offset: 0x10
 		[SerializeField]
 		internal List<GameObject> EnabledObjects; //Field offset: 0x18
 
@@ -14,55 +14,55 @@ internal sealed class VeteranChestBanner : GameEventOpenChestBase
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒丐世东专丆业丘丛
+	private sealed class 丅丈上丒丕丞丐丕且
 	{
-		public 丟丐丄下丛且丅丈下 newState; //Field offset: 0x10
+		public 丛丒且丛丛一上丑丙 newState; //Field offset: 0x10
 
-		public 丒丐世东专丆业丘丛() { }
+		public 丅丈上丒丕丞丐丕且() { }
 
-		internal bool 世三丅不世万业丛七(StateSpec s) { }
+		internal bool 丕东七丝丕万丗业丁(StateSpec s) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丈东丟世丄万丕丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丏丄丕丞丒丅丘丆 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public VeteranChestBanner <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丝丈东丟世丄万丕丆(int <>1__state) { }
+		public 丒丏丄丕丞丒丅丘丆(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	public enum 丟丐丄下丛且丅丈下 : int
+	internal enum 丛丒且丛丛一上丑丙
 	{
 		Unknown = 0,
 		Main = 1,
@@ -73,7 +73,7 @@ internal sealed class VeteranChestBanner : GameEventOpenChestBase
 	}
 
 	[CompilerGenerated]
-	private static bool <下丆丐丕丞三与丄丒>k__BackingField; //Field offset: 0x0
+	private static bool <上丈丟丅丟丐丑万万>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private List<StateSpec> _stateSpecs; //Field offset: 0x208
 	[SerializeField]
@@ -86,28 +86,28 @@ internal sealed class VeteranChestBanner : GameEventOpenChestBase
 	private AudioClip _mainStateActiveClip; //Field offset: 0x228
 	[SerializeField]
 	private AudioClip _infoStateActiveClip; //Field offset: 0x230
-	private 丟丐丄下丛且丅丈下 世不丕丁丟丑且且丅; //Field offset: 0x238
-	private Coroutine 丂一丆丆丐丒万下丅; //Field offset: 0x240
+	private 丛丒且丛丛一上丑丙 丄且丕且丛丌丈与丌; //Field offset: 0x238
+	private Coroutine 丕丌一专一丘丐丑丟; //Field offset: 0x240
 
-	internal static bool 丈丗一丑一丏业专丒
+	internal static bool 丕东丝丂且与丄丌丆
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 59
 	}
 
 	public VeteranChestBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_Back() { }
 
@@ -117,31 +117,31 @@ internal sealed class VeteranChestBanner : GameEventOpenChestBase
 
 	public void U_ToMainState() { }
 
-	private void 七丘不丕丛丞丂丈业() { }
+	private void 一三丞下丘丄世丙丂() { }
+
+	protected override void 七万丒丈与丗丅不上() { }
+
+	protected override void 丆丕丏丟丁与一世丟(bool 丞丗丏专丕与专丂丞) { }
+
+	private void 万专专丆丛与丂丄三() { }
+
+	private void 丌丕一丄丂丛七万丝(GameEventItem 丂一丈七丈丂且丂丑) { }
+
+	[IteratorStateMachine(typeof(丒丏丄丕丞丒丅丘丆))]
+	private IEnumerator 丑丏与一不丄丁丐丙() { }
 
 	[CompilerGenerated]
-	internal static bool 七丙业丅丝丟世丙一() { }
+	private static void 丒丕丅上世丘丒丏万(bool 丁丗世下七丒丑丏丒) { }
 
-	protected virtual void 丄丁一丒一丅业丝丒() { }
+	protected override void 专与一丙丁丟与丏丑() { }
+
+	internal static void 丗丘丄与丒专三丌丑(BankBannersHolder 丐业业丝丈不丛丘丏 = null, Action<BannerWindow> 丌东丑丑万且业七丘 = null, Action 丅与丄丛丆一三丟丟 = null) { }
 
 	[CompilerGenerated]
-	private static void 丅丐下下与丕丏丙丅(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 世东丈丁万丐丒丟丗() { }
 
-	private void 丈七丞丘丕丕东丞丄(丟丐丄下丛且丅丈下 丏丁上丙丘东丌丌丕) { }
+	protected override void 丙丕丛丒丙丐下丆丝() { }
 
-	[IteratorStateMachine(typeof(丝丈东丟世丄万丕丆))]
-	private IEnumerator 不丏七丒七丅丞三且() { }
-
-	protected virtual void 丏与丞三丗丄丗东丐() { }
-
-	protected virtual void 丐下与丑丛丘万丄与() { }
-
-	internal static void 专七丐丐与丘丝丁万(BankBannersHolder 丘与与丌丕一丙丂且 = null, Action<BannerWindow> 丐丕丏万下丒专丘与 = null, Action 七与一一业丒丄丕一 = null) { }
-
-	protected virtual void 业世丐丝三丐与丙世(bool 上丗丕丗丞丛丒且世) { }
-
-	private void 丝一世七丆与丝丂东() { }
-
-	private void 丞丂丝丞下万不丈丞(GameEventItem 丂丛且丒且丈上不东) { }
+	private void 东东一上业丏与丌丕(丛丒且丛丛一上丑丙 丂丑世丂世丟丐丁丂) { }
 
 }

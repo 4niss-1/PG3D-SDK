@@ -1,44 +1,44 @@
 namespace System.Linq.Expressions.Interpreter;
 
 [DefaultMember("Item")]
-internal class HybridReferenceDictionary
+internal class HybridReferenceDictionary`2
 {
 	[CompilerGenerated]
-	private sealed class <GetEnumeratorWorker>d__7 : IEnumerator<KeyValuePair`2<TKey, TValue>>, IDisposable, IEnumerator
+	private sealed class <GetEnumeratorWorker>d__7 : IEnumerator<KeyValuePair<TKey, TValue>>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private KeyValuePair<TKey, TValue> <>2__current; //Field offset: 0x0
 		public HybridReferenceDictionary<TKey, TValue> <>4__this; //Field offset: 0x0
 		private int <i>5__2; //Field offset: 0x0
 
-		private override KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Current
+		private KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
 		public <GetEnumeratorWorker>d__7(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_Current() { }
+		private KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -57,10 +57,10 @@ internal class HybridReferenceDictionary
 
 	public TValue get_Item(TKey key) { }
 
-	public IEnumerator<KeyValuePair`2<TKey, TValue>> GetEnumerator() { }
+	public IEnumerator<KeyValuePair<TKey, TValue>> GetEnumerator() { }
 
 	[IteratorStateMachine(typeof(<GetEnumeratorWorker>d__7))]
-	private IEnumerator<KeyValuePair`2<TKey, TValue>> GetEnumeratorWorker() { }
+	private IEnumerator<KeyValuePair<TKey, TValue>> GetEnumeratorWorker() { }
 
 	public void Remove(TKey key) { }
 

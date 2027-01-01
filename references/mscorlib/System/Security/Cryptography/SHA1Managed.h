@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/SHA1Managed.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "SHA1Managed"sv, "public class SHA1Managed : SHA1"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Security.Cryptography.SHA1Managed"sv, "field"sv, "_buffer"sv, "private Byte[] _buffer; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"System.Security.Cryptography.SHA1Managed"sv, "field"sv, "_buffer"sv, "private byte[] _buffer; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"System.Security.Cryptography.SHA1Managed"sv, "field"sv, "_count"sv, "private long _count; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"System.Security.Cryptography.SHA1Managed"sv, "field"sv, "_stateSHA1"sv, "private UInt32[] _stateSHA1; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"System.Security.Cryptography.SHA1Managed"sv, "field"sv, "_expandedBuffer"sv, "private UInt32[] _expandedBuffer; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "_EndHash"sv, "private Byte[] _EndHash() { }"sv, ""sv, 11, -1},
-    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "_HashData"sv, "private void _HashData(Byte[] partIn, int ibStart, int cbSize) { }"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.SHA1Managed"sv, "field"sv, "_stateSHA1"sv, "private uint[] _stateSHA1; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"System.Security.Cryptography.SHA1Managed"sv, "field"sv, "_expandedBuffer"sv, "private uint[] _expandedBuffer; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "_EndHash"sv, "private byte[] _EndHash() { }"sv, ""sv, 11, -1},
+    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "_HashData"sv, "private void _HashData(byte[] partIn, int ibStart, int cbSize) { }"sv, ""sv, 13, -1},
     {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "SHA1Managed"sv, "public SHA1Managed() { }"sv, ""sv, 15, -1},
-    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "HashCore"sv, "protected virtual void HashCore(Byte[] rgb, int ibStart, int cbSize) { }"sv, ""sv, 17, -1},
-    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "HashFinal"sv, "protected virtual Byte[] HashFinal() { }"sv, ""sv, 19, -1},
-    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "Initialize"sv, "public virtual void Initialize() { }"sv, ""sv, 21, -1},
+    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "HashCore"sv, "protected override void HashCore(byte[] rgb, int ibStart, int cbSize) { }"sv, ""sv, 17, -1},
+    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "HashFinal"sv, "protected override byte[] HashFinal() { }"sv, ""sv, 19, -1},
+    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "Initialize"sv, "public override void Initialize() { }"sv, ""sv, 21, -1},
     {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "InitializeState"sv, "private void InitializeState() { }"sv, ""sv, 23, -1},
-    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "SHAExpand"sv, "private static void SHAExpand(UInt32* x) { }"sv, ""sv, 25, -1},
-    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "SHATransform"sv, "private static void SHATransform(UInt32* expandedBuffer, UInt32* state, Byte* block) { }"sv, ""sv, 27, -1},
+    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "SHAExpand"sv, "private static void SHAExpand(uint* x) { }"sv, ""sv, 25, -1},
+    {"System.Security.Cryptography.SHA1Managed"sv, "method"sv, "SHATransform"sv, "private static void SHATransform(uint* expandedBuffer, uint* state, byte* block) { }"sv, ""sv, 27, -1},
 }};
 }

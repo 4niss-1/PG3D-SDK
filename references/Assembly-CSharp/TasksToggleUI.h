@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TasksToggleUI.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "TasksToggleUI"sv, "internal sealed class TasksToggleUI : PGBehaviour"sv, ""sv, 3, -1},
-    {"TasksToggleUI"sv, "field"sv, "丆且上丂七业丅丙丑"sv, "private bool 丆且上丂七业丅丙丑; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TasksToggleUI"sv, "field"sv, "丂丆丘七丏上上东丌"sv, "private bool 丂丆丘七丏上上东丌; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"TasksToggleUI"sv, "field"sv, "tasksMain"sv, "private GameObject tasksMain; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"TasksToggleUI"sv, "field"sv, "arrowUnfold"sv, "private GameObject arrowUnfold; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"TasksToggleUI"sv, "field"sv, "arrowFold"sv, "private GameObject arrowFold; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
-    {"TasksToggleUI"sv, "property"sv, "丒七丗上丂不丗丒丈"sv, "internal bool 丒七丗上丂不丗丒丈"sv, ""sv, 13, -1},
-    {"TasksToggleUI.丒七丗上丂不丗丒丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
+    {"TasksToggleUI"sv, "property"sv, "与丗上专丁丟东三与"sv, "internal bool 与丗上专丁丟东三与"sv, ""sv, 13, -1},
+    {"TasksToggleUI.与丗上专丁丟东三与"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"TasksToggleUI"sv, "method"sv, "TasksToggleUI"sv, "public TasksToggleUI() { }"sv, ""sv, 18, -1},
     {"TasksToggleUI"sv, "method"sv, "ChangeToggle"sv, "public void ChangeToggle() { }"sv, ""sv, 20, -1},
     {"TasksToggleUI"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 22, -1},
     {"TasksToggleUI"sv, "method"sv, "Show"sv, "public void Show() { }"sv, ""sv, 24, -1},
-    {"TasksToggleUI"sv, "method"sv, "丛专丅丐丝丁丗丒丝"sv, "internal bool 丛专丅丐丝丁丗丒丝() { }"sv, ""sv, 26, -1},
+    {"TasksToggleUI"sv, "method"sv, "丈丒丌丟三业丅丌万"sv, "internal bool 丈丒丌丟三业丅丌万() { }"sv, ""sv, 26, -1},
 }};
 }

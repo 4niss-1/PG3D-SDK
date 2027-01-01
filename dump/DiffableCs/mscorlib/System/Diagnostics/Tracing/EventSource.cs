@@ -2,16 +2,16 @@ namespace System.Diagnostics.Tracing;
 
 public class EventSource : IDisposable
 {
-	private struct EventData
+	protected internal struct EventData
 	{
 		[CompilerGenerated]
-		private IntPtr <DataPointer>k__BackingField; //Field offset: 0x0
+		private nint <DataPointer>k__BackingField; //Field offset: 0x0
 		[CompilerGenerated]
 		private int <Size>k__BackingField; //Field offset: 0x8
 		[CompilerGenerated]
 		private int <Reserved>k__BackingField; //Field offset: 0xC
 
-		public IntPtr DataPointer
+		public nint DataPointer
 		{
 			[CompilerGenerated]
 			 set { } //Length: 4
@@ -20,7 +20,7 @@ public class EventSource : IDisposable
 		internal int Reserved
 		{
 			[CompilerGenerated]
-			internal set { } //Length: 4
+			 set { } //Length: 4
 		}
 
 		public int Size
@@ -30,7 +30,7 @@ public class EventSource : IDisposable
 		}
 
 		[CompilerGenerated]
-		public void set_DataPointer(IntPtr value) { }
+		public void set_DataPointer(nint value) { }
 
 		[CompilerGenerated]
 		internal void set_Reserved(int value) { }
@@ -46,7 +46,7 @@ public class EventSource : IDisposable
 	private string Name
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	protected EventSource() { }
@@ -55,11 +55,11 @@ public class EventSource : IDisposable
 
 	internal EventSource(Guid eventSourceGuid, string eventSourceName) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public bool IsEnabled() { }
 
@@ -68,7 +68,7 @@ public class EventSource : IDisposable
 	[CompilerGenerated]
 	private void set_Name(string value) { }
 
-	protected void WriteEvent(int eventId, Object[] args) { }
+	protected void WriteEvent(int eventId, object[] args) { }
 
 	protected void WriteEvent(int eventId, long arg1, string arg2) { }
 

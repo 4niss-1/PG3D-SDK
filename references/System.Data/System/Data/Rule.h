@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_eea918fdd204cfa6c187 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/Rule.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Data"sv, "enum"sv, "Rule"sv, "public enum Rule : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "Rule"sv, "public enum Rule"sv, ""sv, 3, -1},
     {"System.Data.Rule"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Data.Rule"sv, "enum_value"sv, "Cascade"sv, "Cascade = 1,"sv, ""sv, 6, -1},
     {"System.Data.Rule"sv, "enum_value"sv, "SetNull"sv, "SetNull = 2,"sv, ""sv, 7, -1},

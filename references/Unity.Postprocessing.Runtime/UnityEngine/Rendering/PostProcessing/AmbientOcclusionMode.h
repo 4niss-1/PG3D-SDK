@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ab210d41661738129866 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/AmbientOcclusionMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "AmbientOcclusionMode"sv, "public enum AmbientOcclusionMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "AmbientOcclusionMode"sv, "public enum AmbientOcclusionMode"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusionMode"sv, "enum_value"sv, "ScalableAmbientObscurance"sv, "ScalableAmbientObscurance = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusionMode"sv, "enum_value"sv, "MultiScaleVolumetricObscurance"sv, "MultiScaleVolumetricObscurance = 1,"sv, ""sv, 6, -1},
 }};

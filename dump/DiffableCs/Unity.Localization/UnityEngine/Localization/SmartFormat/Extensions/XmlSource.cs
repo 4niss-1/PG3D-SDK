@@ -16,6 +16,6 @@ public class XmlSource : ISource
 
 	public XmlSource(SmartFormatter formatter) { }
 
-	public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
+	public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
 
 }

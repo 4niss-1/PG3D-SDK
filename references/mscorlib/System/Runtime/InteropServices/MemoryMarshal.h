@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServices/MemoryMarshal.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Runtime.InteropServices"sv, "class"sv, "MemoryMarshal"sv, "public static class MemoryMarshal"sv, ""sv, 3, -1},
-    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "AsBytes"sv, "public static Span<Byte> AsBytes(Span<T> span) { }"sv, ""sv, 6, -1},
-    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "AsBytes"sv, "public static ReadOnlySpan<Byte> AsBytes(ReadOnlySpan<T> span) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "AsBytes"sv, "public static Span<byte> AsBytes(Span<T> span) { }"sv, ""sv, 6, -1},
+    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "AsBytes"sv, "public static ReadOnlySpan<byte> AsBytes(ReadOnlySpan<T> span) { }"sv, ""sv, 8, -1},
     {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "AsMemory"sv, "public static Memory<T> AsMemory(ReadOnlyMemory<T> memory) { }"sv, ""sv, 10, -1},
     {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "Cast"sv, "public static Span<TTo> Cast(Span<TFrom> span) { }"sv, ""sv, 12, -1},
     {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "CreateReadOnlySpan"sv, "public static ReadOnlySpan<T> CreateReadOnlySpan(ref T reference, int length) { }"sv, ""sv, 14, -1},
@@ -18,9 +18,9 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "GetNonNullPinnableReference"sv, "internal static T GetNonNullPinnableReference(ReadOnlySpan<T> span) { }"sv, ""sv, 18, -1},
     {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "GetReference"sv, "public static T GetReference(Span<T> span) { }"sv, ""sv, 20, -1},
     {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "GetReference"sv, "public static T GetReference(ReadOnlySpan<T> span) { }"sv, ""sv, 22, -1},
-    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "Read"sv, "public static T Read(ReadOnlySpan<Byte> source) { }"sv, ""sv, 24, -1},
-    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "TryGetArray"sv, "public static bool TryGetArray(ReadOnlyMemory<T> memory, out ArraySegment<T>& segment) { }"sv, ""sv, 26, -1},
-    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "TryWrite"sv, "public static bool TryWrite(Span<Byte> destination, ref T value) { }"sv, ""sv, 28, -1},
-    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "Write"sv, "public static void Write(Span<Byte> destination, ref T value) { }"sv, ""sv, 30, -1},
+    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "Read"sv, "public static T Read(ReadOnlySpan<byte> source) { }"sv, ""sv, 24, -1},
+    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "TryGetArray"sv, "public static bool TryGetArray(ReadOnlyMemory<T> memory, out ArraySegment<T> segment) { }"sv, ""sv, 26, -1},
+    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "TryWrite"sv, "public static bool TryWrite(Span<byte> destination, ref T value) { }"sv, ""sv, 28, -1},
+    {"System.Runtime.InteropServices.MemoryMarshal"sv, "method"sv, "Write"sv, "public static void Write(Span<byte> destination, ref T value) { }"sv, ""sv, 30, -1},
 }};
 }

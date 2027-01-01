@@ -13,12 +13,12 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Security.Cryptography.OidEnumerator"sv, "field"sv, "_current"sv, "private int _current; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Security.Cryptography.OidEnumerator"sv, "property"sv, "Current"sv, "public Oid Current"sv, ""sv, 8, -1},
     {"System.Security.Cryptography.OidEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 88"sv, ""sv, 10, -1},
-    {"System.Security.Cryptography.OidEnumerator"sv, "property"sv, "System.Collections.IEnumerator.Current"sv, "private override object System.Collections.IEnumerator.Current"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.OidEnumerator.System.Collections.IEnumerator.Current"sv, "accessor"sv, "get"sv, "private get { } //Length: 88"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.OidEnumerator"sv, "property"sv, "System.Collections.IEnumerator.Current"sv, "private object System.Collections.IEnumerator.Current"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.OidEnumerator.System.Collections.IEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 88"sv, ""sv, 15, -1},
     {"System.Security.Cryptography.OidEnumerator"sv, "method"sv, "OidEnumerator"sv, "internal OidEnumerator(OidCollection oids) { }"sv, ""sv, 18, -1},
     {"System.Security.Cryptography.OidEnumerator"sv, "method"sv, "get_Current"sv, "public Oid get_Current() { }"sv, ""sv, 20, -1},
-    {"System.Security.Cryptography.OidEnumerator"sv, "method"sv, "MoveNext"sv, "public override bool MoveNext() { }"sv, ""sv, 22, -1},
-    {"System.Security.Cryptography.OidEnumerator"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 24, -1},
-    {"System.Security.Cryptography.OidEnumerator"sv, "method"sv, "System.Collections.IEnumerator.get_Current"sv, "private override object System.Collections.IEnumerator.get_Current() { }"sv, ""sv, 26, -1},
+    {"System.Security.Cryptography.OidEnumerator"sv, "method"sv, "MoveNext"sv, "public bool MoveNext() { }"sv, ""sv, 22, -1},
+    {"System.Security.Cryptography.OidEnumerator"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 24, -1},
+    {"System.Security.Cryptography.OidEnumerator"sv, "method"sv, "System.Collections.IEnumerator.get_Current"sv, "private object System.Collections.IEnumerator.get_Current() { }"sv, ""sv, 26, -1},
 }};
 }

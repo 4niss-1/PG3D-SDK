@@ -6,23 +6,23 @@ internal sealed class FortFieldTurretPlatformController : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<GameObject, Boolean> <>9__12_0; //Field offset: 0x8
+		public static Func<GameObject, bool> <>9__12_0; //Field offset: 0x8
 		public static Func<GameObject, Transform> <>9__12_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 三丞丒丗丄世三万丁(GameObject x) { }
+		internal bool 丕丘丙且专且且七丗(GameObject x) { }
 
-		internal Transform 且一丞世业世与丞业(GameObject x) { }
+		internal Transform 丟丁丗丄与丆丞丞丗(GameObject x) { }
 
 	}
 
-	public class BlinkData
+	internal class BlinkData
 	{
 		[SerializeField]
-		internal List<String> categoryName; //Field offset: 0x10
+		internal List<string> categoryName; //Field offset: 0x10
 		[SerializeField]
 		internal List<FortFieldTurretPlatform> blinkObjects; //Field offset: 0x18
 		internal bool nowBlink; //Field offset: 0x20
@@ -32,30 +32,19 @@ internal sealed class FortFieldTurretPlatformController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 一丆丞丁业丗丈丆专
+	private sealed class 三丝丑上下一丘丒丈
 	{
 		public string categoryName; //Field offset: 0x10
 		public string subcategoryName; //Field offset: 0x18
 
-		public 一丆丞丁业丗丈丆专() { }
+		public 三丝丑上下一丘丒丈() { }
 
-		internal bool 丛丕丐丏世丕丐不不(BlinkData x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丝丗丒丏丛三业丛丒
-	{
-		public List<Transform> itemsTransform; //Field offset: 0x10
-
-		public 丝丗丒丏丛三业丛丒() { }
-
-		internal bool 丈丈丒与专下丂丒丈(Transform x) { }
+		internal bool 丄丑与丑丑丕与丘丁(BlinkData x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丕七丁丝丆丗丅丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丈不丗东丘丕丂丐 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -63,40 +52,51 @@ internal sealed class FortFieldTurretPlatformController : PGBehaviour
 		public Vector3 position; //Field offset: 0x28
 		public ItemRarity rarity; //Field offset: 0x34
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丟丕七丁丝丆丗丅丄(int <>1__state) { }
+		public 与丈不丗东丘丕丂丐(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丄专丐丑与丏丟与
+	{
+		public List<Transform> itemsTransform; //Field offset: 0x10
+
+		public 东丄专丐丑与丏丟与() { }
+
+		internal bool 世一丐世业丄且丙万(Transform x) { }
 
 	}
 
 	public static FortFieldTurretPlatformController instance; //Field offset: 0x0
-	private string 不丕丘三丌丕世丐三; //Field offset: 0x50
-	private string 丞万三丑丌丑专业丘; //Field offset: 0x58
+	private string 丒丌丐万丑丞丆丕一; //Field offset: 0x50
+	private string 丑丆业丒丂丌世丙丂; //Field offset: 0x58
 	[SerializeField]
 	internal List<Transform> turretPlatforms; //Field offset: 0x60
 	[SerializeField]
@@ -110,21 +110,21 @@ internal sealed class FortFieldTurretPlatformController : PGBehaviour
 
 	private void Awake() { }
 
-	public Vector3 GetNearestPlatfrom(Vector3 七万丁丞丒丒丘丛万) { }
+	public Vector3 GetNearestPlatfrom(Vector3 丘丘丒下且七下丄丁) { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丟丕七丁丝丆丗丅丄))]
-	private IEnumerator 丂丞丑丗丘丆丂丆丁(Vector3 七万丁丞丒丒丘丛万, ItemRarity 丕丆丐专丅一专上专) { }
+	[IteratorStateMachine(typeof(与丈不丗东丘丕丂丐))]
+	private IEnumerator 丄丁丅世上丝丑丙且(Vector3 丘丘丒下且七下丄丁, ItemRarity 专丆万丘业世丌专与) { }
 
-	internal void 丄丟且丒七丘丁下丐(Vector3 七万丁丞丒丒丘丛万) { }
+	internal void 丄业且万业与丄丝丟(Vector3 丘丘丒下且七下丄丁, ItemRarity 专丆万丘业世丌专与) { }
 
-	internal void 三丌丟丞丆上丆下东(Vector3 七万丁丞丒丒丘丛万, ItemRarity 丕丆丐专丅一专上专) { }
+	internal void 丆丐上丌业丐七丘丈(Vector3 丘丘丒下且七下丄丁) { }
 
-	internal void 且丟一专丂三丌丛一(string 丁且与一丄业丟万丞, string 三丁丙丛丝丐不下丂) { }
+	internal void 丐一丐丅丙丏丅丈丑() { }
 
-	internal void 丕丏丟世丑丈万丛丂() { }
+	internal void 世三丞丟丂世丂一丐(string 业万丙与三丆丑上与, string 丕丒丄与万丒东三丗) { }
 
-	internal void 丘业丛且上不丝且业(Vector3 七万丁丞丒丒丘丛万, ItemRarity 丕丆丐专丅一专上专) { }
+	internal void 丝丆一丟丈一丙丌丏(Vector3 丘丘丒下且七下丄丁, ItemRarity 专丆万丘业世丌专与) { }
 
 }

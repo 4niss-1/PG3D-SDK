@@ -52,7 +52,7 @@ internal interface IGooglePurchase
 		 get { } //Length: 0
 	}
 
-	public List<String> skus
+	public List<string> skus
 	{
 		 get { } //Length: 0
 	}
@@ -77,7 +77,7 @@ internal interface IGooglePurchase
 	[NullableContext(2)]
 	public string get_sku() { }
 
-	public List<String> get_skus() { }
+	public List<string> get_skus() { }
 
 	public bool IsAcknowledged() { }
 

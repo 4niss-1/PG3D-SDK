@@ -7,8 +7,8 @@ public class InGameGUIPartContainer : MonoBehaviour
 
 	public InGameGUIPartContainer() { }
 
-	public static bool Load(string 上丛丆丘丙丏丐丐丒) { }
+	public static bool Load(string 与丘丛七且丞丌丈丐) { }
 
-	internal void 一丁东上丄丒丈业丁() { }
+	internal void 丞丑丌丈丅丏丗一且() { }
 
 }

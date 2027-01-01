@@ -2,50 +2,50 @@ namespace Rilisoft;
 
 internal abstract class AdsRewardWatchController : MonoBehaviour
 {
-	private static Dictionary<不且丛丈丝一丞丛三, 不且丛丈丝一丞丛三> 丑且丁七丏丞丗丛丙; //Field offset: 0x0
-	protected static 不且丛丈丝一丞丛三 世与丝丟东专丕丝一; //Field offset: 0x8
-	protected 丁万丈丁下上丕丛丅 丑专丅专上万丕丂丅; //Field offset: 0x20
-	protected int 下下丟万丁与丟丛丟; //Field offset: 0x28
-	protected ReusableRewardedVideo 世丆丘丐丏丐丄丂专; //Field offset: 0x30
+	private static Dictionary<丕丐三丒丞下上丗一, 丕丐三丒丞下上丗一> 丈专丑丒丂丟丆专业; //Field offset: 0x0
+	protected static 丕丐三丒丞下上丗一 丗丕丌丒且丗一丄一; //Field offset: 0x8
+	protected 丅不丄上丏丞一丗丏 七七丏丐丗业丒上丘; //Field offset: 0x20
+	protected int 东丐丏丅丒丄丘七丝; //Field offset: 0x28
+	protected ReusableRewardedVideo 三丌丌丗丕一丐丟专; //Field offset: 0x30
 	[SerializeField]
 	protected GameObject _rewardedVideoParent; //Field offset: 0x38
-	protected string 丘一万一上丒七丌与; //Field offset: 0x40
+	protected string 与丈丞与丄下三丕丟; //Field offset: 0x40
 
-	private static CultureInfo 丂丗丙丐三丟丂丑与
-	{
-		private get { } //Length: 64
-	}
-
-	protected override bool 七丘丒丙丄东与丞丛
+	protected virtual bool 万丆丅与业丌丁丘丛
 	{
 		 get { } //Length: 64
 	}
 
-	public bool 丕万丂丟世丈一且丐
-	{
-		 get { } //Length: 140
-	}
-
-	public GameObject 丛下丐丞丒丏七丙丘
+	public GameObject 与一丅且丗业丆丕丄
 	{
 		 get { } //Length: 124
 	}
 
-	public ReusableRewardedVideo 东丁丞丅三且丆丝东
+	private static CultureInfo 丐丕丕万丑万丝丝一
 	{
-		 get { } //Length: 1319
+		 get { } //Length: 64
 	}
 
-	protected abstract string 东丈丕丘丟丅丒三丙
+	protected abstract string 丕丛丁丑业丈与万丁
 	{
 		 get { } //Length: 0
+	}
+
+	public bool 世丅丄丏丘七丁万丂
+	{
+		 get { } //Length: 140
+	}
+
+	public ReusableRewardedVideo 东万丘下万丆专丙丛
+	{
+		 get { } //Length: 1319
 	}
 
 	private static AdsRewardWatchController() { }
 
 	protected AdsRewardWatchController() { }
 
-	public override void AccrueReward(int 不丌丝东业丐不丞丅) { }
+	public virtual void AccrueReward(int 丂上丟三东七世丕与) { }
 
 	public void EnterWacthing() { }
 
@@ -57,66 +57,66 @@ internal abstract class AdsRewardWatchController : MonoBehaviour
 
 	public GameObject get_RewardedVideoParent() { }
 
-	public static 不且丛丈丝一丞丛三 GetCountKey(不且丛丈丝一丞丛三 一且丂业丕万且丆与) { }
+	public static 丕丐三丒丞下上丗一 GetCountKey(丕丐三丒丞下上丗一 丈丟丐与三丕丈万七) { }
 
 	public string GetErrorCode() { }
 
-	public override void OnAdWatchedSuccessfully(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public virtual void OnAdWatchedSuccessfully(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	protected void OnDestroy() { }
 
-	public override void OnDiscardWatching(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public virtual void OnDiscardWatching(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	public override void OnEnterWatching(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public virtual void OnEnterWatching(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	public void OnExitWatching(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public void OnExitWatching(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	public void OnShow(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public void OnShow(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	public override void OnSwonRewardVideo() { }
+	public virtual void OnSwonRewardVideo() { }
 
-	public override void ResetReward(int 不丌丝东业丐不丞丅) { }
+	public virtual void ResetReward(int 丂上丟三东七世丕与) { }
 
-	public override bool TryShowAdcInterface() { }
+	public virtual bool TryShowAdcInterface() { }
 
-	public void UpdateDefKey(不且丛丈丝一丞丛三 一且丂业丕万且丆与) { }
+	public void UpdateDefKey(丕丐三丒丞下上丗一 丈丟丐与三丕丈万七) { }
 
-	private static CultureInfo 一上丆丄七业万一七() { }
+	protected void 丂丆三丞七丗下丒丆(object 丄世下七丄丏丟下丗, Task<string> 上丙丈下丆丞丕世丒) { }
 
-	protected override void 丂与丐丝丒丌世且与() { }
+	protected bool 七三丟丄丘业丏业且(string 世业东丏三七丂丂丈, string 专世丒丆丙东丅万丄 = "") { }
 
-	internal static KeyValuePair<DateTime, Int32> 七与专且且丏与上丄() { }
+	internal void 丅丗丏专丐丄丁业丕(GameObject 丄丝丑东丞丆丈不丞) { }
 
-	protected bool 上不丆丄丆丟一万业(bool 丈丂丌下下一丁丝丁, out string 丅丞下下下专下丏丕, bool 丕丗不上丙一丐万丐 = false) { }
+	internal static KeyValuePair<DateTime, int> 丈丆上与丗三不丌七() { }
 
-	protected override bool 上不世且丆世丟丌丘() { }
+	protected bool 三丆丕丟丌丑七丆丏(bool 丄丕丐专丂丌专不专, out string 丌丕丘丁丅七丆业丈, bool 上丗丙丐丅丌下丙业 = false) { }
 
-	protected bool 上丗丏丝丞丞与丞专(string 与丏丂万一丌不万丂, string 丄丟丛一不丞丟不上 = "") { }
+	internal bool 三世丙丝丘丝且世丄(bool 丄丕丐专丂丌专不专 = false, bool 上专世丑丟丈丏与丄 = false) { }
 
-	private bool 丌丌丕丈且丐与丄丗(丕丑丁一丅专业与一 丏与世丑专丄丏专丝, 丁万丈丁下上丕丛丅 丈与世三丒丒丏万丛, DateTime 且三丙丏丑丈丂丙且) { }
+	private static bool 下专丄丘丁丐上丆七() { }
 
-	protected static int 与丐万丁万丙不丕丗(DateTime 丂丌丌丒丌上丛且丏) { }
+	private bool 不丈三丗丌下丗专不(与上丁丕丗一丐丐业 七丘丟丅万丆丙丁下, 丅不丄上丏丞一丗丏 上七七万下丅丘丕丅, DateTime 丌丛丛上丕丗三丕丄) { }
 
-	internal bool 丏七三丞不丈丑丐下(bool 丈丂丌下下一丁丝丁 = false, bool 业丛且不万专丑业丄 = false) { }
+	protected virtual void 丑丛东一丝丂丑东且() { }
 
-	protected void 丏丙专丒丝丘一下不(object 丈丌与东不丁丌丏东, Task<String> 世与丄不丕上世丄丆) { }
+	protected abstract string 丒业丑丈丝丅且丑上() { }
 
-	private static bool 丑丒业丞丏七丏丏专() { }
+	internal static Nullable<DateTime> 专丒世丏丑丒丞丞下() { }
 
-	protected abstract string 丒且万业丒不丌业丛() { }
+	protected static int 丕世丛丙七不丞丕世(DateTime 丟丑东丄丏上与丐世) { }
 
-	internal void 丗下且下丄丑丝丏丒(GameObject 上丈丛丕丙三丆下丙) { }
+	protected bool 丕丘不丝上丛专下上(string 世业东丏三七丂丂丈, string 专世丒丆丙东丅万丄 = "") { }
 
-	protected static bool 且丕丑不七上丘万丘(string 丙丟丕东丒业丕且三, out string 与丏丂万一丌不万丂) { }
+	protected static void 丘不丌丝丟业上丏丏(DateTime 丁不丘上与丆丒丒丟) { }
 
-	protected void 丘世业丅丙丁丞丛专(丁万丈丁下上丕丛丅 丈与世三丒丒丏万丛) { }
+	protected static bool 丘丞丆丝丌且丆上不(string 丂专丅丐丏丕七与下, out string 世业东丏三七丂丂丈) { }
 
-	protected static bool 丙专丌与丗丐丁上丁(string 丙丟丕东丒业丕且三, out string 与丏丂万一丌不万丂) { }
+	protected virtual bool 丙万东丝丕丅丏下丒() { }
 
-	internal static Nullable<DateTime> 丙世丅丝丒丒丄丙七() { }
+	protected void 东丗丟与一丐七上丙(丅不丄上丏丞一丗丏 上七七万下丅丘丕丅) { }
 
-	protected bool 东丘丑丝丛丅万七下(string 与丏丂万一丌不万丂, string 丄丟丛一不丞丟不上 = "") { }
+	protected static bool 丞三丈丛下丆丆丌东(string 丂专丅丐丏丕七与下, out string 世业东丏三七丂丂丈) { }
 
-	protected static void 东业专不东丙且丌丞(DateTime 丞丒丐且不与不三丘) { }
+	private static CultureInfo 丟上丏丘丆丂三丘万() { }
 
 }

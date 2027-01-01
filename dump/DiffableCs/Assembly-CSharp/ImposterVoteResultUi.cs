@@ -3,19 +3,7 @@
 public class ImposterVoteResultUi : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈丘丆丕丌世丘丝东
-	{
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"imposter", "avatar", "name"})]
-		public ValueTuple<Boolean, String, String> playerData; //Field offset: 0x10
-
-		public 丈丘丆丕丌世丘丝东() { }
-
-		internal bool 一丆丝下丏丌丂丝丗(ValueTuple<String, Color32> x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上丄一丈丝世丟万丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐业丅与与丅上七万 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -30,41 +18,41 @@ public class ImposterVoteResultUi : PGBehaviour
 		private string <bottomText>5__7; //Field offset: 0x50
 		private Enumerator<UILabel> <>7__wrap7; //Field offset: 0x58
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上丄一丈丝世丟万丂(int <>1__state) { }
+		public 丐业丅与与丅上七万(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丅丂专丒丑丑丈丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丆三丌丂专七一丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -75,42 +63,54 @@ public class ImposterVoteResultUi : PGBehaviour
 		private WaitForSecondsRealtime <waitCoroutine>5__2; //Field offset: 0x40
 		private int <i>5__3; //Field offset: 0x48
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丕丅丂专丒丑丑丈丞(int <>1__state) { }
+		public 丙丆三丌丂专七一丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly int 三丁丅丘丅丈不丌丝; //Field offset: 0x0
-	private static readonly int 丆丝丞丝且丙丌且下; //Field offset: 0x4
-	private static readonly int 丙万业丌丄七万丐下; //Field offset: 0x8
-	private static readonly int 丑丞丙丐丄丒丐丂丒; //Field offset: 0xC
-	private static readonly int 丟万丞丑丂东丄丗丈; //Field offset: 0x10
+	[CompilerGenerated]
+	private sealed class 丙丈业丒不丕丌丂丆
+	{
+		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"imposter", "avatar", "name"})]
+		public ValueTuple<bool, string, string> playerData; //Field offset: 0x10
+
+		public 丙丈业丒不丕丌丂丆() { }
+
+		internal bool 世下且丆专三丌丙丏(ValueTuple<string, Color32> x) { }
+
+	}
+
+	private static readonly int 丞丗七丁丞世丞三丅; //Field offset: 0x0
+	private static readonly int 丆丛不丙且丝丄与丁; //Field offset: 0x4
+	private static readonly int 七专世不丏丌七丈下; //Field offset: 0x8
+	private static readonly int 上丏丅与丝丐丑一万; //Field offset: 0xC
+	private static readonly int 上丈与丕丛丒上不丛; //Field offset: 0x10
 	[SerializeField]
 	private UILabel _topTextLabel; //Field offset: 0x50
 	[SerializeField]
@@ -134,11 +134,11 @@ public class ImposterVoteResultUi : PGBehaviour
 	[Header("Sound fx")]
 	[SerializeField]
 	private AudioClip resultSound; //Field offset: 0x98
-	private ImposterVoteController 丛且下上丅七东丞东; //Field offset: 0xA0
-	private bool 丌丝下与专丗业丝七; //Field offset: 0xA8
-	private bool 丂不丈丟三丝万丞丙; //Field offset: 0xA9
+	private ImposterVoteController 下七业丙下上丄下丈; //Field offset: 0xA0
+	private bool 上丂丞丒丝不丛丂与; //Field offset: 0xA8
+	private bool 三丑世丗丒丑且一丏; //Field offset: 0xA9
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"imposter", "avatar", "name"})]
-	private Dictionary<Int32, ValueTuple`3<Boolean, String, String>> 丗丏上丌丂丙丏丟一; //Field offset: 0xB0
+	private Dictionary<int, ValueTuple<bool, string, string>> 丈专万三且丅一一丐; //Field offset: 0xB0
 
 	private static ImposterVoteResultUi() { }
 
@@ -150,24 +150,24 @@ public class ImposterVoteResultUi : PGBehaviour
 
 	public void OnPrintTextAnimationEvent() { }
 
-	internal void 丌业东丛丁业七且丏(ImposterVoteController 丟丑丙丅丌业丆丂丆) { }
+	[IteratorStateMachine(typeof(丙丆三丌丂专七一丛))]
+	private IEnumerator 丆丗下且一丈万丒丁(float 三与丛业三上丝丐丑, string 丄七丏丝万万丈三且, UILabel 东丄丗丕丆丅丟丌丑) { }
 
 	[CompilerGenerated]
-	private bool 不丗丗万三丙丗万三() { }
+	private bool 三丏丁上丈不丌与专() { }
+
+	private void 丌丟丏万丅业不丐丌() { }
+
+	internal void 专丅丁丄万丐丝丂业() { }
+
+	[IteratorStateMachine(typeof(丐业丅与与丅上七万))]
+	private IEnumerator 世丁丈世丐丌不丌丁(int 丁丗丌丄世三业丌上, Action 丁丈丆下丂丄丕丄一) { }
+
+	internal void 世丈丝丘丐一专丟丅(ImposterVoteController 丄东丞丘万一丕三丁) { }
 
 	[CompilerGenerated]
-	private bool 丗一丂不与专三三丗() { }
+	private bool 丛丝东丌专三丟不与() { }
 
-	private void 丘一下丈丝丞丕丌东() { }
-
-	private void 业丈与丕丘丂丟丆丂() { }
-
-	[IteratorStateMachine(typeof(丕丅丂专丒丑丑丈丞))]
-	private IEnumerator 业丝丞丕丐不上丂丘(float 万丐丙丝下丛丁丛业, string 丁业丞万丌丄丘丕上, UILabel 七万丆东丒丂丐丈丂) { }
-
-	internal void 丝三业世丛丄下丗丙() { }
-
-	[IteratorStateMachine(typeof(上丄一丈丝世丟万丂))]
-	private IEnumerator 丝专丙下东丘万上丞(int 丝丐专丆丄上上丛丁, Action 七且丏丁专世三丕丕) { }
+	private void 东丏与丘丛丝丌七东() { }
 
 }

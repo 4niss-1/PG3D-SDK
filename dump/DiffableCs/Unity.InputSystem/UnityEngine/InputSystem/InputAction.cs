@@ -3,12 +3,12 @@ namespace UnityEngine.InputSystem;
 public sealed class InputAction : ICloneable, IDisposable
 {
 	[Flags]
-	public enum ActionFlags : int
+	internal enum ActionFlags
 	{
 		WantsInitialStateCheck = 1,
 	}
 
-	internal struct CallbackContext
+	public struct CallbackContext
 	{
 		internal InputActionState m_State; //Field offset: 0x0
 		internal int m_ActionIndex; //Field offset: 0x8
@@ -20,12 +20,12 @@ public sealed class InputAction : ICloneable, IDisposable
 
 		private int actionIndex
 		{
-			private get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		private int bindingIndex
 		{
-			private get { } //Length: 48
+			 get { } //Length: 48
 		}
 
 		public bool canceled
@@ -40,7 +40,7 @@ public sealed class InputAction : ICloneable, IDisposable
 
 		private int controlIndex
 		{
-			private get { } //Length: 52
+			 get { } //Length: 52
 		}
 
 		public double duration
@@ -55,7 +55,7 @@ public sealed class InputAction : ICloneable, IDisposable
 
 		private int interactionIndex
 		{
-			private get { } //Length: 52
+			 get { } //Length: 52
 		}
 
 		public bool performed
@@ -125,7 +125,7 @@ public sealed class InputAction : ICloneable, IDisposable
 
 		public Type get_valueType() { }
 
-		public void ReadValue(Void* buffer, int bufferSize) { }
+		public void ReadValue(void* buffer, int bufferSize) { }
 
 		public TValue ReadValue() { }
 
@@ -133,7 +133,7 @@ public sealed class InputAction : ICloneable, IDisposable
 
 		public object ReadValueAsObject() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
@@ -167,9 +167,9 @@ public sealed class InputAction : ICloneable, IDisposable
 	internal int m_ControlCount; //Field offset: 0xBC
 	internal int m_ActionIndexInState; //Field offset: 0xC0
 	internal InputActionMap m_ActionMap; //Field offset: 0xC8
-	internal CallbackArray<Action`1<CallbackContext>> m_OnStarted; //Field offset: 0xD0
-	internal CallbackArray<Action`1<CallbackContext>> m_OnCanceled; //Field offset: 0x120
-	internal CallbackArray<Action`1<CallbackContext>> m_OnPerformed; //Field offset: 0x170
+	internal CallbackArray<Action<CallbackContext>> m_OnStarted; //Field offset: 0xD0
+	internal CallbackArray<Action<CallbackContext>> m_OnCanceled; //Field offset: 0x120
+	internal CallbackArray<Action<CallbackContext>> m_OnPerformed; //Field offset: 0x170
 
 	public event Action<CallbackContext> canceled
 	{
@@ -222,7 +222,7 @@ public sealed class InputAction : ICloneable, IDisposable
 
 	private TriggerState currentState
 	{
-		private get { } //Length: 129
+		 get { } //Length: 129
 	}
 
 	public bool enabled
@@ -243,7 +243,7 @@ public sealed class InputAction : ICloneable, IDisposable
 
 	internal Guid idDontGenerate
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	public bool inProgress
@@ -258,7 +258,7 @@ public sealed class InputAction : ICloneable, IDisposable
 
 	internal bool isSingletonAction
 	{
-		internal get { } //Length: 28
+		 get { } //Length: 28
 	}
 
 	public string name
@@ -316,7 +316,7 @@ public sealed class InputAction : ICloneable, IDisposable
 
 	public void Disable() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void Enable() { }
 
@@ -398,9 +398,9 @@ public sealed class InputAction : ICloneable, IDisposable
 
 	public void set_wantsInitialStateCheck(bool value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public bool WasCompletedThisDynamicUpdate() { }
 

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Firebase.Platform.Default.AppConfigExtensions"sv, "field"sv, "Default"sv, "private static readonly string Default; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Firebase.Platform.Default.AppConfigExtensions"sv, "field"sv, "Sync"sv, "private static readonly object Sync; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Firebase.Platform.Default.AppConfigExtensions"sv, "field"sv, "_instance"sv, "private static AppConfigExtensions _instance; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"Firebase.Platform.Default.AppConfigExtensions"sv, "field"sv, "SStringState"sv, "private static readonly Dictionary<Int32, Dictionary`2<String, String>> SStringState; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"Firebase.Platform.Default.AppConfigExtensions"sv, "field"sv, "SStringState"sv, "private static readonly Dictionary<int, Dictionary<string, string>> SStringState; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"Firebase.Platform.Default.AppConfigExtensions"sv, "property"sv, "Instance"sv, "public static IAppConfigExtensions Instance"sv, ""sv, 11, -1},
     {"Firebase.Platform.Default.AppConfigExtensions.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 79"sv, ""sv, 13, -1},
     {"Firebase.Platform.Default.AppConfigExtensions"sv, "method"sv, "AppConfigExtensions"sv, "private static AppConfigExtensions() { }"sv, ""sv, 16, -1},

@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlayerIconImposterModeUI.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "PlayerIconImposterModeUI"sv, "internal sealed class PlayerIconImposterModeUI : PGBehaviour"sv, ""sv, 3, -1},
-    {"PlayerIconImposterModeUI"sv, "class"sv, "七丁一下三丑丐丆丅"sv, "private sealed class 七丁一下三丑丐丆丅"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PlayerIconImposterModeUI.七丁一下三丑丐丆丅"sv, "field"sv, "avatarName"sv, "public string avatarName; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PlayerIconImposterModeUI.七丁一下三丑丐丆丅"sv, "method"sv, "七丁一下三丑丐丆丅"sv, "public 七丁一下三丑丐丆丅() { }"sv, ""sv, 10, -1},
-    {"PlayerIconImposterModeUI.七丁一下三丑丐丆丅"sv, "method"sv, "丌不丂丕丙丁丈丄不"sv, "internal bool 丌不丂丕丙丁丈丄不(ValueTuple<String, Color32> x) { }"sv, ""sv, 12, -1},
+    {"PlayerIconImposterModeUI"sv, "class"sv, "万丘丘且与东丂丕丞"sv, "private sealed class 万丘丘且与东丂丕丞"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PlayerIconImposterModeUI.万丘丘且与东丂丕丞"sv, "field"sv, "avatarName"sv, "public string avatarName; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PlayerIconImposterModeUI.万丘丘且与东丂丕丞"sv, "method"sv, "万丘丘且与东丂丕丞"sv, "public 万丘丘且与东丂丕丞() { }"sv, ""sv, 10, -1},
+    {"PlayerIconImposterModeUI.万丘丘且与东丂丕丞"sv, "method"sv, "且丕专业丛东丛丗万"sv, "internal bool 且丕专业丛东丛丗万(ValueTuple<string, Color32> x) { }"sv, ""sv, 12, -1},
     {"PlayerIconImposterModeUI"sv, "field"sv, "cross"sv, "private GameObject cross; //Field offset: 0x50"sv, "[SerializeField]"sv, 17, 80},
     {"PlayerIconImposterModeUI"sv, "field"sv, "imposterContainer"sv, "private GameObject imposterContainer; //Field offset: 0x58"sv, "[SerializeField]"sv, 19, 88},
     {"PlayerIconImposterModeUI"sv, "field"sv, "playerAvatarTexture"sv, "private UITextureMasked playerAvatarTexture; //Field offset: 0x60"sv, "[SerializeField]"sv, 21, 96},
     {"PlayerIconImposterModeUI"sv, "field"sv, "playerBackground"sv, "private UISprite playerBackground; //Field offset: 0x68"sv, "[SerializeField]"sv, 23, 104},
     {"PlayerIconImposterModeUI"sv, "field"sv, "playerNameLabel"sv, "private UILabel playerNameLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 25, 112},
     {"PlayerIconImposterModeUI"sv, "method"sv, "PlayerIconImposterModeUI"sv, "public PlayerIconImposterModeUI() { }"sv, ""sv, 27, -1},
-    {"PlayerIconImposterModeUI"sv, "method"sv, "丅丝丐丄丅丁丛丞丈"sv, "internal void 丅丝丐丄丅丁丛丞丈(bool 丒与世丟一东上丗东) { }"sv, ""sv, 29, -1},
-    {"PlayerIconImposterModeUI"sv, "method"sv, "丗丙丆丙丆丟丏丐丌"sv, "internal void 丗丙丆丙丆丟丏丐丌(string 且丕万丗丞丌业与世) { }"sv, ""sv, 31, -1},
-    {"PlayerIconImposterModeUI"sv, "method"sv, "丞丗丗世丑丟丝专专"sv, "internal void 丞丗丗世丑丟丝专专(bool 专丘丘与丆下三下业) { }"sv, ""sv, 33, -1},
-    {"PlayerIconImposterModeUI"sv, "method"sv, "丞东丙三万丛丈丂七"sv, "internal void 丞东丙三万丛丈丂七(string 丝丘丌丟丞专丆下丞) { }"sv, ""sv, 35, -1},
+    {"PlayerIconImposterModeUI"sv, "method"sv, "丄丄一七丗丘丆丄丗"sv, "internal void 丄丄一七丗丘丆丄丗(bool 丑业七丆不丝东世业) { }"sv, ""sv, 29, -1},
+    {"PlayerIconImposterModeUI"sv, "method"sv, "丅丐丆丘丞下丙丞丐"sv, "internal void 丅丐丆丘丞下丙丞丐(string 丒丅丏丘万丅上丝东) { }"sv, ""sv, 31, -1},
+    {"PlayerIconImposterModeUI"sv, "method"sv, "丈丆丟下丏丒丅丙丗"sv, "internal void 丈丆丟下丏丒丅丙丗(string 丗不且丂丝七三三丘) { }"sv, ""sv, 33, -1},
+    {"PlayerIconImposterModeUI"sv, "method"sv, "丗丏丛丐丆丆丂丄丗"sv, "internal void 丗丏丛丐丆丆丂丄丗(bool 七且丛业丝丏丑丘丒) { }"sv, ""sv, 35, -1},
 }};
 }

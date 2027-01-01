@@ -6,7 +6,7 @@ public struct GSClientDeny_t
 	public const int k_iCallback; //Field offset: 0x0
 	public CSteamID m_SteamID; //Field offset: 0x0
 	public EDenyReason m_eDenyReason; //Field offset: 0x8
-	private Byte[] m_rgchOptionalText_; //Field offset: 0x10
+	private byte[] m_rgchOptionalText_; //Field offset: 0x10
 
 	public string m_rgchOptionalText
 	{

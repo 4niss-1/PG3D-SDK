@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/UnityEngine/Purchasing/WebshopService/Apis/WebshopLink/IWebshopLinkApiClient.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.WebshopService.Apis.WebshopLink"sv, "interface"sv, "IWebshopLinkApiClient"sv, "internal interface IWebshopLinkApiClient"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.WebshopService.Apis.WebshopLink.IWebshopLinkApiClient"sv, "method"sv, "CreateWebshopLinkAsync"sv, "public Task<Response`1<WebshopLink>> CreateWebshopLinkAsync(CreateWebshopLinkRequest request, Configuration operationConfiguration = null) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.WebshopService.Apis.WebshopLink.IWebshopLinkApiClient"sv, "method"sv, "CreateWebshopLinkAsync"sv, "public Task<Response<WebshopLink>> CreateWebshopLinkAsync(CreateWebshopLinkRequest request, Configuration operationConfiguration = null) { }"sv, ""sv, 6, -1},
 }};
 }

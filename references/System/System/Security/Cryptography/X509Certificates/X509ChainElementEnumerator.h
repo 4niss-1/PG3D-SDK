@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "field"sv, "enumerator"sv, "private IEnumerator enumerator; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "property"sv, "Current"sv, "public X509ChainElement Current"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 149"sv, ""sv, 9, -1},
-    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "property"sv, "System.Collections.IEnumerator.Current"sv, "private override object System.Collections.IEnumerator.Current"sv, ""sv, 12, -1},
-    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator.System.Collections.IEnumerator.Current"sv, "accessor"sv, "get"sv, "private get { } //Length: 73"sv, ""sv, 14, -1},
+    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "property"sv, "System.Collections.IEnumerator.Current"sv, "private object System.Collections.IEnumerator.Current"sv, ""sv, 12, -1},
+    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator.System.Collections.IEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 73"sv, ""sv, 14, -1},
     {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "method"sv, "X509ChainElementEnumerator"sv, "internal X509ChainElementEnumerator(IEnumerable enumerable) { }"sv, ""sv, 17, -1},
     {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "method"sv, "get_Current"sv, "public X509ChainElement get_Current() { }"sv, ""sv, 19, -1},
-    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "method"sv, "MoveNext"sv, "public override bool MoveNext() { }"sv, ""sv, 21, -1},
-    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 23, -1},
-    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "method"sv, "System.Collections.IEnumerator.get_Current"sv, "private override object System.Collections.IEnumerator.get_Current() { }"sv, ""sv, 25, -1},
+    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "method"sv, "MoveNext"sv, "public bool MoveNext() { }"sv, ""sv, 21, -1},
+    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 23, -1},
+    {"System.Security.Cryptography.X509Certificates.X509ChainElementEnumerator"sv, "method"sv, "System.Collections.IEnumerator.get_Current"sv, "private object System.Collections.IEnumerator.get_Current() { }"sv, ""sv, 25, -1},
 }};
 }

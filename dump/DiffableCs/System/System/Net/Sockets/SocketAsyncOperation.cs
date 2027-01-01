@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum SocketAsyncOperation : int
+public enum SocketAsyncOperation
 {
 	None = 0,
 	Accept = 1,

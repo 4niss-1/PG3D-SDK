@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon;
 
-public enum PhotonSocketError : int
+public enum PhotonSocketError
 {
 	Success = 0,
 	Skipped = 1,

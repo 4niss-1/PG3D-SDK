@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Pseudo/TypicalCharacterSets.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Localization.Pseudo"sv, "class"sv, "TypicalCharacterSets"sv, "public static class TypicalCharacterSets"sv, ""sv, 3, -1},
-    {"UnityEngine.Localization.Pseudo.TypicalCharacterSets"sv, "field"sv, "s_TypicalCharacterSets"sv, "internal static Dictionary<SystemLanguage, Char[]> s_TypicalCharacterSets; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Localization.Pseudo.TypicalCharacterSets"sv, "field"sv, "s_TypicalCharacterSets"sv, "internal static Dictionary<SystemLanguage, char[]> s_TypicalCharacterSets; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.Localization.Pseudo.TypicalCharacterSets"sv, "method"sv, "TypicalCharacterSets"sv, "private static TypicalCharacterSets() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Localization.Pseudo.TypicalCharacterSets"sv, "method"sv, "GetTypicalCharactersForLanguage"sv, "public static Char[] GetTypicalCharactersForLanguage(SystemLanguage language) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Localization.Pseudo.TypicalCharacterSets"sv, "method"sv, "GetTypicalCharactersForLanguage"sv, "public static char[] GetTypicalCharactersForLanguage(SystemLanguage language) { }"sv, ""sv, 9, -1},
 }};
 }

@@ -4,7 +4,7 @@ public struct QueryKeyboardLayoutCommand : IInputDeviceCommandInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <nameBuffer>e__FixedBuffer
+	public struct <nameBuffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -20,7 +20,7 @@ public struct QueryKeyboardLayoutCommand : IInputDeviceCommandInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -29,7 +29,7 @@ public struct QueryKeyboardLayoutCommand : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 	public string ReadLayoutName() { }
 

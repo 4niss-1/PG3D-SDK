@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum BackgroundPositionKeyword : int
+public enum BackgroundPositionKeyword
 {
 	Center = 0,
 	Top = 1,

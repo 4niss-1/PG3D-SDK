@@ -1,12 +1,12 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class DateTimeOffsetConverter : JsonPrimitiveConverter<DateTimeOffset>
+internal sealed class DateTimeOffsetConverter
 {
 
 	public DateTimeOffsetConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, DateTimeOffset value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, DateTimeOffset value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, DateTimeOffset value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
+	internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, DateTimeOffset value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
 
 }

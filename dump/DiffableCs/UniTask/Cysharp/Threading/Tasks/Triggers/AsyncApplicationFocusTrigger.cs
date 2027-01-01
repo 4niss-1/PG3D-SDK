@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncApplicationFocusTrigger : AsyncTriggerBase<Boolean>
+public sealed class AsyncApplicationFocusTrigger
 {
 
 	public AsyncApplicationFocusTrigger() { }
@@ -12,8 +12,8 @@ public sealed class AsyncApplicationFocusTrigger : AsyncTriggerBase<Boolean>
 
 	private void OnApplicationFocus(bool hasFocus) { }
 
-	public UniTask<Boolean> OnApplicationFocusAsync() { }
+	public UniTask<bool> OnApplicationFocusAsync() { }
 
-	public UniTask<Boolean> OnApplicationFocusAsync(CancellationToken cancellationToken) { }
+	public UniTask<bool> OnApplicationFocusAsync(CancellationToken cancellationToken) { }
 
 }

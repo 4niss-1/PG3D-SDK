@@ -6,7 +6,7 @@ public class DsaSigner : IDsa
 	protected DsaKeyParameters key; //Field offset: 0x18
 	protected SecureRandom random; //Field offset: 0x20
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -15,16 +15,16 @@ public class DsaSigner : IDsa
 
 	public DsaSigner(IDsaKCalculator kCalculator) { }
 
-	protected override BigInteger CalculateE(BigInteger n, Byte[] message) { }
+	protected virtual BigInteger CalculateE(BigInteger n, byte[] message) { }
 
-	public override BigInteger[] GenerateSignature(Byte[] message) { }
+	public virtual BigInteger[] GenerateSignature(byte[] message) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override void Init(bool forSigning, ICipherParameters parameters) { }
+	public virtual void Init(bool forSigning, ICipherParameters parameters) { }
 
-	protected override SecureRandom InitSecureRandom(bool needed, SecureRandom provided) { }
+	protected virtual SecureRandom InitSecureRandom(bool needed, SecureRandom provided) { }
 
-	public override bool VerifySignature(Byte[] message, BigInteger r, BigInteger s) { }
+	public virtual bool VerifySignature(byte[] message, BigInteger r, BigInteger s) { }
 
 }

@@ -4,7 +4,7 @@ namespace UnityEngine.InputSystem.Utilities;
 internal static class ArrayHelpers
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass33_0
+	private sealed class <>c__DisplayClass33_0`1
 	{
 		public TValue secondValue; //Field offset: 0x0
 
@@ -15,7 +15,7 @@ internal static class ArrayHelpers
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass34_0
+	private sealed class <>c__DisplayClass34_0`1
 	{
 		public IEqualityComparer<TValue> comparer; //Field offset: 0x0
 
@@ -24,7 +24,7 @@ internal static class ArrayHelpers
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass34_1
+	private sealed class <>c__DisplayClass34_1`1
 	{
 		public TValue secondValue; //Field offset: 0x0
 		public <>c__DisplayClass34_0<TValue> CS$<>8__locals1; //Field offset: 0x0
@@ -46,7 +46,7 @@ internal static class ArrayHelpers
 
 	public static int AppendWithCapacity(ref TValue[] array, ref int count, TValue value, int capacityIncrement = 10) { }
 
-	public static int AppendWithCapacity(ref NativeArray<TValue>& array, ref int count, TValue value, int capacityIncrement = 10, Allocator allocator = 4) { }
+	public static int AppendWithCapacity(ref NativeArray<TValue> array, ref int count, TValue value, int capacityIncrement = 10, Allocator allocator = 4) { }
 
 	[Extension]
 	public static void Clear(TValue[] array, ref int count) { }
@@ -91,11 +91,11 @@ internal static class ArrayHelpers
 
 	public static int GrowBy(ref TValue[] array, int count) { }
 
-	public static int GrowBy(ref NativeArray<TValue>& array, int count, Allocator allocator = 4) { }
+	public static int GrowBy(ref NativeArray<TValue> array, int count, Allocator allocator = 4) { }
 
 	public static int GrowWithCapacity(ref TValue[] array, ref int count, int growBy, int capacityIncrement = 10) { }
 
-	public static int GrowWithCapacity(ref NativeArray<TValue>& array, ref int count, int growBy, int capacityIncrement = 10, Allocator allocator = 4) { }
+	public static int GrowWithCapacity(ref NativeArray<TValue> array, ref int count, int growBy, int capacityIncrement = 10, Allocator allocator = 4) { }
 
 	[Extension]
 	public static bool HaveDuplicateReferences(TFirst[] first, int index, int count) { }
@@ -136,7 +136,7 @@ internal static class ArrayHelpers
 
 	public static void PutAtIfNotSet(ref TValue[] array, int index, Func<TValue> valueFn) { }
 
-	public static void Resize(ref NativeArray<TValue>& array, int newSize, Allocator allocator) { }
+	public static void Resize(ref NativeArray<TValue> array, int newSize, Allocator allocator) { }
 
 	public static TNew[] Select(TOld[] array, Func<TOld, TNew> converter) { }
 

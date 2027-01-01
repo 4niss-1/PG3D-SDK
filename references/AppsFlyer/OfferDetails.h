@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "AppsFlyer/OfferDetails.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "OfferDetails"sv, "public class OfferDetails"sv, "[Nullable(0)] [NullableContext(2)]"sv, 5, -1},
-    {"OfferDetails"sv, "field"sv, "offerTags"sv, "public List<String> offerTags; //Field offset: 0x10"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]"sv, 8, 16},
+    {"OfferDetails"sv, "field"sv, "offerTags"sv, "public List<string> offerTags; //Field offset: 0x10"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]"sv, 8, 16},
     {"OfferDetails"sv, "field"sv, "basePlanId"sv, "public string basePlanId; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"OfferDetails"sv, "field"sv, "offerId"sv, "public string offerId; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"OfferDetails"sv, "method"sv, "OfferDetails"sv, "public OfferDetails() { }"sv, ""sv, 12, -1},

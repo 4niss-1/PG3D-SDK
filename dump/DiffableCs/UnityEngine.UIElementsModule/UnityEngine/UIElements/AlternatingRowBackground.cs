@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum AlternatingRowBackground : int
+public enum AlternatingRowBackground
 {
 	None = 0,
 	ContentOnly = 1,

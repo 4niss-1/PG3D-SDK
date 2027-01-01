@@ -18,18 +18,18 @@ public sealed class IsEqual : Jsonable
 
 	public IsEqual() { }
 
-	public static IsEqual CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static IsEqual CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static IsEqual CreateFromJson(string jsonMessage) { }
 
 	[CompilerGenerated]
 	public bool get_BooleanValue() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<IsEqual> ListFromJson(List<Object> array) { }
+	public static List<IsEqual> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, IsEqual> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, IsEqual> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_BooleanValue(bool value) { }

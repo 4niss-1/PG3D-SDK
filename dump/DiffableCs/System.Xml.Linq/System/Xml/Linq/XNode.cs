@@ -6,7 +6,7 @@ public abstract class XNode : XObject
 
 	internal XNode() { }
 
-	internal override void AppendText(StringBuilder sb) { }
+	internal virtual void AppendText(StringBuilder sb) { }
 
 	internal abstract XNode CloneNode() { }
 
@@ -18,7 +18,7 @@ public abstract class XNode : XObject
 
 	public void Remove() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public abstract void WriteTo(XmlWriter writer) { }
 

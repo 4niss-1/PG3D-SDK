@@ -6,7 +6,7 @@ public struct RemoteStorageFileShareResult_t
 	public const int k_iCallback; //Field offset: 0x0
 	public EResult m_eResult; //Field offset: 0x0
 	public UGCHandle_t m_hFile; //Field offset: 0x8
-	private Byte[] m_rgchFilename_; //Field offset: 0x10
+	private byte[] m_rgchFilename_; //Field offset: 0x10
 
 	public string m_rgchFilename
 	{

@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Internal/AutoCompletePathVisitor.cs"sv;
 inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.UIElements.Internal"sv, "class"sv, "AutoCompletePathVisitor"sv, "internal class AutoCompletePathVisitor : ITypeVisitor, IPropertyVisitor, IPropertyBagVisitor, IListPropertyVisitor"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "struct"sv, "InspectedTypeScope"sv, "private struct InspectedTypeScope : IDisposable"sv, ""sv, 5, -1},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.InspectedTypeScope"sv, "field"sv, "m_VisitContext"sv, "private VisitContext m_VisitContext; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.InspectedTypeScope"sv, "method"sv, "InspectedTypeScope`1"sv, "public InspectedTypeScope`1(VisitContext context) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.InspectedTypeScope"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "struct"sv, "InspectedTypeScope`1"sv, "private struct InspectedTypeScope`1 : IDisposable"sv, ""sv, 5, -1},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.InspectedTypeScope`1"sv, "field"sv, "m_VisitContext"sv, "private VisitContext m_VisitContext; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.InspectedTypeScope`1"sv, "method"sv, "InspectedTypeScope`1"sv, "public InspectedTypeScope`1(VisitContext context) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.InspectedTypeScope`1"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 11, -1},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "class"sv, "VisitContext"sv, "private class VisitContext"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.VisitContext"sv, "field"sv, "<propertyPathInfos>k__BackingField"sv, "private List<PropertyPathInfo> <propertyPathInfos>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 19, 16},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.VisitContext"sv, "field"sv, "<types>k__BackingField"sv, "private readonly HashSet<Type> <types>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 22, 24},
@@ -41,7 +41,7 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.VisitedPropertyScope"sv, "field"sv, "m_VisitContext"sv, "private VisitContext m_VisitContext; //Field offset: 0x0"sv, ""sv, 87, 0},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.VisitedPropertyScope"sv, "method"sv, "VisitedPropertyScope"sv, "public VisitedPropertyScope(VisitContext context, IProperty property) { }"sv, ""sv, 89, -1},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.VisitedPropertyScope"sv, "method"sv, "VisitedPropertyScope"sv, "public VisitedPropertyScope(VisitContext context, int index, Type type) { }"sv, ""sv, 91, -1},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.VisitedPropertyScope"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 93, -1},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor.VisitedPropertyScope"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 93, -1},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "field"sv, "m_VisitContext"sv, "private VisitContext m_VisitContext; //Field offset: 0x10"sv, ""sv, 97, 16},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "field"sv, "<maxDepth>k__BackingField"sv, "private int <maxDepth>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 100, 24},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "property"sv, "maxDepth"sv, "public int maxDepth"sv, ""sv, 102, -1},
@@ -50,10 +50,10 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "get_maxDepth"sv, "public int get_maxDepth() { }"sv, "[CompilerGenerated]"sv, 111, -1},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "HasReachedEnd"sv, "private bool HasReachedEnd(Type containerType) { }"sv, ""sv, 113, -1},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 115, -1},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Unity.Properties.IListPropertyVisitor.Visit"sv, "private override void Unity.Properties.IListPropertyVisitor.Visit(Property<TContainer, TList> property, ref TContainer container, ref TList list) { }"sv, ""sv, 117, -1},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Unity.Properties.IPropertyBagVisitor.Visit"sv, "private override void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }"sv, ""sv, 119, -1},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Unity.Properties.IPropertyVisitor.Visit"sv, "private override void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }"sv, ""sv, 121, -1},
-    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Unity.Properties.ITypeVisitor.Visit"sv, "private override void Unity.Properties.ITypeVisitor.Visit() { }"sv, ""sv, 123, -1},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Unity.Properties.IListPropertyVisitor.Visit"sv, "private void Unity.Properties.IListPropertyVisitor.Visit(Property<TContainer, TList> property, ref TContainer container, ref TList list) { }"sv, ""sv, 117, -1},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Unity.Properties.IPropertyBagVisitor.Visit"sv, "private void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }"sv, ""sv, 119, -1},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Unity.Properties.IPropertyVisitor.Visit"sv, "private void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }"sv, ""sv, 121, -1},
+    {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "Unity.Properties.ITypeVisitor.Visit"sv, "private void Unity.Properties.ITypeVisitor.Visit() { }"sv, ""sv, 123, -1},
     {"UnityEngine.UIElements.Internal.AutoCompletePathVisitor"sv, "method"sv, "VisitPropertyType"sv, "private void VisitPropertyType(Type type) { }"sv, ""sv, 125, -1},
 }};
 }

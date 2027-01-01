@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Unity.Properties.ConverterKey"sv, "field"sv, "SourceType"sv, "public readonly Type SourceType; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Unity.Properties.ConverterKey"sv, "field"sv, "DestinationType"sv, "public readonly Type DestinationType; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Unity.Properties.ConverterKey"sv, "method"sv, "ConverterKey"sv, "public ConverterKey(Type source, Type destination) { }"sv, ""sv, 10, -1},
-    {"Unity.Properties.ConverterKey"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"Unity.Properties.ConverterKey"sv, "method"sv, "Equals"sv, "public override bool Equals(ConverterKey other) { }"sv, "[CompilerGenerated]"sv, 16, -1},
-    {"Unity.Properties.ConverterKey"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Unity.Properties.ConverterKey"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Unity.Properties.ConverterKey"sv, "method"sv, "Equals"sv, "public bool Equals(ConverterKey other) { }"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"Unity.Properties.ConverterKey"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Unity.Properties.ConverterKey"sv, "method"sv, "PrintMembers"sv, "private bool PrintMembers(StringBuilder builder) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Unity.Properties.ConverterKey"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"Unity.Properties.ConverterKey"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

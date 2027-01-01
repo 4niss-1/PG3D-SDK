@@ -3,34 +3,34 @@ namespace PGCompany;
 internal class StorePromotionConfig
 {
 	[CompilerGenerated]
-	private 东丞一业丞与丌丘丞 <Type>k__BackingField; //Field offset: 0x10
+	private 丄东东丂丐世丂且丟 <Type>k__BackingField; //Field offset: 0x10
 	[JsonIgnore]
 	private StorePromotionSettings _settings; //Field offset: 0x18
 	[JsonIgnore]
-	private Func<丕丈不万丄三且丆丝, StorePromotionSettings> _conditionalSettings; //Field offset: 0x20
+	private Func<丌丗七丂丁丄丄业丛, StorePromotionSettings> _conditionalSettings; //Field offset: 0x20
 	[JsonIgnore]
-	private 丕丈不万丄三且丆丝 _currentPlace; //Field offset: 0x28
+	private 丌丗七丂丁丄丄业丛 _currentPlace; //Field offset: 0x28
 	[JsonProperty("i", NullValueHandling = NullValueHandling::Ignore (1))]
-	private 七丙丂丂不不丆丄丘 _identificatorContainer; //Field offset: 0x30
+	private 丂丑丈丘七七业丏专 _identificatorContainer; //Field offset: 0x30
 
 	[JsonIgnore]
-	internal 丕上丂丑丗丈且丝丘 Identificator
+	internal 丄且丆专丆丏与丂丆 Identificator
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	[JsonProperty("s", NullValueHandling = NullValueHandling::Ignore (1))]
 	internal StorePromotionSettings Settings
 	{
-		internal get { } //Length: 37
-		internal set { } //Length: 13
+		 get { } //Length: 37
+		 set { } //Length: 13
 	}
 
 	[JsonProperty("t")]
-	internal 东丞一业丞与丌丘丞 Type
+	internal 丄东东丂丐世丂且丟 Type
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -38,22 +38,22 @@ internal class StorePromotionConfig
 	[Obsolete("this constructor only for serializator !!!", True)]
 	internal StorePromotionConfig() { }
 
-	internal StorePromotionConfig(东丞一业丞与丌丘丞 丟丆丆丐丝丙万丑且, StorePromotionSettings 三东丄三一且丈专丄, 丕上丂丑丗丈且丝丘 业丌丝丈丛业与丒业, Func<丕丈不万丄三且丆丝, StorePromotionSettings> 丛且丈丂丅一万丛丒 = null) { }
+	internal StorePromotionConfig(丄东东丂丐世丂且丟 丝下专丂下与丛东丏, StorePromotionSettings 丙丈三丘丄与丙丁东, 丄且丆专丆丏与丂丆 万丙丌世东丑与丛下, Func<丌丗七丂丁丄丄业丛, StorePromotionSettings> 丝三丝业丕一七丟丞 = null) { }
 
-	internal 丕上丂丑丗丈且丝丘 get_Identificator() { }
+	internal 丄且丆专丆丏与丂丆 get_Identificator() { }
 
 	internal StorePromotionSettings get_Settings() { }
 
 	[CompilerGenerated]
-	internal 东丞一业丞与丌丘丞 get_Type() { }
+	internal 丄东东丂丐世丂且丟 get_Type() { }
 
 	internal void set_Settings(StorePromotionSettings value) { }
 
 	[CompilerGenerated]
-	private void set_Type(东丞一业丞与丌丘丞 value) { }
+	private void set_Type(丄东东丂丐世丂且丟 value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal void 丝丟专丕专丐东丙丅(丕丈不万丄三且丆丝 丅东下七世丛丞万七) { }
+	internal void 丅丒丈丄东东丘世业(丌丗七丂丁丄丄业丛 万七丆丛丅世且万不) { }
 
 }

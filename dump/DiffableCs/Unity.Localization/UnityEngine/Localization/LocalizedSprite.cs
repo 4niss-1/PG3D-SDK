@@ -1,15 +1,15 @@
 namespace UnityEngine.Localization;
 
 [UxmlObject]
-public class LocalizedSprite : LocalizedAsset<Sprite>
+public class LocalizedSprite
 {
 	[CompilerGenerated]
-	internal class UxmlSerializedData : UxmlSerializedData<Sprite>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

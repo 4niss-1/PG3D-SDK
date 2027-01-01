@@ -6,7 +6,7 @@ internal class ILReader
 {
 	private static OpCode[] singleByteOpCode; //Field offset: 0x0
 	private static OpCode[] doubleByteOpCode; //Field offset: 0x8
-	private readonly Byte[] _cil; //Field offset: 0x10
+	private readonly byte[] _cil; //Field offset: 0x10
 	private int ptr; //Field offset: 0x18
 	[CompilerGenerated]
 	private OpCode <OpCode>k__BackingField; //Field offset: 0x1C
@@ -16,7 +16,7 @@ internal class ILReader
 	[Nullable(2)]
 	private MemberInfo <Operand>k__BackingField; //Field offset: 0x28
 
-	public private int MetadataToken
+	public int MetadataToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -24,7 +24,7 @@ internal class ILReader
 		private set { } //Length: 4
 	}
 
-	public private OpCode OpCode
+	public OpCode OpCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,7 +33,7 @@ internal class ILReader
 	}
 
 	[Nullable(2)]
-	public private MemberInfo Operand
+	public MemberInfo Operand
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -45,7 +45,7 @@ internal class ILReader
 
 	private static ILReader() { }
 
-	public ILReader(Byte[] cil) { }
+	public ILReader(byte[] cil) { }
 
 	[CompilerGenerated]
 	public int get_MetadataToken() { }

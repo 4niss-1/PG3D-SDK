@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_b105100071f51a7660f1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ScriptableObject.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "class"sv, "ScriptableObject"sv, "public class ScriptableObject : object"sv, "[ExtensionOfNativeClass] [NativeClass(null)] [NativeHeader(\"Runtime/Mono/MonoBehaviour.h\")] [RequiredByNativeCode]"sv, 7, -1},
+    {"UnityEngine"sv, "class"sv, "ScriptableObject"sv, "public class ScriptableObject : Object"sv, "[ExtensionOfNativeClass] [NativeClass(null)] [NativeHeader(\"Runtime/Mono/MonoBehaviour.h\")] [RequiredByNativeCode]"sv, 7, -1},
     {"UnityEngine.ScriptableObject"sv, "method"sv, "ScriptableObject"sv, "public ScriptableObject() { }"sv, ""sv, 10, -1},
     {"UnityEngine.ScriptableObject"sv, "method"sv, "CreateInstance"sv, "public static ScriptableObject CreateInstance(Type type) { }"sv, ""sv, 12, -1},
     {"UnityEngine.ScriptableObject"sv, "method"sv, "CreateInstance"sv, "public static T CreateInstance() { }"sv, ""sv, 14, -1},
     {"UnityEngine.ScriptableObject"sv, "method"sv, "CreateScriptableObject"sv, "private static void CreateScriptableObject(ScriptableObject self) { }"sv, "[NativeMethod(IsThreadSafe = True, ThrowsException = True)]"sv, 17, -1},
     {"UnityEngine.ScriptableObject"sv, "method"sv, "CreateScriptableObjectInstanceFromType"sv, "internal static ScriptableObject CreateScriptableObjectInstanceFromType(Type type, bool applyDefaultsAndReset) { }"sv, "[NativeMethod(Name = \"Scripting::CreateScriptableObjectWithType\", IsFreeFunction = True, ThrowsException = True)]"sv, 20, -1},
-    {"UnityEngine.ScriptableObject"sv, "method"sv, "CreateScriptableObjectInstanceFromType_Injected"sv, "private static IntPtr CreateScriptableObjectInstanceFromType_Injected(Type type, bool applyDefaultsAndReset) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.ScriptableObject"sv, "method"sv, "CreateScriptableObjectInstanceFromType_Injected"sv, "private static nint CreateScriptableObjectInstanceFromType_Injected(Type type, bool applyDefaultsAndReset) { }"sv, ""sv, 22, -1},
 }};
 }

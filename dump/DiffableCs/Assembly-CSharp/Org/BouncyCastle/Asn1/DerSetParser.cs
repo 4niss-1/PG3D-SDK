@@ -6,8 +6,8 @@ public class DerSetParser : Asn1SetParser, IAsn1Convertible
 
 	internal DerSetParser(Asn1StreamParser parser) { }
 
-	public override IAsn1Convertible ReadObject() { }
+	public IAsn1Convertible ReadObject() { }
 
-	public override Asn1Object ToAsn1Object() { }
+	public Asn1Object ToAsn1Object() { }
 
 }

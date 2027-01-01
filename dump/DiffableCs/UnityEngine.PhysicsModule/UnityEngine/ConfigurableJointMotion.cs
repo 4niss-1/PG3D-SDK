@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ConfigurableJointMotion : int
+public enum ConfigurableJointMotion
 {
 	Locked = 0,
 	Limited = 1,

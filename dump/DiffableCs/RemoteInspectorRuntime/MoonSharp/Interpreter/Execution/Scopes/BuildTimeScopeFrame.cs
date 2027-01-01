@@ -8,7 +8,7 @@ internal class BuildTimeScopeFrame
 	[CompilerGenerated]
 	private bool <HasVarArgs>k__BackingField; //Field offset: 0x28
 
-	public private bool HasVarArgs
+	public bool HasVarArgs
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

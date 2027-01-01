@@ -15,18 +15,18 @@ public struct Point : IEquatable<Point>
 		 get { } //Length: 4
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Point other) { }
+	public bool Equals(Point other) { }
 
 	public int get_X() { }
 
 	public int get_Y() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(Point left, Point right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

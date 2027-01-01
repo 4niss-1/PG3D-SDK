@@ -55,9 +55,9 @@ public sealed class RSAEncryptionPadding : IEquatable<RSAEncryptionPadding>
 
 	public static RSAEncryptionPadding CreateOaep(HashAlgorithmName hashAlgorithm) { }
 
-	public override bool Equals(RSAEncryptionPadding other) { }
+	public bool Equals(RSAEncryptionPadding other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public RSAEncryptionPaddingMode get_Mode() { }
 
@@ -73,12 +73,12 @@ public sealed class RSAEncryptionPadding : IEquatable<RSAEncryptionPadding>
 
 	public static RSAEncryptionPadding get_Pkcs1() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(RSAEncryptionPadding left, RSAEncryptionPadding right) { }
 
 	public static bool op_Inequality(RSAEncryptionPadding left, RSAEncryptionPadding right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2e154173026acf81107b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Axis.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "Axis"sv, "internal enum Axis : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "Axis"sv, "internal enum Axis"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Axis"sv, "enum_value"sv, "X"sv, "X = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Axis"sv, "enum_value"sv, "Y"sv, "Y = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.Axis"sv, "enum_value"sv, "Z"sv, "Z = 2,"sv, ""sv, 7, -1},

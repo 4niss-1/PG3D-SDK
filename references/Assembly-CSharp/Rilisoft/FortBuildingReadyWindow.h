@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FortBuildingReadyWindow.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"Rilisoft"sv, "class"sv, "FortBuildingReadyWindow"sv, "internal class FortBuildingReadyWindow : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.FortBuildingReadyWindow"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.FortBuildingReadyWindow"sv, "field"sv, "丟不丛丌丆丐业一丌"sv, "private 上丙丄丙丌丂世丌三 丟不丛丌丆丐业一丌; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"Rilisoft.FortBuildingReadyWindow"sv, "field"sv, "丈丄丒丞丞丙丆不丒"sv, "private Action<上丙丄丙丌丂世丌三> 丈丄丒丞丞丙丆不丒; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 8, 48},
+    {"Rilisoft.FortBuildingReadyWindow"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.FortBuildingReadyWindow"sv, "field"sv, "丒丕丐丑且丅三丝丙"sv, "private 世丗七丟丂丒丞丒下 丒丕丐丑且丅三丝丙; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.FortBuildingReadyWindow"sv, "field"sv, "世丙丗丝丅丛丙一丆"sv, "private Action<世丗七丟丂丒丞丒下> 世丙丗丝丅丛丙一丆; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 8, 48},
     {"Rilisoft.FortBuildingReadyWindow"sv, "field"sv, "_itemName"sv, "private TextGroup _itemName; //Field offset: 0x38"sv, "[SerializeField]"sv, 10, 56},
     {"Rilisoft.FortBuildingReadyWindow"sv, "field"sv, "_expCount"sv, "private TextGroup _expCount; //Field offset: 0x40"sv, "[SerializeField]"sv, 12, 64},
-    {"Rilisoft.FortBuildingReadyWindow"sv, "event"sv, "丈丄丒丞丞丙丆不丒"sv, "public event Action<上丙丄丙丌丂世丌三> 丈丄丒丞丞丙丆不丒"sv, ""sv, 14, -1},
-    {"Rilisoft.FortBuildingReadyWindow.丈丄丒丞丞丙丆不丒"sv, "accessor"sv, "add"sv, "add { } //Length: 172"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"Rilisoft.FortBuildingReadyWindow.丈丄丒丞丞丙丆不丒"sv, "accessor"sv, "remove"sv, "remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Rilisoft.FortBuildingReadyWindow"sv, "event"sv, "世丙丗丝丅丛丙一丆"sv, "public event Action<世丗七丟丂丒丞丒下> 世丙丗丝丅丛丙一丆"sv, ""sv, 14, -1},
+    {"Rilisoft.FortBuildingReadyWindow.世丙丗丝丅丛丙一丆"sv, "accessor"sv, "add"sv, "add { } //Length: 172"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"Rilisoft.FortBuildingReadyWindow.世丙丗丝丅丛丙一丆"sv, "accessor"sv, "remove"sv, "remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "FortBuildingReadyWindow"sv, "public FortBuildingReadyWindow() { }"sv, ""sv, 22, -1},
-    {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "add_OnWindowClose"sv, "public void add_OnWindowClose(Action<上丙丄丙丌丂世丌三> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "add_OnWindowClose"sv, "public void add_OnWindowClose(Action<世丗七丟丂丒丞丒下> 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 25, -1},
     {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 27, -1},
-    {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "remove_OnWindowClose"sv, "public void remove_OnWindowClose(Action<上丙丄丙丌丂世丌三> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 30, -1},
-    {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "Show"sv, "public void Show(上丙丄丙丌丂世丌三 丝七丒丌丟丞七丕专) { }"sv, ""sv, 32, -1},
+    {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "remove_OnWindowClose"sv, "public void remove_OnWindowClose(Action<世丗七丟丂丒丞丒下> 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 30, -1},
+    {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "Show"sv, "public void Show(世丗七丟丂丒丞丒下 丕丄下丐丆丞七七东) { }"sv, ""sv, 32, -1},
     {"Rilisoft.FortBuildingReadyWindow"sv, "method"sv, "U_ClickOnGetReward"sv, "public void U_ClickOnGetReward() { }"sv, ""sv, 34, -1},
 }};
 }

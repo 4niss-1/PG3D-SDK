@@ -3,7 +3,7 @@ namespace MoonSharp.Interpreter.Interop.LuaStateInterop;
 [DefaultMember("Item")]
 internal class CharPtr
 {
-	public Char[] chars; //Field offset: 0x10
+	public char[] chars; //Field offset: 0x10
 	public int index; //Field offset: 0x18
 
 	public char Item
@@ -24,9 +24,9 @@ internal class CharPtr
 		 set { } //Length: 49
 	}
 
-	public CharPtr(IntPtr ptr) { }
+	public CharPtr(nint ptr) { }
 
-	public CharPtr(Byte[] bytes) { }
+	public CharPtr(byte[] bytes) { }
 
 	public CharPtr() { }
 
@@ -36,15 +36,15 @@ internal class CharPtr
 
 	public CharPtr(CharPtr ptr, int index) { }
 
-	public CharPtr(Char[] chars) { }
+	public CharPtr(char[] chars) { }
 
-	public CharPtr(Char[] chars, int index) { }
+	public CharPtr(char[] chars, int index) { }
 
 	public CharPtr add(int ofs) { }
 
 	public void dec() { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
 	public char get_Item(int offset) { }
 
@@ -52,7 +52,7 @@ internal class CharPtr
 
 	public char get_Item(long offset) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void inc() { }
 
@@ -74,11 +74,11 @@ internal class CharPtr
 
 	public static bool op_GreaterThanOrEqual(CharPtr ptr1, CharPtr ptr2) { }
 
-	public static CharPtr op_Implicit(Char[] chars) { }
+	public static CharPtr op_Implicit(char[] chars) { }
 
 	public static CharPtr op_Implicit(string str) { }
 
-	public static CharPtr op_Implicit(Byte[] bytes) { }
+	public static CharPtr op_Implicit(byte[] bytes) { }
 
 	public static bool op_Inequality(CharPtr ptr1, CharPtr ptr2) { }
 
@@ -106,7 +106,7 @@ internal class CharPtr
 
 	public CharPtr sub(int ofs) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(int length) { }
 

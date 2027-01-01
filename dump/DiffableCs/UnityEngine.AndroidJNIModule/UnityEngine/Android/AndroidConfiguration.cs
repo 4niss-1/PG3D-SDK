@@ -69,7 +69,7 @@ public sealed class AndroidConfiguration
 	private int colorMode
 	{
 		[CompilerGenerated]
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public AndroidColorModeHdr colorModeHdr
@@ -156,13 +156,13 @@ public sealed class AndroidConfiguration
 	private string primaryLocaleCountry
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private string primaryLocaleLanguage
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public int screenHeightDp
@@ -174,7 +174,7 @@ public sealed class AndroidConfiguration
 	private int screenLayout
 	{
 		[CompilerGenerated]
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public AndroidScreenLayoutDirection screenLayoutDirection
@@ -218,7 +218,7 @@ public sealed class AndroidConfiguration
 	private int uiMode
 	{
 		[CompilerGenerated]
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public AndroidUIModeNight uiModeNight
@@ -310,6 +310,6 @@ public sealed class AndroidConfiguration
 	public AndroidUIModeType get_uiModeType() { }
 
 	[Preserve]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

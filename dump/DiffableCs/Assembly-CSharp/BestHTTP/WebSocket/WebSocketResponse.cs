@@ -5,10 +5,10 @@ public sealed class WebSocketResponse : HTTPResponse, IHeartbeat, IProtocol
 	public static int RTTBufferCapacity; //Field offset: 0x0
 	[CompilerGenerated]
 	private WebSocket <WebSocket>k__BackingField; //Field offset: 0xD8
-	public Action<WebSocketResponse, String> OnText; //Field offset: 0xE0
-	public Action<WebSocketResponse, Byte[]> OnBinary; //Field offset: 0xE8
+	public Action<WebSocketResponse, string> OnText; //Field offset: 0xE0
+	public Action<WebSocketResponse, byte[]> OnBinary; //Field offset: 0xE8
 	public Action<WebSocketResponse, WebSocketFrameReader> OnIncompleteFrame; //Field offset: 0xF0
-	public Action<WebSocketResponse, UInt16, String> OnClosed; //Field offset: 0xF8
+	public Action<WebSocketResponse, ushort, string> OnClosed; //Field offset: 0xF8
 	[CompilerGenerated]
 	private TimeSpan <PingFrequnecy>k__BackingField; //Field offset: 0x100
 	[CompilerGenerated]
@@ -29,19 +29,19 @@ public sealed class WebSocketResponse : HTTPResponse, IHeartbeat, IProtocol
 	private bool closed; //Field offset: 0x15A
 	private DateTime lastPing; //Field offset: 0x160
 	private DateTime lastMessage; //Field offset: 0x168
-	private CircularBuffer<Int32> rtts; //Field offset: 0x170
+	private CircularBuffer<int> rtts; //Field offset: 0x170
 
 	public int BufferedAmount
 	{
 		 get { } //Length: 7
 	}
 
-	public override bool IsClosed
+	public bool IsClosed
 	{
 		 get { } //Length: 27
 	}
 
-	public private int Latency
+	public int Latency
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -49,7 +49,7 @@ public sealed class WebSocketResponse : HTTPResponse, IHeartbeat, IProtocol
 		private set { } //Length: 7
 	}
 
-	public private ushort MaxFragmentSize
+	public ushort MaxFragmentSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -57,7 +57,7 @@ public sealed class WebSocketResponse : HTTPResponse, IHeartbeat, IProtocol
 		private set { } //Length: 8
 	}
 
-	public private TimeSpan PingFrequnecy
+	public TimeSpan PingFrequnecy
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -65,7 +65,7 @@ public sealed class WebSocketResponse : HTTPResponse, IHeartbeat, IProtocol
 		private set { } //Length: 8
 	}
 
-	public internal WebSocket WebSocket
+	public WebSocket WebSocket
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -77,9 +77,9 @@ public sealed class WebSocketResponse : HTTPResponse, IHeartbeat, IProtocol
 
 	internal WebSocketResponse(HTTPRequest request, Stream stream, bool isStreamed, bool isFromCache) { }
 
-	private override void BestHTTP.Extensions.IHeartbeat.OnHeartbeatUpdate(TimeSpan dif) { }
+	private void BestHTTP.Extensions.IHeartbeat.OnHeartbeatUpdate(TimeSpan dif) { }
 
-	private override void BestHTTP.IProtocol.HandleEvents() { }
+	private void BestHTTP.IProtocol.HandleEvents() { }
 
 	private int CalculateLatency() { }
 
@@ -93,7 +93,7 @@ public sealed class WebSocketResponse : HTTPResponse, IHeartbeat, IProtocol
 
 	public int get_BufferedAmount() { }
 
-	public override bool get_IsClosed() { }
+	public bool get_IsClosed() { }
 
 	[CompilerGenerated]
 	public int get_Latency() { }
@@ -117,9 +117,9 @@ public sealed class WebSocketResponse : HTTPResponse, IHeartbeat, IProtocol
 
 	public void Send(WebSocketFrame frame) { }
 
-	public void Send(Byte[] data) { }
+	public void Send(byte[] data) { }
 
-	public void Send(Byte[] data, ulong offset, ulong count) { }
+	public void Send(byte[] data, ulong offset, ulong count) { }
 
 	public void SendNow(WebSocketFrame frame) { }
 

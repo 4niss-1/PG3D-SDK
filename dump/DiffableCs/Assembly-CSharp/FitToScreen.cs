@@ -3,7 +3,7 @@
 public class FitToScreen : MonoBehaviour
 {
 	public ParticleSystem ps; //Field offset: 0x20
-	private Camera 丏丙世丂丂丑丄丁专; //Field offset: 0x28
+	private Camera 东丟丘下丞丛业丂丟; //Field offset: 0x28
 
 	public FitToScreen() { }
 

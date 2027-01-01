@@ -2,7 +2,7 @@
 
 public class ButtonPressEffectAnimationPlayer
 {
-	internal class ButtonPressEffectAnimation
+	public class ButtonPressEffectAnimation
 	{
 		[SerializeField]
 		private Animation animation; //Field offset: 0x10
@@ -13,9 +13,9 @@ public class ButtonPressEffectAnimationPlayer
 
 		public ButtonPressEffectAnimation() { }
 
-		public void 七丑业万丁丁丁丏丞() { }
+		public void 不东丟三丞丅丅丒万() { }
 
-		public void 丈丐丌丂丗丁不万一() { }
+		public void 世丒七丕业丝丟世丏() { }
 
 	}
 
@@ -24,6 +24,6 @@ public class ButtonPressEffectAnimationPlayer
 
 	public ButtonPressEffectAnimationPlayer() { }
 
-	internal void 万下丈丈丈丕丒七与(bool 东丕与丒丅不丟丈上) { }
+	internal void 专上丌丕与七东丞七(bool 丅丒上丆丈丂业不丘) { }
 
 }

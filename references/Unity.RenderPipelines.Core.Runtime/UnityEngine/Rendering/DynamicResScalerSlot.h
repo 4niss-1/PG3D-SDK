@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ff54a0d63754317b520c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/DynamicResScalerSlot.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "DynamicResScalerSlot"sv, "public enum DynamicResScalerSlot : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "DynamicResScalerSlot"sv, "public enum DynamicResScalerSlot"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.DynamicResScalerSlot"sv, "enum_value"sv, "User"sv, "User = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.DynamicResScalerSlot"sv, "enum_value"sv, "System"sv, "System = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.DynamicResScalerSlot"sv, "enum_value"sv, "Count"sv, "Count = 2,"sv, ""sv, 7, -1},

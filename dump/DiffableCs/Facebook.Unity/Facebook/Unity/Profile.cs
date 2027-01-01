@@ -19,7 +19,7 @@ public class Profile
 	[CompilerGenerated]
 	private string <LinkURL>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private String[] <FriendIDs>k__BackingField; //Field offset: 0x50
+	private string[] <FriendIDs>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private Nullable<DateTime> <Birthday>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
@@ -31,7 +31,7 @@ public class Profile
 	[CompilerGenerated]
 	private string <Gender>k__BackingField; //Field offset: 0x80
 
-	public private UserAgeRange AgeRange
+	public UserAgeRange AgeRange
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,7 +39,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private Nullable<DateTime> Birthday
+	public Nullable<DateTime> Birthday
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -47,7 +47,7 @@ public class Profile
 		private set { } //Length: 8
 	}
 
-	public private string Email
+	public string Email
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -55,7 +55,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private string FirstName
+	public string FirstName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -63,7 +63,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private String[] FriendIDs
+	public string[] FriendIDs
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -71,7 +71,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private string Gender
+	public string Gender
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -79,7 +79,7 @@ public class Profile
 		private set { } //Length: 16
 	}
 
-	public private FBLocation Hometown
+	public FBLocation Hometown
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -87,7 +87,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private string ImageURL
+	public string ImageURL
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -95,7 +95,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private string LastName
+	public string LastName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -103,7 +103,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private string LinkURL
+	public string LinkURL
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -111,7 +111,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private FBLocation Location
+	public FBLocation Location
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -119,7 +119,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private string MiddleName
+	public string MiddleName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -127,7 +127,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -135,7 +135,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	public private string UserID
+	public string UserID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -143,7 +143,7 @@ public class Profile
 		private set { } //Length: 13
 	}
 
-	internal Profile(string userID, string firstName, string middleName, string lastName, string name, string email, string imageURL, string linkURL, String[] friendIDs, string birthday, UserAgeRange ageRange, FBLocation hometown, FBLocation location, string gender) { }
+	internal Profile(string userID, string firstName, string middleName, string lastName, string name, string email, string imageURL, string linkURL, string[] friendIDs, string birthday, UserAgeRange ageRange, FBLocation hometown, FBLocation location, string gender) { }
 
 	[CompilerGenerated]
 	public UserAgeRange get_AgeRange() { }
@@ -158,7 +158,7 @@ public class Profile
 	public string get_FirstName() { }
 
 	[CompilerGenerated]
-	public String[] get_FriendIDs() { }
+	public string[] get_FriendIDs() { }
 
 	[CompilerGenerated]
 	public string get_Gender() { }
@@ -200,7 +200,7 @@ public class Profile
 	private void set_FirstName(string value) { }
 
 	[CompilerGenerated]
-	private void set_FriendIDs(String[] value) { }
+	private void set_FriendIDs(string[] value) { }
 
 	[CompilerGenerated]
 	private void set_Gender(string value) { }
@@ -229,6 +229,6 @@ public class Profile
 	[CompilerGenerated]
 	private void set_UserID(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -6,7 +6,7 @@ internal sealed class LeafRangeNode : LeafNode
 	private decimal max; //Field offset: 0x28
 	private BitSet nextIteration; //Field offset: 0x38
 
-	public virtual bool IsRangeNode
+	public override bool IsRangeNode
 	{
 		 get { } //Length: 3
 	}
@@ -31,9 +31,9 @@ internal sealed class LeafRangeNode : LeafNode
 
 	public LeafRangeNode(int pos, decimal min, decimal max) { }
 
-	public virtual void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
+	public override void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
 
-	public virtual bool get_IsRangeNode() { }
+	public override bool get_IsRangeNode() { }
 
 	public decimal get_Max() { }
 

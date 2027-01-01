@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7837e29ea926ff30b543 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncParticleUpdateJobScheduledTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncParticleUpdateJobScheduledTrigger"sv, "public sealed class AsyncParticleUpdateJobScheduledTrigger : AsyncTriggerBase<ParticleSystemJobData>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncParticleUpdateJobScheduledTrigger"sv, "public sealed class AsyncParticleUpdateJobScheduledTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncParticleUpdateJobScheduledTrigger"sv, "method"sv, "AsyncParticleUpdateJobScheduledTrigger"sv, "public AsyncParticleUpdateJobScheduledTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncParticleUpdateJobScheduledTrigger"sv, "method"sv, "GetOnParticleUpdateJobScheduledAsyncHandler"sv, "public IAsyncOnParticleUpdateJobScheduledHandler GetOnParticleUpdateJobScheduledAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncParticleUpdateJobScheduledTrigger"sv, "method"sv, "GetOnParticleUpdateJobScheduledAsyncHandler"sv, "public IAsyncOnParticleUpdateJobScheduledHandler GetOnParticleUpdateJobScheduledAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

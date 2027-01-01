@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "CursorManager"sv, "internal class CursorManager : ICursorManager"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.CursorManager"sv, "field"sv, "<isCursorOverriden>k__BackingField"sv, "private bool <isCursorOverriden>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 16},
-    {"UnityEngine.UIElements.CursorManager"sv, "property"sv, "isCursorOverriden"sv, "public private bool isCursorOverriden"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.CursorManager"sv, "property"sv, "isCursorOverriden"sv, "public bool isCursorOverriden"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.CursorManager.isCursorOverriden"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"UnityEngine.UIElements.CursorManager.isCursorOverriden"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
     {"UnityEngine.UIElements.CursorManager"sv, "method"sv, "CursorManager"sv, "public CursorManager() { }"sv, ""sv, 17, -1},
     {"UnityEngine.UIElements.CursorManager"sv, "method"sv, "get_isCursorOverriden"sv, "public bool get_isCursorOverriden() { }"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"UnityEngine.UIElements.CursorManager"sv, "method"sv, "ResetCursor"sv, "public override void ResetCursor() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.UIElements.CursorManager"sv, "method"sv, "ResetCursor"sv, "public void ResetCursor() { }"sv, ""sv, 22, -1},
     {"UnityEngine.UIElements.CursorManager"sv, "method"sv, "set_isCursorOverriden"sv, "private void set_isCursorOverriden(bool value) { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"UnityEngine.UIElements.CursorManager"sv, "method"sv, "SetCursor"sv, "public override void SetCursor(Cursor cursor) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.UIElements.CursorManager"sv, "method"sv, "SetCursor"sv, "public void SetCursor(Cursor cursor) { }"sv, ""sv, 27, -1},
 }};
 }

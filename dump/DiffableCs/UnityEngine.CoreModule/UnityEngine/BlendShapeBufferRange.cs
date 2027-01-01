@@ -9,12 +9,12 @@ public struct BlendShapeBufferRange
 
 	internal uint endIndex
 	{
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal uint startIndex
 	{
-		internal set { } //Length: 3
+		 set { } //Length: 3
 	}
 
 	internal void set_endIndex(uint value) { }

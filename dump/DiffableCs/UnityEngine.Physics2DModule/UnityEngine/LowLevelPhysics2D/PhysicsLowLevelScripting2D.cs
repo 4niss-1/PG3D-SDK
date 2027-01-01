@@ -5,9 +5,9 @@ namespace UnityEngine.LowLevelPhysics2D;
 [StaticAccessor("PhysicsLowLevel2D", StaticAccessorType::DoubleColon (2))]
 internal static class PhysicsLowLevelScripting2D
 {
-	public struct PhysicsBuffer : IDisposable
+	internal struct PhysicsBuffer : IDisposable
 	{
-		private IntPtr m_Buffer; //Field offset: 0x0
+		private nint m_Buffer; //Field offset: 0x0
 		private int m_Size; //Field offset: 0x8
 		private Allocator m_Allocator; //Field offset: 0xC
 
@@ -17,7 +17,7 @@ internal static class PhysicsLowLevelScripting2D
 			 get { } //Length: 8
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		[IsReadOnly]
 		public bool get_IsEmpty() { }
@@ -32,7 +32,7 @@ internal static class PhysicsLowLevelScripting2D
 		public Span<T> ToSpan() { }
 
 		[IsReadOnly]
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
@@ -97,9 +97,9 @@ internal static class PhysicsLowLevelScripting2D
 
 	[NativeMethod(Name = "PhysicsWorldManager2D::PopulateWorldTransformWrite")]
 	[StaticAccessor("GetPhysicsLowLevel2D()->GetWorldManager2D()", StaticAccessorType::Arrow (1))]
-	internal static int PhysicsGlobal_PopulateWorldTransformWrite(PhysicsWorld world, IntPtr transformAccessArrayIntPtr, Span<TransformWriteTween> transformWriteTweensArray) { }
+	internal static int PhysicsGlobal_PopulateWorldTransformWrite(PhysicsWorld world, nint transformAccessArrayIntPtr, Span<TransformWriteTween> transformWriteTweensArray) { }
 
-	private static int PhysicsGlobal_PopulateWorldTransformWrite_Injected(in PhysicsWorld world, IntPtr transformAccessArrayIntPtr, ref ManagedSpanWrapper transformWriteTweensArray) { }
+	private static int PhysicsGlobal_PopulateWorldTransformWrite_Injected(in PhysicsWorld world, nint transformAccessArrayIntPtr, ref ManagedSpanWrapper transformWriteTweensArray) { }
 
 	[NativeMethod(Name = "PhysicsJoint::GetCallbackTarget", IsThreadSafe = True)]
 	internal static object PhysicsJoint_GetCallbackTarget(PhysicsJoint joint) { }
@@ -187,7 +187,7 @@ internal static class PhysicsLowLevelScripting2D
 	[NativeMethod(Name = "PhysicsWorld::GetRenderMaterial", IsThreadSafe = True)]
 	internal static Material PhysicsWorld_GetRenderMaterial(string editorResourceName, string playerResourceName) { }
 
-	private static IntPtr PhysicsWorld_GetRenderMaterial_Injected(ref ManagedSpanWrapper editorResourceName, ref ManagedSpanWrapper playerResourceName) { }
+	private static nint PhysicsWorld_GetRenderMaterial_Injected(ref ManagedSpanWrapper editorResourceName, ref ManagedSpanWrapper playerResourceName) { }
 
 	[NativeMethod(Name = "PhysicsWorld::GetTriggerCallbackTargets", IsThreadSafe = True)]
 	internal static TriggerCallbackTargets PhysicsWorld_GetTriggerCallbackTargets(PhysicsWorld world, Allocator allocator) { }

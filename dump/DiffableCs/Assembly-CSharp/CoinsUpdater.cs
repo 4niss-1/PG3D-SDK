@@ -3,93 +3,93 @@
 internal sealed class CoinsUpdater : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂东丕业丐丏且丝东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丞丌不丄丑三与三 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public CoinsUpdater <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 不丞丌不丄丑三与三(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐丂上上丑丁丈丄丆 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float tm; //Field offset: 0x20
 		private float <startTime>5__2; //Field offset: 0x24
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂东丕业丐丏且丝东(int <>1__state) { }
+		public 丐丂上上丑丁丈丄丆(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 世世丗丟丑丑专且丄 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public CoinsUpdater <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世世丗丟丑丑专且丄(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal static readonly string 七丏丞丁丒丈世不丕; //Field offset: 0x0
-	private UILabel 上丌世上丅丑丘且丏; //Field offset: 0x20
-	private string 丙丂丐丗且丐丘丐丟; //Field offset: 0x28
-	private bool 丅业丑丕丕丝丐丙丌; //Field offset: 0x30
+	internal static readonly string 丁丗丑下丘专丛丆上; //Field offset: 0x0
+	private UILabel 丟丝业丂丕丐丅丁且; //Field offset: 0x20
+	private string 下丙丁丏丐丁丕丐丂; //Field offset: 0x28
+	private bool 下丌丙丕丟丑丅与丞; //Field offset: 0x30
 
 	private static CoinsUpdater() { }
 
 	public CoinsUpdater() { }
 
-	[IteratorStateMachine(typeof(丂东丕业丐丏且丝东))]
-	public IEnumerator MyWaitForSeconds(float 丏下丑丒丂丑与丙丘) { }
+	[IteratorStateMachine(typeof(丐丂上上丑丁丈丄丆))]
+	public IEnumerator MyWaitForSeconds(float 丛丞不一一世丞丗丗) { }
 
 	private void OnDestroy() { }
 
@@ -99,11 +99,11 @@ internal sealed class CoinsUpdater : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丄且业丘丗丘七七上() { }
+	private void 丑且上丞丗万业上丟(string 丟七且丞丛东丗三丘, int 丘丙丝与专丆东丞丘) { }
 
-	[IteratorStateMachine(typeof(世世丗丟丑丑专且丄))]
-	private IEnumerator 丌丆丆下下丒丅专丒() { }
+	private void 丗三一丑丏丁丂专三() { }
 
-	private void 丐丅丒丅丗丌丕不下(string 丘万丗丙丆丟丒丂万, int 世丟下丝万丆丂且与) { }
+	[IteratorStateMachine(typeof(不丞丌不丄丑三与三))]
+	private IEnumerator 丙丈上业丌丄丆丕七() { }
 
 }

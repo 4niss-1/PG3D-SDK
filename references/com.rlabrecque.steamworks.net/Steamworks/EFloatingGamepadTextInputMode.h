@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5996304dc060cbdd6b8d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EFloatingGamepadTextInputMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "EFloatingGamepadTextInputMode"sv, "public enum EFloatingGamepadTextInputMode : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EFloatingGamepadTextInputMode"sv, "public enum EFloatingGamepadTextInputMode"sv, ""sv, 3, -1},
     {"Steamworks.EFloatingGamepadTextInputMode"sv, "enum_value"sv, "k_EFloatingGamepadTextInputModeModeSingleLine"sv, "k_EFloatingGamepadTextInputModeModeSingleLine = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EFloatingGamepadTextInputMode"sv, "enum_value"sv, "k_EFloatingGamepadTextInputModeModeMultipleLines"sv, "k_EFloatingGamepadTextInputModeModeMultipleLines = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EFloatingGamepadTextInputMode"sv, "enum_value"sv, "k_EFloatingGamepadTextInputModeModeEmail"sv, "k_EFloatingGamepadTextInputModeModeEmail = 2,"sv, ""sv, 7, -1},

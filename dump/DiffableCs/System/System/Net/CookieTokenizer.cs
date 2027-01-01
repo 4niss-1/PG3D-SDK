@@ -9,7 +9,7 @@ internal class CookieTokenizer
 
 		internal CookieToken Token
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal RecognizedAttribute(string name, CookieToken token) { }
@@ -35,37 +35,37 @@ internal class CookieTokenizer
 
 	internal bool EndOfCookie
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal bool Eof
 	{
-		internal get { } //Length: 10
+		 get { } //Length: 10
 	}
 
 	internal string Name
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal bool Quoted
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal CookieToken Token
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string Value
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	private static CookieTokenizer() { }

@@ -3,8 +3,8 @@ namespace Mono.Security.Authenticode;
 public class AuthenticodeDeformatter : AuthenticodeBase
 {
 	private string filename; //Field offset: 0x40
-	private Byte[] rawdata; //Field offset: 0x48
-	private Byte[] hash; //Field offset: 0x50
+	private byte[] rawdata; //Field offset: 0x48
+	private byte[] hash; //Field offset: 0x50
 	private X509CertificateCollection coll; //Field offset: 0x58
 	private ASN1 signedHash; //Field offset: 0x60
 	private DateTime timestamp; //Field offset: 0x68
@@ -12,11 +12,11 @@ public class AuthenticodeDeformatter : AuthenticodeBase
 	private int reason; //Field offset: 0x78
 	private bool trustedRoot; //Field offset: 0x7C
 	private bool trustedTimestampRoot; //Field offset: 0x7D
-	private Byte[] entry; //Field offset: 0x80
+	private byte[] entry; //Field offset: 0x80
 	private X509Chain signerChain; //Field offset: 0x88
 	private X509Chain timestampChain; //Field offset: 0x90
 
-	public Byte[] RawData
+	public byte[] RawData
 	{
 		 set { } //Length: 336
 	}
@@ -28,20 +28,20 @@ public class AuthenticodeDeformatter : AuthenticodeBase
 
 	public AuthenticodeDeformatter() { }
 
-	public AuthenticodeDeformatter(Byte[] rawData) { }
+	public AuthenticodeDeformatter(byte[] rawData) { }
 
 	private bool CheckSignature() { }
 
-	private bool CompareIssuerSerial(string issuer, Byte[] serial, X509Certificate x509) { }
+	private bool CompareIssuerSerial(string issuer, byte[] serial, X509Certificate x509) { }
 
 	public X509Certificate get_SigningCertificate() { }
 
 	private void Reset() { }
 
-	public void set_RawData(Byte[] value) { }
+	public void set_RawData(byte[] value) { }
 
-	private bool VerifyCounterSignature(SignerInfo cs, Byte[] signature) { }
+	private bool VerifyCounterSignature(SignerInfo cs, byte[] signature) { }
 
-	private bool VerifySignature(SignedData sd, Byte[] calculatedMessageDigest, HashAlgorithm ha) { }
+	private bool VerifySignature(SignedData sd, byte[] calculatedMessageDigest, HashAlgorithm ha) { }
 
 }

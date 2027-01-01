@@ -2,7 +2,7 @@
 
 public class ReporterGUI : MonoBehaviour
 {
-	private Reporter 丈丟世七丆丞专上丘; //Field offset: 0x20
+	private Reporter 丛丝业丝专丆一专且; //Field offset: 0x20
 
 	public ReporterGUI() { }
 

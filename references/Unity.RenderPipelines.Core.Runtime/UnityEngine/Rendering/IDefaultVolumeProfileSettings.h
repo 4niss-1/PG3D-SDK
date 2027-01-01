@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering"sv, "interface"sv, "IDefaultVolumeProfileSettings"sv, "public interface IDefaultVolumeProfileSettings : IRenderPipelineGraphicsSettings"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.IDefaultVolumeProfileSettings"sv, "property"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, "private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, ""sv, 6, -1},
-    {"UnityEngine.Rendering.IDefaultVolumeProfileSettings.UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, "accessor"sv, "get"sv, "private get { } //Length: 3"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.IDefaultVolumeProfileSettings.UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.IDefaultVolumeProfileSettings"sv, "property"sv, "volumeProfile"sv, "public VolumeProfile volumeProfile"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.IDefaultVolumeProfileSettings.volumeProfile"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.IDefaultVolumeProfileSettings.volumeProfile"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 14, -1},

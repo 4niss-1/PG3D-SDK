@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_281be6bc49190fb10bca {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "GoogleMobileAds.Common/GoogleMobileAds/Common/LoggableRemoteCaptureRequest`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"GoogleMobileAds.Common"sv, "struct"sv, "LoggableRemoteCaptureRequest"sv, "public struct LoggableRemoteCaptureRequest"sv, ""sv, 3, -1},
-    {"GoogleMobileAds.Common.LoggableRemoteCaptureRequest"sv, "field"sv, "payloads"sv, "public List<TPayload> payloads; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"GoogleMobileAds.Common.LoggableRemoteCaptureRequest"sv, "field"sv, "client_ping_metadata"sv, "public ClientPingMetadata client_ping_metadata; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"GoogleMobileAds.Common"sv, "struct"sv, "LoggableRemoteCaptureRequest`1"sv, "public struct LoggableRemoteCaptureRequest`1"sv, ""sv, 3, -1},
+    {"GoogleMobileAds.Common.LoggableRemoteCaptureRequest`1"sv, "field"sv, "payloads"sv, "public List<TPayload> payloads; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"GoogleMobileAds.Common.LoggableRemoteCaptureRequest`1"sv, "field"sv, "client_ping_metadata"sv, "public ClientPingMetadata client_ping_metadata; //Field offset: 0x0"sv, ""sv, 6, 0},
 }};
 }

@@ -3,67 +3,67 @@ namespace System.Text.Json;
 internal static class JsonConstants
 {
 
-	public static ReadOnlySpan<Byte> Delimiters
+	public static ReadOnlySpan<byte> Delimiters
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> EscapableChars
+	public static ReadOnlySpan<byte> EscapableChars
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> FalseValue
+	public static ReadOnlySpan<byte> FalseValue
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> NaNValue
+	public static ReadOnlySpan<byte> NaNValue
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> NegativeInfinityValue
+	public static ReadOnlySpan<byte> NegativeInfinityValue
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> NullValue
+	public static ReadOnlySpan<byte> NullValue
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> PositiveInfinityValue
+	public static ReadOnlySpan<byte> PositiveInfinityValue
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> TrueValue
+	public static ReadOnlySpan<byte> TrueValue
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> Utf8Bom
+	public static ReadOnlySpan<byte> Utf8Bom
 	{
 		 get { } //Length: 76
 	}
 
-	public static ReadOnlySpan<Byte> get_Delimiters() { }
+	public static ReadOnlySpan<byte> get_Delimiters() { }
 
-	public static ReadOnlySpan<Byte> get_EscapableChars() { }
+	public static ReadOnlySpan<byte> get_EscapableChars() { }
 
-	public static ReadOnlySpan<Byte> get_FalseValue() { }
+	public static ReadOnlySpan<byte> get_FalseValue() { }
 
-	public static ReadOnlySpan<Byte> get_NaNValue() { }
+	public static ReadOnlySpan<byte> get_NaNValue() { }
 
-	public static ReadOnlySpan<Byte> get_NegativeInfinityValue() { }
+	public static ReadOnlySpan<byte> get_NegativeInfinityValue() { }
 
-	public static ReadOnlySpan<Byte> get_NullValue() { }
+	public static ReadOnlySpan<byte> get_NullValue() { }
 
-	public static ReadOnlySpan<Byte> get_PositiveInfinityValue() { }
+	public static ReadOnlySpan<byte> get_PositiveInfinityValue() { }
 
-	public static ReadOnlySpan<Byte> get_TrueValue() { }
+	public static ReadOnlySpan<byte> get_TrueValue() { }
 
-	public static ReadOnlySpan<Byte> get_Utf8Bom() { }
+	public static ReadOnlySpan<byte> get_Utf8Bom() { }
 
 }

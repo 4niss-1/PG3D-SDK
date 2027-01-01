@@ -1,6 +1,6 @@
 namespace Sentry.Unity;
 
-public enum LinuxBackend : int
+public enum LinuxBackend
 {
 	Breakpad = 0,
 	Native = 1,

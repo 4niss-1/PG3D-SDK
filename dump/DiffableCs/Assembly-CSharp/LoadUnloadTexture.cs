@@ -7,17 +7,17 @@ public class LoadUnloadTexture : MonoBehaviour
 	public bool isTextureMasked; //Field offset: 0x28
 	[SerializeField]
 	private string textureAlphaPath; //Field offset: 0x30
-	private UITextureMasked 丞业丅丗丘且丛丘专; //Field offset: 0x38
-	private UITexture 专下业不丗丐且丕三; //Field offset: 0x40
+	private UITextureMasked 丝丕上丐丏丗丟丅丑; //Field offset: 0x38
+	private UITexture 专丞丞丂丑丏丞丂丗; //Field offset: 0x40
 
-	private UITextureMasked 丏丒丑丕丘东丝业专
+	private UITextureMasked 丆丘丞丟丕丑丄丌丁
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
-	private UITexture 世丕丁七丞丑丗丐丒
+	private UITexture 丛丟东世丈三不上丘
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public LoadUnloadTexture() { }
@@ -26,16 +26,16 @@ public class LoadUnloadTexture : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丁丌丄七丙丅世与丘() { }
+	private UITexture 丄丈上万丞世万丄丘() { }
 
-	private void 丁丌丅丕丆丑七丝七() { }
+	private void 丆一丏世上不丂丆丑() { }
 
-	private UITexture 下专丆丙丟丑丈丁且() { }
+	private void 丈丞且丙丝丅丗丕丛() { }
 
-	private UITextureMasked 下且丙且世且丂丄丏() { }
+	private void 下丝丕东七丄丌一丐() { }
 
-	private void 世丈丈丁丁与丕丌丗() { }
+	private UITextureMasked 丒专世丕丐万业丁且() { }
 
-	private void 业丑上万丏丙丛不世() { }
+	private void 丙丞且三一丐七丆丕() { }
 
 }

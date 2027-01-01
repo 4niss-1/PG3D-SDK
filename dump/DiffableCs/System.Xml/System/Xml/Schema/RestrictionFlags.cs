@@ -1,7 +1,7 @@
 namespace System.Xml.Schema;
 
 [Flags]
-internal enum RestrictionFlags : int
+internal enum RestrictionFlags
 {
 	Length = 1,
 	MinLength = 2,

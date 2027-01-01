@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Conv
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Newtonsoft.Json.Converters"sv, "class"sv, "JavaScriptDateTimeConverter"sv, "public class JavaScriptDateTimeConverter : DateTimeConverterBase"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Newtonsoft.Json.Converters.JavaScriptDateTimeConverter"sv, "method"sv, "JavaScriptDateTimeConverter"sv, "public JavaScriptDateTimeConverter() { }"sv, ""sv, 8, -1},
-    {"Newtonsoft.Json.Converters.JavaScriptDateTimeConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 10, -1},
-    {"Newtonsoft.Json.Converters.JavaScriptDateTimeConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 12, -1},
+    {"Newtonsoft.Json.Converters.JavaScriptDateTimeConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 10, -1},
+    {"Newtonsoft.Json.Converters.JavaScriptDateTimeConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 12, -1},
 }};
 }

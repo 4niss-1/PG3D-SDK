@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/LookDev/StageRuntimeInterface.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.LookDev"sv, "class"sv, "StageRuntimeInterface"sv, "public class StageRuntimeInterface"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "field"sv, "m_AddGameObject"sv, "private Func<Boolean, GameObject> m_AddGameObject; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "field"sv, "m_AddGameObject"sv, "private Func<bool, GameObject> m_AddGameObject; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "field"sv, "m_GetCamera"sv, "private Func<Camera> m_GetCamera; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "field"sv, "m_GetSunLight"sv, "private Func<Light> m_GetSunLight; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "field"sv, "SRPData"sv, "public object SRPData; //Field offset: 0x28"sv, ""sv, 8, 40},
@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface.camera"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "property"sv, "sunLight"sv, "public Light sunLight"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface.sunLight"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "method"sv, "StageRuntimeInterface"sv, "public StageRuntimeInterface(Func<Boolean, GameObject> AddGameObject, Func<Camera> GetCamera, Func<Light> GetSunLight) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "method"sv, "StageRuntimeInterface"sv, "public StageRuntimeInterface(Func<bool, GameObject> AddGameObject, Func<Camera> GetCamera, Func<Light> GetSunLight) { }"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "method"sv, "AddGameObject"sv, "public GameObject AddGameObject(bool persistent = false) { }"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "method"sv, "get_camera"sv, "public Camera get_camera() { }"sv, ""sv, 24, -1},
     {"UnityEngine.Rendering.LookDev.StageRuntimeInterface"sv, "method"sv, "get_sunLight"sv, "public Light get_sunLight() { }"sv, ""sv, 26, -1},

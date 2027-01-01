@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventLobbyVi
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TemplateEventLobbyViewGUIBase"sv, "internal class TemplateEventLobbyViewGUIBase : PGBehaviour"sv, ""sv, 3, -1},
     {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "holder"sv, "protected GameObject holder; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "丑且与且东丒万丂业"sv, "protected TemplateEventView 丑且与且东丒万丂业; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "业丁丈丅丑七业丙且"sv, "protected 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "丛丝丄丒专丙丆丞下"sv, "protected TemplateEventView 丛丝丄丒专丙丆丞下; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "下且丒丈丕丑丆丝万"sv, "protected 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "TemplateEventLobbyViewGUIBase"sv, "public TemplateEventLobbyViewGUIBase() { }"sv, ""sv, 10, -1},
     {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "OnDisable"sv, "protected void OnDisable() { }"sv, ""sv, 12, -1},
-    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 14, -1},
-    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 16, -1},
-    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "世丐丙丘不一丅业丏"sv, "private void 世丐丙丘不一丅业丏(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏, 丐丛丕丏丞丗丛丒丒 丅丝与上丏丌丝丝丝) { }"sv, ""sv, 18, -1},
-    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "protected override void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }"sv, ""sv, 20, -1},
+    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
+    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丅丞与业世七丂万丂"sv, "protected virtual void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }"sv, ""sv, 16, -1},
+    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 18, -1},
+    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丕万业丗七丝不丙下"sv, "private void 丕万业丗七丝不丙下(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万, 丞万东丕丈丁七万丝 三丗一专丑丂丙不丑) { }"sv, ""sv, 20, -1},
 }};
 }

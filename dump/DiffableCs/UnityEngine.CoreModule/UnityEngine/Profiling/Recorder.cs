@@ -39,7 +39,7 @@ public sealed class Recorder
 
 	internal Recorder(ProfilerRecorderHandle handle) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public long get_elapsedNanoseconds() { }
 

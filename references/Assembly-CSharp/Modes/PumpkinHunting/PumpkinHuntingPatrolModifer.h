@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Modes/PumpkinHunting/PumpkinHuntingPatrolModifer.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Modes.PumpkinHunting"sv, "class"sv, "PumpkinHuntingPatrolModifer"sv, "internal sealed class PumpkinHuntingPatrolModifer : PatrolModifierController"sv, ""sv, 3, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "field"sv, "三丗丗丒一丈丁丈丛"sv, "private const float 三丗丗丒一丈丁丈丛; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "field"sv, "上丂东丗与丐丂丆且"sv, "private Vector3 上丂东丗与丐丂丆且; //Field offset: 0x50"sv, ""sv, 6, 80},
+    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "field"sv, "丞丄丞东丙不丘丘上"sv, "private const float 丞丄丞东丙不丘丘上; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "field"sv, "丆世丈丙不丑专丆丛"sv, "private Vector3 丆世丈丙不丑专丆丛; //Field offset: 0x50"sv, ""sv, 6, 80},
     {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "PumpkinHuntingPatrolModifer"sv, "public PumpkinHuntingPatrolModifer() { }"sv, ""sv, 8, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丂丕丏七丐丁丕下一"sv, "internal virtual void 丂丕丏七丐丁丕下一() { }"sv, ""sv, 10, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丄丒丑丙丛丈丕丌丂"sv, "internal void 丄丒丑丙丛丈丕丌丂(Vector3 与七丄且丒丌丐万与) { }"sv, ""sv, 12, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丈丄专丟丗业且不丘"sv, "internal virtual bool 丈丄专丟丗业且不丘() { }"sv, ""sv, 14, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丌丅世丗丆七丏东业"sv, "internal virtual Vector3 丌丅世丗丆七丏东业() { }"sv, ""sv, 16, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丘上东世丗丘丞丁且"sv, "internal virtual bool 丘上东世丗丘丞丁且(Vector3 丟丛丕业丆丈三丏丘) { }"sv, ""sv, 18, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丄一丁七东丘丄丐万"sv, "internal override bool 丄一丁七东丘丄丐万(Vector3 丐丒与七丗东丘丟丅) { }"sv, ""sv, 10, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丑与东丘东与丘丝丒"sv, "internal override bool 丑与东丘东与丘丝丒() { }"sv, ""sv, 12, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "世且丙丝与丛丝不丗"sv, "internal override void 世且丙丝与丛丝不丗() { }"sv, ""sv, 14, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丘丑丕专丈丗业与上"sv, "internal void 丘丑丕专丈丗业与上(Vector3 万下三丗万丙东世丛) { }"sv, ""sv, 16, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingPatrolModifer"sv, "method"sv, "丘且丄东丅业丁丗上"sv, "internal override Vector3 丘且丄东丅业丁丗上() { }"sv, ""sv, 18, -1},
 }};
 }

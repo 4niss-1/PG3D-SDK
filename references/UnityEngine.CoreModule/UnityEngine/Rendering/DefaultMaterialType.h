@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f8f862b6ffce2afe35dc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/DefaultMaterialType.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "DefaultMaterialType"sv, "internal enum DefaultMaterialType : int"sv, "[VisibleToOtherModules]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "DefaultMaterialType"sv, "internal enum DefaultMaterialType"sv, "[VisibleToOtherModules]"sv, 4, -1},
     {"UnityEngine.Rendering.DefaultMaterialType"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.DefaultMaterialType"sv, "enum_value"sv, "Particle"sv, "Particle = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.DefaultMaterialType"sv, "enum_value"sv, "Line"sv, "Line = 2,"sv, ""sv, 8, -1},

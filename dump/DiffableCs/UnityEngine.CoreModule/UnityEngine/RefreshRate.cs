@@ -11,12 +11,12 @@ public struct RefreshRate : IEquatable<RefreshRate>, IComparable<RefreshRate>
 		 get { } //Length: 26
 	}
 
-	public override int CompareTo(RefreshRate other) { }
+	public int CompareTo(RefreshRate other) { }
 
-	public override bool Equals(RefreshRate other) { }
+	public bool Equals(RefreshRate other) { }
 
 	public double get_value() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

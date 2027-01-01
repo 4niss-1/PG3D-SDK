@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EDenyReason : int
+public enum EDenyReason
 {
 	k_EDenyInvalid = 0,
 	k_EDenyInvalidVersion = 1,

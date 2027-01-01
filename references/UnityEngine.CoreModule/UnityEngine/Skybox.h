@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Skybox.material"sv, "accessor"sv, "get"sv, "get { } //Length: 144"sv, ""sv, 9, -1},
     {"UnityEngine.Skybox.material"sv, "accessor"sv, "set"sv, "set { } //Length: 186"sv, ""sv, 10, -1},
     {"UnityEngine.Skybox"sv, "method"sv, "get_material"sv, "public Material get_material() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Skybox"sv, "method"sv, "get_material_Injected"sv, "private static IntPtr get_material_Injected(IntPtr _unity_self) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Skybox"sv, "method"sv, "get_material_Injected"sv, "private static nint get_material_Injected(nint _unity_self) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Skybox"sv, "method"sv, "set_material"sv, "public void set_material(Material value) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Skybox"sv, "method"sv, "set_material_Injected"sv, "private static void set_material_Injected(IntPtr _unity_self, IntPtr value) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Skybox"sv, "method"sv, "set_material_Injected"sv, "private static void set_material_Injected(nint _unity_self, nint value) { }"sv, ""sv, 19, -1},
 }};
 }

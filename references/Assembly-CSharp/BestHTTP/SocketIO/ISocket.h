@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"BestHTTP.SocketIO"sv, "interface"sv, "ISocket"sv, "public interface ISocket"sv, ""sv, 3, -1},
     {"BestHTTP.SocketIO.ISocket"sv, "method"sv, "Disconnect"sv, "public void Disconnect(bool remove) { }"sv, ""sv, 6, -1},
     {"BestHTTP.SocketIO.ISocket"sv, "method"sv, "EmitError"sv, "public void EmitError(SocketIOErrors errCode, string msg) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.SocketIO.ISocket"sv, "method"sv, "EmitEvent"sv, "public void EmitEvent(SocketIOEventTypes type, Object[] args) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.SocketIO.ISocket"sv, "method"sv, "EmitEvent"sv, "public void EmitEvent(string eventName, Object[] args) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.SocketIO.ISocket"sv, "method"sv, "EmitEvent"sv, "public void EmitEvent(SocketIOEventTypes type, object[] args) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.SocketIO.ISocket"sv, "method"sv, "EmitEvent"sv, "public void EmitEvent(string eventName, object[] args) { }"sv, ""sv, 12, -1},
     {"BestHTTP.SocketIO.ISocket"sv, "method"sv, "OnPacket"sv, "public void OnPacket(Packet packet) { }"sv, ""sv, 14, -1},
     {"BestHTTP.SocketIO.ISocket"sv, "method"sv, "Open"sv, "public void Open() { }"sv, ""sv, 16, -1},
 }};

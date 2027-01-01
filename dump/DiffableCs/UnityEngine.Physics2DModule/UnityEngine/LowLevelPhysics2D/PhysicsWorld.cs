@@ -3,7 +3,7 @@ namespace UnityEngine.LowLevelPhysics2D;
 [IsReadOnly]
 public struct PhysicsWorld : IEquatable<PhysicsWorld>
 {
-	internal struct DrawColors
+	public struct DrawColors
 	{
 		[DefaultMember("Item")]
 		private struct ConstraintGraphArray
@@ -60,7 +60,7 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 
 	}
 
-	internal enum DrawContactType : int
+	public enum DrawContactType
 	{
 		Point = 1,
 		AnchorA = 2,
@@ -69,7 +69,7 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 	}
 
 	[Flags]
-	internal enum DrawFillOptions : int
+	public enum DrawFillOptions
 	{
 		Interior = 1,
 		Outline = 2,
@@ -78,7 +78,7 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 	}
 
 	[Flags]
-	internal enum DrawOptions : int
+	public enum DrawOptions
 	{
 		Off = 0,
 		SelectedBodies = 1,
@@ -100,10 +100,10 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 	}
 
 	[IsReadOnly]
-	public struct DrawResults
+	internal struct DrawResults
 	{
 		[IsReadOnly]
-		internal struct CapsuleGeometryElement
+		public struct CapsuleGeometryElement
 		{
 			public readonly PhysicsTransform transform; //Field offset: 0x0
 			public readonly float radius; //Field offset: 0x10
@@ -117,7 +117,7 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 		}
 
 		[IsReadOnly]
-		internal struct CircleGeometryElement
+		public struct CircleGeometryElement
 		{
 			public readonly PhysicsTransform transform; //Field offset: 0x0
 			public readonly float radius; //Field offset: 0x10
@@ -130,7 +130,7 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 		}
 
 		[IsReadOnly]
-		internal struct LineElement
+		public struct LineElement
 		{
 			public readonly PhysicsTransform transform; //Field offset: 0x0
 			public readonly float length; //Field offset: 0x10
@@ -142,7 +142,7 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 		}
 
 		[IsReadOnly]
-		internal struct PointElement
+		public struct PointElement
 		{
 			public readonly Vector2 position; //Field offset: 0x0
 			public readonly float radius; //Field offset: 0x8
@@ -154,7 +154,7 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 		}
 
 		[IsReadOnly]
-		internal struct PolygonGeometryElement
+		public struct PolygonGeometryElement
 		{
 			public readonly PhysicsTransform transform; //Field offset: 0x0
 			public readonly Vector2 p0; //Field offset: 0x10
@@ -216,25 +216,25 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 
 		public NativeArray<PolygonGeometryElement> get_polygonGeometryArray() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal enum SimulationType : int
+	public enum SimulationType
 	{
 		FixedUpdate = 0,
 		Update = 1,
 		Script = 2,
 	}
 
-	internal enum TransformPlane : int
+	public enum TransformPlane
 	{
 		XY = 0,
 		XZ = 1,
 		ZY = 2,
 	}
 
-	internal enum TransformWriteMode : int
+	public enum TransformWriteMode
 	{
 		Off = 0,
 		Fast2D = 1,
@@ -261,9 +261,9 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 
 	internal static void DrawAllWorlds(PhysicsAABB drawAABB) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(PhysicsWorld other) { }
+	public bool Equals(PhysicsWorld other) { }
 
 	public static bool get_bypassLowLevel() { }
 
@@ -271,7 +271,7 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 
 	public bool get_isValid() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void SendBodyUpdateCallbacks() { }
 
@@ -283,6 +283,6 @@ public struct PhysicsWorld : IEquatable<PhysicsWorld>
 
 	internal void SetTransformWriteTweens(ReadOnlySpan<TransformWriteTween> transformWriteTweens) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -2,40 +2,40 @@ namespace RilisoftBot;
 
 internal sealed class MeleeShootBot : ShootingBot
 {
-	internal enum 丙一丅丄丄业丛丌丁 : int
+	public enum 丘不与丘丟丕丆丁七
 	{
 		MeleeAndShoot = 0,
 		MeleeAndShootAtTime = 1,
 	}
 
-	private string 万丄丟丐丒世丙业丅; //Field offset: 0x3D0
+	private string 东丗万东且业丌三丐; //Field offset: 0x3D0
 	[Header("Attack settings")]
-	public 丙一丅丄丄业丛丌丁 attackType; //Field offset: 0x3D8
-	private bool 丅丒世丕丈丌丈不丛; //Field offset: 0x3DC
-	private bool 丛一且一丕丝丁丏丗; //Field offset: 0x3DD
+	public 丘不与丘丟丕丆丁七 attackType; //Field offset: 0x3D8
+	private bool 东世丄丆丝丘且不万; //Field offset: 0x3DC
+	private bool 丗东丁七下丏丛一专; //Field offset: 0x3DD
 	public float maxTimeToShoot; //Field offset: 0x3E0
 	[Header("Melee damage settings")]
 	public float meleeAttackDetect; //Field offset: 0x3E4
 	public float meleeAttackDistance; //Field offset: 0x3E8
 	public float meleeDamagePerHit; //Field offset: 0x3EC
 	public float minTimeToShoot; //Field offset: 0x3F0
-	private float 丗专丟上丂丑丅丂丝; //Field offset: 0x3F4
-	private bool 业与与丛丁丆丝丂丕; //Field offset: 0x3F8
+	private float 丘丞丙丑丌东丕丟万; //Field offset: 0x3F4
+	private bool 上下丙下丌丗三丂丝; //Field offset: 0x3F8
 
 	public MeleeShootBot() { }
 
-	public virtual bool CheckEnemyInAttackZone(float 下丆七丙不专七丗业) { }
+	public override bool CheckEnemyInAttackZone(float 七丒丕丙七丁丈上丈) { }
 
-	public virtual void DelayShootAfterEvent(float 与业业丛丙三丏七丟) { }
+	public override void DelayShootAfterEvent(float 上业与丏业下七丅万) { }
 
-	private void 丁丅丛世上丝丙丕专(GameObject 丗丛与丝丂丟业上丗) { }
+	private void 丈丘东丞专丅丛丟丆(GameObject 世丐不世不东万丘丈) { }
 
-	protected virtual void 与专丙世丈丒丟东丝() { }
+	private string 上丐且下丅上丘丌丄() { }
 
-	protected virtual void 丒丂丑专丝丛三东东(GameObject 丗丛与丝丂丟业上丗, bool 丒专丕三专丏丒万一 = false, float 七丄东丅万专万丛丏 = 0, float 三下丅丑三丏丞三一 = 2, float 丙丏丕丏七万专下丒 = 10) { }
+	protected override void 丐丄丟三丂丏丘业与(GameObject 世丐不世不东万丘丈, bool 丒丙丏一丐丟丟丆丝 = false, float 丏丏丑下世专上不丛 = 0, float 三丗丐丐丗一丗丂三 = 2, float 丏与一一丆丂世丐且 = 10) { }
 
-	protected virtual void 丒丙丝上世丟丙丏丑() { }
+	protected override void 东与下丁三东丞且上() { }
 
-	private string 专东丄丈丐一上东丗() { }
+	protected override void 丝丐丙丆丁业丗丟世() { }
 
 }

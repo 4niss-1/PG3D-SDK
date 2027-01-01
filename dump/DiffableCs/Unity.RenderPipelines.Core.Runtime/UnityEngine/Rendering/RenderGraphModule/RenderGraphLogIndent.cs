@@ -8,7 +8,7 @@ internal struct RenderGraphLogIndent : IDisposable
 
 	public RenderGraphLogIndent(RenderGraphLogger logger, int indentation = 1) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 

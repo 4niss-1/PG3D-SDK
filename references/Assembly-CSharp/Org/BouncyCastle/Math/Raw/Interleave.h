@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Math.Raw.Interleave"sv, "method"sv, "Interleave"sv, "protected Interleave() { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Math.Raw.Interleave"sv, "method"sv, "Expand16to32"sv, "internal static uint Expand16to32(uint x) { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Math.Raw.Interleave"sv, "method"sv, "Expand32to64"sv, "internal static ulong Expand32to64(uint x) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Math.Raw.Interleave"sv, "method"sv, "Expand64To128"sv, "internal static void Expand64To128(ulong x, UInt64[] z, int zOff) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Math.Raw.Interleave"sv, "method"sv, "Expand64To128"sv, "internal static void Expand64To128(ulong x, ulong[] z, int zOff) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Math.Raw.Interleave"sv, "method"sv, "Expand8to16"sv, "internal static uint Expand8to16(uint x) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Math.Raw.Interleave"sv, "method"sv, "Unshuffle"sv, "internal static ulong Unshuffle(ulong x) { }"sv, ""sv, 18, -1},
 }};

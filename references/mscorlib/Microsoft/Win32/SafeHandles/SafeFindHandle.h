@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "mscorlib/Microsoft/Win32/SafeHandles
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeFindHandle"sv, "internal class SafeFindHandle : SafeHandleZeroOrMinusOneIsInvalid"sv, ""sv, 3, -1},
     {"Microsoft.Win32.SafeHandles.SafeFindHandle"sv, "method"sv, "SafeFindHandle"sv, "internal SafeFindHandle() { }"sv, ""sv, 6, -1},
-    {"Microsoft.Win32.SafeHandles.SafeFindHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 8, -1},
+    {"Microsoft.Win32.SafeHandles.SafeFindHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 8, -1},
 }};
 }

@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Dynamic.DeleteMemberBinder.IgnoreCase"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"System.Dynamic.DeleteMemberBinder"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 16, -1},
     {"System.Dynamic.DeleteMemberBinder.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"System.Dynamic.DeleteMemberBinder"sv, "method"sv, "Bind"sv, "public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 22, -1},
+    {"System.Dynamic.DeleteMemberBinder"sv, "method"sv, "Bind"sv, "public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 22, -1},
     {"System.Dynamic.DeleteMemberBinder"sv, "method"sv, "FallbackDeleteMember"sv, "public DynamicMetaObject FallbackDeleteMember(DynamicMetaObject target) { }"sv, ""sv, 24, -1},
     {"System.Dynamic.DeleteMemberBinder"sv, "method"sv, "FallbackDeleteMember"sv, "public abstract DynamicMetaObject FallbackDeleteMember(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 26, -1},
     {"System.Dynamic.DeleteMemberBinder"sv, "method"sv, "get_IgnoreCase"sv, "public bool get_IgnoreCase() { }"sv, "[CompilerGenerated]"sv, 29, -1},

@@ -34,11 +34,11 @@ public class PropertyReference
 
 	private static PropertyReference() { }
 
-	public PropertyReference(Component 丗丛与丝丂丟业上丗, string 上丆且丐丗丒万丒丈) { }
+	public PropertyReference(Component 世丐不世不东万丘丈, string 丈一丑万丒丕丟丘丑) { }
 
 	public PropertyReference() { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
 	public bool get_isEnabled() { }
 
@@ -48,42 +48,42 @@ public class PropertyReference
 
 	public Component get_target() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public void set_name(string 丒丂丐丘丂三丅丐丕) { }
+	public void set_name(string 丁丗世下七丒丑丏丒) { }
 
-	public void set_target(Component 丒丂丐丘丂三丅丐丕) { }
+	public void set_target(Component 丁丗世下七丒丑丏丒) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public static string ToString(Component 丂丐丅丒丙丝丗丟万, string 专丈世丟七丘丅丝与) { }
-
-	[DebuggerHidden]
-	[DebuggerStepThrough]
-	private bool 丂丞丕不七丌丒且专() { }
+	public static string ToString(Component 下丏丆不丟丗世且且, string 丈世业丛丂丑丛丑丁) { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public bool 万下丈丈丈丕丒七与(object 丒丂丐丘丂三丅丐丕) { }
+	public object 七丘丒丐丐丗丏丒丈() { }
 
-	public void 万下丈丈丈丕丒七与(Component 丗丛与丝丂丟业上丗, string 丈上丁丛不丘丅丈七) { }
+	public void 丅丁世三业丝丏世东() { }
 
-	public void 丌不丁丏丂丟不丌下() { }
+	public void 丆业丆丛且丄东丛丑() { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public object 丘不丟丏丈业丗专丗() { }
+	private bool 丈丞丕与丆丈丝下万() { }
 
-	public static bool 丙丆丗丐与丆与上丏(ref object 丒丂丐丘丂三丅丐丕, Type 丘丞丏下且丛丒上丈, Type 丟丛上丗三丒丗丘丁) { }
+	public static bool 下一三丑丟丝丄不丗(ref object 丁丗世下七丒丑丏丒, Type 丑丗丛专东丐下专丐, Type 下丛丏且丒丕丄丒丕) { }
 
-	private bool 丙丆丗丐与丆与上丏(ref object 丒丂丐丘丂三丅丐丕) { }
+	private bool 下一三丑丟丝丄不丗(ref object 丁丗世下七丒丑丏丒) { }
 
-	public static bool 丙丆丗丐与丆与上丏(Type 丘丞丏下且丛丒上丈, Type 丟丛上丗三丒丗丘丁) { }
+	public static bool 下一三丑丟丝丄不丗(Type 丑丗丛专东丐下专丐, Type 下丛丏且丒丕丄丒丕) { }
 
-	public static bool 丙丆丗丐与丆与上丏(object 丒丂丐丘丂三丅丐丕, Type 丟丛上丗三丒丗丘丁) { }
+	public static bool 下一三丑丟丝丄不丗(object 丁丗世下七丒丑丏丒, Type 下丛丏且丒丕丄丒丕) { }
 
-	public Type 东下七丙丟上万与不() { }
+	[DebuggerHidden]
+	[DebuggerStepThrough]
+	public bool 专上丌丕与七东丞七(object 丁丗世下七丒丑丏丒) { }
 
-	public void 丝丏丈丏丂丛与丅三() { }
+	public void 专上丌丕与七东丞七(Component 世丐不世不东万丘丈, string 丑丛丆丐万专业一丟) { }
+
+	public Type 丘丞丗丗丈世下丏丝() { }
 
 }

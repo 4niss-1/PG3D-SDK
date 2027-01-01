@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum MaskingTypes : int
+public enum MaskingTypes
 {
 	MaskOff = 0,
 	MaskHard = 1,

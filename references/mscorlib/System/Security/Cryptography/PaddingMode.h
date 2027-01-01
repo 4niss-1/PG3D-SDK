@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1e47c8bf888328eadb82 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/PaddingMode.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Security.Cryptography"sv, "enum"sv, "PaddingMode"sv, "public enum PaddingMode : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Security.Cryptography"sv, "enum"sv, "PaddingMode"sv, "public enum PaddingMode"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.PaddingMode"sv, "enum_value"sv, "None"sv, "None = 1,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.PaddingMode"sv, "enum_value"sv, "PKCS7"sv, "PKCS7 = 2,"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.PaddingMode"sv, "enum_value"sv, "Zeros"sv, "Zeros = 3,"sv, ""sv, 8, -1},

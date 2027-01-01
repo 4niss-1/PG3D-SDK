@@ -5,25 +5,25 @@ public class ServerName
 	protected readonly byte mNameType; //Field offset: 0x10
 	protected readonly object mName; //Field offset: 0x18
 
-	public override object Name
+	public virtual object Name
 	{
 		 get { } //Length: 5
 	}
 
-	public override byte NameType
+	public virtual byte NameType
 	{
 		 get { } //Length: 5
 	}
 
 	public ServerName(byte nameType, object name) { }
 
-	public override void Encode(Stream output) { }
+	public virtual void Encode(Stream output) { }
 
-	public override object get_Name() { }
+	public virtual object get_Name() { }
 
-	public override byte get_NameType() { }
+	public virtual byte get_NameType() { }
 
-	public override string GetHostName() { }
+	public virtual string GetHostName() { }
 
 	protected static bool IsCorrectType(byte nameType, object name) { }
 

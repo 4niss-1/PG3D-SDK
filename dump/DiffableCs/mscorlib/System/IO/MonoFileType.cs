@@ -1,6 +1,6 @@
 namespace System.IO;
 
-internal enum MonoFileType : int
+internal enum MonoFileType
 {
 	Unknown = 0,
 	Disk = 1,

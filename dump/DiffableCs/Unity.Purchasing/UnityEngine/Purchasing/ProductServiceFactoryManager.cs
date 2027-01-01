@@ -7,13 +7,13 @@ internal class ProductServiceFactoryManager : IProductServiceFactoryManager, IPr
 
 	public ProductServiceFactoryManager() { }
 
-	public override IProductServiceFactory GetServiceFactory() { }
+	public IProductServiceFactory GetServiceFactory() { }
 
 	internal static ProductServiceFactoryManager Instance() { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void ResetStaticsOnLoad() { }
 
-	public override void SetServiceFactory(IProductServiceFactory serviceFactory) { }
+	public void SetServiceFactory(IProductServiceFactory serviceFactory) { }
 
 }

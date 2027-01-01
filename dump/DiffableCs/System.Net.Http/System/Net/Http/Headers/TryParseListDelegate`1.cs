@@ -1,10 +1,10 @@
 namespace System.Net.Http.Headers;
 
-internal sealed class TryParseListDelegate : MulticastDelegate
+internal delegate TryParseListDelegate`1
 {
 
-	public TryParseListDelegate`1(object object, IntPtr method) { }
+	public TryParseListDelegate`1(object object, nint method) { }
 
-	public override bool Invoke(string value, int minimalCount, out List<T>& result) { }
+	public virtual bool Invoke(string value, int minimalCount, out List<T> result) { }
 
 }

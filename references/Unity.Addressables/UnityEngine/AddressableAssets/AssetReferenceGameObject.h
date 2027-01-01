@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c948d159f1248522f439 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Addressables/UnityEngine/AddressableAssets/AssetReferenceGameObject.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.AddressableAssets"sv, "class"sv, "AssetReferenceGameObject"sv, "public class AssetReferenceGameObject : AssetReferenceT<GameObject>"sv, ""sv, 3, -1},
+    {"UnityEngine.AddressableAssets"sv, "class"sv, "AssetReferenceGameObject"sv, "public class AssetReferenceGameObject"sv, ""sv, 3, -1},
     {"UnityEngine.AddressableAssets.AssetReferenceGameObject"sv, "method"sv, "AssetReferenceGameObject"sv, "public AssetReferenceGameObject(string guid) { }"sv, ""sv, 6, -1},
 }};
 }

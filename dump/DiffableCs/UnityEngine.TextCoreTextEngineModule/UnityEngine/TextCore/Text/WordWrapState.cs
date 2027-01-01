@@ -40,19 +40,19 @@ internal struct WordWrapState
 	public Color32 highlightColor; //Field offset: 0xEC
 	public HighlightState highlightState; //Field offset: 0xF0
 	public FontStyleStack basicStyleStack; //Field offset: 0x104
-	public TextProcessingStack<Int32> italicAngleStack; //Field offset: 0x110
+	public TextProcessingStack<int> italicAngleStack; //Field offset: 0x110
 	public TextProcessingStack<Color32> colorStack; //Field offset: 0x130
 	public TextProcessingStack<Color32> underlineColorStack; //Field offset: 0x150
 	public TextProcessingStack<Color32> strikethroughColorStack; //Field offset: 0x170
 	public TextProcessingStack<Color32> highlightColorStack; //Field offset: 0x190
 	public TextProcessingStack<HighlightState> highlightStateStack; //Field offset: 0x1B0
 	public TextProcessingStack<TextColorGradient> colorGradientStack; //Field offset: 0x1E0
-	public TextProcessingStack<Single> sizeStack; //Field offset: 0x208
-	public TextProcessingStack<Single> indentStack; //Field offset: 0x228
+	public TextProcessingStack<float> sizeStack; //Field offset: 0x208
+	public TextProcessingStack<float> indentStack; //Field offset: 0x228
 	public TextProcessingStack<TextFontWeight> fontWeightStack; //Field offset: 0x248
-	public TextProcessingStack<Int32> styleStack; //Field offset: 0x268
-	public TextProcessingStack<Single> baselineStack; //Field offset: 0x288
-	public TextProcessingStack<Int32> actionStack; //Field offset: 0x2A8
+	public TextProcessingStack<int> styleStack; //Field offset: 0x268
+	public TextProcessingStack<float> baselineStack; //Field offset: 0x288
+	public TextProcessingStack<int> actionStack; //Field offset: 0x2A8
 	public TextProcessingStack<MaterialReference> materialReferenceStack; //Field offset: 0x2C8
 	public TextProcessingStack<TextAlignment> lineJustificationStack; //Field offset: 0x320
 	public int lastBaseGlyphIndex; //Field offset: 0x340

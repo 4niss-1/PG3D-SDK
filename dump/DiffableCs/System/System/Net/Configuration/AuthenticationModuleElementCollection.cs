@@ -17,13 +17,13 @@ public sealed class AuthenticationModuleElementCollection : ConfigurationElement
 
 	public void Clear() { }
 
-	protected virtual ConfigurationElement CreateNewElement() { }
+	protected override ConfigurationElement CreateNewElement() { }
 
 	public AuthenticationModuleElement get_Item(int index) { }
 
 	public AuthenticationModuleElement get_Item(string name) { }
 
-	protected virtual object GetElementKey(ConfigurationElement element) { }
+	protected override object GetElementKey(ConfigurationElement element) { }
 
 	public int IndexOf(AuthenticationModuleElement element) { }
 

@@ -50,12 +50,12 @@ public class ProfilingSampler
 	internal CustomSampler inlineSampler
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private string name
+	public string name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -66,7 +66,7 @@ public class ProfilingSampler
 	internal CustomSampler sampler
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}

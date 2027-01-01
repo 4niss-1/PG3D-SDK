@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Scheduler/Unity/Services/Core/Scheduler/Internal/UtcTimeProvider.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Unity.Services.Core.Scheduler.Internal"sv, "class"sv, "UtcTimeProvider"sv, "internal class UtcTimeProvider : ITimeProvider"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Scheduler.Internal.UtcTimeProvider"sv, "property"sv, "Now"sv, "public override DateTime Now"sv, ""sv, 6, -1},
+    {"Unity.Services.Core.Scheduler.Internal.UtcTimeProvider"sv, "property"sv, "Now"sv, "public DateTime Now"sv, ""sv, 6, -1},
     {"Unity.Services.Core.Scheduler.Internal.UtcTimeProvider.Now"sv, "accessor"sv, "get"sv, "get { } //Length: 64"sv, ""sv, 8, -1},
     {"Unity.Services.Core.Scheduler.Internal.UtcTimeProvider"sv, "method"sv, "UtcTimeProvider"sv, "public UtcTimeProvider() { }"sv, ""sv, 11, -1},
-    {"Unity.Services.Core.Scheduler.Internal.UtcTimeProvider"sv, "method"sv, "get_Now"sv, "public override DateTime get_Now() { }"sv, ""sv, 13, -1},
+    {"Unity.Services.Core.Scheduler.Internal.UtcTimeProvider"sv, "method"sv, "get_Now"sv, "public DateTime get_Now() { }"sv, ""sv, 13, -1},
 }};
 }

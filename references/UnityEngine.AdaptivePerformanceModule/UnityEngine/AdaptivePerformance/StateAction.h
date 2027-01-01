@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9e33263795194a859134 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/StateAction.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.AdaptivePerformance"sv, "enum"sv, "StateAction"sv, "public enum StateAction : int"sv, ""sv, 3, -1},
+    {"UnityEngine.AdaptivePerformance"sv, "enum"sv, "StateAction"sv, "public enum StateAction"sv, ""sv, 3, -1},
     {"UnityEngine.AdaptivePerformance.StateAction"sv, "enum_value"sv, "Stale"sv, "Stale = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AdaptivePerformance.StateAction"sv, "enum_value"sv, "Increase"sv, "Increase = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AdaptivePerformance.StateAction"sv, "enum_value"sv, "Decrease"sv, "Decrease = 2,"sv, ""sv, 7, -1},

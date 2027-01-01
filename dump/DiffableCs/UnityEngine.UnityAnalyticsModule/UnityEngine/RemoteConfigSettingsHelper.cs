@@ -3,7 +3,7 @@ namespace UnityEngine;
 internal static class RemoteConfigSettingsHelper
 {
 	[RequiredByNativeCode]
-	public enum Tag : int
+	internal enum Tag
 	{
 		kUnknown = 0,
 		kIntVal = 1,

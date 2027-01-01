@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Sentry.ViewHierarchy"sv, "method"sv, "get_RenderingSystem"sv, "public string get_RenderingSystem() { }"sv, "[CompilerGenerated]"sv, 29, -1},
     {"Sentry.ViewHierarchy"sv, "method"sv, "get_Windows"sv, "public List<ViewHierarchyNode> get_Windows() { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"Sentry.ViewHierarchy"sv, "method"sv, "set_RenderingSystem"sv, "public void set_RenderingSystem(string value) { }"sv, "[CompilerGenerated]"sv, 35, -1},
-    {"Sentry.ViewHierarchy"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 37, -1},
+    {"Sentry.ViewHierarchy"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 37, -1},
 }};
 }

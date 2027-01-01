@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Utils;
 
-internal class MapListener : AndroidJavaProxy
+internal class MapListener`2 : AndroidJavaProxy
 {
 	private readonly IMap<K, V> iMapListener; //Field offset: 0x0
 

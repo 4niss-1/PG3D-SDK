@@ -9,44 +9,44 @@ internal class FtpDataStream : Stream, ICloseEx
 	private bool _isFullyRead; //Field offset: 0x3A
 	private bool _closing; //Field offset: 0x3B
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanTimeout
+	public override bool CanTimeout
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual int ReadTimeout
+	public override int ReadTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual int WriteTimeout
+	public override int WriteTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
@@ -56,52 +56,52 @@ internal class FtpDataStream : Stream, ICloseEx
 
 	private void AsyncReadCallback(IAsyncResult ar) { }
 
-	public virtual IAsyncResult BeginRead(Byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginRead(byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
 
-	public virtual IAsyncResult BeginWrite(Byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginWrite(byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
 
 	private void CheckError() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual int EndRead(IAsyncResult ar) { }
+	public override int EndRead(IAsyncResult ar) { }
 
-	public virtual void EndWrite(IAsyncResult asyncResult) { }
+	public override void EndWrite(IAsyncResult asyncResult) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanTimeout() { }
+	public override bool get_CanTimeout() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public virtual int get_ReadTimeout() { }
+	public override int get_ReadTimeout() { }
 
-	public virtual int get_WriteTimeout() { }
+	public override int get_WriteTimeout() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int size) { }
+	public override int Read(byte[] buffer, int offset, int size) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void set_ReadTimeout(int value) { }
+	public override void set_ReadTimeout(int value) { }
 
-	public virtual void set_WriteTimeout(int value) { }
+	public override void set_WriteTimeout(int value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
 	internal void SetSocketTimeoutOption(int timeout) { }
 
-	private override void System.Net.ICloseEx.CloseEx(CloseExState closeState) { }
+	private void System.Net.ICloseEx.CloseEx(CloseExState closeState) { }
 
-	public virtual void Write(Byte[] buffer, int offset, int size) { }
+	public override void Write(byte[] buffer, int offset, int size) { }
 
 }

@@ -6,9 +6,9 @@ internal abstract class PlatformAccessorBase : IPlatformAccessor
 	protected PlatformAccessorBase() { }
 
 	[Obsolete("Replace with DefaultInput(string)")]
-	public override string DefaultInput() { }
+	public virtual string DefaultInput() { }
 
-	public override string DefaultInput(string prompt) { }
+	public virtual string DefaultInput(string prompt) { }
 
 	public abstract void DefaultPrint(string content) { }
 
@@ -16,7 +16,7 @@ internal abstract class PlatformAccessorBase : IPlatformAccessor
 
 	public abstract string GetEnvironmentVariable(string envvarname) { }
 
-	public override string GetPlatformName() { }
+	public string GetPlatformName() { }
 
 	public abstract string GetPlatformNamePrefix() { }
 
@@ -30,7 +30,7 @@ internal abstract class PlatformAccessorBase : IPlatformAccessor
 
 	public abstract string IO_OS_GetTempFilename() { }
 
-	public override bool IsRunningOnAOT() { }
+	public virtual bool IsRunningOnAOT() { }
 
 	public abstract int OS_Execute(string cmdline) { }
 

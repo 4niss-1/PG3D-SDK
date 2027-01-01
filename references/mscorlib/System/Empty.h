@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Empty"sv, "field"sv, "Value"sv, "public static readonly Empty Value; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Empty"sv, "method"sv, "Empty"sv, "private static Empty() { }"sv, ""sv, 7, -1},
     {"System.Empty"sv, "method"sv, "Empty"sv, "private Empty() { }"sv, ""sv, 9, -1},
-    {"System.Empty"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 11, -1},
-    {"System.Empty"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 13, -1},
+    {"System.Empty"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 11, -1},
+    {"System.Empty"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 13, -1},
 }};
 }

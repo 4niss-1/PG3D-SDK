@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal sealed class StackDebugView
+internal sealed class StackDebugView`1
 {
 
 }

@@ -13,6 +13,6 @@ internal sealed class StickerUI : PGBehaviour
 
 	public StickerUI() { }
 
-	internal void 丘丅业丅不丑丟丗丟(string 丁业丞万丌丄丘丕上, string 七丞上丑万丗丘与专) { }
+	internal void 丅丞与业世七丂万丂(string 丄七丏丝万万丈三且, string 丙业七丟丒七丝丙丁) { }
 
 }

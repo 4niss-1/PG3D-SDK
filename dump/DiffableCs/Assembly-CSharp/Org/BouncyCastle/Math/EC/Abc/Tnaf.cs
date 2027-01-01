@@ -9,9 +9,9 @@ internal class Tnaf
 	private static readonly BigInteger MinusThree; //Field offset: 0x10
 	private static readonly BigInteger Four; //Field offset: 0x18
 	public static readonly ZTauElement[] Alpha0; //Field offset: 0x20
-	public static readonly SByte[][] Alpha0Tnaf; //Field offset: 0x28
+	public static readonly sbyte[][] Alpha0Tnaf; //Field offset: 0x28
 	public static readonly ZTauElement[] Alpha1; //Field offset: 0x30
-	public static readonly SByte[][] Alpha1Tnaf; //Field offset: 0x38
+	public static readonly sbyte[][] Alpha1Tnaf; //Field offset: 0x38
 
 	private static Tnaf() { }
 
@@ -37,7 +37,7 @@ internal class Tnaf
 
 	public static BigInteger GetTw(sbyte mu, int w) { }
 
-	public static AbstractF2mPoint MultiplyFromTnaf(AbstractF2mPoint p, SByte[] u) { }
+	public static AbstractF2mPoint MultiplyFromTnaf(AbstractF2mPoint p, sbyte[] u) { }
 
 	public static AbstractF2mPoint MultiplyRTnaf(AbstractF2mPoint p, BigInteger k) { }
 
@@ -53,8 +53,8 @@ internal class Tnaf
 
 	public static AbstractF2mPoint Tau(AbstractF2mPoint p) { }
 
-	public static SByte[] TauAdicNaf(sbyte mu, ZTauElement lambda) { }
+	public static sbyte[] TauAdicNaf(sbyte mu, ZTauElement lambda) { }
 
-	public static SByte[] TauAdicWNaf(sbyte mu, ZTauElement lambda, sbyte width, BigInteger pow2w, BigInteger tw, ZTauElement[] alpha) { }
+	public static sbyte[] TauAdicWNaf(sbyte mu, ZTauElement lambda, sbyte width, BigInteger pow2w, BigInteger tw, ZTauElement[] alpha) { }
 
 }

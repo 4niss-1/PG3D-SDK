@@ -15,7 +15,7 @@ public static class SentryClientExtensions
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	[Extension]

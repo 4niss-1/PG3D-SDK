@@ -27,7 +27,7 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 	[CompilerGenerated]
 	private Nullable<DateTimeOffset> <EndTimestamp>k__BackingField; //Field offset: 0x48
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, Measurement> _measurements; //Field offset: 0x60
+	private Dictionary<string, Measurement> _measurements; //Field offset: 0x60
 	[CompilerGenerated]
 	private string <Operation>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
@@ -36,22 +36,22 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 	[CompilerGenerated]
 	private Nullable<SpanStatus> <Status>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private Nullable<Boolean> <IsSampled>k__BackingField; //Field offset: 0x80
+	private Nullable<bool> <IsSampled>k__BackingField; //Field offset: 0x80
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, String> _tags; //Field offset: 0x88
+	private Dictionary<string, string> _tags; //Field offset: 0x88
 	[Nullable(2)]
 	private readonly MetricsSummary _metricsSummary; //Field offset: 0x90
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	private Dictionary<String, Object> _data; //Field offset: 0x98
+	private Dictionary<string, object> _data; //Field offset: 0x98
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Data
+	public IReadOnlyDictionary<string, object> Data
 	{
 		 get { } //Length: 132
 	}
 
 	[Nullable(2)]
-	public override string Description
+	public string Description
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -61,7 +61,7 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 		 set { } //Length: 13
 	}
 
-	public private override Nullable<DateTimeOffset> EndTimestamp
+	public Nullable<DateTimeOffset> EndTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 21
@@ -71,17 +71,17 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
 	[Obsolete("Use Data")]
-	public override IReadOnlyDictionary<String, Object> Extra
+	public IReadOnlyDictionary<string, object> Extra
 	{
 		 get { } //Length: 132
 	}
 
-	public override bool IsFinished
+	public bool IsFinished
 	{
 		 get { } //Length: 50
 	}
 
-	public internal override Nullable<Boolean> IsSampled
+	public Nullable<bool> IsSampled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -89,12 +89,12 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 		internal set { } //Length: 8
 	}
 
-	public override IReadOnlyDictionary<String, Measurement> Measurements
+	public IReadOnlyDictionary<string, Measurement> Measurements
 	{
 		 get { } //Length: 123
 	}
 
-	public override string Operation
+	public string Operation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -102,7 +102,7 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 		 set { } //Length: 13
 	}
 
-	public private override Nullable<SpanId> ParentSpanId
+	public Nullable<SpanId> ParentSpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -110,7 +110,7 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 		private set { } //Length: 8
 	}
 
-	public private override SpanId SpanId
+	public SpanId SpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -118,7 +118,7 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 		private set { } //Length: 5
 	}
 
-	public private override DateTimeOffset StartTimestamp
+	public DateTimeOffset StartTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -126,7 +126,7 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 		private set { } //Length: 8
 	}
 
-	public override Nullable<SpanStatus> Status
+	public Nullable<SpanStatus> Status
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -134,12 +134,12 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 		 set { } //Length: 5
 	}
 
-	public override IReadOnlyDictionary<String, String> Tags
+	public IReadOnlyDictionary<string, string> Tags
 	{
 		 get { } //Length: 132
 	}
 
-	public private override SentryId TraceId
+	public SentryId TraceId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -153,45 +153,45 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 
 	public static SentrySpan FromJson(JsonElement json) { }
 
-	public override IReadOnlyDictionary<String, Object> get_Data() { }
+	public IReadOnlyDictionary<string, object> get_Data() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Description() { }
+	public string get_Description() { }
 
 	[CompilerGenerated]
-	public override Nullable<DateTimeOffset> get_EndTimestamp() { }
+	public Nullable<DateTimeOffset> get_EndTimestamp() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Extra() { }
+	public IReadOnlyDictionary<string, object> get_Extra() { }
 
-	public override bool get_IsFinished() { }
-
-	[CompilerGenerated]
-	public override Nullable<Boolean> get_IsSampled() { }
-
-	public override IReadOnlyDictionary<String, Measurement> get_Measurements() { }
+	public bool get_IsFinished() { }
 
 	[CompilerGenerated]
-	public override string get_Operation() { }
+	public Nullable<bool> get_IsSampled() { }
+
+	public IReadOnlyDictionary<string, Measurement> get_Measurements() { }
 
 	[CompilerGenerated]
-	public override Nullable<SpanId> get_ParentSpanId() { }
+	public string get_Operation() { }
 
 	[CompilerGenerated]
-	public override SpanId get_SpanId() { }
+	public Nullable<SpanId> get_ParentSpanId() { }
 
 	[CompilerGenerated]
-	public override DateTimeOffset get_StartTimestamp() { }
+	public SpanId get_SpanId() { }
 
 	[CompilerGenerated]
-	public override Nullable<SpanStatus> get_Status() { }
-
-	public override IReadOnlyDictionary<String, String> get_Tags() { }
+	public DateTimeOffset get_StartTimestamp() { }
 
 	[CompilerGenerated]
-	public override SentryId get_TraceId() { }
+	public Nullable<SpanStatus> get_Status() { }
 
-	public override SentryTraceHeader GetTraceHeader() { }
+	public IReadOnlyDictionary<string, string> get_Tags() { }
+
+	[CompilerGenerated]
+	public SentryId get_TraceId() { }
+
+	public SentryTraceHeader GetTraceHeader() { }
 
 	internal void Redact() { }
 
@@ -203,7 +203,7 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 	private void set_EndTimestamp(Nullable<DateTimeOffset> value) { }
 
 	[CompilerGenerated]
-	internal void set_IsSampled(Nullable<Boolean> value) { }
+	internal void set_IsSampled(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_Operation(string value) { }
@@ -223,13 +223,13 @@ public class SentrySpan : ISpanData, ITraceContext, IHasData, IHasTags, IHasExtr
 	[CompilerGenerated]
 	private void set_TraceId(SentryId value) { }
 
-	public override void SetData(string key, object value) { }
+	public void SetData(string key, object value) { }
 
 	[Obsolete("Use SetData")]
-	public override void SetExtra(string key, object value) { }
+	public void SetExtra(string key, object value) { }
 
-	public override void SetTag(string key, string value) { }
+	public void SetTag(string key, string value) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

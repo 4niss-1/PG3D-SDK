@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"HuaweiMobileServices.Nearby.Transfer.TransferEngine"sv, "method"sv, "CancelDataTransfer"sv, "public ITask<Void> CancelDataTransfer(long dataId) { }"sv, ""sv, 16, -1},
     {"HuaweiMobileServices.Nearby.Transfer.TransferEngine"sv, "method"sv, "get_MAX_SIZE_DATA"sv, "public static int get_MAX_SIZE_DATA() { }"sv, ""sv, 18, -1},
     {"HuaweiMobileServices.Nearby.Transfer.TransferEngine"sv, "method"sv, "SendData"sv, "public ITask<Void> SendData(string endpointId, Data data) { }"sv, ""sv, 20, -1},
-    {"HuaweiMobileServices.Nearby.Transfer.TransferEngine"sv, "method"sv, "SendData"sv, "public ITask<Void> SendData(List<String> endpointIds, Data data) { }"sv, ""sv, 22, -1},
+    {"HuaweiMobileServices.Nearby.Transfer.TransferEngine"sv, "method"sv, "SendData"sv, "public ITask<Void> SendData(List<string> endpointIds, Data data) { }"sv, ""sv, 22, -1},
 }};
 }

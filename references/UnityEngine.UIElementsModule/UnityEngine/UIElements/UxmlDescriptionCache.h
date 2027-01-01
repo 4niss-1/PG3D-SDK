@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UxmlDescriptionCache.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UxmlDescriptionCache"sv, "public static class UxmlDescriptionCache"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UxmlDescriptionCache"sv, "struct"sv, "CachedDescription"sv, "public struct CachedDescription"sv, ""sv, 5, -1},
+    {"UnityEngine.UIElements.UxmlDescriptionCache"sv, "struct"sv, "CachedDescription"sv, "internal struct CachedDescription"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UxmlDescriptionCache.CachedDescription"sv, "field"sv, "attributeNames"sv, "public UxmlAttributeNames[] attributeNames; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.UIElements.UxmlDescriptionCache.CachedDescription"sv, "field"sv, "editorOnly"sv, "public bool editorOnly; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"UnityEngine.UIElements.UxmlDescriptionCache"sv, "field"sv, "s_NamesPerType"sv, "private static readonly Dictionary<Type, CachedDescription> s_NamesPerType; //Field offset: 0x0"sv, ""sv, 12, 0},

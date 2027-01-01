@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemCurveMode : int
+public enum ParticleSystemCurveMode
 {
 	Constant = 0,
 	Curve = 1,

@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-internal enum CspAlgorithmType : int
+internal enum CspAlgorithmType
 {
 	Rsa = 0,
 	Dss = 1,

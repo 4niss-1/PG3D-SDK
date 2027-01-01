@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Mat
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Math.EC.Multiplier"sv, "class"sv, "WNafL2RMultiplier"sv, "public class WNafL2RMultiplier : AbstractECMultiplier"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.EC.Multiplier.WNafL2RMultiplier"sv, "method"sv, "WNafL2RMultiplier"sv, "public WNafL2RMultiplier() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Math.EC.Multiplier.WNafL2RMultiplier"sv, "method"sv, "GetWindowSize"sv, "protected override int GetWindowSize(int bits) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Math.EC.Multiplier.WNafL2RMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected virtual ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Math.EC.Multiplier.WNafL2RMultiplier"sv, "method"sv, "GetWindowSize"sv, "protected virtual int GetWindowSize(int bits) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Math.EC.Multiplier.WNafL2RMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected override ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }"sv, ""sv, 10, -1},
 }};
 }

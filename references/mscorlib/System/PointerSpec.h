@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System"sv, "class"sv, "PointerSpec"sv, "internal class PointerSpec : ModifierSpec"sv, ""sv, 3, -1},
     {"System.PointerSpec"sv, "field"sv, "pointer_level"sv, "private int pointer_level; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.PointerSpec"sv, "method"sv, "PointerSpec"sv, "internal PointerSpec(int pointer_level) { }"sv, ""sv, 7, -1},
-    {"System.PointerSpec"sv, "method"sv, "Append"sv, "public override StringBuilder Append(StringBuilder sb) { }"sv, ""sv, 9, -1},
-    {"System.PointerSpec"sv, "method"sv, "Resolve"sv, "public override Type Resolve(Type type) { }"sv, ""sv, 11, -1},
-    {"System.PointerSpec"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 13, -1},
+    {"System.PointerSpec"sv, "method"sv, "Append"sv, "public StringBuilder Append(StringBuilder sb) { }"sv, ""sv, 9, -1},
+    {"System.PointerSpec"sv, "method"sv, "Resolve"sv, "public Type Resolve(Type type) { }"sv, ""sv, 11, -1},
+    {"System.PointerSpec"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 13, -1},
 }};
 }

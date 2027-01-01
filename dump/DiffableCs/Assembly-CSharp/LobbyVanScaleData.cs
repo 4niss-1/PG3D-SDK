@@ -3,7 +3,7 @@
 [CreateAssetMenu(fileName = "LobbyVanScaleData", menuName = "Rilisoft/SO/LobbyVanScaleData")]
 internal sealed class LobbyVanScaleData : ScriptableObject
 {
-	public sealed class LobbyDataEntry
+	internal sealed class LobbyDataEntry
 	{
 		[SerializeField]
 		internal string lobbyName; //Field offset: 0x10
@@ -14,22 +14,22 @@ internal sealed class LobbyVanScaleData : ScriptableObject
 		internal Vector3 defaultHeaderScale; //Field offset: 0x24
 		[SerializeField]
 		private List<VanDataEntry> vanOverrides; //Field offset: 0x30
-		private Dictionary<String, VanDataEntry> _vanOverridesDict; //Field offset: 0x38
+		private Dictionary<string, VanDataEntry> _vanOverridesDict; //Field offset: 0x38
 
-		internal Dictionary<String, VanDataEntry> VanOverridesDict
+		internal Dictionary<string, VanDataEntry> VanOverridesDict
 		{
-			internal get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		public LobbyDataEntry() { }
 
-		internal Dictionary<String, VanDataEntry> get_VanOverridesDict() { }
+		internal Dictionary<string, VanDataEntry> get_VanOverridesDict() { }
 
-		internal void 丄丁一丒一丅业丝丒() { }
+		internal void 七万丒丈与丗丅不上() { }
 
 	}
 
-	public sealed class VanDataEntry
+	internal sealed class VanDataEntry
 	{
 		[SerializeField]
 		internal string vanName; //Field offset: 0x10
@@ -51,32 +51,32 @@ internal sealed class LobbyVanScaleData : ScriptableObject
 	private static LobbyVanScaleData _instance; //Field offset: 0x0
 	[SerializeField]
 	private List<LobbyDataEntry> scaleData; //Field offset: 0x18
-	private Dictionary<String, LobbyDataEntry> _scaleDataDict; //Field offset: 0x20
+	private Dictionary<string, LobbyDataEntry> _scaleDataDict; //Field offset: 0x20
 
 	internal static LobbyVanScaleData Instance
 	{
-		internal get { } //Length: 206
+		 get { } //Length: 206
 	}
 
-	internal Dictionary<String, LobbyDataEntry> ScaleDataDict
+	internal Dictionary<string, LobbyDataEntry> ScaleDataDict
 	{
-		internal get { } //Length: 43
+		 get { } //Length: 43
 	}
 
 	public LobbyVanScaleData() { }
 
 	internal static LobbyVanScaleData get_Instance() { }
 
-	internal Dictionary<String, LobbyDataEntry> get_ScaleDataDict() { }
+	internal Dictionary<string, LobbyDataEntry> get_ScaleDataDict() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	internal static Vector3 不下丂丂丟丙世下丌(string 丙不一东丌丙丆下七, string 下丙丕丟丂丅丏丒丐) { }
+	internal static Vector3 丄丈丂丏丗丝丞东专(string 丙丝丄上丝丞上丗丌, string 不上丝东丒丆丘丛丌) { }
 
-	internal static Vector3 丘业丙三丂世丞丛丒(string 丙不一东丌丙丆下七, string 下丙丕丟丂丅丏丒丐) { }
+	internal static Vector3 丆七丆丐一丙丁丛业(string 丙丝丄上丝丞上丗丌, string 不上丝东丒丆丘丛丌) { }
 
-	internal static Vector3 业丒丑丞丑丐丆丐丅(string 丙不一东丌丙丆下七, string 下丙丕丟丂丅丏丒丐) { }
+	internal static Vector3 万七丄丏丞与与世上(string 丙丝丄上丝丞上丗丌, string 不上丝东丒丆丘丛丌) { }
 
-	internal static Vector3 丝三与丙丞丄七丝与(string 丙不一东丌丙丆下七, string 下丙丕丟丂丅丏丒丐) { }
+	internal static Vector3 丗专下七丏丘丟丙专(string 丙丝丄上丝丞上丗丌, string 不上丝东丒丆丘丛丌) { }
 
 }

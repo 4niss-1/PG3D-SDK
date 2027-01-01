@@ -6,10 +6,10 @@ public sealed class AdFailedToLoadDelegator : IDelegator
 
 	public AdFailedToLoadDelegator(AdFailedToLoadDelegate responseDelegate) { }
 
-	public override void ExecuteError(AmazonException e) { }
+	public void ExecuteError(AmazonException e) { }
 
-	public override void ExecuteSuccess() { }
+	public void ExecuteSuccess() { }
 
-	public override void ExecuteSuccess(Dictionary<String, Object> objectDictionary) { }
+	public void ExecuteSuccess(Dictionary<string, object> objectDictionary) { }
 
 }

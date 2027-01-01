@@ -1,21 +1,21 @@
 namespace UnityEngine.InputSystem;
 
-public abstract class InputControl : InputControl
+public abstract class InputControl`1 : InputControl
 {
-	internal InlinedArray<InputProcessor`1<TValue>> m_ProcessorStack; //Field offset: 0x0
+	internal InlinedArray<InputProcessor<TValue>> m_ProcessorStack; //Field offset: 0x0
 	private TValue m_CachedValue; //Field offset: 0x0
 	private TValue m_UnprocessedCachedValue; //Field offset: 0x0
 	internal bool evaluateProcessorsEveryRead; //Field offset: 0x0
 
 	internal InputProcessor<TValue>[] processors
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	[IsReadOnly]
 	internal TValue unprocessedValue
 	{
-		internal get { } //Length: 217
+		 get { } //Length: 217
 	}
 
 	[IsReadOnly]
@@ -24,25 +24,25 @@ public abstract class InputControl : InputControl
 		 get { } //Length: 259
 	}
 
-	public virtual int valueSizeInBytes
+	public override int valueSizeInBytes
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type valueType
+	public override Type valueType
 	{
 		 get { } //Length: 56
 	}
 
 	protected InputControl`1() { }
 
-	internal virtual void AddProcessor(object processor) { }
+	internal override void AddProcessor(object processor) { }
 
-	public virtual bool CompareValue(Void* firstStatePtr, Void* secondStatePtr) { }
+	public override bool CompareValue(void* firstStatePtr, void* secondStatePtr) { }
 
 	private static bool CompareValue(ref TValue firstValue, ref TValue secondValue) { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	internal InputProcessor<TValue>[] get_processors() { }
 
@@ -50,9 +50,9 @@ public abstract class InputControl : InputControl
 
 	public TValue get_value() { }
 
-	public virtual int get_valueSizeInBytes() { }
+	public override int get_valueSizeInBytes() { }
 
-	public virtual Type get_valueType() { }
+	public override Type get_valueType() { }
 
 	public void ProcessValue(ref TValue value) { }
 
@@ -62,30 +62,30 @@ public abstract class InputControl : InputControl
 
 	public TValue ReadUnprocessedValue() { }
 
-	public abstract TValue ReadUnprocessedValueFromState(Void* statePtr) { }
+	public abstract TValue ReadUnprocessedValueFromState(void* statePtr) { }
 
-	public TValue ReadUnprocessedValueFromStateWithCaching(Void* statePtr) { }
+	public TValue ReadUnprocessedValueFromStateWithCaching(void* statePtr) { }
 
 	public TValue ReadValue() { }
 
-	public virtual object ReadValueFromBufferAsObject(Void* buffer, int bufferSize) { }
+	public override object ReadValueFromBufferAsObject(void* buffer, int bufferSize) { }
 
 	public TValue ReadValueFromPreviousFrame() { }
 
-	public TValue ReadValueFromState(Void* statePtr) { }
+	public TValue ReadValueFromState(void* statePtr) { }
 
-	public virtual object ReadValueFromStateAsObject(Void* statePtr) { }
+	public override object ReadValueFromStateAsObject(void* statePtr) { }
 
-	public virtual void ReadValueFromStateIntoBuffer(Void* statePtr, Void* bufferPtr, int bufferSize) { }
+	public override void ReadValueFromStateIntoBuffer(void* statePtr, void* bufferPtr, int bufferSize) { }
 
-	public TValue ReadValueFromStateWithCaching(Void* statePtr) { }
+	public TValue ReadValueFromStateWithCaching(void* statePtr) { }
 
 	internal TProcessor TryGetProcessor() { }
 
-	public virtual void WriteValueFromBufferIntoState(Void* bufferPtr, int bufferSize, Void* statePtr) { }
+	public override void WriteValueFromBufferIntoState(void* bufferPtr, int bufferSize, void* statePtr) { }
 
-	public virtual void WriteValueFromObjectIntoState(object value, Void* statePtr) { }
+	public override void WriteValueFromObjectIntoState(object value, void* statePtr) { }
 
-	public override void WriteValueIntoState(TValue value, Void* statePtr) { }
+	public virtual void WriteValueIntoState(TValue value, void* statePtr) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c522b165d4c70bbdadca {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AndroidJNIModule/UnityEngine/Android/AndroidNavigationHidden.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Android"sv, "enum"sv, "AndroidNavigationHidden"sv, "public enum AndroidNavigationHidden : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Android"sv, "enum"sv, "AndroidNavigationHidden"sv, "public enum AndroidNavigationHidden"sv, ""sv, 3, -1},
     {"UnityEngine.Android.AndroidNavigationHidden"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Android.AndroidNavigationHidden"sv, "enum_value"sv, "No"sv, "No = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Android.AndroidNavigationHidden"sv, "enum_value"sv, "Yes"sv, "Yes = 2,"sv, ""sv, 7, -1},

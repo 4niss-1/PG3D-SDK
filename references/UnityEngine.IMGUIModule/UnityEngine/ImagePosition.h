@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4777490f93eb640d3432 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/ImagePosition.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ImagePosition"sv, "public enum ImagePosition : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ImagePosition"sv, "public enum ImagePosition"sv, ""sv, 3, -1},
     {"UnityEngine.ImagePosition"sv, "enum_value"sv, "ImageLeft"sv, "ImageLeft = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ImagePosition"sv, "enum_value"sv, "ImageAbove"sv, "ImageAbove = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ImagePosition"sv, "enum_value"sv, "ImageOnly"sv, "ImageOnly = 2,"sv, ""sv, 7, -1},

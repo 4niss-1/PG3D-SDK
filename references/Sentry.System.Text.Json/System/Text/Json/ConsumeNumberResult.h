@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8b6f706bfcc7dc19d043 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/ConsumeNumberResult.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Text.Json"sv, "enum"sv, "ConsumeNumberResult"sv, "internal enum ConsumeNumberResult : byte"sv, ""sv, 3, -1},
+    {"System.Text.Json"sv, "enum"sv, "ConsumeNumberResult"sv, "internal enum ConsumeNumberResult"sv, ""sv, 3, -1},
     {"System.Text.Json.ConsumeNumberResult"sv, "enum_value"sv, "Success"sv, "Success = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.ConsumeNumberResult"sv, "enum_value"sv, "OperationIncomplete"sv, "OperationIncomplete = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.ConsumeNumberResult"sv, "enum_value"sv, "NeedMoreData"sv, "NeedMoreData = 2,"sv, ""sv, 7, -1},

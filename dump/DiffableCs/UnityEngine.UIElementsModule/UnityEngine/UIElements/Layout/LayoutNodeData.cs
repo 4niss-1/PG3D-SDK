@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements.Layout;
 internal struct LayoutNodeData
 {
 	[Flags]
-	public enum FlexStatus : int
+	internal enum FlexStatus
 	{
 		IsDirty = 1,
 		HasNewLayout = 4,

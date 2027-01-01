@@ -1,8 +1,8 @@
 namespace MoonSharp.Interpreter.DataStructs;
 
-internal class MultiDictionary
+internal class MultiDictionary`2
 {
-	private Dictionary<K, List`1<V>> m_Map; //Field offset: 0x0
+	private Dictionary<K, List<V>> m_Map; //Field offset: 0x0
 	private V[] m_DefaultRet; //Field offset: 0x0
 
 	public IEnumerable<K> Keys

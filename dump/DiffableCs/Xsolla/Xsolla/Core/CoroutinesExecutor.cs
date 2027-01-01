@@ -6,7 +6,7 @@ internal class CoroutinesExecutor : MonoBehaviour
 
 	private static CoroutinesExecutor Instance
 	{
-		private get { } //Length: 254
+		 get { } //Length: 254
 	}
 
 	public CoroutinesExecutor() { }

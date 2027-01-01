@@ -18,7 +18,7 @@ public class AttributeCollection : ICollection, IEnumerable
 	private AttributeEntry[] _foundAttributeTypes; //Field offset: 0x18
 	private int _index; //Field offset: 0x20
 
-	protected override Attribute[] Attributes
+	protected virtual Attribute[] Attributes
 	{
 		 get { } //Length: 5
 	}
@@ -28,29 +28,29 @@ public class AttributeCollection : ICollection, IEnumerable
 		 get { } //Length: 41
 	}
 
-	public override Attribute Item
+	public virtual Attribute Item
 	{
 		 get { } //Length: 60
 	}
 
-	public override Attribute Item
+	public virtual Attribute Item
 	{
 		 get { } //Length: 1382
 	}
 
-	private override int System.Collections.ICollection.Count
+	private int System.Collections.ICollection.Count
 	{
-		private get { } //Length: 41
+		 get { } //Length: 41
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private static AttributeCollection() { }
@@ -63,17 +63,17 @@ public class AttributeCollection : ICollection, IEnumerable
 
 	public bool Contains(Attribute[] attributes) { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
 	public static AttributeCollection FromExisting(AttributeCollection existing, Attribute[] newAttributes) { }
 
-	protected override Attribute[] get_Attributes() { }
+	protected virtual Attribute[] get_Attributes() { }
 
 	public int get_Count() { }
 
-	public override Attribute get_Item(int index) { }
+	public virtual Attribute get_Item(int index) { }
 
-	public override Attribute get_Item(Type attributeType) { }
+	public virtual Attribute get_Item(Type attributeType) { }
 
 	protected Attribute GetDefaultAttribute(Type attributeType) { }
 
@@ -83,12 +83,12 @@ public class AttributeCollection : ICollection, IEnumerable
 
 	public bool Matches(Attribute attribute) { }
 
-	private override int System.Collections.ICollection.get_Count() { }
+	private int System.Collections.ICollection.get_Count() { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

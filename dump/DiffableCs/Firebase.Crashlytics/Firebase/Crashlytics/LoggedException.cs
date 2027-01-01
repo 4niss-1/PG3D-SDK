@@ -10,9 +10,9 @@ internal class LoggedException : Exception
 	private string <CustomStackTrace>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Dictionary<String, String>[] <ParsedStackTrace>k__BackingField; //Field offset: 0xA0
+	private Dictionary<string, string>[] <ParsedStackTrace>k__BackingField; //Field offset: 0xA0
 
-	public private string CustomStackTrace
+	public string CustomStackTrace
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -20,7 +20,7 @@ internal class LoggedException : Exception
 		private set { } //Length: 19
 	}
 
-	public private string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -28,7 +28,7 @@ internal class LoggedException : Exception
 		private set { } //Length: 19
 	}
 
-	public private Dictionary<String, String>[] ParsedStackTrace
+	public Dictionary<string, string>[] ParsedStackTrace
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -47,7 +47,7 @@ internal class LoggedException : Exception
 	public string get_Name() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, String>[] get_ParsedStackTrace() { }
+	public Dictionary<string, string>[] get_ParsedStackTrace() { }
 
 	[CompilerGenerated]
 	private void set_CustomStackTrace(string value) { }
@@ -56,6 +56,6 @@ internal class LoggedException : Exception
 	private void set_Name(string value) { }
 
 	[CompilerGenerated]
-	private void set_ParsedStackTrace(Dictionary<String, String>[] value) { }
+	private void set_ParsedStackTrace(Dictionary<string, string>[] value) { }
 
 }

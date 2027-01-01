@@ -2,7 +2,7 @@
 
 public class BuildLevelUI : PGBehaviour
 {
-	private 三丑丏丑丕丅丕与不 丒丒丛丅七丂专三丛; //Field offset: 0x50
+	private 七上丒一丒不上丛七 丆上不丑不不丂且丗; //Field offset: 0x50
 	[SerializeField]
 	private UILabel levelLabel; //Field offset: 0x58
 	[SerializeField]
@@ -32,20 +32,20 @@ public class BuildLevelUI : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丅一丐且丟丐丌东世() { }
+	internal void 丅丞与业世七丂万丂(七上丒一丒不上丛七 业三丏东丁上不丏且) { }
 
-	private void 专丐丑丆七丑丅一东() { }
+	private void 丏与丝丕丏三一丟丙() { }
 
-	private void 且七丅丌丁丆丁且上(int 丄丐丅丙业三丘丒一) { }
+	private void 丏丑不丞下丛丙专丑(int 丌专不丟丐丞不业万) { }
 
-	private void 且七丅丌丁丆丁且上(bool 丞丛一下丛丘丈丒丌) { }
+	private void 丏丑不丞下丛丙专丑(bool 丞丞三丂丈业不丟万) { }
 
-	private void 且七丅丌丁丆丁且上() { }
+	private void 丏丑不丞下丛丙专丑() { }
 
-	internal void 丘丅业丅不丑丟丗丟(三丑丏丑丕丅丕与不 万丘不丄丑丗丘丆丛) { }
+	private void 丒丒专丁丕专丌七上() { }
 
-	private void 丛丌丏丅丝丕丈丂丄(int 丟上下不一业东万上) { }
+	private void 业丏丛丁丁丝丛不三(int 业上丘丏丕不下上丆) { }
 
-	private void 丞东不丑丒丄上世且(int 丈丐丑丌丕丒丏丂与) { }
+	private void 丟丝丄且下丛且业丐(int 丕丘丆丛丁丛下丈丄) { }
 
 }

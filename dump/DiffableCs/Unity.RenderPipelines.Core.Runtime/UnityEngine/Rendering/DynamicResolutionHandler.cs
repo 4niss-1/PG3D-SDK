@@ -9,7 +9,7 @@ public class DynamicResolutionHandler
 
 	}
 
-	internal enum UpsamplerScheduleType : int
+	public enum UpsamplerScheduleType
 	{
 		BeforePost = 0,
 		AfterDepthOfField = 1,
@@ -19,8 +19,8 @@ public class DynamicResolutionHandler
 	private const int CameraDictionaryMaxcCapacity; //Field offset: 0x0
 	private static DynamicResScalerSlot s_ActiveScalerSlot; //Field offset: 0x0
 	private static ScalerContainer[] s_ScalerContainers; //Field offset: 0x8
-	private static Dictionary<Int32, DynamicResUpscaleFilter> s_CameraUpscaleFilters; //Field offset: 0x10
-	private static Dictionary<Int32, DynamicResolutionHandler> s_CameraInstances; //Field offset: 0x18
+	private static Dictionary<int, DynamicResUpscaleFilter> s_CameraUpscaleFilters; //Field offset: 0x10
+	private static Dictionary<int, DynamicResolutionHandler> s_CameraInstances; //Field offset: 0x18
 	private static DynamicResolutionHandler s_DefaultInstance; //Field offset: 0x20
 	private static int s_ActiveCameraId; //Field offset: 0x28
 	private static DynamicResolutionHandler s_ActiveInstance; //Field offset: 0x30
@@ -50,7 +50,7 @@ public class DynamicResolutionHandler
 	private WeakReference m_OwnerCameraWeakRef; //Field offset: 0xE0
 	private UpsamplerScheduleType m_UpsamplerSchedule; //Field offset: 0xE8
 
-	public private DynamicResUpscaleFilter filter
+	public DynamicResUpscaleFilter filter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

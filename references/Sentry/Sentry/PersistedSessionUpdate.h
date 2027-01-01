@@ -23,6 +23,6 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Sentry.PersistedSessionUpdate"sv, "method"sv, "get_PauseTimestamp"sv, "public Nullable<DateTimeOffset> get_PauseTimestamp() { }"sv, "[CompilerGenerated]"sv, 37, -1},
     {"Sentry.PersistedSessionUpdate"sv, "method"sv, "get_PendingUnhandled"sv, "public bool get_PendingUnhandled() { }"sv, "[CompilerGenerated]"sv, 40, -1},
     {"Sentry.PersistedSessionUpdate"sv, "method"sv, "get_Update"sv, "public SessionUpdate get_Update() { }"sv, "[CompilerGenerated]"sv, 43, -1},
-    {"Sentry.PersistedSessionUpdate"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 45, -1},
+    {"Sentry.PersistedSessionUpdate"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 45, -1},
 }};
 }

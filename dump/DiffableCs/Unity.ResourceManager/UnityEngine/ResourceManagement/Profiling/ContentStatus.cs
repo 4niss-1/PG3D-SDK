@@ -1,7 +1,7 @@
 namespace UnityEngine.ResourceManagement.Profiling;
 
 [Flags]
-internal enum ContentStatus : int
+internal enum ContentStatus
 {
 	None = 0,
 	Queue = 2,

@@ -2,7 +2,7 @@ namespace UnityEngine.Purchasing.CatalogListings;
 
 [JsonConverter(typeof(JsonStringStoreConverter))]
 [Preserve]
-internal enum CatalogStore : int
+internal enum CatalogStore
 {
 	Unknown = 0,
 	Apple = 1,

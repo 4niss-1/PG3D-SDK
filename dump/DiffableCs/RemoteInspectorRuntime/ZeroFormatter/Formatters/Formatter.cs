@@ -2,14 +2,14 @@ namespace ZeroFormatter.Formatters;
 
 internal static class Formatter
 {
-	private static List<Func`2<Type, Object>> formatterResolver; //Field offset: 0x0
-	private static List<Action`2<Type, DynamicUnionResolver>> unionResolver; //Field offset: 0x8
+	private static List<Func<Type, object>> formatterResolver; //Field offset: 0x0
+	private static List<Action<Type, DynamicUnionResolver>> unionResolver; //Field offset: 0x8
 
 	private static Formatter() { }
 
 	public static void AppendDynamicUnionResolver(Action<Type, DynamicUnionResolver> unionResolver) { }
 
-	public static void AppendFormatterResolver(Func<Type, Object> formatterResolver) { }
+	public static void AppendFormatterResolver(Func<Type, object> formatterResolver) { }
 
 	internal static object GetBuiltinFormatter(Type t, TTypeResolver resolver) { }
 

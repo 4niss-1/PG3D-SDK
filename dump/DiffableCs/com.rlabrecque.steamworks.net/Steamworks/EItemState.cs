@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum EItemState : int
+public enum EItemState
 {
 	k_EItemStateNone = 0,
 	k_EItemStateSubscribed = 1,

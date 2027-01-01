@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SkinWeights : int
+public enum SkinWeights
 {
 	None = 0,
 	OneBone = 1,

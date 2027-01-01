@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.StyleSheets.Syntax;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal enum DataType : int
+internal enum DataType
 {
 	None = 0,
 	Number = 1,

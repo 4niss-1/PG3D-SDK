@@ -17,28 +17,28 @@ public abstract class ABSTweenComponent : IHOTweenComponent
 	internal bool startupDone; //Field offset: 0x40
 	internal TweenCallback onStart; //Field offset: 0x48
 	internal TweenCallbackWParms onStartWParms; //Field offset: 0x50
-	internal Object[] onStartParms; //Field offset: 0x58
+	internal object[] onStartParms; //Field offset: 0x58
 	internal TweenCallback onUpdate; //Field offset: 0x60
 	internal TweenCallbackWParms onUpdateWParms; //Field offset: 0x68
-	internal Object[] onUpdateParms; //Field offset: 0x70
+	internal object[] onUpdateParms; //Field offset: 0x70
 	internal TweenCallback onPluginUpdated; //Field offset: 0x78
 	internal TweenCallbackWParms onPluginUpdatedWParms; //Field offset: 0x80
-	internal Object[] onPluginUpdatedParms; //Field offset: 0x88
+	internal object[] onPluginUpdatedParms; //Field offset: 0x88
 	internal TweenCallback onPause; //Field offset: 0x90
 	internal TweenCallbackWParms onPauseWParms; //Field offset: 0x98
-	internal Object[] onPauseParms; //Field offset: 0xA0
+	internal object[] onPauseParms; //Field offset: 0xA0
 	internal TweenCallback onPlay; //Field offset: 0xA8
 	internal TweenCallbackWParms onPlayWParms; //Field offset: 0xB0
-	internal Object[] onPlayParms; //Field offset: 0xB8
+	internal object[] onPlayParms; //Field offset: 0xB8
 	internal TweenCallback onRewinded; //Field offset: 0xC0
 	internal TweenCallbackWParms onRewindedWParms; //Field offset: 0xC8
-	internal Object[] onRewindedParms; //Field offset: 0xD0
+	internal object[] onRewindedParms; //Field offset: 0xD0
 	internal TweenCallback onStepComplete; //Field offset: 0xD8
 	internal TweenCallbackWParms onStepCompleteWParms; //Field offset: 0xE0
-	internal Object[] onStepCompleteParms; //Field offset: 0xE8
+	internal object[] onStepCompleteParms; //Field offset: 0xE8
 	internal TweenCallback onComplete; //Field offset: 0xF0
 	internal TweenCallbackWParms onCompleteWParms; //Field offset: 0xF8
-	internal Object[] onCompleteParms; //Field offset: 0x100
+	internal object[] onCompleteParms; //Field offset: 0x100
 	protected int _completedLoops; //Field offset: 0x108
 	protected float _duration; //Field offset: 0x10C
 	protected float _originalDuration; //Field offset: 0x110
@@ -60,16 +60,16 @@ public abstract class ABSTweenComponent : IHOTweenComponent
 	internal Behaviour[] managedBehavioursOff; //Field offset: 0x140
 	internal GameObject[] managedGameObjectsOn; //Field offset: 0x148
 	internal GameObject[] managedGameObjectsOff; //Field offset: 0x150
-	internal Boolean[] managedBehavioursOriginalState; //Field offset: 0x158
-	internal Boolean[] managedGameObjectsOriginalState; //Field offset: 0x160
+	internal bool[] managedBehavioursOriginalState; //Field offset: 0x158
+	internal bool[] managedGameObjectsOriginalState; //Field offset: 0x160
 
-	public override bool autoKillOnComplete
+	public bool autoKillOnComplete
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
 	}
 
-	public override int completedLoops
+	public int completedLoops
 	{
 		 get { } //Length: 7
 	}
@@ -79,53 +79,53 @@ public abstract class ABSTweenComponent : IHOTweenComponent
 		 get { } //Length: 8
 	}
 
-	public override float duration
+	public float duration
 	{
 		 get { } //Length: 9
 	}
 
-	public override string id
+	public string id
 	{
 		 get { } //Length: 5
 	}
 
-	public override int intId
+	public int intId
 	{
 		 get { } //Length: 4
 	}
 
-	public override bool isComplete
+	public bool isComplete
 	{
 		 get { } //Length: 8
 	}
 
-	public override bool isEmpty
+	public bool isEmpty
 	{
 		 get { } //Length: 8
 	}
 
-	public override bool isSequenced
+	public bool isSequenced
 	{
 		 get { } //Length: 9
 	}
 
-	public override LoopType loopType
+	public LoopType loopType
 	{
 		 get { } //Length: 4
 	}
 
-	internal override bool steadyIgnoreCallbacks
+	internal virtual bool steadyIgnoreCallbacks
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
-	public override float timeScale
+	public float timeScale
 	{
 		 get { } //Length: 6
 	}
 
-	public override UpdateType updateType
+	public UpdateType updateType
 	{
 		 get { } //Length: 4
 	}
@@ -134,41 +134,41 @@ public abstract class ABSTweenComponent : IHOTweenComponent
 
 	internal abstract void Complete(bool p_doAutoKill) { }
 
-	public override void Complete() { }
+	public void Complete() { }
 
 	internal abstract void FillPluginsList(List<ABSTweenPlugin> p_plugs) { }
 
-	public override bool get_autoKillOnComplete() { }
+	public bool get_autoKillOnComplete() { }
 
-	public override int get_completedLoops() { }
+	public int get_completedLoops() { }
 
 	public bool get_destroyed() { }
 
-	public override float get_duration() { }
+	public float get_duration() { }
 
-	public override string get_id() { }
+	public string get_id() { }
 
-	public override int get_intId() { }
+	public int get_intId() { }
 
-	public override bool get_isComplete() { }
+	public bool get_isComplete() { }
 
-	public override bool get_isEmpty() { }
+	public bool get_isEmpty() { }
 
-	public override bool get_isSequenced() { }
+	public bool get_isSequenced() { }
 
-	public override LoopType get_loopType() { }
+	public LoopType get_loopType() { }
 
-	internal override bool get_steadyIgnoreCallbacks() { }
+	internal virtual bool get_steadyIgnoreCallbacks() { }
 
-	public override float get_timeScale() { }
+	public float get_timeScale() { }
 
-	public override UpdateType get_updateType() { }
+	public UpdateType get_updateType() { }
 
 	internal abstract List<IHOTweenComponent> GetTweensById(string p_id) { }
 
 	internal abstract List<IHOTweenComponent> GetTweensByIntId(int p_intId) { }
 
-	public abstract List<Object> GetTweenTargets() { }
+	public abstract List<object> GetTweenTargets() { }
 
 	protected abstract bool GoTo(float p_time, bool p_play, bool p_forceUpdate, bool p_ignoreCallbacks) { }
 
@@ -184,9 +184,9 @@ public abstract class ABSTweenComponent : IHOTweenComponent
 
 	public abstract bool IsTweening(string p_id) { }
 
-	public override void Kill() { }
+	public void Kill() { }
 
-	internal override void Kill(bool p_autoRemoveFromHOTween) { }
+	internal virtual void Kill(bool p_autoRemoveFromHOTween) { }
 
 	protected void ManageObjects(bool isPlay) { }
 
@@ -202,31 +202,31 @@ public abstract class ABSTweenComponent : IHOTweenComponent
 
 	protected void OnRewinded() { }
 
-	protected override void OnStart() { }
+	protected virtual void OnStart() { }
 
 	protected void OnStepComplete() { }
 
 	protected void OnUpdate() { }
 
-	public override void Pause() { }
+	public void Pause() { }
 
-	public override void Play() { }
+	public void Play() { }
 
-	public override void PlayBackwards() { }
+	public void PlayBackwards() { }
 
-	public override void PlayForward() { }
+	public void PlayForward() { }
 
 	private void PlayIfPaused() { }
 
 	public abstract void Restart() { }
 
-	public override void Reverse(bool p_forcePlay = false) { }
+	public void Reverse(bool p_forcePlay = false) { }
 
 	public abstract void Rewind() { }
 
-	public override void set_autoKillOnComplete(bool value) { }
+	public void set_autoKillOnComplete(bool value) { }
 
-	internal override void set_steadyIgnoreCallbacks(bool value) { }
+	internal virtual void set_steadyIgnoreCallbacks(bool value) { }
 
 	protected void SetElapsed() { }
 
@@ -236,7 +236,7 @@ public abstract class ABSTweenComponent : IHOTweenComponent
 
 	protected void SetLoops() { }
 
-	protected override void Startup() { }
+	protected virtual void Startup() { }
 
 	internal bool Update(float p_elapsed, bool p_forceUpdate, bool p_isStartupIteration) { }
 

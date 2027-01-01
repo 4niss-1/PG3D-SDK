@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-internal enum CorElementType : byte
+internal enum CorElementType
 {
 	End = 0,
 	Void = 1,

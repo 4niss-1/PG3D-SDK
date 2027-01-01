@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b706d78919aa5420fdc1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/ConnectionChangeType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.XR"sv, "enum"sv, "ConnectionChangeType"sv, "internal enum ConnectionChangeType : uint"sv, ""sv, 3, -1},
+    {"UnityEngine.XR"sv, "enum"sv, "ConnectionChangeType"sv, "internal enum ConnectionChangeType"sv, ""sv, 3, -1},
     {"UnityEngine.XR.ConnectionChangeType"sv, "enum_value"sv, "Connected"sv, "Connected = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.XR.ConnectionChangeType"sv, "enum_value"sv, "Disconnected"sv, "Disconnected = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.XR.ConnectionChangeType"sv, "enum_value"sv, "ConfigChange"sv, "ConfigChange = 2,"sv, ""sv, 7, -1},

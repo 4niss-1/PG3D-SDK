@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/PublicKey.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Security.Cryptography.X509Certificates"sv, "class"sv, "PublicKey"sv, "public sealed class PublicKey"sv, ""sv, 3, -1},
-    {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "field"sv, "Empty"sv, "private static Byte[] Empty; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "field"sv, "Empty"sv, "private static byte[] Empty; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "field"sv, "_keyValue"sv, "private AsnEncodedData _keyValue; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "field"sv, "_params"sv, "private AsnEncodedData _params; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "field"sv, "_oid"sv, "private Oid _oid; //Field offset: 0x20"sv, ""sv, 8, 32},
@@ -23,12 +23,12 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Security.Cryptography.X509Certificates.PublicKey.Oid"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 27, -1},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "PublicKey"sv, "private static PublicKey() { }"sv, ""sv, 30, -1},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "PublicKey"sv, "public PublicKey(Oid oid, AsnEncodedData parameters, AsnEncodedData keyValue) { }"sv, ""sv, 32, -1},
-    {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "DecodeDSA"sv, "internal static DSA DecodeDSA(Byte[] rawPublicKey, Byte[] rawParameters) { }"sv, ""sv, 34, -1},
-    {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "DecodeRSA"sv, "internal static RSA DecodeRSA(Byte[] rawPublicKey) { }"sv, ""sv, 36, -1},
+    {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "DecodeDSA"sv, "internal static DSA DecodeDSA(byte[] rawPublicKey, byte[] rawParameters) { }"sv, ""sv, 34, -1},
+    {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "DecodeRSA"sv, "internal static RSA DecodeRSA(byte[] rawPublicKey) { }"sv, ""sv, 36, -1},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "get_EncodedKeyValue"sv, "public AsnEncodedData get_EncodedKeyValue() { }"sv, ""sv, 38, -1},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "get_EncodedParameters"sv, "public AsnEncodedData get_EncodedParameters() { }"sv, ""sv, 40, -1},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "get_Key"sv, "public AsymmetricAlgorithm get_Key() { }"sv, ""sv, 42, -1},
     {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "get_Oid"sv, "public Oid get_Oid() { }"sv, ""sv, 44, -1},
-    {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "GetUnsignedBigInteger"sv, "private static Byte[] GetUnsignedBigInteger(Byte[] integer) { }"sv, ""sv, 46, -1},
+    {"System.Security.Cryptography.X509Certificates.PublicKey"sv, "method"sv, "GetUnsignedBigInteger"sv, "private static byte[] GetUnsignedBigInteger(byte[] integer) { }"sv, ""sv, 46, -1},
 }};
 }

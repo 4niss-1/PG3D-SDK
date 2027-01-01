@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_b8e5483073ce732f5d49 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/NullableStructFormatter`2.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "NullableStructFormatter"sv, "internal class NullableStructFormatter : Formatter<TTypeResolver, Nullable`1<T>>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.NullableStructFormatter"sv, "field"sv, "innerFormatter"sv, "private readonly Formatter<TTypeResolver, T> innerFormatter; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.Formatters.NullableStructFormatter"sv, "method"sv, "NullableStructFormatter`2"sv, "public NullableStructFormatter`2(Formatter<TTypeResolver, T> innerFormatter) { }"sv, ""sv, 7, -1},
-    {"ZeroFormatter.Formatters.NullableStructFormatter"sv, "method"sv, "Deserialize"sv, "public virtual Nullable<T> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 9, -1},
-    {"ZeroFormatter.Formatters.NullableStructFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 11, -1},
-    {"ZeroFormatter.Formatters.NullableStructFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, Nullable<T> value) { }"sv, ""sv, 13, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "NullableStructFormatter`2"sv, "internal class NullableStructFormatter`2"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Formatters.NullableStructFormatter`2"sv, "field"sv, "innerFormatter"sv, "private readonly Formatter<TTypeResolver, T> innerFormatter; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Formatters.NullableStructFormatter`2"sv, "method"sv, "NullableStructFormatter`2"sv, "public NullableStructFormatter`2(Formatter<TTypeResolver, T> innerFormatter) { }"sv, ""sv, 7, -1},
+    {"ZeroFormatter.Formatters.NullableStructFormatter`2"sv, "method"sv, "Deserialize"sv, "public override Nullable<T> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 9, -1},
+    {"ZeroFormatter.Formatters.NullableStructFormatter`2"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 11, -1},
+    {"ZeroFormatter.Formatters.NullableStructFormatter`2"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, Nullable<T> value) { }"sv, ""sv, 13, -1},
 }};
 }

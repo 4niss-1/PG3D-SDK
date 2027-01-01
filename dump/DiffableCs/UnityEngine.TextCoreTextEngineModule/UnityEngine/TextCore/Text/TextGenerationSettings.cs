@@ -4,7 +4,7 @@ namespace UnityEngine.TextCore.Text;
 internal class TextGenerationSettings : IEquatable<TextGenerationSettings>
 {
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-	internal static Func<Boolean> IsEditorTextRenderingModeBitmap; //Field offset: 0x0
+	internal static Func<bool> IsEditorTextRenderingModeBitmap; //Field offset: 0x0
 	public const int maxVisibleCharacters; //Field offset: 0x0
 	public const bool tagNoParsing; //Field offset: 0x0
 	public const int maxVisibleWords; //Field offset: 0x0
@@ -19,7 +19,7 @@ internal class TextGenerationSettings : IEquatable<TextGenerationSettings>
 	public const float lineSpacing; //Field offset: 0x0
 	public const float wordWrappingRatio; //Field offset: 0x0
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-	internal static Func<Boolean> IsEditorTextRenderingModeRaster; //Field offset: 0x8
+	internal static Func<bool> IsEditorTextRenderingModeRaster; //Field offset: 0x8
 	internal static readonly List<OTL_FeatureTag> fontFeatures; //Field offset: 0x10
 	private RenderedText m_RenderedText; //Field offset: 0x10
 	private string m_CachedRenderedText; //Field offset: 0x30
@@ -62,15 +62,15 @@ internal class TextGenerationSettings : IEquatable<TextGenerationSettings>
 
 	public TextGenerationSettings() { }
 
-	public override bool Equals(TextGenerationSettings other) { }
+	public bool Equals(TextGenerationSettings other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public RenderedText get_renderedText() { }
 
 	public string get_text() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Inequality(TextGenerationSettings left, TextGenerationSettings right) { }
 
@@ -78,6 +78,6 @@ internal class TextGenerationSettings : IEquatable<TextGenerationSettings>
 
 	public void set_text(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

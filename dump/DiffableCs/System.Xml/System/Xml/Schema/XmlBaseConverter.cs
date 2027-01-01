@@ -67,25 +67,25 @@ internal abstract class XmlBaseConverter : XmlValueConverter
 
 	protected static string AnyUriToString(Uri value) { }
 
-	protected static string Base64BinaryToString(Byte[] value) { }
+	protected static string Base64BinaryToString(byte[] value) { }
 
-	protected override object ChangeListType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	protected virtual object ChangeListType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual object ChangeType(decimal value, Type destinationType) { }
+	public override object ChangeType(decimal value, Type destinationType) { }
 
-	public virtual object ChangeType(double value, Type destinationType) { }
+	public override object ChangeType(double value, Type destinationType) { }
 
-	public virtual object ChangeType(int value, Type destinationType) { }
+	public override object ChangeType(int value, Type destinationType) { }
 
-	public virtual object ChangeType(long value, Type destinationType) { }
+	public override object ChangeType(long value, Type destinationType) { }
 
-	public virtual object ChangeType(string value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	public override object ChangeType(string value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual object ChangeType(object value, Type destinationType) { }
+	public override object ChangeType(object value, Type destinationType) { }
 
-	public virtual object ChangeType(DateTime value, Type destinationType) { }
+	public override object ChangeType(DateTime value, Type destinationType) { }
 
-	public virtual object ChangeType(bool value, Type destinationType) { }
+	public override object ChangeType(bool value, Type destinationType) { }
 
 	protected Exception CreateInvalidClrMappingException(Type sourceType, Type destinationType) { }
 
@@ -155,7 +155,7 @@ internal abstract class XmlBaseConverter : XmlValueConverter
 
 	protected static string QNameToString(XmlQualifiedName name) { }
 
-	protected static Byte[] StringToBase64Binary(string value) { }
+	protected static byte[] StringToBase64Binary(string value) { }
 
 	protected static DateTime StringToDate(string value) { }
 
@@ -189,7 +189,7 @@ internal abstract class XmlBaseConverter : XmlValueConverter
 
 	protected static DateTimeOffset StringToGYearOffset(string value) { }
 
-	protected static Byte[] StringToHexBinary(string value) { }
+	protected static byte[] StringToHexBinary(string value) { }
 
 	protected static XmlQualifiedName StringToQName(string value, IXmlNamespaceResolver nsResolver) { }
 
@@ -203,103 +203,103 @@ internal abstract class XmlBaseConverter : XmlValueConverter
 
 	protected static string TimeToString(DateTime value) { }
 
-	public virtual bool ToBoolean(object value) { }
+	public override bool ToBoolean(object value) { }
 
-	public virtual bool ToBoolean(long value) { }
+	public override bool ToBoolean(long value) { }
 
-	public virtual bool ToBoolean(int value) { }
+	public override bool ToBoolean(int value) { }
 
-	public virtual bool ToBoolean(double value) { }
+	public override bool ToBoolean(double value) { }
 
-	public virtual bool ToBoolean(DateTime value) { }
+	public override bool ToBoolean(DateTime value) { }
 
-	public virtual bool ToBoolean(string value) { }
+	public override bool ToBoolean(string value) { }
 
-	public virtual DateTime ToDateTime(object value) { }
+	public override DateTime ToDateTime(object value) { }
 
-	public virtual DateTime ToDateTime(DateTimeOffset value) { }
+	public override DateTime ToDateTime(DateTimeOffset value) { }
 
-	public virtual DateTime ToDateTime(int value) { }
+	public override DateTime ToDateTime(int value) { }
 
-	public virtual DateTime ToDateTime(double value) { }
+	public override DateTime ToDateTime(double value) { }
 
-	public virtual DateTime ToDateTime(bool value) { }
+	public override DateTime ToDateTime(bool value) { }
 
-	public virtual DateTime ToDateTime(string value) { }
+	public override DateTime ToDateTime(string value) { }
 
-	public virtual DateTime ToDateTime(long value) { }
+	public override DateTime ToDateTime(long value) { }
 
-	public virtual DateTimeOffset ToDateTimeOffset(DateTime value) { }
+	public override DateTimeOffset ToDateTimeOffset(DateTime value) { }
 
-	public virtual DateTimeOffset ToDateTimeOffset(string value) { }
+	public override DateTimeOffset ToDateTimeOffset(string value) { }
 
-	public virtual DateTimeOffset ToDateTimeOffset(object value) { }
+	public override DateTimeOffset ToDateTimeOffset(object value) { }
 
-	public virtual decimal ToDecimal(string value) { }
+	public override decimal ToDecimal(string value) { }
 
-	public virtual decimal ToDecimal(object value) { }
+	public override decimal ToDecimal(object value) { }
 
-	public virtual double ToDouble(long value) { }
+	public override double ToDouble(long value) { }
 
-	public virtual double ToDouble(object value) { }
+	public override double ToDouble(object value) { }
 
-	public virtual double ToDouble(int value) { }
+	public override double ToDouble(int value) { }
 
-	public virtual double ToDouble(DateTime value) { }
+	public override double ToDouble(DateTime value) { }
 
-	public virtual double ToDouble(bool value) { }
+	public override double ToDouble(bool value) { }
 
-	public virtual double ToDouble(string value) { }
+	public override double ToDouble(string value) { }
 
-	public virtual int ToInt32(bool value) { }
+	public override int ToInt32(bool value) { }
 
-	public virtual int ToInt32(double value) { }
+	public override int ToInt32(double value) { }
 
-	public virtual int ToInt32(DateTime value) { }
+	public override int ToInt32(DateTime value) { }
 
-	public virtual int ToInt32(object value) { }
+	public override int ToInt32(object value) { }
 
-	public virtual int ToInt32(string value) { }
+	public override int ToInt32(string value) { }
 
-	public virtual int ToInt32(long value) { }
+	public override int ToInt32(long value) { }
 
-	public virtual long ToInt64(DateTime value) { }
+	public override long ToInt64(DateTime value) { }
 
-	public virtual long ToInt64(bool value) { }
+	public override long ToInt64(bool value) { }
 
-	public virtual long ToInt64(double value) { }
+	public override long ToInt64(double value) { }
 
-	public virtual long ToInt64(int value) { }
+	public override long ToInt64(int value) { }
 
-	public virtual long ToInt64(string value) { }
+	public override long ToInt64(string value) { }
 
-	public virtual long ToInt64(object value) { }
+	public override long ToInt64(object value) { }
 
-	public virtual float ToSingle(double value) { }
+	public override float ToSingle(double value) { }
 
-	public virtual float ToSingle(string value) { }
+	public override float ToSingle(string value) { }
 
-	public virtual float ToSingle(object value) { }
+	public override float ToSingle(object value) { }
 
-	public virtual string ToString(int value) { }
+	public override string ToString(int value) { }
 
-	public virtual string ToString(long value) { }
+	public override string ToString(long value) { }
 
-	public virtual string ToString(float value) { }
+	public override string ToString(float value) { }
 
-	public virtual string ToString(object value, IXmlNamespaceResolver nsResolver) { }
+	public override string ToString(object value, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual string ToString(DateTimeOffset value) { }
+	public override string ToString(DateTimeOffset value) { }
 
-	public virtual string ToString(DateTime value) { }
+	public override string ToString(DateTime value) { }
 
-	public virtual string ToString(bool value) { }
+	public override string ToString(bool value) { }
 
-	public virtual string ToString(object value) { }
+	public override string ToString(object value) { }
 
-	public virtual string ToString(decimal value) { }
+	public override string ToString(decimal value) { }
 
-	public virtual string ToString(double value) { }
+	public override string ToString(double value) { }
 
 	protected static DateTime UntypedAtomicToDateTime(string value) { }
 

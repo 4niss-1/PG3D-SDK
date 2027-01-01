@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.AndroidJNIModule/UnityEn
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine"sv, "class"sv, "AndroidJavaException"sv, "public sealed class AndroidJavaException : Exception"sv, ""sv, 3, -1},
     {"UnityEngine.AndroidJavaException"sv, "field"sv, "mJavaStackTrace"sv, "private string mJavaStackTrace; //Field offset: 0x90"sv, ""sv, 5, 144},
-    {"UnityEngine.AndroidJavaException"sv, "property"sv, "StackTrace"sv, "public virtual string StackTrace"sv, ""sv, 7, -1},
+    {"UnityEngine.AndroidJavaException"sv, "property"sv, "StackTrace"sv, "public override string StackTrace"sv, ""sv, 7, -1},
     {"UnityEngine.AndroidJavaException.StackTrace"sv, "accessor"sv, "get"sv, "get { } //Length: 39"sv, ""sv, 9, -1},
     {"UnityEngine.AndroidJavaException"sv, "method"sv, "AndroidJavaException"sv, "internal AndroidJavaException(string message, string javaStackTrace) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.AndroidJavaException"sv, "method"sv, "get_StackTrace"sv, "public virtual string get_StackTrace() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.AndroidJavaException"sv, "method"sv, "get_StackTrace"sv, "public override string get_StackTrace() { }"sv, ""sv, 14, -1},
 }};
 }

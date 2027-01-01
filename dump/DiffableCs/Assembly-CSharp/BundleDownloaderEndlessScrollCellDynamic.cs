@@ -7,8 +7,8 @@ internal sealed class BundleDownloaderEndlessScrollCellDynamic : EndlessScrollCe
 
 	public BundleDownloaderEndlessScrollCellDynamic() { }
 
-	internal void 丆丅东丆丁业业丕丄(丑一丒丟三万丁丛丕 丞业丄业丅丘丕丈丌) { }
+	internal void 丅丞与业世七丂万丂(七丂丕下三丈业丑丌 东丌丗下丞世业一丆) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丗丑丆东丑世不丆丛 丅丄丕专丅丒丙丐业) { }
+	internal void 丟七丑业丈丏丝丝丐(上丑东且丟上万丈丄 丘东丆丐丐与三业丗) { }
 
 }

@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "ProductServiceFactory"sv, "internal class ProductServiceFactory : IProductServiceFactory"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.ProductServiceFactory"sv, "field"sv, "s_Instance"sv, "private static ProductServiceFactory s_Instance; //Field offset: 0x0"sv, "[Nullable(2)]"sv, 8, 0},
-    {"UnityEngine.Purchasing.ProductServiceFactory"sv, "field"sv, "m_ProductServiceInstantiationByName"sv, "private readonly Dictionary<String, Func`2<IStoreWrapper, IProductService>> m_ProductServiceInstantiationByName; //Field offset: 0x10"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1, 1, 1})]"sv, 10, 16},
+    {"UnityEngine.Purchasing.ProductServiceFactory"sv, "field"sv, "m_ProductServiceInstantiationByName"sv, "private readonly Dictionary<string, Func<IStoreWrapper, IProductService>> m_ProductServiceInstantiationByName; //Field offset: 0x10"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1, 1, 1})]"sv, 10, 16},
     {"UnityEngine.Purchasing.ProductServiceFactory"sv, "method"sv, "ProductServiceFactory"sv, "private ProductServiceFactory() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.ProductServiceFactory"sv, "method"sv, "AddProductServiceDependencies"sv, "private static void AddProductServiceDependencies(IStoreWrapper store, IDependencyInjectionService di) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.ProductServiceFactory"sv, "method"sv, "Create"sv, "public override IProductService Create(IStoreWrapper store) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.ProductServiceFactory"sv, "method"sv, "Create"sv, "public IProductService Create(IStoreWrapper store) { }"sv, ""sv, 16, -1},
     {"UnityEngine.Purchasing.ProductServiceFactory"sv, "method"sv, "CreateAppleProductService"sv, "private static AppleStoreExtendedProductService CreateAppleProductService(IStoreWrapper store) { }"sv, ""sv, 18, -1},
     {"UnityEngine.Purchasing.ProductServiceFactory"sv, "method"sv, "CreateGenericProductService"sv, "private static ProductService CreateGenericProductService(IStoreWrapper storeWrapper) { }"sv, ""sv, 20, -1},
     {"UnityEngine.Purchasing.ProductServiceFactory"sv, "method"sv, "Instance"sv, "internal static ProductServiceFactory Instance() { }"sv, ""sv, 22, -1},

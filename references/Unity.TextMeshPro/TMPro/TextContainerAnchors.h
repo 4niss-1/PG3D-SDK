@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4e138898275a412063c6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TextContainerAnchors.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"TMPro"sv, "enum"sv, "TextContainerAnchors"sv, "public enum TextContainerAnchors : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "TextContainerAnchors"sv, "public enum TextContainerAnchors"sv, ""sv, 3, -1},
     {"TMPro.TextContainerAnchors"sv, "enum_value"sv, "TopLeft"sv, "TopLeft = 0,"sv, ""sv, 5, -1},
     {"TMPro.TextContainerAnchors"sv, "enum_value"sv, "Top"sv, "Top = 1,"sv, ""sv, 6, -1},
     {"TMPro.TextContainerAnchors"sv, "enum_value"sv, "TopRight"sv, "TopRight = 2,"sv, ""sv, 7, -1},

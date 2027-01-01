@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"MiniJsonExtensions"sv, "method"sv, "arrayListFromJson"sv, "internal static ArrayList arrayListFromJson(string json) { }"sv, "[Extension]"sv, 8, -1},
     {"MiniJsonExtensions"sv, "method"sv, "hashtableFromJson"sv, "internal static Hashtable hashtableFromJson(string json) { }"sv, "[Extension]"sv, 11, -1},
     {"MiniJsonExtensions"sv, "method"sv, "toJson"sv, "internal static string toJson(Hashtable obj) { }"sv, "[Extension]"sv, 14, -1},
-    {"MiniJsonExtensions"sv, "method"sv, "toJson"sv, "internal static string toJson(Dictionary<String, String> obj) { }"sv, "[Extension]"sv, 17, -1},
+    {"MiniJsonExtensions"sv, "method"sv, "toJson"sv, "internal static string toJson(Dictionary<string, string> obj) { }"sv, "[Extension]"sv, 17, -1},
 }};
 }

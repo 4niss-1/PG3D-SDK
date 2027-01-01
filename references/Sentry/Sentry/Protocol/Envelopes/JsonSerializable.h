@@ -21,14 +21,14 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"Sentry.Protocol.Envelopes.JsonSerializable.<SerializeAsync>d__4"sv, "field"sv, "<>7__wrap3"sv, "private int <>7__wrap3; //Field offset: 0x58"sv, ""sv, 22, 88},
     {"Sentry.Protocol.Envelopes.JsonSerializable.<SerializeAsync>d__4"sv, "field"sv, "<>u__1"sv, "private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x60"sv, ""sv, 23, 96},
     {"Sentry.Protocol.Envelopes.JsonSerializable.<SerializeAsync>d__4"sv, "field"sv, "<>u__2"sv, "private ConfiguredValueTaskAwaiter <>u__2; //Field offset: 0x70"sv, ""sv, 24, 112},
-    {"Sentry.Protocol.Envelopes.JsonSerializable.<SerializeAsync>d__4"sv, "method"sv, "MoveNext"sv, "private override void MoveNext() { }"sv, ""sv, 26, -1},
-    {"Sentry.Protocol.Envelopes.JsonSerializable.<SerializeAsync>d__4"sv, "method"sv, "SetStateMachine"sv, "private override void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 29, -1},
+    {"Sentry.Protocol.Envelopes.JsonSerializable.<SerializeAsync>d__4"sv, "method"sv, "MoveNext"sv, "private void MoveNext() { }"sv, ""sv, 26, -1},
+    {"Sentry.Protocol.Envelopes.JsonSerializable.<SerializeAsync>d__4"sv, "method"sv, "SetStateMachine"sv, "private void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 29, -1},
     {"Sentry.Protocol.Envelopes.JsonSerializable"sv, "field"sv, "<Source>k__BackingField"sv, "private readonly ISentryJsonSerializable <Source>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 34, 16},
     {"Sentry.Protocol.Envelopes.JsonSerializable"sv, "property"sv, "Source"sv, "public ISentryJsonSerializable Source"sv, ""sv, 36, -1},
     {"Sentry.Protocol.Envelopes.JsonSerializable.Source"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 39, -1},
     {"Sentry.Protocol.Envelopes.JsonSerializable"sv, "method"sv, "JsonSerializable"sv, "public JsonSerializable(ISentryJsonSerializable source) { }"sv, ""sv, 42, -1},
     {"Sentry.Protocol.Envelopes.JsonSerializable"sv, "method"sv, "get_Source"sv, "public ISentryJsonSerializable get_Source() { }"sv, "[CompilerGenerated]"sv, 45, -1},
-    {"Sentry.Protocol.Envelopes.JsonSerializable"sv, "method"sv, "Serialize"sv, "public override void Serialize(Stream stream, IDiagnosticLogger logger) { }"sv, ""sv, 47, -1},
-    {"Sentry.Protocol.Envelopes.JsonSerializable"sv, "method"sv, "SerializeAsync"sv, "public override Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }"sv, "[AsyncStateMachine(typeof(<SerializeAsync>d__4))]"sv, 50, -1},
+    {"Sentry.Protocol.Envelopes.JsonSerializable"sv, "method"sv, "Serialize"sv, "public void Serialize(Stream stream, IDiagnosticLogger logger) { }"sv, ""sv, 47, -1},
+    {"Sentry.Protocol.Envelopes.JsonSerializable"sv, "method"sv, "SerializeAsync"sv, "public Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }"sv, "[AsyncStateMachine(typeof(<SerializeAsync>d__4))]"sv, 50, -1},
 }};
 }

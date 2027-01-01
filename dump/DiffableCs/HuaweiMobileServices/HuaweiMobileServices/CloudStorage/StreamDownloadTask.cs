@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.CloudStorage;
 
 public class StreamDownloadTask : JavaObjectWrapper
 {
-	internal class StreamDownloadResult : JavaObjectWrapper
+	public class StreamDownloadResult : JavaObjectWrapper
 	{
 
 		public long BytesTransferred
@@ -30,7 +30,7 @@ public class StreamDownloadTask : JavaObjectWrapper
 
 	}
 
-	internal class StreamHandler : JavaObjectWrapper
+	public class StreamHandler : JavaObjectWrapper
 	{
 
 		public StreamHandler(AndroidJavaObject javaObject) { }

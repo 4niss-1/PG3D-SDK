@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Controls;
 
-public class Vector2Control : InputControl<Vector2>
+public class Vector2Control
 {
 	[CompilerGenerated]
 	private AxisControl <x>k__BackingField; //Field offset: 0x110
@@ -27,11 +27,11 @@ public class Vector2Control : InputControl<Vector2>
 
 	public Vector2Control() { }
 
-	protected virtual FourCC CalculateOptimizedControlDataType() { }
+	protected override FourCC CalculateOptimizedControlDataType() { }
 
-	public virtual float EvaluateMagnitude(Void* statePtr) { }
+	public override float EvaluateMagnitude(void* statePtr) { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public AxisControl get_x() { }
@@ -39,7 +39,7 @@ public class Vector2Control : InputControl<Vector2>
 	[CompilerGenerated]
 	public AxisControl get_y() { }
 
-	public virtual Vector2 ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override Vector2 ReadUnprocessedValueFromState(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_x(AxisControl value) { }
@@ -47,6 +47,6 @@ public class Vector2Control : InputControl<Vector2>
 	[CompilerGenerated]
 	public void set_y(AxisControl value) { }
 
-	public virtual void WriteValueIntoState(Vector2 value, Void* statePtr) { }
+	public override void WriteValueIntoState(Vector2 value, void* statePtr) { }
 
 }

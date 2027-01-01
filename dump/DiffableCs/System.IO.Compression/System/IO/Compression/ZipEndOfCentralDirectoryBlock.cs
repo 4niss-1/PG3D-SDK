@@ -11,10 +11,10 @@ internal struct ZipEndOfCentralDirectoryBlock
 	public ushort NumberOfEntriesInTheCentralDirectory; //Field offset: 0xA
 	public uint SizeOfCentralDirectory; //Field offset: 0xC
 	public uint OffsetOfStartOfCentralDirectoryWithRespectToTheStartingDiskNumber; //Field offset: 0x10
-	public Byte[] ArchiveComment; //Field offset: 0x18
+	public byte[] ArchiveComment; //Field offset: 0x18
 
 	public static bool TryReadBlock(BinaryReader reader, out ZipEndOfCentralDirectoryBlock eocdBlock) { }
 
-	public static void WriteBlock(Stream stream, long numberOfEntries, long startOfCentralDirectory, long sizeOfCentralDirectory, Byte[] archiveComment) { }
+	public static void WriteBlock(Stream stream, long numberOfEntries, long startOfCentralDirectory, long sizeOfCentralDirectory, byte[] archiveComment) { }
 
 }

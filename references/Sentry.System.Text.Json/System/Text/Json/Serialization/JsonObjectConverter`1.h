@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_f43fd8ec2e1d29aa6322 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/JsonObjectConverter`1.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Text.Json.Serialization"sv, "class"sv, "JsonObjectConverter"sv, "internal abstract class JsonObjectConverter : JsonResumableConverter<T>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.JsonObjectConverter"sv, "property"sv, "CanPopulate"sv, "internal virtual bool CanPopulate"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.JsonObjectConverter.CanPopulate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.JsonObjectConverter"sv, "property"sv, "ElementType"sv, "internal virtual Type ElementType"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.JsonObjectConverter.ElementType"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.JsonObjectConverter"sv, "method"sv, "JsonObjectConverter`1"sv, "protected JsonObjectConverter`1() { }"sv, ""sv, 16, -1},
-    {"System.Text.Json.Serialization.JsonObjectConverter"sv, "method"sv, "get_CanPopulate"sv, "internal virtual bool get_CanPopulate() { }"sv, ""sv, 18, -1},
-    {"System.Text.Json.Serialization.JsonObjectConverter"sv, "method"sv, "get_ElementType"sv, "internal virtual Type get_ElementType() { }"sv, ""sv, 20, -1},
-    {"System.Text.Json.Serialization.JsonObjectConverter"sv, "method"sv, "GetDefaultConverterStrategy"sv, "virtual ConverterStrategy GetDefaultConverterStrategy() { }"sv, ""sv, 22, -1},
+    {"System.Text.Json.Serialization"sv, "class"sv, "JsonObjectConverter`1"sv, "internal abstract class JsonObjectConverter`1"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.JsonObjectConverter`1"sv, "property"sv, "CanPopulate"sv, "internal override bool CanPopulate"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.JsonObjectConverter`1.CanPopulate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.JsonObjectConverter`1"sv, "property"sv, "ElementType"sv, "internal sealed override Type ElementType"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.JsonObjectConverter`1.ElementType"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.JsonObjectConverter`1"sv, "method"sv, "JsonObjectConverter`1"sv, "protected JsonObjectConverter`1() { }"sv, ""sv, 16, -1},
+    {"System.Text.Json.Serialization.JsonObjectConverter`1"sv, "method"sv, "get_CanPopulate"sv, "internal override bool get_CanPopulate() { }"sv, ""sv, 18, -1},
+    {"System.Text.Json.Serialization.JsonObjectConverter`1"sv, "method"sv, "get_ElementType"sv, "internal sealed override Type get_ElementType() { }"sv, ""sv, 20, -1},
+    {"System.Text.Json.Serialization.JsonObjectConverter`1"sv, "method"sv, "GetDefaultConverterStrategy"sv, "private protected sealed override ConverterStrategy GetDefaultConverterStrategy() { }"sv, ""sv, 22, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public enum MappingType : int
+public enum MappingType
 {
 	Element = 1,
 	Attribute = 2,

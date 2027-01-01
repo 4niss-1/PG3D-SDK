@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9cdc53bc8368a646b6a4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Configuration/SpecialSetting.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Configuration"sv, "enum"sv, "SpecialSetting"sv, "public enum SpecialSetting : int"sv, ""sv, 3, -1},
+    {"System.Configuration"sv, "enum"sv, "SpecialSetting"sv, "public enum SpecialSetting"sv, ""sv, 3, -1},
     {"System.Configuration.SpecialSetting"sv, "enum_value"sv, "ConnectionString"sv, "ConnectionString = 0,"sv, ""sv, 5, -1},
     {"System.Configuration.SpecialSetting"sv, "enum_value"sv, "WebServiceUrl"sv, "WebServiceUrl = 1,"sv, ""sv, 6, -1},
 }};

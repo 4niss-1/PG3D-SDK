@@ -13,7 +13,7 @@ internal struct MethodDebugInformation
 
 	private MethodDebugInformationHandle Handle
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public BlobHandle SequencePointsBlob

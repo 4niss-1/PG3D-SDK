@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/UnityEngine/Purchasing/WebshopService/Response.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.WebshopService"sv, "class"sv, "Response"sv, "internal class Response"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.WebshopService.Response"sv, "field"sv, "<Headers>k__BackingField"sv, "private readonly Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"UnityEngine.Purchasing.WebshopService.Response"sv, "field"sv, "<Headers>k__BackingField"sv, "private readonly Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"UnityEngine.Purchasing.WebshopService.Response"sv, "field"sv, "<Status>k__BackingField"sv, "private long <Status>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
     {"UnityEngine.Purchasing.WebshopService.Response"sv, "property"sv, "Status"sv, "public long Status"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.WebshopService.Response.Status"sv, "accessor"sv, "set"sv, "set { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},

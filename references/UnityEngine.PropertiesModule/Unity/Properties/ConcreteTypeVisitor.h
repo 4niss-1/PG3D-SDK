@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/P
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Properties"sv, "class"sv, "ConcreteTypeVisitor"sv, "public abstract class ConcreteTypeVisitor : IPropertyBagVisitor"sv, ""sv, 3, -1},
     {"Unity.Properties.ConcreteTypeVisitor"sv, "method"sv, "ConcreteTypeVisitor"sv, "protected ConcreteTypeVisitor() { }"sv, ""sv, 6, -1},
-    {"Unity.Properties.ConcreteTypeVisitor"sv, "method"sv, "Unity.Properties.IPropertyBagVisitor.Visit"sv, "private override void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }"sv, ""sv, 8, -1},
+    {"Unity.Properties.ConcreteTypeVisitor"sv, "method"sv, "Unity.Properties.IPropertyBagVisitor.Visit"sv, "private void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }"sv, ""sv, 8, -1},
     {"Unity.Properties.ConcreteTypeVisitor"sv, "method"sv, "VisitContainer"sv, "protected abstract void VisitContainer(ref TContainer container) { }"sv, ""sv, 10, -1},
 }};
 }

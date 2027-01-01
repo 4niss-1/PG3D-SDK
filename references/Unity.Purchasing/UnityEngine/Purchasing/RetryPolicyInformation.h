@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing"sv, "struct"sv, "RetryPolicyInformation"sv, "public struct RetryPolicyInformation : IRetryPolicyInformation"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.RetryPolicyInformation"sv, "field"sv, "<NumberOfAttempts>k__BackingField"sv, "private readonly int <NumberOfAttempts>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"UnityEngine.Purchasing.RetryPolicyInformation"sv, "field"sv, "<TimeSinceFirstAttempt>k__BackingField"sv, "private readonly float <TimeSinceFirstAttempt>k__BackingField; //Field offset: 0x4"sv, "[CompilerGenerated]"sv, 8, 4},
-    {"UnityEngine.Purchasing.RetryPolicyInformation"sv, "property"sv, "NumberOfAttempts"sv, "public override int NumberOfAttempts"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.RetryPolicyInformation"sv, "property"sv, "NumberOfAttempts"sv, "public int NumberOfAttempts"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.RetryPolicyInformation.NumberOfAttempts"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, "[CompilerGenerated] [IsReadOnly]"sv, 14, -1},
     {"UnityEngine.Purchasing.RetryPolicyInformation"sv, "method"sv, "RetryPolicyInformation"sv, "internal RetryPolicyInformation(int numberOfAttempts, float timeSinceFirstAttempt) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Purchasing.RetryPolicyInformation"sv, "method"sv, "get_NumberOfAttempts"sv, "public override int get_NumberOfAttempts() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 21, -1},
+    {"UnityEngine.Purchasing.RetryPolicyInformation"sv, "method"sv, "get_NumberOfAttempts"sv, "public int get_NumberOfAttempts() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 21, -1},
 }};
 }

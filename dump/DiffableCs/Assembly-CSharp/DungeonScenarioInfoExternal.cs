@@ -6,7 +6,7 @@ public sealed class DungeonScenarioInfoExternal : ScriptableObject
 	public List<ZoneSpawnDungeonSettings> _listSpawnZone; //Field offset: 0x20
 	public List<ListZoneSpawnDungeonSettings> _allSettingsListSpawnZone; //Field offset: 0x28
 	public string nameSpawnFlask; //Field offset: 0x30
-	public List<String> additionalMobs; //Field offset: 0x38
+	public List<string> additionalMobs; //Field offset: 0x38
 
 	public DungeonScenarioInfoExternal() { }
 

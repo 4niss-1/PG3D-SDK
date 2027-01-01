@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public enum XmlSchemaContentType : int
+public enum XmlSchemaContentType
 {
 	TextOnly = 0,
 	Empty = 1,

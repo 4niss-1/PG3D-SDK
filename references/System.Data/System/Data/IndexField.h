@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Data.IndexField"sv, "field"sv, "Column"sv, "public readonly DataColumn Column; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Data.IndexField"sv, "field"sv, "IsDescending"sv, "public readonly bool IsDescending; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"System.Data.IndexField"sv, "method"sv, "IndexField"sv, "internal IndexField(DataColumn column, bool isDescending) { }"sv, ""sv, 9, -1},
-    {"System.Data.IndexField"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 11, -1},
-    {"System.Data.IndexField"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 13, -1},
+    {"System.Data.IndexField"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 11, -1},
+    {"System.Data.IndexField"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 13, -1},
     {"System.Data.IndexField"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(IndexField if1, IndexField if2) { }"sv, ""sv, 15, -1},
 }};
 }

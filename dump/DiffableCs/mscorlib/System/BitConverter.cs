@@ -7,13 +7,13 @@ public static class BitConverter
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"value", "startIndex", "length"})]
-		public static SpanAction<Char, ValueTuple`3<Byte[], Int32, Int32>> <>9__38_0; //Field offset: 0x8
+		public static SpanAction<char, ValueTuple<byte[], int, int>> <>9__38_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void <ToString>b__38_0(Span<Char> dst, ValueTuple<Byte[], Int32, Int32> state) { }
+		internal void <ToString>b__38_0(Span<char> dst, ValueTuple<byte[], int, int> state) { }
 
 	}
 
@@ -24,28 +24,28 @@ public static class BitConverter
 
 	public static long DoubleToInt64Bits(double value) { }
 
-	public static Byte[] GetBytes(double value) { }
+	public static byte[] GetBytes(double value) { }
 
-	public static Byte[] GetBytes(float value) { }
-
-	[CLSCompliant(False)]
-	public static Byte[] GetBytes(ulong value) { }
+	public static byte[] GetBytes(float value) { }
 
 	[CLSCompliant(False)]
-	public static Byte[] GetBytes(uint value) { }
-
-	public static Byte[] GetBytes(bool value) { }
-
-	public static Byte[] GetBytes(long value) { }
-
-	public static Byte[] GetBytes(int value) { }
-
-	public static Byte[] GetBytes(short value) { }
-
-	public static Byte[] GetBytes(char value) { }
+	public static byte[] GetBytes(ulong value) { }
 
 	[CLSCompliant(False)]
-	public static Byte[] GetBytes(ushort value) { }
+	public static byte[] GetBytes(uint value) { }
+
+	public static byte[] GetBytes(bool value) { }
+
+	public static byte[] GetBytes(long value) { }
+
+	public static byte[] GetBytes(int value) { }
+
+	public static byte[] GetBytes(short value) { }
+
+	public static byte[] GetBytes(char value) { }
+
+	[CLSCompliant(False)]
+	public static byte[] GetBytes(ushort value) { }
 
 	public static float Int32BitsToSingle(int value) { }
 
@@ -53,32 +53,32 @@ public static class BitConverter
 
 	public static int SingleToInt32Bits(float value) { }
 
-	public static double ToDouble(Byte[] value, int startIndex) { }
+	public static double ToDouble(byte[] value, int startIndex) { }
 
-	public static short ToInt16(Byte[] value, int startIndex) { }
+	public static short ToInt16(byte[] value, int startIndex) { }
 
-	public static int ToInt32(ReadOnlySpan<Byte> value) { }
+	public static int ToInt32(ReadOnlySpan<byte> value) { }
 
-	public static int ToInt32(Byte[] value, int startIndex) { }
+	public static int ToInt32(byte[] value, int startIndex) { }
 
-	public static long ToInt64(Byte[] value, int startIndex) { }
+	public static long ToInt64(byte[] value, int startIndex) { }
 
-	public static float ToSingle(Byte[] value, int startIndex) { }
+	public static float ToSingle(byte[] value, int startIndex) { }
 
-	public static string ToString(Byte[] value, int startIndex, int length) { }
+	public static string ToString(byte[] value, int startIndex, int length) { }
 
-	public static string ToString(Byte[] value) { }
-
-	[CLSCompliant(False)]
-	public static ushort ToUInt16(Byte[] value, int startIndex) { }
+	public static string ToString(byte[] value) { }
 
 	[CLSCompliant(False)]
-	public static uint ToUInt32(Byte[] value, int startIndex) { }
+	public static ushort ToUInt16(byte[] value, int startIndex) { }
 
 	[CLSCompliant(False)]
-	public static ulong ToUInt64(Byte[] value, int startIndex) { }
+	public static uint ToUInt32(byte[] value, int startIndex) { }
 
 	[CLSCompliant(False)]
-	public static bool TryWriteBytes(Span<Byte> destination, uint value) { }
+	public static ulong ToUInt64(byte[] value, int startIndex) { }
+
+	[CLSCompliant(False)]
+	public static bool TryWriteBytes(Span<byte> destination, uint value) { }
 
 }

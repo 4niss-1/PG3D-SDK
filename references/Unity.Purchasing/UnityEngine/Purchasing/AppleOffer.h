@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<OfferType>k__BackingField"sv, "private readonly AppleOfferType <OfferType>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<Identifier>k__BackingField"sv, "private readonly string <Identifier>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
     {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<PaymentMode>k__BackingField"sv, "private readonly ApplePaymentMode <PaymentMode>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 10, 32},
-    {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<Price>k__BackingField"sv, "private readonly Nullable<Decimal> <Price>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 12, 40},
+    {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<Price>k__BackingField"sv, "private readonly Nullable<decimal> <Price>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 12, 40},
     {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<DisplayPrice>k__BackingField"sv, "private readonly string <DisplayPrice>k__BackingField; //Field offset: 0x40"sv, "[CompilerGenerated]"sv, 14, 64},
     {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<Period>k__BackingField"sv, "private readonly TimeSpanUnits <Period>k__BackingField; //Field offset: 0x48"sv, "[CompilerGenerated]"sv, 16, 72},
     {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<PeriodUnit>k__BackingField"sv, "private readonly Nullable<SubscriptionPeriodUnit> <PeriodUnit>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 18, 80},
-    {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<PeriodNumberOfUnits>k__BackingField"sv, "private readonly Nullable<Int32> <PeriodNumberOfUnits>k__BackingField; //Field offset: 0x58"sv, "[CompilerGenerated]"sv, 20, 88},
-    {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<PeriodCount>k__BackingField"sv, "private readonly Nullable<Int32> <PeriodCount>k__BackingField; //Field offset: 0x60"sv, "[CompilerGenerated]"sv, 22, 96},
-    {"UnityEngine.Purchasing.AppleOffer"sv, "method"sv, "AppleOffer"sv, "internal AppleOffer(AppleOfferType offerType, string identifier, ApplePaymentMode paymentMode, Nullable<Decimal> price, string displayPrice, TimeSpanUnits period, Nullable<SubscriptionPeriodUnit> periodUnit, Nullable<Int32> periodNumberOfUnits, Nullable<Int32> periodCount) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<PeriodNumberOfUnits>k__BackingField"sv, "private readonly Nullable<int> <PeriodNumberOfUnits>k__BackingField; //Field offset: 0x58"sv, "[CompilerGenerated]"sv, 20, 88},
+    {"UnityEngine.Purchasing.AppleOffer"sv, "field"sv, "<PeriodCount>k__BackingField"sv, "private readonly Nullable<int> <PeriodCount>k__BackingField; //Field offset: 0x60"sv, "[CompilerGenerated]"sv, 22, 96},
+    {"UnityEngine.Purchasing.AppleOffer"sv, "method"sv, "AppleOffer"sv, "internal AppleOffer(AppleOfferType offerType, string identifier, ApplePaymentMode paymentMode, Nullable<decimal> price, string displayPrice, TimeSpanUnits period, Nullable<SubscriptionPeriodUnit> periodUnit, Nullable<int> periodNumberOfUnits, Nullable<int> periodCount) { }"sv, ""sv, 24, -1},
 }};
 }

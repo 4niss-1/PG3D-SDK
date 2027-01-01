@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Local
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Localization.SmartFormat.Extensions"sv, "class"sv, "ConditionalFormatter"sv, "public class ConditionalFormatter : FormatterBase, IFormatterLiteralExtractor"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "field"sv, "_complexConditionPattern"sv, "private static readonly Regex _complexConditionPattern; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "property"sv, "DefaultNames"sv, "public virtual String[] DefaultNames"sv, ""sv, 7, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "property"sv, "DefaultNames"sv, "public override string[] DefaultNames"sv, ""sv, 7, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter.DefaultNames"sv, "accessor"sv, "get"sv, "get { } //Length: 193"sv, ""sv, 9, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "ConditionalFormatter"sv, "private static ConditionalFormatter() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "ConditionalFormatter"sv, "public ConditionalFormatter() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "get_DefaultNames"sv, "public virtual String[] get_DefaultNames() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "get_DefaultNames"sv, "public override string[] get_DefaultNames() { }"sv, ""sv, 16, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "TryEvaluateCondition"sv, "private static bool TryEvaluateCondition(Format parameter, decimal value, out bool conditionResult, out Format outputItem) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "TryEvaluateFormat"sv, "public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "WriteAllLiterals"sv, "public override void WriteAllLiterals(IFormattingInfo formattingInfo) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "TryEvaluateFormat"sv, "public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.ConditionalFormatter"sv, "method"sv, "WriteAllLiterals"sv, "public void WriteAllLiterals(IFormattingInfo formattingInfo) { }"sv, ""sv, 22, -1},
 }};
 }

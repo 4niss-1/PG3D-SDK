@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameConditionSettings.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany"sv, "class"sv, "GameConditionSettings"sv, "internal class GameConditionSettings"sv, "[JsonObject(MemberSerialization::OptIn (1))]"sv, 4, -1},
-    {"PGCompany.GameConditionSettings"sv, "field"sv, "Type"sv, "internal 丈不万专不丗丗丙三 Type; //Field offset: 0x10"sv, "[JsonProperty(\"type\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 7, 16},
-    {"PGCompany.GameConditionSettings"sv, "field"sv, "IntParams"sv, "internal 丅丂丈丄丆丟专丟万 IntParams; //Field offset: 0x14"sv, "[JsonProperty(\"ip\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 9, 20},
-    {"PGCompany.GameConditionSettings"sv, "field"sv, "RequiredValue"sv, "internal 丅丂丈丄丆丟专丟万 RequiredValue; //Field offset: 0x1C"sv, "[JsonConverter(typeof(三上丆丌丙三丙丛万))] [JsonProperty(\"value\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 12, 28},
+    {"PGCompany.GameConditionSettings"sv, "field"sv, "Type"sv, "internal 丑丕丗万丆丗丘三世 Type; //Field offset: 0x10"sv, "[JsonProperty(\"type\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 7, 16},
+    {"PGCompany.GameConditionSettings"sv, "field"sv, "IntParams"sv, "internal 丝且世丝丐业丏丂丟 IntParams; //Field offset: 0x14"sv, "[JsonProperty(\"ip\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 9, 20},
+    {"PGCompany.GameConditionSettings"sv, "field"sv, "RequiredValue"sv, "internal 丝且世丝丐业丏丂丟 RequiredValue; //Field offset: 0x1C"sv, "[JsonConverter(typeof(丞丌丞丛一丄丟丕不))] [JsonProperty(\"value\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 12, 28},
     {"PGCompany.GameConditionSettings"sv, "field"sv, "StrRequiredValue"sv, "internal string StrRequiredValue; //Field offset: 0x28"sv, "[JsonProperty(PropertyName = \"svalue\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 14, 40},
-    {"PGCompany.GameConditionSettings"sv, "field"sv, "NeededCount"sv, "internal 丅丂丈丄丆丟专丟万 NeededCount; //Field offset: 0x30"sv, "[JsonProperty(\"nc\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 16, 48},
+    {"PGCompany.GameConditionSettings"sv, "field"sv, "NeededCount"sv, "internal 丝且世丝丐业丏丂丟 NeededCount; //Field offset: 0x30"sv, "[JsonProperty(\"nc\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 16, 48},
     {"PGCompany.GameConditionSettings"sv, "field"sv, "ItemCategory"sv, "internal CategoryNames ItemCategory; //Field offset: 0x38"sv, "[DefaultValue(CategoryNames::None (9990000))] [JsonProperty(PropertyName = \"ic\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 19, 56},
-    {"PGCompany.GameConditionSettings"sv, "field"sv, "ItemIndex"sv, "internal 丅丂丈丄丆丟专丟万 ItemIndex; //Field offset: 0x3C"sv, "[JsonProperty(PropertyName = \"ii\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 21, 60},
+    {"PGCompany.GameConditionSettings"sv, "field"sv, "ItemIndex"sv, "internal 丝且世丝丐业丏丂丟 ItemIndex; //Field offset: 0x3C"sv, "[JsonProperty(PropertyName = \"ii\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 21, 60},
     {"PGCompany.GameConditionSettings"sv, "field"sv, "ItemType"sv, "internal OfferItemType ItemType; //Field offset: 0x44"sv, "[JsonProperty(PropertyName = \"it\", DefaultValueHandling = DefaultValueHandling::Ignore (1))]"sv, 23, 68},
     {"PGCompany.GameConditionSettings"sv, "method"sv, "GameConditionSettings"sv, "public GameConditionSettings() { }"sv, ""sv, 25, -1},
 }};

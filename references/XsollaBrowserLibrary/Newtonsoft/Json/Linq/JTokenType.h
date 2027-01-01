@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6a1df43fd05a7806db2c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/Linq/JTokenType.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {"Newtonsoft.Json.Linq"sv, "enum"sv, "JTokenType"sv, "internal enum JTokenType : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Linq"sv, "enum"sv, "JTokenType"sv, "internal enum JTokenType"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Linq.JTokenType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.Linq.JTokenType"sv, "enum_value"sv, "Object"sv, "Object = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Linq.JTokenType"sv, "enum_value"sv, "Array"sv, "Array = 2,"sv, ""sv, 7, -1},

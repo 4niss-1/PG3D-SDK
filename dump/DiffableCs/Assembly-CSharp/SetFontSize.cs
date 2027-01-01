@@ -2,7 +2,7 @@
 
 public class SetFontSize : MonoBehaviour
 {
-	private UILabel 丝不专三丟丘一且丒; //Field offset: 0x20
+	private UILabel 一丄丌丛不世丘上三; //Field offset: 0x20
 
 	public SetFontSize() { }
 

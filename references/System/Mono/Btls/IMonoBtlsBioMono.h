@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Mono.Btls"sv, "interface"sv, "IMonoBtlsBioMono"sv, "internal interface IMonoBtlsBioMono"sv, ""sv, 3, -1},
     {"Mono.Btls.IMonoBtlsBioMono"sv, "method"sv, "Close"sv, "public void Close() { }"sv, ""sv, 6, -1},
     {"Mono.Btls.IMonoBtlsBioMono"sv, "method"sv, "Flush"sv, "public void Flush() { }"sv, ""sv, 8, -1},
-    {"Mono.Btls.IMonoBtlsBioMono"sv, "method"sv, "Read"sv, "public int Read(Byte[] buffer, int offset, int size, out bool wantMore) { }"sv, ""sv, 10, -1},
-    {"Mono.Btls.IMonoBtlsBioMono"sv, "method"sv, "Write"sv, "public bool Write(Byte[] buffer, int offset, int size) { }"sv, ""sv, 12, -1},
+    {"Mono.Btls.IMonoBtlsBioMono"sv, "method"sv, "Read"sv, "public int Read(byte[] buffer, int offset, int size, out bool wantMore) { }"sv, ""sv, 10, -1},
+    {"Mono.Btls.IMonoBtlsBioMono"sv, "method"sv, "Write"sv, "public bool Write(byte[] buffer, int offset, int size) { }"sv, ""sv, 12, -1},
 }};
 }

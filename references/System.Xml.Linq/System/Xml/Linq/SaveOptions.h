@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5852ac129f88be8a7669 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml.Linq/System/Xml/Linq/SaveOptions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Xml.Linq"sv, "enum"sv, "SaveOptions"sv, "public enum SaveOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Xml.Linq"sv, "enum"sv, "SaveOptions"sv, "public enum SaveOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Xml.Linq.SaveOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Xml.Linq.SaveOptions"sv, "enum_value"sv, "DisableFormatting"sv, "DisableFormatting = 1,"sv, ""sv, 7, -1},
     {"System.Xml.Linq.SaveOptions"sv, "enum_value"sv, "OmitDuplicateNamespaces"sv, "OmitDuplicateNamespaces = 2,"sv, ""sv, 8, -1},

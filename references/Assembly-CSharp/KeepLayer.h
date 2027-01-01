@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"KeepLayer"sv, "method"sv, "KeepLayer"sv, "public KeepLayer() { }"sv, ""sv, 7, -1},
     {"KeepLayer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 9, -1},
     {"KeepLayer"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},
-    {"KeepLayer"sv, "method"sv, "丂丙且丟丙丕且一丙"sv, "internal static void 丂丙且丟丙丕且一丙(GameObject 东丂东下丂与下丂与, int 专丞世丙一业丑丕世) { }"sv, ""sv, 13, -1},
-    {"KeepLayer"sv, "method"sv, "且专丑丟丏丑东丗丁"sv, "private void 且专丑丟丏丑东丗丁() { }"sv, ""sv, 15, -1},
+    {"KeepLayer"sv, "method"sv, "丘上丂丛与一丝丈丙"sv, "private void 丘上丂丛与一丝丈丙() { }"sv, ""sv, 13, -1},
+    {"KeepLayer"sv, "method"sv, "业丛丒丌丁丈下丅七"sv, "internal static void 业丛丒丌丁丈下丅七(GameObject 七丙丛丕丘七且丒不, int 上下丈丕丈丕东丄世) { }"sv, ""sv, 15, -1},
 }};
 }

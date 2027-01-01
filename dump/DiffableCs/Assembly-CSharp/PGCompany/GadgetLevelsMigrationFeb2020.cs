@@ -2,23 +2,23 @@ namespace PGCompany;
 
 public class GadgetLevelsMigrationFeb2020 : BannerWindow
 {
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1A0
 
-	internal static bool 丝万且东三丆丕下丙
+	internal static bool 东下东且世专东不丂
 	{
-		internal get { } //Length: 291
+		 get { } //Length: 291
 	}
 
 	public GadgetLevelsMigrationFeb2020() { }
 
 	public void HideWindow() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	internal static bool 丄万丘上丑丟东丗三() { }
+	internal static bool 上丘七与丗东丂世丆() { }
 
-	private void 丘丆七丒上东丞丒丒() { }
+	private void 世下与与丝丏丈丘且() { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GamepadTipView.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "GamepadTipView"sv, "public class GamepadTipView : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"GamepadTipView"sv, "field"sv, "outAction"sv, "private 不丐丕丌丑丕万东丈 outAction; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
+    {"GamepadTipView"sv, "field"sv, "outAction"sv, "private 丈丆丈丂且丟丘丆三 outAction; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"GamepadTipView"sv, "field"sv, "spriteRenderer"sv, "private UITexture spriteRenderer; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"GamepadTipView"sv, "field"sv, "OnPress"sv, "private List<EventDelegate> OnPress; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
     {"GamepadTipView"sv, "field"sv, "OnUp"sv, "private List<EventDelegate> OnUp; //Field offset: 0x38"sv, "[SerializeField]"sv, 13, 56},
@@ -18,10 +18,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"GamepadTipView"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
     {"GamepadTipView"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 21, -1},
     {"GamepadTipView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 23, -1},
-    {"GamepadTipView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 25, -1},
-    {"GamepadTipView"sv, "method"sv, "丗三丐业丐丗丄万不"sv, "private void 丗三丐业丐丗丄万不(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }"sv, ""sv, 27, -1},
-    {"GamepadTipView"sv, "method"sv, "丙丄丆丐万丑三丝上"sv, "private void 丙丄丆丐万丑三丝上(丏且上丆丞丌与丕上 七丗世且丙一丆丄丟) { }"sv, ""sv, 29, -1},
-    {"GamepadTipView"sv, "method"sv, "业丟丑丄丅与丄与丑"sv, "private void 业丟丑丄丅与丄与丑(丒与三丘丝丙且丁丒 上丘万丟与丆业万丝) { }"sv, ""sv, 31, -1},
-    {"GamepadTipView"sv, "method"sv, "丟与与丛丏丂丛丅丐"sv, "internal void 丟与与丛丏丂丛丅丐(不丐丕丌丑丕万东丈 不且丅世丘世上丙丆) { }"sv, ""sv, 33, -1},
+    {"GamepadTipView"sv, "method"sv, "丁不三专丙丄丆丗丗"sv, "private void 丁不三专丙丄丆丗丗(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }"sv, ""sv, 25, -1},
+    {"GamepadTipView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 27, -1},
+    {"GamepadTipView"sv, "method"sv, "丌世丌一丑业不且丏"sv, "private void 丌世丌一丑业不且丏(业丗七丅丙丟丁七丂 且丗七专丈丑业丝丈) { }"sv, ""sv, 29, -1},
+    {"GamepadTipView"sv, "method"sv, "丘业下丂丅丕丙万丝"sv, "private void 丘业下丂丅丕丙万丝(业上丞丙丝不丆上且 丆丁丏丞一丘丗且丙) { }"sv, ""sv, 31, -1},
+    {"GamepadTipView"sv, "method"sv, "丟丁丈三万丒丟丝与"sv, "internal void 丟丁丈三万丒丟丝与(丈丆丈丂且丟丘丆三 丘业丆丝丁丑一世东) { }"sv, ""sv, 33, -1},
 }};
 }

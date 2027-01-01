@@ -6,7 +6,7 @@ public class NameValueHeaderValue : ICloneable
 	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x18
 
-	public internal string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,34 +22,34 @@ public class NameValueHeaderValue : ICloneable
 
 	public NameValueHeaderValue(string name, string value) { }
 
-	protected private NameValueHeaderValue(NameValueHeaderValue source) { }
+	protected internal NameValueHeaderValue(NameValueHeaderValue source) { }
 
 	internal NameValueHeaderValue() { }
 
 	internal static NameValueHeaderValue Create(string name, string value) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
 
 	public string get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	internal void set_Name(string value) { }
 
 	public void set_Value(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static bool TryParseElement(Lexer lexer, out NameValueHeaderValue parsedValue, out Token t) { }
 
-	internal static bool TryParseParameters(Lexer lexer, out List<NameValueHeaderValue>& result, out Token t) { }
+	internal static bool TryParseParameters(Lexer lexer, out List<NameValueHeaderValue> result, out Token t) { }
 
-	internal static bool TryParsePragma(string input, int minimalCount, out List<NameValueHeaderValue>& result) { }
+	internal static bool TryParsePragma(string input, int minimalCount, out List<NameValueHeaderValue> result) { }
 
 }

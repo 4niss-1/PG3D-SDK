@@ -2,9 +2,9 @@
 
 public class BattleRoyaleUIContainer : MonoBehaviour
 {
-	private const string 丂万世丆丐丌七丗东; //Field offset: 0x0
-	private const string 上下丗丁丈东丂丟丟; //Field offset: 0x0
-	private const string 且丄三专东丗丝且丘; //Field offset: 0x0
+	private const string 东上上丘丆万业丝丒; //Field offset: 0x0
+	private const string 丞丒与丑丒与丅丂丑; //Field offset: 0x0
+	private const string 丟丞丆丝丏丑丘丗下; //Field offset: 0x0
 	public UILabel timerLabel; //Field offset: 0x20
 	public UILabel alivePlayerCount; //Field offset: 0x28
 	public UILabel deadPlayerCount; //Field offset: 0x30

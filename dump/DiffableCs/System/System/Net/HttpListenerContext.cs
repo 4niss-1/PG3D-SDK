@@ -12,24 +12,24 @@ public sealed class HttpListenerContext
 
 	internal HttpConnection Connection
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string ErrorMessage
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal int ErrorStatus
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool HaveError
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	public HttpListenerRequest Request

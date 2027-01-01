@@ -1,6 +1,6 @@
 namespace AppLovinMax.Internal;
 
-public enum WebRequestType : int
+public enum WebRequestType
 {
 	Get = 0,
 	Post = 1,

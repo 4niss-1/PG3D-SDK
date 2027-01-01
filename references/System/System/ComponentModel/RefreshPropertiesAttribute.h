@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.ComponentModel.RefreshPropertiesAttribute.RefreshProperties"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 13, -1},
     {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "RefreshPropertiesAttribute"sv, "private static RefreshPropertiesAttribute() { }"sv, ""sv, 16, -1},
     {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "RefreshPropertiesAttribute"sv, "public RefreshPropertiesAttribute(RefreshProperties refresh) { }"sv, ""sv, 18, -1},
-    {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, ""sv, 20, -1},
+    {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, ""sv, 20, -1},
     {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "get_RefreshProperties"sv, "public RefreshProperties get_RefreshProperties() { }"sv, ""sv, 22, -1},
-    {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 24, -1},
-    {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 26, -1},
+    {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 24, -1},
+    {"System.ComponentModel.RefreshPropertiesAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 26, -1},
 }};
 }

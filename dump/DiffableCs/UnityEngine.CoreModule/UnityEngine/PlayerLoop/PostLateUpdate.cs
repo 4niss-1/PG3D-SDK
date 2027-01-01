@@ -5,307 +5,307 @@ namespace UnityEngine.PlayerLoop;
 public struct PostLateUpdate
 {
 	[RequiredByNativeCode]
-	internal struct AccessibilityLateUpdate
+	public struct AccessibilityLateUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct BatchModeUpdate
+	public struct BatchModeUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ClearImmediateRenderers
+	public struct ClearImmediateRenderers
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorLateUpdate
+	public struct DirectorLateUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorRenderImage
+	public struct DirectorRenderImage
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct EndGraphicsJobsAfterScriptLateUpdate
+	public struct EndGraphicsJobsAfterScriptLateUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct EnlightenRuntimeUpdate
+	public struct EnlightenRuntimeUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ExecuteGameCenterCallbacks
+	public struct ExecuteGameCenterCallbacks
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct FinishFrameRendering
+	public struct FinishFrameRendering
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct GraphicsWarmupPreloadedShaders
+	public struct GraphicsWarmupPreloadedShaders
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct GUIClearEvents
+	public struct GUIClearEvents
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct InputEndFrame
+	public struct InputEndFrame
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct MemoryFrameMaintenance
+	public struct MemoryFrameMaintenance
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ObjectDispatcherPostLateUpdate
+	public struct ObjectDispatcherPostLateUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ParticleSystemEndUpdateAll
+	public struct ParticleSystemEndUpdateAll
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PhysicsSkinnedClothBeginUpdate
+	public struct PhysicsSkinnedClothBeginUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PhysicsSkinnedClothFinishUpdate
+	public struct PhysicsSkinnedClothFinishUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PlayerEmitCanvasGeometry
+	public struct PlayerEmitCanvasGeometry
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PlayerSendFrameComplete
+	public struct PlayerSendFrameComplete
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PlayerSendFramePostPresent
+	public struct PlayerSendFramePostPresent
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PlayerSendFrameStarted
+	public struct PlayerSendFrameStarted
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PlayerUpdateCanvases
+	public struct PlayerUpdateCanvases
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PresentAfterDraw
+	public struct PresentAfterDraw
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ProcessWebSendMessages
+	public struct ProcessWebSendMessages
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ProfilerEndFrame
+	public struct ProfilerEndFrame
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ProfilerSynchronizeStats
+	public struct ProfilerSynchronizeStats
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct RenderAs2DUpdate
+	public struct RenderAs2DUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ResetInputAxis
+	public struct ResetInputAxis
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ScriptRunDelayedDynamicFrameRate
+	public struct ScriptRunDelayedDynamicFrameRate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ShaderHandleErrors
+	public struct ShaderHandleErrors
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct SortingGroupsUpdate
+	public struct SortingGroupsUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ThreadedLoadingDebug
+	public struct ThreadedLoadingDebug
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct TriggerEndOfFrameCallbacks
+	public struct TriggerEndOfFrameCallbacks
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	public struct UIElementsRenderBatchModeOffscreen
+	internal struct UIElementsRenderBatchModeOffscreen
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	public struct UIElementsRepaintPanels
+	internal struct UIElementsRepaintPanels
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateAllRenderers
+	public struct UpdateAllRenderers
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateAllSkinnedMeshes
+	public struct UpdateAllSkinnedMeshes
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateAudio
+	public struct UpdateAudio
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateCanvasRectTransform
+	public struct UpdateCanvasRectTransform
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateCaptureScreenshot
+	public struct UpdateCaptureScreenshot
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateCustomRenderTextures
+	public struct UpdateCustomRenderTextures
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateLightProbeProxyVolumes
+	public struct UpdateLightProbeProxyVolumes
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateRectTransform
+	public struct UpdateRectTransform
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateResolution
+	public struct UpdateResolution
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateSubstance
+	public struct UpdateSubstance
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateVideo
+	public struct UpdateVideo
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateVideoTextures
+	public struct UpdateVideoTextures
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct VFXUpdate
+	public struct VFXUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct XRPostLateUpdate
+	public struct XRPostLateUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct XRPostPresent
+	public struct XRPostPresent
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct XRPreEndFrame
+	public struct XRPreEndFrame
 	{
 
 	}

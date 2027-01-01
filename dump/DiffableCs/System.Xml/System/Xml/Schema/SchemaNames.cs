@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal sealed class SchemaNames
 {
-	internal enum Token : int
+	public enum Token
 	{
 		Empty = 0,
 		SchemaName = 1,

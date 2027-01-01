@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Focus (11))]
-public abstract class FocusEventBase : EventBase<T>
+public abstract class FocusEventBase`1
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -16,7 +16,7 @@ public abstract class FocusEventBase : EventBase<T>
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <IsFocusDelegated>k__BackingField; //Field offset: 0x0
 
-	public private override FocusChangeDirection direction
+	public FocusChangeDirection direction
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,7 +24,7 @@ public abstract class FocusEventBase : EventBase<T>
 		private set { } //Length: 13
 	}
 
-	protected private FocusController focusController
+	protected FocusController focusController
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,12 +35,12 @@ public abstract class FocusEventBase : EventBase<T>
 	internal bool IsFocusDelegated
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
 
-	public private override Focusable relatedTarget
+	public Focusable relatedTarget
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -51,7 +51,7 @@ public abstract class FocusEventBase : EventBase<T>
 	protected FocusEventBase`1() { }
 
 	[CompilerGenerated]
-	public override FocusChangeDirection get_direction() { }
+	public FocusChangeDirection get_direction() { }
 
 	[CompilerGenerated]
 	protected FocusController get_focusController() { }
@@ -60,11 +60,11 @@ public abstract class FocusEventBase : EventBase<T>
 	internal bool get_IsFocusDelegated() { }
 
 	[CompilerGenerated]
-	public override Focusable get_relatedTarget() { }
+	public Focusable get_relatedTarget() { }
 
 	public static T GetPooled(IEventHandler target, Focusable relatedTarget, FocusChangeDirection direction, FocusController focusController, bool bIsFocusDelegated = false) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

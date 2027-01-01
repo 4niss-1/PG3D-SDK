@@ -3,7 +3,7 @@
 internal static class SR
 {
 
-	internal static string Format(string resourceFormat, Object[] args) { }
+	internal static string Format(string resourceFormat, object[] args) { }
 
 	internal static string Format(string resourceFormat, object p1) { }
 

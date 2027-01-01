@@ -9,6 +9,6 @@ public sealed class CustomUpdateContent
 	private CustomUpdateMedia _media; //Field offset: 0x30
 	private string _data; //Field offset: 0x38
 
-	public IDictionary<String, String> toGraphAPIData() { }
+	public IDictionary<string, string> toGraphAPIData() { }
 
 }

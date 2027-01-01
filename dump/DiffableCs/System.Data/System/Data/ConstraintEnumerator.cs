@@ -19,6 +19,6 @@ internal class ConstraintEnumerator
 
 	public bool GetNext() { }
 
-	protected override bool IsValidCandidate(Constraint constraint) { }
+	protected virtual bool IsValidCandidate(Constraint constraint) { }
 
 }

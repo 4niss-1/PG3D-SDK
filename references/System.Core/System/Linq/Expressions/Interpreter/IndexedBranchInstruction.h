@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Linq.Expressions.Interpreter.IndexedBranchInstruction"sv, "field"sv, "_labelIndex"sv, "internal readonly int _labelIndex; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Linq.Expressions.Interpreter.IndexedBranchInstruction"sv, "method"sv, "IndexedBranchInstruction"sv, "public IndexedBranchInstruction(int labelIndex) { }"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.Interpreter.IndexedBranchInstruction"sv, "method"sv, "GetLabel"sv, "public RuntimeLabel GetLabel(InterpretedFrame frame) { }"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Interpreter.IndexedBranchInstruction"sv, "method"sv, "ToDebugString"sv, "public virtual string ToDebugString(int instructionIndex, object cookie, Func<Int32, Int32> labelIndexer, IReadOnlyList<Object> objects) { }"sv, ""sv, 11, -1},
-    {"System.Linq.Expressions.Interpreter.IndexedBranchInstruction"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 13, -1},
+    {"System.Linq.Expressions.Interpreter.IndexedBranchInstruction"sv, "method"sv, "ToDebugString"sv, "public override string ToDebugString(int instructionIndex, object cookie, Func<int, int> labelIndexer, IReadOnlyList<object> objects) { }"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.Interpreter.IndexedBranchInstruction"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 13, -1},
 }};
 }

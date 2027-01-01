@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/W
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Windows.Speech"sv, "struct"sv, "SemanticMeaning"sv, "public struct SemanticMeaning"sv, ""sv, 3, -1},
     {"UnityEngine.Windows.Speech.SemanticMeaning"sv, "field"sv, "key"sv, "public string key; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Windows.Speech.SemanticMeaning"sv, "field"sv, "values"sv, "public String[] values; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"UnityEngine.Windows.Speech.SemanticMeaning"sv, "field"sv, "values"sv, "public string[] values; //Field offset: 0x8"sv, ""sv, 6, 8},
 }};
 }

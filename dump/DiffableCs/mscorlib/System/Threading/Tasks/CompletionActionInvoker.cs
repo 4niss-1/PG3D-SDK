@@ -7,8 +7,8 @@ internal sealed class CompletionActionInvoker : IThreadPoolWorkItem
 
 	internal CompletionActionInvoker(ITaskCompletionAction action, Task completingTask) { }
 
-	public override void MarkAborted(ThreadAbortException e) { }
+	public void MarkAborted(ThreadAbortException e) { }
 
-	private override void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
+	private void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
 
 }

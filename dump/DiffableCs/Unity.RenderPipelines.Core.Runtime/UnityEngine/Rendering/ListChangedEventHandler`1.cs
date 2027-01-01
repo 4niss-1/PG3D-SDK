@@ -1,14 +1,14 @@
 namespace UnityEngine.Rendering;
 
-public sealed class ListChangedEventHandler : MulticastDelegate
+public delegate ListChangedEventHandler`1
 {
 
-	public ListChangedEventHandler`1(object object, IntPtr method) { }
+	public ListChangedEventHandler`1(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(ObservableList<T> sender, ListChangedEventArgs<T> e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(ObservableList<T> sender, ListChangedEventArgs<T> e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(ObservableList<T> sender, ListChangedEventArgs<T> e) { }
+	public virtual void Invoke(ObservableList<T> sender, ListChangedEventArgs<T> e) { }
 
 }

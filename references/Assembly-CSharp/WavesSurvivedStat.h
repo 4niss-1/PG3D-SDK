@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WavesSurvivedStat.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "WavesSurvivedStat"sv, "internal sealed class WavesSurvivedStat : MonoBehaviour"sv, "[DisallowMultipleComponent]"sv, 4, -1},
-    {"WavesSurvivedStat"sv, "field"sv, "<与丕丗不丂上丌丛一>k__BackingField"sv, "private static int <与丕丗不丂上丌丛一>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 7, 0},
-    {"WavesSurvivedStat"sv, "property"sv, "丏丕丆与东丛丏丁丌"sv, "internal static int 丏丕丆与东丛丏丁丌"sv, ""sv, 9, -1},
-    {"WavesSurvivedStat.丏丕丆与东丛丏丁丌"sv, "accessor"sv, "get"sv, "internal get { } //Length: 53"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"WavesSurvivedStat.丏丕丆与东丛丏丁丌"sv, "accessor"sv, "set"sv, "internal set { } //Length: 58"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"WavesSurvivedStat"sv, "field"sv, "<一七一丛丛丕业丙丗>k__BackingField"sv, "private static int <一七一丛丛丕业丙丗>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 7, 0},
+    {"WavesSurvivedStat"sv, "property"sv, "丞丄业业丟丙丝丄丗"sv, "internal static int 丞丄业业丟丙丝丄丗"sv, ""sv, 9, -1},
+    {"WavesSurvivedStat.丞丄业业丟丙丝丄丗"sv, "accessor"sv, "get"sv, "get { } //Length: 53"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"WavesSurvivedStat.丞丄业业丟丙丝丄丗"sv, "accessor"sv, "set"sv, "set { } //Length: 58"sv, "[CompilerGenerated]"sv, 14, -1},
     {"WavesSurvivedStat"sv, "method"sv, "WavesSurvivedStat"sv, "private WavesSurvivedStat() { }"sv, ""sv, 17, -1},
     {"WavesSurvivedStat"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"WavesSurvivedStat"sv, "method"sv, "丈丐东丅丗丈上万丁"sv, "internal static int 丈丐东丅丗丈上万丁() { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"WavesSurvivedStat"sv, "method"sv, "业丅不丁丝丅世丁丞"sv, "internal static void 业丅不丁丝丅世丁丞(int 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"WavesSurvivedStat"sv, "method"sv, "丒丂丏专丞业丝三丙"sv, "internal static int 丒丂丏专丞业丝三丙() { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"WavesSurvivedStat"sv, "method"sv, "丛丛丐不七丘丞七业"sv, "internal static void 丛丛丐不七丘丞七业(int 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

@@ -43,7 +43,7 @@ inline constexpr std::array<Declaration, 79> declarations{{
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "field"sv, "E"sv, "public static readonly DerObjectIdentifier E; //Field offset: 0xF8"sv, ""sv, 36, 248},
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "field"sv, "DC"sv, "public static readonly DerObjectIdentifier DC; //Field offset: 0x100"sv, ""sv, 37, 256},
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "field"sv, "UID"sv, "public static readonly DerObjectIdentifier UID; //Field offset: 0x108"sv, ""sv, 38, 264},
-    {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "field"sv, "defaultReverse"sv, "private static readonly Boolean[] defaultReverse; //Field offset: 0x110"sv, ""sv, 39, 272},
+    {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "field"sv, "defaultReverse"sv, "private static readonly bool[] defaultReverse; //Field offset: 0x110"sv, ""sv, 39, 272},
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "field"sv, "DefaultSymbols"sv, "public static readonly Hashtable DefaultSymbols; //Field offset: 0x118"sv, ""sv, 40, 280},
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "field"sv, "RFC2253Symbols"sv, "public static readonly Hashtable RFC2253Symbols; //Field offset: 0x120"sv, ""sv, 41, 288},
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "field"sv, "RFC1779Symbols"sv, "public static readonly Hashtable RFC1779Symbols; //Field offset: 0x128"sv, ""sv, 42, 296},
@@ -84,8 +84,8 @@ inline constexpr std::array<Declaration, 79> declarations{{
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "method"sv, "GetValueList"sv, "public IList GetValueList(DerObjectIdentifier oid) { }"sv, ""sv, 106, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "method"sv, "set_DefaultReverse"sv, "public static void set_DefaultReverse(bool value) { }"sv, ""sv, 108, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "method"sv, "stripInternalSpaces"sv, "private static string stripInternalSpaces(string str) { }"sv, ""sv, 110, -1},
-    {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 112, -1},
+    {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 112, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "method"sv, "ToString"sv, "public string ToString(bool reverse, IDictionary oidSymbols) { }"sv, ""sv, 114, -1},
-    {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 116, -1},
+    {"Org.BouncyCastle.Asn1.X509.X509Name"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 116, -1},
 }};
 }

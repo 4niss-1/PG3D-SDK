@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_764fa86972557a8ded31 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreFontEngineModule/UnityEngine/TextCore/LowLevel/GlyphRenderMode.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "GlyphRenderMode"sv, "public enum GlyphRenderMode : int"sv, "[UsedByNativeCode]"sv, 4, -1},
+    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "GlyphRenderMode"sv, "public enum GlyphRenderMode"sv, "[UsedByNativeCode]"sv, 4, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphRenderMode"sv, "enum_value"sv, "DEFAULT"sv, "DEFAULT = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphRenderMode"sv, "enum_value"sv, "SMOOTH_HINTED"sv, "SMOOTH_HINTED = 4121,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphRenderMode"sv, "enum_value"sv, "SMOOTH"sv, "SMOOTH = 4117,"sv, ""sv, 8, -1},

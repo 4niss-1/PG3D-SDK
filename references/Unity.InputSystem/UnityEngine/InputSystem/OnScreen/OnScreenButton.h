@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputS
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.InputSystem.OnScreen"sv, "class"sv, "OnScreenButton"sv, "public class OnScreenButton : OnScreenControl, IPointerDownHandler, IEventSystemHandler, IPointerUpHandler"sv, "[AddComponentMenu(\"Input/On-Screen Button\")] [HelpURL(\"https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/OnScreen.html#on-screen-buttons\")]"sv, 5, -1},
     {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "field"sv, "m_ControlPath"sv, "private string m_ControlPath; //Field offset: 0x38"sv, "[InputControl(layout = \"Button\")] [SerializeField]"sv, 9, 56},
-    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "property"sv, "controlPathInternal"sv, "protected virtual string controlPathInternal"sv, ""sv, 11, -1},
+    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "property"sv, "controlPathInternal"sv, "protected override string controlPathInternal"sv, ""sv, 11, -1},
     {"UnityEngine.InputSystem.OnScreen.OnScreenButton.controlPathInternal"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
     {"UnityEngine.InputSystem.OnScreen.OnScreenButton.controlPathInternal"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 14, -1},
     {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "OnScreenButton"sv, "public OnScreenButton() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "get_controlPathInternal"sv, "protected virtual string get_controlPathInternal() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "OnPointerDown"sv, "public override void OnPointerDown(PointerEventData eventData) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "OnPointerUp"sv, "public override void OnPointerUp(PointerEventData eventData) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "set_controlPathInternal"sv, "protected virtual void set_controlPathInternal(string value) { }"sv, ""sv, 25, -1},
+    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "get_controlPathInternal"sv, "protected override string get_controlPathInternal() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "OnPointerDown"sv, "public void OnPointerDown(PointerEventData eventData) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "OnPointerUp"sv, "public void OnPointerUp(PointerEventData eventData) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.InputSystem.OnScreen.OnScreenButton"sv, "method"sv, "set_controlPathInternal"sv, "protected override void set_controlPathInternal(string value) { }"sv, ""sv, 25, -1},
 }};
 }

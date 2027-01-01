@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8c4e37fab5ce8cc56eba {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIModule/UnityEngine/RenderMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RenderMode"sv, "public enum RenderMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RenderMode"sv, "public enum RenderMode"sv, ""sv, 3, -1},
     {"UnityEngine.RenderMode"sv, "enum_value"sv, "ScreenSpaceOverlay"sv, "ScreenSpaceOverlay = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.RenderMode"sv, "enum_value"sv, "ScreenSpaceCamera"sv, "ScreenSpaceCamera = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.RenderMode"sv, "enum_value"sv, "WorldSpace"sv, "WorldSpace = 2,"sv, ""sv, 7, -1},

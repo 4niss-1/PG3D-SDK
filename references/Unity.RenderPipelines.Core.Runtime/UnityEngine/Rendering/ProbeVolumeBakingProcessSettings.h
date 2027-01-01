@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ProbeVolumeBakingProcessSettings.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "ProbeVolumeBakingProcessSettings"sv, "internal struct ProbeVolumeBakingProcessSettings"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings"sv, "enum"sv, "SettingsVersion"sv, "public enum SettingsVersion : int"sv, ""sv, 5, -1},
+    {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings"sv, "enum"sv, "SettingsVersion"sv, "internal enum SettingsVersion"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings.SettingsVersion"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings.SettingsVersion"sv, "enum_value"sv, "ThreadedVirtualOffset"sv, "ThreadedVirtualOffset = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings.SettingsVersion"sv, "enum_value"sv, "Max"sv, "Max = 2,"sv, ""sv, 9, -1},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings"sv, "field"sv, "dilationSettings"sv, "public ProbeDilationSettings dilationSettings; //Field offset: 0x4"sv, ""sv, 15, 4},
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings"sv, "field"sv, "virtualOffsetSettings"sv, "public VirtualOffsetSettings virtualOffsetSettings; //Field offset: 0x18"sv, ""sv, 16, 24},
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings"sv, "property"sv, "Default"sv, "internal static ProbeVolumeBakingProcessSettings Default"sv, ""sv, 18, -1},
-    {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings.Default"sv, "accessor"sv, "get"sv, "internal get { } //Length: 110"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings.Default"sv, "accessor"sv, "get"sv, "get { } //Length: 110"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings"sv, "method"sv, "ProbeVolumeBakingProcessSettings"sv, "internal ProbeVolumeBakingProcessSettings(ProbeDilationSettings dilationSettings, VirtualOffsetSettings virtualOffsetSettings) { }"sv, ""sv, 23, -1},
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings"sv, "method"sv, "get_Default"sv, "internal static ProbeVolumeBakingProcessSettings get_Default() { }"sv, ""sv, 25, -1},
     {"UnityEngine.Rendering.ProbeVolumeBakingProcessSettings"sv, "method"sv, "SetDefaults"sv, "internal void SetDefaults() { }"sv, ""sv, 27, -1},

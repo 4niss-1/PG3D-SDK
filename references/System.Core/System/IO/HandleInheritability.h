@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2b78bd1ba75bdd2f39ff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/IO/HandleInheritability.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.IO"sv, "enum"sv, "HandleInheritability"sv, "public enum HandleInheritability : int"sv, ""sv, 3, -1},
+    {"System.IO"sv, "enum"sv, "HandleInheritability"sv, "public enum HandleInheritability"sv, ""sv, 3, -1},
     {"System.IO.HandleInheritability"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.IO.HandleInheritability"sv, "enum_value"sv, "Inheritable"sv, "Inheritable = 1,"sv, ""sv, 6, -1},
 }};

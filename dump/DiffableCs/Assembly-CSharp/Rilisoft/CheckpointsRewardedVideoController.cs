@@ -4,64 +4,64 @@ namespace Rilisoft;
 internal sealed class CheckpointsRewardedVideoController : AdsRewardWatchController
 {
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丟七丏丏不上丄丅丛
 	{
 		public Action callback; //Field offset: 0x10
 		public CheckpointsRewardedVideoController <>4__this; //Field offset: 0x18
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丟七丏丏不上丄丅丛() { }
 
-		internal void 丟东丞丁丙丞丘丝世(object sender, 与丑丕丂丐丑万丝丌 e) { }
+		internal void 丒丏丅丐专万世下丑(object sender, 东不丏且丛丏丒不与 e) { }
 
 	}
 
-	private static CheckpointsRewardedVideoController 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	private static CheckpointsRewardedVideoController 丈专丑丂丝丘丕世丏; //Field offset: 0x0
 
-	private static CultureInfo 丂丗丙丐三丟丂丑与
+	private static CultureInfo 丐丕丕万丑万丝丝一
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
-	internal static CheckpointsRewardedVideoController 下专专丆丞下东丂万
-	{
-		internal get { } //Length: 78
-	}
-
-	protected virtual string 东丈丕丘丟丅丒三丙
+	protected override string 丕丛丁丑业丈与万丁
 	{
 		 get { } //Length: 44
+	}
+
+	internal static CheckpointsRewardedVideoController 丞丙丞丈东丝丛丅专
+	{
+		 get { } //Length: 78
 	}
 
 	private static CheckpointsRewardedVideoController() { }
 
 	private CheckpointsRewardedVideoController() { }
 
-	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
+	public override void AccrueReward(int 丂上丟三东七世丕与) { }
 
 	private void Awake() { }
 
 	public void EnterWacthing() { }
 
-	public virtual void OnSwonRewardVideo() { }
+	public override void OnSwonRewardVideo() { }
 
-	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
+	public override void ResetReward(int 丂上丟三东七世丕与) { }
 
-	private static CultureInfo 一上丆丄七业万一七() { }
+	private static int 一七不上丙上丄三丙() { }
 
-	internal bool 一且与丛丒上丕丑丑(Action 与丅丞专丆丈丄且丞, out string 丆丞丒丆丝丞丕丘丙) { }
+	internal bool 丈丑丙丂三丈与丏丛(Action 丈七丅丌业丏丒丑不, out string 丄丟丒一丝且不丕丄) { }
 
-	private static int 丌丐丙丙丛丈丄丄不() { }
+	internal bool 三世丙丝丘丝且世丄() { }
 
-	internal bool 丏七三丞不丈丑丐下() { }
+	private static void 与丙三一丙丁丞且丈() { }
 
-	private static void 丑丄丌专丗丆七丐丁(int 不丌丝东业丐不丞丅) { }
+	internal static CheckpointsRewardedVideoController 与丟丏丏丌丛丟专丝() { }
 
-	private static void 丑丘丑丘丕三一万一(int 不丌丝东业丐不丞丅) { }
+	private static void 丐丙丕丑丞丝上业丆(int 丂上丟三东七世丕与) { }
 
-	protected virtual string 丒且万业丒不丌业丛() { }
+	protected override string 丒业丑丈丝丅且丑上() { }
 
-	internal static CheckpointsRewardedVideoController 专丅丈丅丗七一丕丛() { }
+	private static void 东丆丄丗业且丟丝下(int 丂上丟三东七世丕与) { }
 
-	private static void 丗丝东丅丞丘七丗丁() { }
+	private static CultureInfo 丟上丏丘丆丂三丘万() { }
 
 }

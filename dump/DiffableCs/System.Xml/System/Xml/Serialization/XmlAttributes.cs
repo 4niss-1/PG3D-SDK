@@ -17,14 +17,14 @@ public class XmlAttributes
 	private XmlTextAttribute xmlText; //Field offset: 0x68
 	private XmlTypeAttribute xmlType; //Field offset: 0x70
 
-	internal Nullable<Int32> Order
+	internal Nullable<int> Order
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 176
 	}
 
 	internal int SortableOrder
 	{
-		internal get { } //Length: 126
+		 get { } //Length: 126
 	}
 
 	public XmlAnyAttributeAttribute XmlAnyAttribute
@@ -98,7 +98,7 @@ public class XmlAttributes
 
 	internal void AddKeyHash(StringBuilder sb) { }
 
-	internal Nullable<Int32> get_Order() { }
+	internal Nullable<int> get_Order() { }
 
 	internal int get_SortableOrder() { }
 

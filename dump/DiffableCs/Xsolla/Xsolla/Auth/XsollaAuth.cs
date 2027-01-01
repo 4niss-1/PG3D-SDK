@@ -169,7 +169,7 @@ public static class XsollaAuth
 
 	public static void RefreshToken(Action onSuccess, Action<Error> onError, string redirectUri = null) { }
 
-	public static void Register(string username, string password, string email, Action<LoginLink> onSuccess, Action<Error> onError, string redirectUri = null, string state = null, string locale = null, Nullable<Boolean> acceptConsent = null, Nullable<Boolean> promoEmailAgreement = null, List<String> fields = null) { }
+	public static void Register(string username, string password, string email, Action<LoginLink> onSuccess, Action<Error> onError, string redirectUri = null, string state = null, string locale = null, Nullable<bool> acceptConsent = null, Nullable<bool> promoEmailAgreement = null, List<string> fields = null) { }
 
 	public static void ResendConfirmationLink(string username, Action onSuccess, Action<Error> onError, string redirectUri = null, string state = null, string locale = null) { }
 
@@ -181,8 +181,8 @@ public static class XsollaAuth
 
 	public static void SilentAuth(string providerName, string appId, string sessionTicket, Action onSuccess, Action<Error> onError, string redirectUri = null, string state = null, string code = null) { }
 
-	public static void StartAuthByEmail(string email, Action<OperationId> onSuccess, Action<Error> onError, string redirectUri = null, string state = null, string locale = null, Nullable<Boolean> sendLink = null, string linkUrl = null) { }
+	public static void StartAuthByEmail(string email, Action<OperationId> onSuccess, Action<Error> onError, string redirectUri = null, string state = null, string locale = null, Nullable<bool> sendLink = null, string linkUrl = null) { }
 
-	public static void StartAuthByPhoneNumber(string phoneNumber, Action<OperationId> onSuccess, Action<Error> onError, string redirectUri = null, string state = null, Nullable<Boolean> sendLink = null, string linkUrl = null) { }
+	public static void StartAuthByPhoneNumber(string phoneNumber, Action<OperationId> onSuccess, Action<Error> onError, string redirectUri = null, string state = null, Nullable<bool> sendLink = null, string linkUrl = null) { }
 
 }

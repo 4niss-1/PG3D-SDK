@@ -2,7 +2,17 @@
 
 public class RPG_Animation : MonoBehaviour
 {
-	internal enum 三丂世不不丞丟万下 : int
+	public enum 丂不且万丁丝七且丈
+	{
+		Idle = 0,
+		Walk = 1,
+		WalkBack = 2,
+		StrafeLeft = 3,
+		StrafeRight = 4,
+		Jump = 5,
+	}
+
+	public enum 世丈七不丞与丌丄丑
 	{
 		None = 0,
 		Forward = 1,
@@ -15,19 +25,9 @@ public class RPG_Animation : MonoBehaviour
 		StrafeBackRight = 8,
 	}
 
-	internal enum 与丅下东丏丆丘丏业 : int
-	{
-		Idle = 0,
-		Walk = 1,
-		WalkBack = 2,
-		StrafeLeft = 3,
-		StrafeRight = 4,
-		Jump = 5,
-	}
-
 	public static RPG_Animation instance; //Field offset: 0x0
-	public 三丂世不不丞丟万下 currentMoveDir; //Field offset: 0x20
-	public 与丅下东丏丆丘丏业 currentState; //Field offset: 0x24
+	public 世丈七不丞与丌丄丑 currentMoveDir; //Field offset: 0x20
+	public 丂不且万丁丝七且丈 currentState; //Field offset: 0x24
 
 	public RPG_Animation() { }
 
@@ -35,7 +35,7 @@ public class RPG_Animation : MonoBehaviour
 
 	public void Jump() { }
 
-	public void SetCurrentMoveDir(Vector3 且丑丞丞丞与丂丝与) { }
+	public void SetCurrentMoveDir(Vector3 丏丒丝上丒上丝丂丄) { }
 
 	public void SetCurrentState() { }
 
@@ -45,20 +45,20 @@ public class RPG_Animation : MonoBehaviour
 
 	private void Walk() { }
 
-	private void 丁丂万下丙丗丟世丈() { }
+	private void 丂业上专不丕专丟下() { }
 
-	private void 丁丌丈丁丁不丟丐丛() { }
+	private void 丅东七丌丗丞下丘世() { }
 
-	private void 丄丂丏专一上专丟且() { }
+	private void 下一七与丗东下丑不() { }
 
-	private void 丄丐丐丌丗丑丑丑丝() { }
+	private void 丑世七丈丕上三丛丏() { }
 
-	private void 万丂丕七东一丆丈丅() { }
+	private void 且与丌丗且丂丂丌七() { }
 
-	private void 丏丒丙业丂丘丅丏丐() { }
+	private void 丕一且丂丅丒丄世丄() { }
 
-	private void 丏丙丏丘万三且专丟() { }
+	private void 丕丛业且不一丘丆丏() { }
 
-	private void 丑丙下丟一丒丁丏上() { }
+	private void 丞与丂专东东下丘丂() { }
 
 }

@@ -2,7 +2,7 @@
 
 internal sealed class HFMMatchEndAvatar : PGBehaviour
 {
-	public enum 丅上三丁丝三丆丛丗 : int
+	internal enum 专丂丙丛丄下丁下专
 	{
 		Pose1 = 0,
 		Pose2 = 1,
@@ -23,19 +23,19 @@ internal sealed class HFMMatchEndAvatar : PGBehaviour
 	private Renderer[] weaponRenderers; //Field offset: 0x68
 	[SerializeField]
 	private Material basePlayerMaterial; //Field offset: 0x70
-	private Animation 丙世东丘三丁下丗丌; //Field offset: 0x78
-	private RoyaleAvatar 丏专丑万丅一下丈丆; //Field offset: 0x80
-	private bool 丙丁丟世三丘丒丄丌; //Field offset: 0x88
-	private ValueTuple<丅上三丁丝三丆丛丗, String>[] 业丕丄丝与丛万万丕; //Field offset: 0x90
+	private Animation 七且下东丝丕丒不丌; //Field offset: 0x78
+	private RoyaleAvatar 三一丐且丑丕丕丏世; //Field offset: 0x80
+	private bool 丅丈丏不丁与丝丈专; //Field offset: 0x88
+	private ValueTuple<专丂丙丛丄下丁下专, string>[] 万东下世丐丞丗与不; //Field offset: 0x90
 
 	public HFMMatchEndAvatar() { }
 
-	internal void 不业东三丑世丅丘丅(丐丈丕丆丟世万丗东 丌丆丗丙专丄东与丕, bool 东丄丟丝一丂与丅丗 = false, bool 下专东丐丈丂丏万一 = false) { }
+	internal void 丈三丟丄丒且丗专下(专丂丙丛丄下丁下专 丘丂丝丐一不丐丕丐) { }
 
-	internal void 且丌丞丑丆与丆丂丆(丅上三丁丝三丆丛丗 丒丁丑专丗上丐不东) { }
+	internal void 三丟且丗丙与丐与丗(bool 丁下丂丕丙丅丈丐丗) { }
 
-	internal void 丙丏丁丂丒丂丁世丗(bool 三业丈世丝丞丁丅下) { }
+	internal void 下世丞下且上丟上下(三丘丙世与丗丒丙三 一丁专丄丑专丄七丐, bool 丁专且专丗下丛丞上 = false, bool 东丞丌与丞丒东世丗 = false) { }
 
-	private void 丟七丅东万丂与不万() { }
+	private void 丐上丟世不且东丒丅() { }
 
 }

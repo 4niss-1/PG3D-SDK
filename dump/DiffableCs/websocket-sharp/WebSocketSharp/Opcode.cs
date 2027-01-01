@@ -1,6 +1,6 @@
 namespace WebSocketSharp;
 
-public enum Opcode : byte
+public enum Opcode
 {
 	Cont = 0,
 	Text = 1,

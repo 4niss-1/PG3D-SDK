@@ -65,8 +65,8 @@ public class BMSymbol
 
 	public int get_width() { }
 
-	public void 万丑丟丗万下七与七() { }
+	public void 丏丌三丕丗一丕丌丐() { }
 
-	public bool 丘丝下七丞七丄丂丂(UIAtlas 丏丌丆丈专丑世专与) { }
+	public bool 丛丗丕丒丗且丑世丏(UIAtlas 丐丗东且丅与下丐丝) { }
 
 }

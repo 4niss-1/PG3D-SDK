@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyItemZoomInStateBehaviour"sv, "internal class LobbyItemZoomInStateBehaviour : StateMachineBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.LobbyItemZoomInStateBehaviour"sv, "field"sv, "IsFromTasks"sv, "internal static bool IsFromTasks; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Rilisoft.LobbyItemZoomInStateBehaviour"sv, "method"sv, "LobbyItemZoomInStateBehaviour"sv, "public LobbyItemZoomInStateBehaviour() { }"sv, ""sv, 7, -1},
-    {"Rilisoft.LobbyItemZoomInStateBehaviour"sv, "method"sv, "OnStateEnter"sv, "public virtual void OnStateEnter(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }"sv, ""sv, 9, -1},
-    {"Rilisoft.LobbyItemZoomInStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }"sv, ""sv, 11, -1},
+    {"Rilisoft.LobbyItemZoomInStateBehaviour"sv, "method"sv, "OnStateEnter"sv, "public override void OnStateEnter(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }"sv, ""sv, 9, -1},
+    {"Rilisoft.LobbyItemZoomInStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public override void OnStateExit(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }"sv, ""sv, 11, -1},
 }};
 }

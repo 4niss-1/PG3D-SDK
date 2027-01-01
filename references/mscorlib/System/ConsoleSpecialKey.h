@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_58196d408ac97b9ed991 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ConsoleSpecialKey.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "enum"sv, "ConsoleSpecialKey"sv, "public enum ConsoleSpecialKey : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "ConsoleSpecialKey"sv, "public enum ConsoleSpecialKey"sv, ""sv, 3, -1},
     {"System.ConsoleSpecialKey"sv, "enum_value"sv, "ControlC"sv, "ControlC = 0,"sv, ""sv, 5, -1},
     {"System.ConsoleSpecialKey"sv, "enum_value"sv, "ControlBreak"sv, "ControlBreak = 1,"sv, ""sv, 6, -1},
 }};

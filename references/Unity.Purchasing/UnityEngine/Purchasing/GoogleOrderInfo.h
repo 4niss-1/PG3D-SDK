@@ -13,12 +13,12 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "field"sv, "<ObfuscatedProfileId>k__BackingField"sv, "private string <ObfuscatedProfileId>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 10, 48},
     {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "field"sv, "<OrderId>k__BackingField"sv, "private readonly string <OrderId>k__BackingField; //Field offset: 0x38"sv, "[CompilerGenerated]"sv, 12, 56},
     {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "field"sv, "<PurchaseToken>k__BackingField"sv, "private readonly string <PurchaseToken>k__BackingField; //Field offset: 0x40"sv, "[CompilerGenerated] [Nullable(1)]"sv, 15, 64},
-    {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "property"sv, "ObfuscatedAccountId"sv, "public override string ObfuscatedAccountId"sv, ""sv, 17, -1},
+    {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "property"sv, "ObfuscatedAccountId"sv, "public string ObfuscatedAccountId"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.GoogleOrderInfo.ObfuscatedAccountId"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "property"sv, "ObfuscatedProfileId"sv, "public override string ObfuscatedProfileId"sv, ""sv, 23, -1},
+    {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "property"sv, "ObfuscatedProfileId"sv, "public string ObfuscatedProfileId"sv, ""sv, 23, -1},
     {"UnityEngine.Purchasing.GoogleOrderInfo.ObfuscatedProfileId"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 26, -1},
     {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "method"sv, "GoogleOrderInfo"sv, "public GoogleOrderInfo(string receipt, string purchaseToken, string storeName, string obfuscatedAccountId, string obfuscatedProfileId, string orderId) { }"sv, ""sv, 29, -1},
-    {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "method"sv, "set_ObfuscatedAccountId"sv, "public override void set_ObfuscatedAccountId(string value) { }"sv, "[CompilerGenerated]"sv, 32, -1},
-    {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "method"sv, "set_ObfuscatedProfileId"sv, "public override void set_ObfuscatedProfileId(string value) { }"sv, "[CompilerGenerated]"sv, 35, -1},
+    {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "method"sv, "set_ObfuscatedAccountId"sv, "public void set_ObfuscatedAccountId(string value) { }"sv, "[CompilerGenerated]"sv, 32, -1},
+    {"UnityEngine.Purchasing.GoogleOrderInfo"sv, "method"sv, "set_ObfuscatedProfileId"sv, "public void set_ObfuscatedProfileId(string value) { }"sv, "[CompilerGenerated]"sv, 35, -1},
 }};
 }

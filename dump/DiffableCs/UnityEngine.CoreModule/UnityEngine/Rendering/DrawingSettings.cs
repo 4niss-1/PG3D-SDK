@@ -4,7 +4,7 @@ public struct DrawingSettings : IEquatable<DrawingSettings>
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <shaderPassNames>e__FixedBuffer
+	public struct <shaderPassNames>e__FixedBuffer
 	{
 		public int FixedElementField; //Field offset: 0x0
 
@@ -54,11 +54,11 @@ public struct DrawingSettings : IEquatable<DrawingSettings>
 
 	public DrawingSettings(ShaderTagId shaderPassName, SortingSettings sortingSettings) { }
 
-	public override bool Equals(DrawingSettings other) { }
+	public bool Equals(DrawingSettings other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public ShaderTagId GetShaderPassName(int index) { }
 

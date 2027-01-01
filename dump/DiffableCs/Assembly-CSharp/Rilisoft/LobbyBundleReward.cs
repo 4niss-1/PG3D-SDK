@@ -4,12 +4,12 @@ public class LobbyBundleReward
 {
 	[SerializeField]
 	private int _coinsCount; //Field offset: 0x10
-	private Nullable<丅丂丈丄丆丟专丟万> _coinsRewardBase; //Field offset: 0x14
+	private Nullable<丝且世丝丐业丏丂丟> _coinsRewardBase; //Field offset: 0x14
 	[SerializeField]
 	private int _gemsCount; //Field offset: 0x20
-	private Nullable<丅丂丈丄丆丟专丟万> _gemsRewardBase; //Field offset: 0x24
+	private Nullable<丝且世丝丐业丏丂丟> _gemsRewardBase; //Field offset: 0x24
 	[SerializeField]
-	private List<String> _weaponPrefabNames; //Field offset: 0x30
+	private List<string> _weaponPrefabNames; //Field offset: 0x30
 
 	public int CoinsRewardBase
 	{
@@ -21,7 +21,7 @@ public class LobbyBundleReward
 		 get { } //Length: 201
 	}
 
-	public List<String> WeaponPrefabNames
+	public List<string> WeaponPrefabNames
 	{
 		 get { } //Length: 5
 	}
@@ -32,6 +32,6 @@ public class LobbyBundleReward
 
 	public int get_GemsRewardBase() { }
 
-	public List<String> get_WeaponPrefabNames() { }
+	public List<string> get_WeaponPrefabNames() { }
 
 }

@@ -3,7 +3,7 @@
 public class NewGameBalancePageCurrencyCalculation : NewGameBalancePage
 {
 	[CompilerGenerated]
-	private sealed class 丘万丙丗上丝上丕一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丐丅丆丁三丞世且 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -18,34 +18,34 @@ public class NewGameBalancePageCurrencyCalculation : NewGameBalancePage
 		private int <endNewGems>5__9; //Field offset: 0x44
 		private int <endNewCoins>5__10; //Field offset: 0x48
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘万丙丗上丝上丕一(int <>1__state) { }
+		public 丅丐丅丆丁三丞世且(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -60,20 +60,20 @@ public class NewGameBalancePageCurrencyCalculation : NewGameBalancePage
 	[SerializeField]
 	private UILabel _oldGemsCountLabel; //Field offset: 0x80
 
-	public virtual bool 业丗上丏丏丑丒丑丄
+	public override bool 丗七丂上丙业七专丄
 	{
 		 get { } //Length: 67
 	}
 
 	public NewGameBalancePageCurrencyCalculation() { }
 
-	public virtual bool get_CanShow() { }
+	public override bool get_CanShow() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丘万丙丗上丝上丕一))]
-	private IEnumerator 丄丂世且丈一不丄丏() { }
+	private void 丄万丌丟丒下一世丛(int 丟丞丈下丆丒丒世万, int 丅上丈丑万且丆丈东, int 下上丑丘万丙丝世一, int 丐丝三世丝丝丝丘与) { }
 
-	private void 丘丁丕丌丌丞且丞丁(int 丆三丁东丛世丐丕丙, int 不不丝丙七丑与丈丝, int 不丐丛丒丌且丁下与, int 业上丟丌丗丐丄丈一) { }
+	[IteratorStateMachine(typeof(丅丐丅丆丁三丞世且))]
+	private IEnumerator 丙万下万且万且丕丆() { }
 
 }

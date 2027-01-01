@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Ads;
 
-public enum DebugNeedConsent : int
+public enum DebugNeedConsent
 {
 	DEBUG_DISABLED = 0,
 	DEBUG_NEED_CONSENT = 1,

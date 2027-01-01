@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3c0b175ecc27b39d9ba7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShadingRateFragmentSize.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ShadingRateFragmentSize"sv, "public enum ShadingRateFragmentSize : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ShadingRateFragmentSize"sv, "public enum ShadingRateFragmentSize"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.ShadingRateFragmentSize"sv, "enum_value"sv, "FragmentSize1x1"sv, "FragmentSize1x1 = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ShadingRateFragmentSize"sv, "enum_value"sv, "FragmentSize1x2"sv, "FragmentSize1x2 = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ShadingRateFragmentSize"sv, "enum_value"sv, "FragmentSize2x1"sv, "FragmentSize2x1 = 2,"sv, ""sv, 7, -1},

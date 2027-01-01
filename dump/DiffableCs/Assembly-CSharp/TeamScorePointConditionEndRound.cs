@@ -4,18 +4,18 @@ internal sealed class TeamScorePointConditionEndRound : BaseConditionEndRound
 {
 	[SerializeField]
 	private float maxScorePoints; //Field offset: 0x30
-	private float 丕丒下丕丟丐丘丟丏; //Field offset: 0x34
+	private float 丄丞且专专丛丘专丗; //Field offset: 0x34
 
 	public TeamScorePointConditionEndRound() { }
 
-	internal void 一世丏不不丌专且丏(float 专丅丈三丝且上丄丆) { }
+	internal void 丄丈丆七丏上丛东上(float 丛业丙丘万与三丘丐) { }
 
-	internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }
+	internal override void 丄丕丁丐万与丛丏业() { }
 
-	internal virtual void 不丞丂丈与下丌丕丏() { }
+	internal override void 三丅丁丙万七丂东三() { }
 
-	private void 丗丅丝丘丁业丝下丟() { }
+	private void 与丗一丝丂丑丕下丐() { }
 
-	internal virtual void 丟丙七万丟丂丐三丙() { }
+	internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_ce7279a7c53125c16993 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/EmptyArray`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "class"sv, "EmptyArray"sv, "internal static class EmptyArray"sv, ""sv, 3, -1},
-    {"System.EmptyArray"sv, "field"sv, "Value"sv, "public static readonly T[] Value; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.EmptyArray"sv, "method"sv, "EmptyArray`1"sv, "private static EmptyArray`1() { }"sv, ""sv, 7, -1},
+    {"System"sv, "class"sv, "EmptyArray`1"sv, "internal static class EmptyArray`1"sv, ""sv, 3, -1},
+    {"System.EmptyArray`1"sv, "field"sv, "Value"sv, "public static readonly T[] Value; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.EmptyArray`1"sv, "method"sv, "EmptyArray`1"sv, "private static EmptyArray`1() { }"sv, ""sv, 7, -1},
 }};
 }

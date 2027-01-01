@@ -7,20 +7,20 @@ public class LocalUser : UserProfile, ILocalUser, IUserProfile
 	private bool m_Authenticated; //Field offset: 0x48
 	private bool m_Underage; //Field offset: 0x49
 
-	public override bool authenticated
+	public bool authenticated
 	{
 		 get { } //Length: 7
 	}
 
 	public LocalUser() { }
 
-	public override void Authenticate(Action<Boolean> callback) { }
+	public void Authenticate(Action<bool> callback) { }
 
-	public override void Authenticate(Action<Boolean, String> callback) { }
+	public void Authenticate(Action<bool, string> callback) { }
 
-	public override bool get_authenticated() { }
+	public bool get_authenticated() { }
 
-	public override void LoadFriends(Action<Boolean> callback) { }
+	public void LoadFriends(Action<bool> callback) { }
 
 	public void SetAuthenticated(bool value) { }
 

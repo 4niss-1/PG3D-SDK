@@ -17,9 +17,9 @@ internal sealed class ClanWarV2EventBanner : BannerWindowWithBack
 
 	public ClanWarV2EventBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_GoToWarEventsTab() { }
 

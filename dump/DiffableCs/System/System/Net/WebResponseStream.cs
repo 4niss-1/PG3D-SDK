@@ -6,13 +6,13 @@ internal class WebResponseStream : WebConnectionStream
 	private sealed class <>c__DisplayClass41_0
 	{
 		public WebResponseStream <>4__this; //Field offset: 0x10
-		public Byte[] buffer; //Field offset: 0x18
+		public byte[] buffer; //Field offset: 0x18
 		public int offset; //Field offset: 0x20
 		public int size; //Field offset: 0x24
 
 		public <>c__DisplayClass41_0() { }
 
-		internal Task<Int32> <ProcessRead>b__0(CancellationToken ct) { }
+		internal Task<int> <ProcessRead>b__0(CancellationToken ct) { }
 
 		internal void <ProcessRead>b__1() { }
 
@@ -30,12 +30,12 @@ internal class WebResponseStream : WebConnectionStream
 		private BufferOffsetSize <buffer>5__2; //Field offset: 0x30
 		private ReadState <state>5__3; //Field offset: 0x38
 		private int <position>5__4; //Field offset: 0x3C
-		private ConfiguredTaskAwaiter<Int32> <>u__1; //Field offset: 0x40
+		private ConfiguredTaskAwaiter<int> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -51,12 +51,12 @@ internal class WebResponseStream : WebConnectionStream
 		private CancellationTokenSource <timeoutCts>5__3; //Field offset: 0x40
 		private Task <timeoutTask>5__4; //Field offset: 0x48
 		private ConfiguredTaskAwaiter<Task> <>u__1; //Field offset: 0x50
-		private ConfiguredTaskAwaiter<Byte[]> <>u__2; //Field offset: 0x60
+		private ConfiguredTaskAwaiter<byte[]> <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -64,18 +64,18 @@ internal class WebResponseStream : WebConnectionStream
 	private struct <ReadAllAsyncInner>d__47 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Byte[]> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<byte[]> <>t__builder; //Field offset: 0x8
 		public CancellationToken cancellationToken; //Field offset: 0x20
 		public WebResponseStream <>4__this; //Field offset: 0x28
 		private long <maximumSize>5__2; //Field offset: 0x30
 		private MemoryStream <ms>5__3; //Field offset: 0x38
-		private Byte[] <buffer>5__4; //Field offset: 0x40
-		private ConfiguredTaskAwaiter<Int32> <>u__1; //Field offset: 0x48
+		private byte[] <buffer>5__4; //Field offset: 0x40
+		private ConfiguredTaskAwaiter<int> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -83,22 +83,22 @@ internal class WebResponseStream : WebConnectionStream
 	private struct <ReadAsync>d__40 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Int32> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
 		public CancellationToken cancellationToken; //Field offset: 0x20
-		public Byte[] buffer; //Field offset: 0x28
+		public byte[] buffer; //Field offset: 0x28
 		public int offset; //Field offset: 0x30
 		public int count; //Field offset: 0x34
 		public WebResponseStream <>4__this; //Field offset: 0x38
 		private WebCompletionSource <completion>5__2; //Field offset: 0x40
 		private int <nbytes>5__3; //Field offset: 0x48
 		private Exception <throwMe>5__4; //Field offset: 0x50
-		private ConfiguredTaskAwaiter<Object> <>u__1; //Field offset: 0x58
-		private ConfiguredTaskAwaiter<Int32> <>u__2; //Field offset: 0x68
+		private ConfiguredTaskAwaiter<object> <>u__1; //Field offset: 0x58
+		private ConfiguredTaskAwaiter<int> <>u__2; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -124,12 +124,12 @@ internal class WebResponseStream : WebConnectionStream
 	[CompilerGenerated]
 	private bool <ChunkedRead>k__BackingField; //Field offset: 0xA9
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 3
 	}
@@ -137,17 +137,17 @@ internal class WebResponseStream : WebConnectionStream
 	private bool ChunkedRead
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	private bool ExpectContent
 	{
-		private get { } //Length: 143
+		 get { } //Length: 143
 	}
 
-	public private WebHeaderCollection Headers
+	public WebHeaderCollection Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -155,7 +155,7 @@ internal class WebResponseStream : WebConnectionStream
 		private set { } //Length: 19
 	}
 
-	public private bool KeepAlive
+	public bool KeepAlive
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -169,7 +169,7 @@ internal class WebResponseStream : WebConnectionStream
 		 get { } //Length: 8
 	}
 
-	public private HttpStatusCode StatusCode
+	public HttpStatusCode StatusCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -177,7 +177,7 @@ internal class WebResponseStream : WebConnectionStream
 		private set { } //Length: 7
 	}
 
-	public private string StatusDescription
+	public string StatusDescription
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -185,7 +185,7 @@ internal class WebResponseStream : WebConnectionStream
 		private set { } //Length: 19
 	}
 
-	public private Version Version
+	public Version Version
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -195,11 +195,11 @@ internal class WebResponseStream : WebConnectionStream
 
 	public WebResponseStream(WebRequestStream request) { }
 
-	protected virtual void Close_internal(ref bool disposed) { }
+	protected override void Close_internal(ref bool disposed) { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
 	[CompilerGenerated]
 	private bool get_ChunkedRead() { }
@@ -233,16 +233,16 @@ internal class WebResponseStream : WebConnectionStream
 	[AsyncStateMachine(typeof(<InitReadAsync>d__52))]
 	internal Task InitReadAsync(CancellationToken cancellationToken) { }
 
-	private Task<Int32> ProcessRead(Byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }
+	private Task<int> ProcessRead(byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<ReadAllAsync>d__48))]
 	internal Task ReadAllAsync(bool resending, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<ReadAllAsyncInner>d__47))]
-	private Task<Byte[]> ReadAllAsyncInner(CancellationToken cancellationToken) { }
+	private Task<byte[]> ReadAllAsyncInner(CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<ReadAsync>d__40))]
-	public virtual Task<Int32> ReadAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task<int> ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
 	[CompilerGenerated]
 	private void set_ChunkedRead(bool value) { }
@@ -262,8 +262,8 @@ internal class WebResponseStream : WebConnectionStream
 	[CompilerGenerated]
 	private void set_Version(Version value) { }
 
-	protected virtual bool TryReadFromBufferedContent(Byte[] buffer, int offset, int count, out int result) { }
+	protected override bool TryReadFromBufferedContent(byte[] buffer, int offset, int count, out int result) { }
 
-	public virtual Task WriteAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task WriteAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
 }

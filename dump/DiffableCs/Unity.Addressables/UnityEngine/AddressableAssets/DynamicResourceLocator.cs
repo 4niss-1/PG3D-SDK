@@ -12,15 +12,15 @@ internal class DynamicResourceLocator : IResourceLocator
 
 	private string AtlasSpriteProviderId
 	{
-		private get { } //Length: 589
+		 get { } //Length: 589
 	}
 
-	public override IEnumerable<Object> Keys
+	public virtual IEnumerable<object> Keys
 	{
 		 get { } //Length: 50
 	}
 
-	public override string LocatorId
+	public string LocatorId
 	{
 		 get { } //Length: 44
 	}
@@ -33,10 +33,10 @@ internal class DynamicResourceLocator : IResourceLocator
 
 	private string get_AtlasSpriteProviderId() { }
 
-	public override IEnumerable<Object> get_Keys() { }
+	public virtual IEnumerable<object> get_Keys() { }
 
-	public override string get_LocatorId() { }
+	public string get_LocatorId() { }
 
-	public override bool Locate(object key, Type type, out IList<IResourceLocation>& locations) { }
+	public bool Locate(object key, Type type, out IList<IResourceLocation> locations) { }
 
 }

@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.ConsoleKeyInfo"sv, "property"sv, "KeyChar"sv, "public char KeyChar"sv, ""sv, 15, -1},
     {"System.ConsoleKeyInfo.KeyChar"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 17, -1},
     {"System.ConsoleKeyInfo"sv, "method"sv, "ConsoleKeyInfo"sv, "public ConsoleKeyInfo(char keyChar, ConsoleKey key, bool shift, bool alt, bool control) { }"sv, ""sv, 20, -1},
-    {"System.ConsoleKeyInfo"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, ""sv, 22, -1},
+    {"System.ConsoleKeyInfo"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, ""sv, 22, -1},
     {"System.ConsoleKeyInfo"sv, "method"sv, "Equals"sv, "public bool Equals(ConsoleKeyInfo obj) { }"sv, ""sv, 24, -1},
     {"System.ConsoleKeyInfo"sv, "method"sv, "get_Key"sv, "public ConsoleKey get_Key() { }"sv, ""sv, 26, -1},
     {"System.ConsoleKeyInfo"sv, "method"sv, "get_KeyChar"sv, "public char get_KeyChar() { }"sv, ""sv, 28, -1},
-    {"System.ConsoleKeyInfo"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 30, -1},
+    {"System.ConsoleKeyInfo"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 30, -1},
 }};
 }

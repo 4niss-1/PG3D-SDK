@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ToggleOnShowItemViewer"sv, "method"sv, "ToggleOnShowItemViewer"sv, "public ToggleOnShowItemViewer() { }"sv, ""sv, 8, -1},
     {"ToggleOnShowItemViewer"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"ToggleOnShowItemViewer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"ToggleOnShowItemViewer"sv, "method"sv, "一世不丁业三丅三丗"sv, "private void 一世不丁业三丅三丗() { }"sv, ""sv, 14, -1},
-    {"ToggleOnShowItemViewer"sv, "method"sv, "丒万丘丌万业丝丛丆"sv, "private void 丒万丘丌万业丝丛丆() { }"sv, ""sv, 16, -1},
+    {"ToggleOnShowItemViewer"sv, "method"sv, "丌丟丌下与丞万丁上"sv, "private void 丌丟丌下与丞万丁上() { }"sv, ""sv, 14, -1},
+    {"ToggleOnShowItemViewer"sv, "method"sv, "丑不丛丞且丆丐上下"sv, "private void 丑不丛丞且丆丐上下() { }"sv, ""sv, 16, -1},
 }};
 }

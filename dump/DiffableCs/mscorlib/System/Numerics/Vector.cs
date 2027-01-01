@@ -11,7 +11,7 @@ public static class Vector
 	}
 
 	[CLSCompliant(False)]
-	public static Vector<UInt64> AsVectorUInt64(Vector<T> value) { }
+	public static Vector<ulong> AsVectorUInt64(Vector<T> value) { }
 
 	public static Vector<T> BitwiseOr(Vector<T> left, Vector<T> right) { }
 

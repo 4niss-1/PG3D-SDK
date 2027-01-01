@@ -8,8 +8,8 @@ public class SpriteAsset : TextAsset
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<SpriteGlyph, UInt32> <>9__44_0; //Field offset: 0x8
-		public static Func<SpriteCharacter, UInt32> <>9__45_0; //Field offset: 0x10
+		public static Func<SpriteGlyph, uint> <>9__44_0; //Field offset: 0x8
+		public static Func<SpriteCharacter, uint> <>9__45_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -21,8 +21,8 @@ public class SpriteAsset : TextAsset
 
 	}
 
-	internal Dictionary<Int32, Int32> m_NameLookup; //Field offset: 0x38
-	internal Dictionary<UInt32, Int32> m_GlyphIndexLookup; //Field offset: 0x40
+	internal Dictionary<int, int> m_NameLookup; //Field offset: 0x38
+	internal Dictionary<uint, int> m_GlyphIndexLookup; //Field offset: 0x40
 	[SerializeField]
 	internal FaceInfo m_FaceInfo; //Field offset: 0x48
 	[FormerlySerializedAs("spriteSheet")]
@@ -37,15 +37,15 @@ public class SpriteAsset : TextAsset
 	private float <height>k__BackingField; //Field offset: 0xB4
 	[SerializeField]
 	private List<SpriteCharacter> m_SpriteCharacterTable; //Field offset: 0xB8
-	internal Dictionary<UInt32, SpriteCharacter> m_SpriteCharacterLookup; //Field offset: 0xC0
+	internal Dictionary<uint, SpriteCharacter> m_SpriteCharacterLookup; //Field offset: 0xC0
 	[SerializeField]
 	private List<SpriteGlyph> m_SpriteGlyphTable; //Field offset: 0xC8
-	internal Dictionary<UInt32, SpriteGlyph> m_SpriteGlyphLookup; //Field offset: 0xD0
+	internal Dictionary<uint, SpriteGlyph> m_SpriteGlyphLookup; //Field offset: 0xD0
 	[SerializeField]
 	public List<SpriteAsset> fallbackSpriteAssets; //Field offset: 0xD8
 	internal bool m_IsSpriteAssetLookupTablesDirty; //Field offset: 0xE0
 
-	public internal FaceInfo faceInfo
+	public FaceInfo faceInfo
 	{
 		 get { } //Length: 57
 		internal set { } //Length: 64
@@ -54,30 +54,30 @@ public class SpriteAsset : TextAsset
 	internal float height
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 9
+		 get { } //Length: 9
 		[CompilerGenerated]
 		private set { } //Length: 9
 	}
 
-	public internal Dictionary<UInt32, SpriteCharacter> spriteCharacterLookupTable
+	public Dictionary<uint, SpriteCharacter> spriteCharacterLookupTable
 	{
 		 get { } //Length: 52
 		internal set { } //Length: 19
 	}
 
-	public internal List<SpriteCharacter> spriteCharacterTable
+	public List<SpriteCharacter> spriteCharacterTable
 	{
 		 get { } //Length: 49
 		internal set { } //Length: 19
 	}
 
-	public internal List<SpriteGlyph> spriteGlyphTable
+	public List<SpriteGlyph> spriteGlyphTable
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 19
 	}
 
-	public internal Texture spriteSheet
+	public Texture spriteSheet
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 131
@@ -86,7 +86,7 @@ public class SpriteAsset : TextAsset
 	internal float width
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 9
+		 get { } //Length: 9
 		[CompilerGenerated]
 		private set { } //Length: 9
 	}
@@ -100,7 +100,7 @@ public class SpriteAsset : TextAsset
 	[CompilerGenerated]
 	internal float get_height() { }
 
-	public Dictionary<UInt32, SpriteCharacter> get_spriteCharacterLookupTable() { }
+	public Dictionary<uint, SpriteCharacter> get_spriteCharacterLookupTable() { }
 
 	public List<SpriteCharacter> get_spriteCharacterTable() { }
 
@@ -119,22 +119,22 @@ public class SpriteAsset : TextAsset
 
 	public static SpriteAsset SearchForSpriteByHashCode(SpriteAsset spriteAsset, int hashCode, bool includeFallbacks, out int spriteIndex, TextSettings textSettings = null) { }
 
-	private static SpriteAsset SearchForSpriteByHashCodeInternal(SpriteAsset spriteAsset, int hashCode, bool searchFallbacks, HashSet<Int32> searchedSpriteAssets, out int spriteIndex) { }
+	private static SpriteAsset SearchForSpriteByHashCodeInternal(SpriteAsset spriteAsset, int hashCode, bool searchFallbacks, HashSet<int> searchedSpriteAssets, out int spriteIndex) { }
 
-	private static SpriteAsset SearchForSpriteByHashCodeInternal(List<SpriteAsset> spriteAssets, int hashCode, bool searchFallbacks, HashSet<Int32> searchedSpriteAssets, out int spriteIndex) { }
+	private static SpriteAsset SearchForSpriteByHashCodeInternal(List<SpriteAsset> spriteAssets, int hashCode, bool searchFallbacks, HashSet<int> searchedSpriteAssets, out int spriteIndex) { }
 
 	public static SpriteAsset SearchForSpriteByUnicode(SpriteAsset spriteAsset, uint unicode, bool includeFallbacks, out int spriteIndex) { }
 
-	private static SpriteAsset SearchForSpriteByUnicodeInternal(List<SpriteAsset> spriteAssets, uint unicode, bool includeFallbacks, HashSet<Int32> searchedSpriteAssets, out int spriteIndex) { }
+	private static SpriteAsset SearchForSpriteByUnicodeInternal(List<SpriteAsset> spriteAssets, uint unicode, bool includeFallbacks, HashSet<int> searchedSpriteAssets, out int spriteIndex) { }
 
-	private static SpriteAsset SearchForSpriteByUnicodeInternal(SpriteAsset spriteAsset, uint unicode, bool includeFallbacks, HashSet<Int32> searchedSpriteAssets, out int spriteIndex) { }
+	private static SpriteAsset SearchForSpriteByUnicodeInternal(SpriteAsset spriteAsset, uint unicode, bool includeFallbacks, HashSet<int> searchedSpriteAssets, out int spriteIndex) { }
 
 	internal void set_faceInfo(FaceInfo value) { }
 
 	[CompilerGenerated]
 	private void set_height(float value) { }
 
-	internal void set_spriteCharacterLookupTable(Dictionary<UInt32, SpriteCharacter> value) { }
+	internal void set_spriteCharacterLookupTable(Dictionary<uint, SpriteCharacter> value) { }
 
 	internal void set_spriteCharacterTable(List<SpriteCharacter> value) { }
 

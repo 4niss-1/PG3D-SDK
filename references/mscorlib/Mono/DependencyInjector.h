@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Mono.DependencyInjector"sv, "field"sv, "locker"sv, "private static object locker; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Mono.DependencyInjector"sv, "field"sv, "systemDependency"sv, "private static ISystemDependencyProvider systemDependency; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Mono.DependencyInjector"sv, "property"sv, "SystemProvider"sv, "internal static ISystemDependencyProvider SystemProvider"sv, ""sv, 8, -1},
-    {"Mono.DependencyInjector.SystemProvider"sv, "accessor"sv, "get"sv, "internal get { } //Length: 866"sv, ""sv, 10, -1},
+    {"Mono.DependencyInjector.SystemProvider"sv, "accessor"sv, "get"sv, "get { } //Length: 866"sv, ""sv, 10, -1},
     {"Mono.DependencyInjector"sv, "method"sv, "DependencyInjector"sv, "private static DependencyInjector() { }"sv, ""sv, 13, -1},
     {"Mono.DependencyInjector"sv, "method"sv, "get_SystemProvider"sv, "internal static ISystemDependencyProvider get_SystemProvider() { }"sv, ""sv, 15, -1},
     {"Mono.DependencyInjector"sv, "method"sv, "ReflectionLoad"sv, "private static ISystemDependencyProvider ReflectionLoad() { }"sv, ""sv, 17, -1},

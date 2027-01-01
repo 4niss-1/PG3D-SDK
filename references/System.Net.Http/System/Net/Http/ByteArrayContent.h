@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/ByteArrayContent.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Net.Http"sv, "class"sv, "ByteArrayContent"sv, "public class ByteArrayContent : HttpContent"sv, ""sv, 3, -1},
-    {"System.Net.Http.ByteArrayContent"sv, "field"sv, "content"sv, "private readonly Byte[] content; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"System.Net.Http.ByteArrayContent"sv, "field"sv, "content"sv, "private readonly byte[] content; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"System.Net.Http.ByteArrayContent"sv, "field"sv, "offset"sv, "private readonly int offset; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"System.Net.Http.ByteArrayContent"sv, "field"sv, "count"sv, "private readonly int count; //Field offset: 0x3C"sv, ""sv, 7, 60},
-    {"System.Net.Http.ByteArrayContent"sv, "method"sv, "ByteArrayContent"sv, "public ByteArrayContent(Byte[] content) { }"sv, ""sv, 9, -1},
-    {"System.Net.Http.ByteArrayContent"sv, "method"sv, "CreateContentReadStreamAsync"sv, "protected virtual Task<Stream> CreateContentReadStreamAsync() { }"sv, ""sv, 11, -1},
-    {"System.Net.Http.ByteArrayContent"sv, "method"sv, "SerializeToStreamAsync"sv, "protected virtual Task SerializeToStreamAsync(Stream stream, TransportContext context) { }"sv, ""sv, 13, -1},
-    {"System.Net.Http.ByteArrayContent"sv, "method"sv, "TryComputeLength"sv, "protected private virtual bool TryComputeLength(out long length) { }"sv, ""sv, 15, -1},
+    {"System.Net.Http.ByteArrayContent"sv, "method"sv, "ByteArrayContent"sv, "public ByteArrayContent(byte[] content) { }"sv, ""sv, 9, -1},
+    {"System.Net.Http.ByteArrayContent"sv, "method"sv, "CreateContentReadStreamAsync"sv, "protected override Task<Stream> CreateContentReadStreamAsync() { }"sv, ""sv, 11, -1},
+    {"System.Net.Http.ByteArrayContent"sv, "method"sv, "SerializeToStreamAsync"sv, "protected override Task SerializeToStreamAsync(Stream stream, TransportContext context) { }"sv, ""sv, 13, -1},
+    {"System.Net.Http.ByteArrayContent"sv, "method"sv, "TryComputeLength"sv, "protected internal override bool TryComputeLength(out long length) { }"sv, ""sv, 15, -1},
 }};
 }

@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "ParenthesizePropertyNameAttribute"sv, "private static ParenthesizePropertyNameAttribute() { }"sv, ""sv, 14, -1},
     {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "ParenthesizePropertyNameAttribute"sv, "public ParenthesizePropertyNameAttribute() { }"sv, ""sv, 16, -1},
     {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "ParenthesizePropertyNameAttribute"sv, "public ParenthesizePropertyNameAttribute(bool needParenthesis) { }"sv, ""sv, 18, -1},
-    {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object o) { }"sv, ""sv, 20, -1},
+    {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object o) { }"sv, ""sv, 20, -1},
     {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "get_NeedParenthesis"sv, "public bool get_NeedParenthesis() { }"sv, ""sv, 22, -1},
-    {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 24, -1},
-    {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 26, -1},
+    {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 24, -1},
+    {"System.ComponentModel.ParenthesizePropertyNameAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 26, -1},
 }};
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.TilemapModule/UnityEngin
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Tilemaps"sv, "struct"sv, "TileChangeData"sv, "public struct TileChangeData"sv, "[NativeType(Header = \"Modules/Tilemap/TilemapScripting.h\")] [RequiredByNativeCode]"sv, 5, -1},
     {"UnityEngine.Tilemaps.TileChangeData"sv, "field"sv, "m_Position"sv, "private Vector3Int m_Position; //Field offset: 0x0"sv, "[SerializeField]"sv, 8, 0},
-    {"UnityEngine.Tilemaps.TileChangeData"sv, "field"sv, "m_TileAsset"sv, "private object m_TileAsset; //Field offset: 0x10"sv, "[SerializeField]"sv, 10, 16},
+    {"UnityEngine.Tilemaps.TileChangeData"sv, "field"sv, "m_TileAsset"sv, "private Object m_TileAsset; //Field offset: 0x10"sv, "[SerializeField]"sv, 10, 16},
     {"UnityEngine.Tilemaps.TileChangeData"sv, "field"sv, "m_Color"sv, "private Color m_Color; //Field offset: 0x18"sv, "[SerializeField]"sv, 12, 24},
     {"UnityEngine.Tilemaps.TileChangeData"sv, "field"sv, "m_Transform"sv, "private Matrix4x4 m_Transform; //Field offset: 0x28"sv, "[SerializeField]"sv, 14, 40},
 }};

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1da7bbff6b3d2f08f45a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/TouchScreenKeyboardType.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"UnityEngine"sv, "enum"sv, "TouchScreenKeyboardType"sv, "public enum TouchScreenKeyboardType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "TouchScreenKeyboardType"sv, "public enum TouchScreenKeyboardType"sv, ""sv, 3, -1},
     {"UnityEngine.TouchScreenKeyboardType"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TouchScreenKeyboardType"sv, "enum_value"sv, "ASCIICapable"sv, "ASCIICapable = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TouchScreenKeyboardType"sv, "enum_value"sv, "NumbersAndPunctuation"sv, "NumbersAndPunctuation = 2,"sv, ""sv, 7, -1},

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"Cysharp.Threading.Tasks"sv, "class"sv, "PlayerLoopHelper"sv, "public static class PlayerLoopHelper"sv, ""sv, 3, -1},
     {"Cysharp.Threading.Tasks.PlayerLoopHelper"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"Cysharp.Threading.Tasks.PlayerLoopHelper.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"Cysharp.Threading.Tasks.PlayerLoopHelper.<>c"sv, "field"sv, "<>9__21_0"sv, "public static Func<PlayerLoopSystem, Boolean> <>9__21_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"Cysharp.Threading.Tasks.PlayerLoopHelper.<>c"sv, "field"sv, "<>9__21_0"sv, "public static Func<PlayerLoopSystem, bool> <>9__21_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Cysharp.Threading.Tasks.PlayerLoopHelper.<>c"sv, "field"sv, "<>9__21_1"sv, "public static Predicate<PlayerLoopSystem> <>9__21_1; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"Cysharp.Threading.Tasks.PlayerLoopHelper.<>c"sv, "field"sv, "<>9__21_2"sv, "public static Predicate<PlayerLoopSystem> <>9__21_2; //Field offset: 0x18"sv, ""sv, 11, 24},
     {"Cysharp.Threading.Tasks.PlayerLoopHelper.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 13, -1},

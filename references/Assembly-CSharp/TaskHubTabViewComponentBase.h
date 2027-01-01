@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TaskHubTabViewComponentBase.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TaskHubTabViewComponentBase"sv, "internal class TaskHubTabViewComponentBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"TaskHubTabViewComponentBase"sv, "field"sv, "万丐下丈丘七丘丞丟"sv, "internal TaskHubTabViewBase 万丐下丈丘七丘丞丟; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"TaskHubTabViewComponentBase"sv, "field"sv, "七丄一丞丌三丘与丌"sv, "protected 东丈世不东与丒丈专 七丄一丞丌三丘与丌; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"TaskHubTabViewComponentBase"sv, "property"sv, "丒三丘不丑专丗丞业"sv, "internal 东丈世不东与丒丈专 丒三丘不丑专丗丞业"sv, ""sv, 8, -1},
-    {"TaskHubTabViewComponentBase.丒三丘不丑专丗丞业"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"TaskHubTabViewComponentBase"sv, "field"sv, "丒丌七一一丘业七丕"sv, "internal TaskHubTabViewBase 丒丌七一一丘业七丕; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TaskHubTabViewComponentBase"sv, "field"sv, "丌且丑丞与丂丝丄三"sv, "protected 丒丐丞世三业丅丙丛 丌且丑丞与丂丝丄三; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"TaskHubTabViewComponentBase"sv, "property"sv, "丂专丙东万丏东丂业"sv, "internal 丒丐丞世三业丅丙丛 丂专丙东万丏东丂业"sv, ""sv, 8, -1},
+    {"TaskHubTabViewComponentBase.丂专丙东万丏东丂业"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"TaskHubTabViewComponentBase"sv, "method"sv, "TaskHubTabViewComponentBase"sv, "public TaskHubTabViewComponentBase() { }"sv, ""sv, 13, -1},
-    {"TaskHubTabViewComponentBase"sv, "method"sv, "丆下且与上丝丙丘三"sv, "internal 东丈世不东与丒丈专 丆下且与上丝丙丘三() { }"sv, ""sv, 15, -1},
-    {"TaskHubTabViewComponentBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }"sv, ""sv, 17, -1},
+    {"TaskHubTabViewComponentBase"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal virtual void 丅丞与业世七丂万丂(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁) { }"sv, ""sv, 15, -1},
+    {"TaskHubTabViewComponentBase"sv, "method"sv, "丘一世世丐丁且丛丑"sv, "internal 丒丐丞世三业丅丙丛 丘一世世丐丁且丛丑() { }"sv, ""sv, 17, -1},
 }};
 }

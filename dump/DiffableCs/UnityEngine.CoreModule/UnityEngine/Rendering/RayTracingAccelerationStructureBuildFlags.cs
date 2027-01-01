@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum RayTracingAccelerationStructureBuildFlags : int
+public enum RayTracingAccelerationStructureBuildFlags
 {
 	None = 0,
 	PreferFastTrace = 1,

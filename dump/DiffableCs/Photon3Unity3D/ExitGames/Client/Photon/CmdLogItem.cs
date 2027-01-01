@@ -12,6 +12,6 @@ internal class CmdLogItem
 
 	public CmdLogItem(NCommand command, int timeInt, int rtt, int variance) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

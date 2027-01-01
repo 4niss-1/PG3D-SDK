@@ -3,16 +3,16 @@ namespace System.Xml;
 public class XmlConvert
 {
 	private static XmlCharType xmlCharType; //Field offset: 0x0
-	internal static Char[] crt; //Field offset: 0x8
+	internal static char[] crt; //Field offset: 0x8
 	private static readonly int c_EncodedCharLength; //Field offset: 0x10
 	private static Regex c_EncodeCharPattern; //Field offset: 0x18
 	private static Regex c_DecodeCharPattern; //Field offset: 0x20
-	private static String[] s_allDateTimeFormats; //Field offset: 0x28
-	internal static readonly Char[] WhitespaceChars; //Field offset: 0x30
+	private static string[] s_allDateTimeFormats; //Field offset: 0x28
+	internal static readonly char[] WhitespaceChars; //Field offset: 0x30
 
-	private static String[] AllDateTimeFormats
+	private static string[] AllDateTimeFormats
 	{
-		private get { } //Length: 169
+		 get { } //Length: 169
 	}
 
 	private static XmlConvert() { }
@@ -23,9 +23,9 @@ public class XmlConvert
 
 	internal static Exception CreateException(string res, string arg, ExceptionType exceptionType, int lineNo, int linePos) { }
 
-	internal static Exception CreateException(string res, String[] args, ExceptionType exceptionType) { }
+	internal static Exception CreateException(string res, string[] args, ExceptionType exceptionType) { }
 
-	internal static Exception CreateException(string res, String[] args, ExceptionType exceptionType, int lineNo, int linePos) { }
+	internal static Exception CreateException(string res, string[] args, ExceptionType exceptionType, int lineNo, int linePos) { }
 
 	internal static Exception CreateInvalidCharException(char invChar, char nextChar, ExceptionType exceptionType) { }
 
@@ -59,25 +59,25 @@ public class XmlConvert
 
 	private static string EncodeName(string name, bool first, bool local) { }
 
-	internal static Byte[] FromBinHexString(string s) { }
+	internal static byte[] FromBinHexString(string s) { }
 
-	internal static Byte[] FromBinHexString(string s, bool allowOddCount) { }
+	internal static byte[] FromBinHexString(string s, bool allowOddCount) { }
 
 	private static int FromHex(char digit) { }
 
-	private static String[] get_AllDateTimeFormats() { }
+	private static string[] get_AllDateTimeFormats() { }
 
 	internal static bool IsNegativeZero(double value) { }
 
-	internal static String[] SplitString(string value) { }
+	internal static string[] SplitString(string value) { }
 
-	internal static bool StrEqual(Char[] chars, int strPos1, int strLen1, string str2) { }
+	internal static bool StrEqual(char[] chars, int strPos1, int strLen1, string str2) { }
 
 	private static DateTime SwitchToLocalTime(DateTime value) { }
 
 	private static DateTime SwitchToUtcTime(DateTime value) { }
 
-	internal static string ToBinHexString(Byte[] inArray) { }
+	internal static string ToBinHexString(byte[] inArray) { }
 
 	public static bool ToBoolean(string s) { }
 
@@ -85,7 +85,7 @@ public class XmlConvert
 
 	public static char ToChar(string s) { }
 
-	public static DateTime ToDateTime(string s, String[] formats) { }
+	public static DateTime ToDateTime(string s, string[] formats) { }
 
 	public static DateTime ToDateTime(string s, XmlDateTimeSerializationMode dateTimeOption) { }
 

@@ -11,6 +11,6 @@ internal sealed class PetEfficiencyUI : PGBehaviour
 
 	public PetEfficiencyUI() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丗丑丝丗丕与下丒万 丌丏七七世丌丟丂丈) { }
+	internal void 丅丞与业世七丂万丂(与且业下丐丟丝丁丘 丌丝不丑上业丗丐丆) { }
 
 }

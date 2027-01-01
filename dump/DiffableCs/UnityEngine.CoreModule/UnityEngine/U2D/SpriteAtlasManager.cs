@@ -7,7 +7,7 @@ public class SpriteAtlasManager
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<String, Action`1<SpriteAtlas>> atlasRequested; //Field offset: 0x0
+	private static Action<string, Action<SpriteAtlas>> atlasRequested; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static Action<SpriteAtlas> atlasRegistered; //Field offset: 0x8
@@ -28,7 +28,7 @@ public class SpriteAtlasManager
 
 	internal static void Register(SpriteAtlas spriteAtlas) { }
 
-	private static void Register_Injected(IntPtr spriteAtlas) { }
+	private static void Register_Injected(nint spriteAtlas) { }
 
 	[CompilerGenerated]
 	public static void remove_atlasRegistered(Action<SpriteAtlas> value) { }

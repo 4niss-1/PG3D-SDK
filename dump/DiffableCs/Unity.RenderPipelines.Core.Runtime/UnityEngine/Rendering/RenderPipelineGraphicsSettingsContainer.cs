@@ -15,8 +15,8 @@ public class RenderPipelineGraphicsSettingsContainer : ISerializationCallbackRec
 
 	public List<IRenderPipelineGraphicsSettings> get_settingsList() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 }

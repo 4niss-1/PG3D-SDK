@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.BoxCollider2D"sv, "property"sv, "size"sv, "public Vector2 size"sv, ""sv, 7, -1},
     {"UnityEngine.BoxCollider2D.size"sv, "accessor"sv, "set"sv, "set { } //Length: 128"sv, ""sv, 9, -1},
     {"UnityEngine.BoxCollider2D"sv, "method"sv, "set_size"sv, "public void set_size(Vector2 value) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.BoxCollider2D"sv, "method"sv, "set_size_Injected"sv, "private static void set_size_Injected(IntPtr _unity_self, in Vector2 value) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.BoxCollider2D"sv, "method"sv, "set_size_Injected"sv, "private static void set_size_Injected(nint _unity_self, in Vector2 value) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -8,7 +8,7 @@ internal class FortCraftCameraSettings : MonoBehaviour
 	private UIToggle _toggleHight; //Field offset: 0x28
 	[SerializeField]
 	private UIToggle _toggleLow; //Field offset: 0x30
-	private 下丘丒业与丘丕丏东 丝丏且东丘七丙丑丑; //Field offset: 0x38
+	private 丗丕丏丞不丗丗与一 丂丐丐丕专丈丗一万; //Field offset: 0x38
 
 	public FortCraftCameraSettings() { }
 
@@ -16,12 +16,12 @@ internal class FortCraftCameraSettings : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丄丈上丌丘丒丟丈丐() { }
+	private void 丈丈丈丅丈丂下丟丛(丗丕丏丞不丗丗与一 丆东一丆业三三七丒) { }
 
-	private void 丅东丅三丈丘与丆一() { }
+	private void 不万丗丛与三丆七不() { }
 
-	private void 丑丅万丌丑丈丟万七() { }
+	private void 与丅丕丑丗丛世丙丌() { }
 
-	private void 丛东万且世且丒丂丏(下丘丒业与丘丕丏东 一丁上丗不一丂不与) { }
+	private void 丙丏丝东丕丅丟专三() { }
 
 }

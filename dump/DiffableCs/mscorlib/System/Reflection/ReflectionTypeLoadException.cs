@@ -13,7 +13,7 @@ public sealed class ReflectionTypeLoadException : SystemException, ISerializable
 		 get { } //Length: 8
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 10
 	}
@@ -27,10 +27,10 @@ public sealed class ReflectionTypeLoadException : SystemException, ISerializable
 	[CompilerGenerated]
 	public Exception[] get_LoaderExceptions() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

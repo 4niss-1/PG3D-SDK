@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Sentry.Unity.UnityEventProcessor"sv, "method"sv, "PopulateDevice"sv, "private void PopulateDevice(Device device) { }"sv, ""sv, 16, -1},
     {"Sentry.Unity.UnityEventProcessor"sv, "method"sv, "PopulateSdkIntegrations"sv, "private void PopulateSdkIntegrations(SdkVersion sdkVersion) { }"sv, ""sv, 18, -1},
     {"Sentry.Unity.UnityEventProcessor"sv, "method"sv, "PopulateUnity"sv, "private void PopulateUnity(Unity unity) { }"sv, ""sv, 20, -1},
-    {"Sentry.Unity.UnityEventProcessor"sv, "method"sv, "Process"sv, "public override SentryTransaction Process(SentryTransaction transaction) { }"sv, ""sv, 22, -1},
-    {"Sentry.Unity.UnityEventProcessor"sv, "method"sv, "Process"sv, "public override SentryEvent Process(SentryEvent event) { }"sv, ""sv, 24, -1},
+    {"Sentry.Unity.UnityEventProcessor"sv, "method"sv, "Process"sv, "public SentryTransaction Process(SentryTransaction transaction) { }"sv, ""sv, 22, -1},
+    {"Sentry.Unity.UnityEventProcessor"sv, "method"sv, "Process"sv, "public SentryEvent Process(SentryEvent event) { }"sv, ""sv, 24, -1},
     {"Sentry.Unity.UnityEventProcessor"sv, "method"sv, "SetEventContext"sv, "private void SetEventContext(IEventLike sentryEvent) { }"sv, ""sv, 26, -1},
 }};
 }

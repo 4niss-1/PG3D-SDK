@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum EditorTextRenderingMode : int
+public enum EditorTextRenderingMode
 {
 	SDF = 0,
 	Bitmap = 1,

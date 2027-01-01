@@ -19,11 +19,11 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"System.Xml.NameTable"sv, "field"sv, "mask"sv, "private int mask; //Field offset: 0x1C"sv, ""sv, 17, 28},
     {"System.Xml.NameTable"sv, "field"sv, "hashCodeRandomizer"sv, "private int hashCodeRandomizer; //Field offset: 0x20"sv, ""sv, 18, 32},
     {"System.Xml.NameTable"sv, "method"sv, "NameTable"sv, "public NameTable() { }"sv, ""sv, 20, -1},
-    {"System.Xml.NameTable"sv, "method"sv, "Add"sv, "public virtual string Add(string key) { }"sv, ""sv, 22, -1},
-    {"System.Xml.NameTable"sv, "method"sv, "Add"sv, "public virtual string Add(Char[] key, int start, int len) { }"sv, ""sv, 24, -1},
+    {"System.Xml.NameTable"sv, "method"sv, "Add"sv, "public override string Add(string key) { }"sv, ""sv, 22, -1},
+    {"System.Xml.NameTable"sv, "method"sv, "Add"sv, "public override string Add(char[] key, int start, int len) { }"sv, ""sv, 24, -1},
     {"System.Xml.NameTable"sv, "method"sv, "AddEntry"sv, "private string AddEntry(string str, int hashCode) { }"sv, ""sv, 26, -1},
-    {"System.Xml.NameTable"sv, "method"sv, "Get"sv, "public virtual string Get(string value) { }"sv, ""sv, 28, -1},
+    {"System.Xml.NameTable"sv, "method"sv, "Get"sv, "public override string Get(string value) { }"sv, ""sv, 28, -1},
     {"System.Xml.NameTable"sv, "method"sv, "Grow"sv, "private void Grow() { }"sv, ""sv, 30, -1},
-    {"System.Xml.NameTable"sv, "method"sv, "TextEquals"sv, "private static bool TextEquals(string str1, Char[] str2, int str2Start, int str2Length) { }"sv, ""sv, 32, -1},
+    {"System.Xml.NameTable"sv, "method"sv, "TextEquals"sv, "private static bool TextEquals(string str1, char[] str2, int str2Start, int str2Length) { }"sv, ""sv, 32, -1},
 }};
 }

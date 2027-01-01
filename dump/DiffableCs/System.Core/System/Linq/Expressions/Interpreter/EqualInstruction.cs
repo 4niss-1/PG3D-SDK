@@ -7,7 +7,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualBoolean() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -16,7 +16,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualBooleanLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -25,7 +25,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualByte() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -34,7 +34,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualByteLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -43,7 +43,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualChar() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -52,7 +52,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualCharLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -61,7 +61,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualDouble() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -70,7 +70,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualDoubleLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -79,7 +79,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -88,7 +88,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualInt16LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -97,7 +97,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -106,7 +106,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualInt32LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -115,7 +115,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -124,7 +124,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualInt64LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -133,7 +133,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualReference() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -142,7 +142,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualSByte() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -151,7 +151,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualSByteLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -160,7 +160,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualSingle() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -169,7 +169,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualSingleLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -178,7 +178,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualUInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -187,7 +187,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualUInt16LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -196,7 +196,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualUInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -205,7 +205,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualUInt32LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -214,7 +214,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualUInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -223,7 +223,7 @@ internal abstract class EqualInstruction : Instruction
 
 		public EqualUInt64LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -253,17 +253,17 @@ internal abstract class EqualInstruction : Instruction
 	private static Instruction s_SingleLiftedToNull; //Field offset: 0xB8
 	private static Instruction s_DoubleLiftedToNull; //Field offset: 0xC0
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -272,10 +272,10 @@ internal abstract class EqualInstruction : Instruction
 
 	public static Instruction Create(Type type, bool liftedToNull) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
 }

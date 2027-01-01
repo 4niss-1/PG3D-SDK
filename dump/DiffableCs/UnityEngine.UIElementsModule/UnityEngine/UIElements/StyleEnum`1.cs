@@ -1,19 +1,19 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleEnum : IStyleValue<T>, IEquatable<StyleEnum`1<T>>
+public struct StyleEnum`1 : IStyleValue<T>, IEquatable<StyleEnum<T>>
 {
 	[SerializeField]
 	private T m_Value; //Field offset: 0x0
 	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x0
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 6
 		 set { } //Length: 4
 	}
 
-	public override T value
+	public T value
 	{
 		 get { } //Length: 12
 		 set { } //Length: 10
@@ -25,15 +25,15 @@ public struct StyleEnum : IStyleValue<T>, IEquatable<StyleEnum`1<T>>
 
 	internal StyleEnum`1(T v, StyleKeyword keyword) { }
 
-	public override bool Equals(StyleEnum<T> other) { }
+	public bool Equals(StyleEnum<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override T get_value() { }
+	public T get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleEnum<T> lhs, StyleEnum<T> rhs) { }
 
@@ -43,10 +43,10 @@ public struct StyleEnum : IStyleValue<T>, IEquatable<StyleEnum`1<T>>
 
 	public static bool op_Inequality(StyleEnum<T> lhs, StyleEnum<T> rhs) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(T value) { }
+	public void set_value(T value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

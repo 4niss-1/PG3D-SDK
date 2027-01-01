@@ -1,7 +1,7 @@
 namespace System.Net;
 
 [Flags]
-public enum AuthenticationSchemes : int
+public enum AuthenticationSchemes
 {
 	None = 0,
 	Digest = 1,

@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.UIElements.PointerId"sv, "field"sv, "penPointerCount"sv, "public static readonly int penPointerCount; //Field offset: 0x18"sv, ""sv, 11, 24},
     {"UnityEngine.UIElements.PointerId"sv, "field"sv, "trackedPointerIdBase"sv, "public static readonly int trackedPointerIdBase; //Field offset: 0x1C"sv, ""sv, 12, 28},
     {"UnityEngine.UIElements.PointerId"sv, "field"sv, "trackedPointerCount"sv, "public static readonly int trackedPointerCount; //Field offset: 0x20"sv, ""sv, 13, 32},
-    {"UnityEngine.UIElements.PointerId"sv, "field"sv, "screenHoveringPointers"sv, "internal static readonly Int32[] screenHoveringPointers; //Field offset: 0x28"sv, ""sv, 14, 40},
+    {"UnityEngine.UIElements.PointerId"sv, "field"sv, "screenHoveringPointers"sv, "internal static readonly int[] screenHoveringPointers; //Field offset: 0x28"sv, ""sv, 14, 40},
     {"UnityEngine.UIElements.PointerId"sv, "method"sv, "PointerId"sv, "private static PointerId() { }"sv, ""sv, 16, -1},
 }};
 }

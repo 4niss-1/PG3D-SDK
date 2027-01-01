@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dd62f3d51cbf41cd2aab {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/RigidbodyConstraints.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RigidbodyConstraints"sv, "public enum RigidbodyConstraints : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RigidbodyConstraints"sv, "public enum RigidbodyConstraints"sv, ""sv, 3, -1},
     {"UnityEngine.RigidbodyConstraints"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.RigidbodyConstraints"sv, "enum_value"sv, "FreezePositionX"sv, "FreezePositionX = 2,"sv, ""sv, 6, -1},
     {"UnityEngine.RigidbodyConstraints"sv, "enum_value"sv, "FreezePositionY"sv, "FreezePositionY = 4,"sv, ""sv, 7, -1},

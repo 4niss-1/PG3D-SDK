@@ -13,15 +13,15 @@ internal sealed class XdrValidator : BaseValidator
 
 	private bool HasSchema
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	private bool IsInlineSchemaStarted
 	{
-		private get { } //Length: 12
+		 get { } //Length: 12
 	}
 
-	public virtual bool PreserveWhitespace
+	public override bool PreserveWhitespace
 	{
 		 get { } //Length: 59
 	}
@@ -38,15 +38,15 @@ internal sealed class XdrValidator : BaseValidator
 
 	private void CheckValue(string value, SchemaAttDef attdef) { }
 
-	public virtual void CompleteValidation() { }
+	public override void CompleteValidation() { }
 
-	public virtual object FindId(string name) { }
+	public override object FindId(string name) { }
 
 	private bool get_HasSchema() { }
 
 	private bool get_IsInlineSchemaStarted() { }
 
-	public virtual bool get_PreserveWhitespace() { }
+	public override bool get_PreserveWhitespace() { }
 
 	private void Init() { }
 
@@ -68,7 +68,7 @@ internal sealed class XdrValidator : BaseValidator
 
 	private SchemaElementDecl ThoroughGetElementDecl() { }
 
-	public virtual void Validate() { }
+	public override void Validate() { }
 
 	private void ValidateChildElement() { }
 

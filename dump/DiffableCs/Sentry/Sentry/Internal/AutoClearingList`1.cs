@@ -3,22 +3,22 @@ namespace Sentry.Internal;
 [DefaultMember("Item")]
 [Nullable(0)]
 [NullableContext(1)]
-internal class AutoClearingList : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable
+internal class AutoClearingList`1 : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable
 {
 	private readonly IList<T> _list; //Field offset: 0x0
 	private bool _clearOnNextAdd; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 70
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 73
 	}
 
-	public override T Item
+	public T Item
 	{
 		 get { } //Length: 184
 		 set { } //Length: 106
@@ -26,32 +26,32 @@ internal class AutoClearingList : IList<T>, ICollection<T>, IEnumerable<T>, IEnu
 
 	public AutoClearingList`1(IEnumerable<T> initialItems, bool clearOnNextAdd) { }
 
-	public override void Add(T item) { }
+	public void Add(T item) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(T item) { }
+	public bool Contains(T item) { }
 
-	public override void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(T[] array, int arrayIndex) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override T get_Item(int index) { }
+	public T get_Item(int index) { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
-	public override int IndexOf(T item) { }
+	public int IndexOf(T item) { }
 
-	public override void Insert(int index, T item) { }
+	public void Insert(int index, T item) { }
 
-	public override bool Remove(T item) { }
+	public bool Remove(T item) { }
 
-	public override void RemoveAt(int index) { }
+	public void RemoveAt(int index) { }
 
-	public override void set_Item(int index, T value) { }
+	public void set_Item(int index, T value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ce2aaa6be5774429b664 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/GotoExpressionKind.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Linq.Expressions"sv, "enum"sv, "GotoExpressionKind"sv, "public enum GotoExpressionKind : int"sv, ""sv, 3, -1},
+    {"System.Linq.Expressions"sv, "enum"sv, "GotoExpressionKind"sv, "public enum GotoExpressionKind"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.GotoExpressionKind"sv, "enum_value"sv, "Goto"sv, "Goto = 0,"sv, ""sv, 5, -1},
     {"System.Linq.Expressions.GotoExpressionKind"sv, "enum_value"sv, "Return"sv, "Return = 1,"sv, ""sv, 6, -1},
     {"System.Linq.Expressions.GotoExpressionKind"sv, "enum_value"sv, "Break"sv, "Break = 2,"sv, ""sv, 7, -1},

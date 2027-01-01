@@ -4,7 +4,7 @@ internal sealed class OutputWindow
 {
 	private const int WindowSize; //Field offset: 0x0
 	private const int WindowMask; //Field offset: 0x0
-	private readonly Byte[] _window; //Field offset: 0x10
+	private readonly byte[] _window; //Field offset: 0x10
 	private int _end; //Field offset: 0x18
 	private int _bytesUsed; //Field offset: 0x1C
 
@@ -22,7 +22,7 @@ internal sealed class OutputWindow
 
 	public int CopyFrom(InputBuffer input, int length) { }
 
-	public int CopyTo(Byte[] output, int offset, int length) { }
+	public int CopyTo(byte[] output, int offset, int length) { }
 
 	public int get_AvailableBytes() { }
 

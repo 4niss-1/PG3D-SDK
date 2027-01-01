@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Mono.Security.Cryptography"sv, "class"sv, "RC4"sv, "public abstract class RC4 : SymmetricAlgorithm"sv, ""sv, 3, -1},
     {"Mono.Security.Cryptography.RC4"sv, "field"sv, "s_legalBlockSizes"sv, "private static KeySizes[] s_legalBlockSizes; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Mono.Security.Cryptography.RC4"sv, "field"sv, "s_legalKeySizes"sv, "private static KeySizes[] s_legalKeySizes; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"Mono.Security.Cryptography.RC4"sv, "property"sv, "IV"sv, "public virtual Byte[] IV"sv, ""sv, 8, -1},
+    {"Mono.Security.Cryptography.RC4"sv, "property"sv, "IV"sv, "public override byte[] IV"sv, ""sv, 8, -1},
     {"Mono.Security.Cryptography.RC4.IV"sv, "accessor"sv, "get"sv, "get { } //Length: 50"sv, ""sv, 10, -1},
     {"Mono.Security.Cryptography.RC4.IV"sv, "accessor"sv, "set"sv, "set { } //Length: 3"sv, ""sv, 11, -1},
     {"Mono.Security.Cryptography.RC4"sv, "method"sv, "RC4"sv, "private static RC4() { }"sv, ""sv, 14, -1},
     {"Mono.Security.Cryptography.RC4"sv, "method"sv, "RC4"sv, "public RC4() { }"sv, ""sv, 16, -1},
     {"Mono.Security.Cryptography.RC4"sv, "method"sv, "Create"sv, "public static RC4 Create() { }"sv, ""sv, 18, -1},
-    {"Mono.Security.Cryptography.RC4"sv, "method"sv, "get_IV"sv, "public virtual Byte[] get_IV() { }"sv, ""sv, 20, -1},
-    {"Mono.Security.Cryptography.RC4"sv, "method"sv, "set_IV"sv, "public virtual void set_IV(Byte[] value) { }"sv, ""sv, 22, -1},
+    {"Mono.Security.Cryptography.RC4"sv, "method"sv, "get_IV"sv, "public override byte[] get_IV() { }"sv, ""sv, 20, -1},
+    {"Mono.Security.Cryptography.RC4"sv, "method"sv, "set_IV"sv, "public override void set_IV(byte[] value) { }"sv, ""sv, 22, -1},
 }};
 }

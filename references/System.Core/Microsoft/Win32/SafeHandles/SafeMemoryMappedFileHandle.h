@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/Microsoft/Win32/SafeHandles/SafeMemoryMappedFileHandle.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeMemoryMappedFileHandle"sv, "public sealed class SafeMemoryMappedFileHandle : SafeHandleZeroOrMinusOneIsInvalid"sv, ""sv, 3, -1},
-    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedFileHandle"sv, "method"sv, "SafeMemoryMappedFileHandle"sv, "public SafeMemoryMappedFileHandle(IntPtr preexistingHandle, bool ownsHandle) { }"sv, ""sv, 6, -1},
-    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedFileHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 8, -1},
+    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedFileHandle"sv, "method"sv, "SafeMemoryMappedFileHandle"sv, "public SafeMemoryMappedFileHandle(nint preexistingHandle, bool ownsHandle) { }"sv, ""sv, 6, -1},
+    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedFileHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 8, -1},
 }};
 }

@@ -9,7 +9,7 @@ public sealed class SmtpSpecifiedPickupDirectoryElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -18,7 +18,7 @@ public sealed class SmtpSpecifiedPickupDirectoryElement : ConfigurationElement
 
 	public string get_PickupDirectoryLocation() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public void set_PickupDirectoryLocation(string value) { }
 

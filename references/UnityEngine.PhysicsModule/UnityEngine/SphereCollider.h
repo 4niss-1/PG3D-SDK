@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.SphereCollider.radius"sv, "accessor"sv, "set"sv, "set { } //Length: 863"sv, ""sv, 17, -1},
     {"UnityEngine.SphereCollider"sv, "method"sv, "SphereCollider"sv, "public SphereCollider() { }"sv, ""sv, 20, -1},
     {"UnityEngine.SphereCollider"sv, "method"sv, "get_center"sv, "public Vector3 get_center() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.SphereCollider"sv, "method"sv, "get_center_Injected"sv, "private static void get_center_Injected(IntPtr _unity_self, out Vector3 ret) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.SphereCollider"sv, "method"sv, "get_center_Injected"sv, "private static void get_center_Injected(nint _unity_self, out Vector3 ret) { }"sv, ""sv, 24, -1},
     {"UnityEngine.SphereCollider"sv, "method"sv, "get_radius"sv, "public float get_radius() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.SphereCollider"sv, "method"sv, "get_radius_Injected"sv, "private static float get_radius_Injected(IntPtr _unity_self) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.SphereCollider"sv, "method"sv, "get_radius_Injected"sv, "private static float get_radius_Injected(nint _unity_self) { }"sv, ""sv, 28, -1},
     {"UnityEngine.SphereCollider"sv, "method"sv, "set_center"sv, "public void set_center(Vector3 value) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.SphereCollider"sv, "method"sv, "set_center_Injected"sv, "private static void set_center_Injected(IntPtr _unity_self, in Vector3 value) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.SphereCollider"sv, "method"sv, "set_center_Injected"sv, "private static void set_center_Injected(nint _unity_self, in Vector3 value) { }"sv, ""sv, 32, -1},
     {"UnityEngine.SphereCollider"sv, "method"sv, "set_radius"sv, "public void set_radius(float value) { }"sv, ""sv, 34, -1},
-    {"UnityEngine.SphereCollider"sv, "method"sv, "set_radius_Injected"sv, "private static void set_radius_Injected(IntPtr _unity_self, float value) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.SphereCollider"sv, "method"sv, "set_radius_Injected"sv, "private static void set_radius_Injected(nint _unity_self, float value) { }"sv, ""sv, 36, -1},
 }};
 }

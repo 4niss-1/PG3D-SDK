@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/PlayerLoop/TimeUpdate.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.PlayerLoop"sv, "struct"sv, "TimeUpdate"sv, "public struct TimeUpdate"sv, "[RequiredByNativeCode]"sv, 4, -1},
-    {"UnityEngine.PlayerLoop.TimeUpdate"sv, "struct"sv, "WaitForLastPresentationAndUpdateTime"sv, "internal struct WaitForLastPresentationAndUpdateTime"sv, "[RequiredByNativeCode]"sv, 7, -1},
+    {"UnityEngine.PlayerLoop.TimeUpdate"sv, "struct"sv, "WaitForLastPresentationAndUpdateTime"sv, "public struct WaitForLastPresentationAndUpdateTime"sv, "[RequiredByNativeCode]"sv, 7, -1},
 }};
 }

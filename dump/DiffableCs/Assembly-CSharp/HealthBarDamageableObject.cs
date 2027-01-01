@@ -2,7 +2,7 @@
 
 internal sealed class HealthBarDamageableObject : PGBehaviour
 {
-	private DamageableObjectHealthUI 丈丏一丑丅丘东丑丕; //Field offset: 0x50
+	private DamageableObjectHealthUI 丕丄丈下丞丕万业丝; //Field offset: 0x50
 	[SerializeField]
 	private string _loadHealthPath; //Field offset: 0x58
 	[SerializeField]
@@ -14,8 +14,8 @@ internal sealed class HealthBarDamageableObject : PGBehaviour
 
 	private void Start() { }
 
-	private void 丈丂七三丏东且丞丗() { }
+	private void 丘丅丑不一丝丆丏丙() { }
 
-	internal void 业业丒丆且上丛丛世(DamageableObject 三业丂三三与丛丐丑) { }
+	internal void 丞下丞三下世丈万丆(DamageableObject 且丏且丕专一丗丏丝) { }
 
 }

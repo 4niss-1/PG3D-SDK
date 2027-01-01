@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"CubicId.Sdk.UI"sv, "class"sv, "LoginSuccessPopup"sv, "public sealed class LoginSuccessPopup : Popup"sv, ""sv, 3, -1},
     {"CubicId.Sdk.UI.LoginSuccessPopup"sv, "field"sv, "userView"sv, "public UserView userView; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"CubicId.Sdk.UI.LoginSuccessPopup"sv, "method"sv, "LoginSuccessPopup"sv, "public LoginSuccessPopup() { }"sv, ""sv, 7, -1},
-    {"CubicId.Sdk.UI.LoginSuccessPopup"sv, "method"sv, "ButtonOkClick"sv, "public virtual void ButtonOkClick() { }"sv, ""sv, 9, -1},
+    {"CubicId.Sdk.UI.LoginSuccessPopup"sv, "method"sv, "ButtonOkClick"sv, "public override void ButtonOkClick() { }"sv, ""sv, 9, -1},
     {"CubicId.Sdk.UI.LoginSuccessPopup"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},
 }};
 }

@@ -7,11 +7,11 @@ internal class Payload
 	[CompilerGenerated]
 	private string <PostData>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x20
+	private Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <Url>k__BackingField; //Field offset: 0x28
 
-	public Dictionary<String, String> Headers
+	public Dictionary<string, string> Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,7 +37,7 @@ internal class Payload
 	}
 
 	[CompilerGenerated]
-	public Dictionary<String, String> get_Headers() { }
+	public Dictionary<string, string> get_Headers() { }
 
 	[CompilerGenerated]
 	public HttpMethod get_Method() { }

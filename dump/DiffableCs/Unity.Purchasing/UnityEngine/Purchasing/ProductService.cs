@@ -10,13 +10,13 @@ internal class ProductService : IProductService
 	private readonly IProductCache m_ProductCache; //Field offset: 0x20
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Action<List`1<Product>> OnProductsFetched; //Field offset: 0x28
+	private Action<List<Product>> OnProductsFetched; //Field offset: 0x28
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private Action<ProductFetchFailed> OnProductsFetchFailed; //Field offset: 0x30
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	public override event Action<List`1<Product>> OnProductsFetched
+	public event Action<List<Product>> OnProductsFetched
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -25,7 +25,7 @@ internal class ProductService : IProductService
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<ProductFetchFailed> OnProductsFetchFailed
+	public event Action<ProductFetchFailed> OnProductsFetchFailed
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -34,7 +34,7 @@ internal class ProductService : IProductService
 	}
 
 	[Nullable(2)]
-	public override IAppleStoreExtendedProductService Apple
+	public IAppleStoreExtendedProductService Apple
 	{
 		[NullableContext(2)]
 		 get { } //Length: 57
@@ -45,28 +45,28 @@ internal class ProductService : IProductService
 	internal ProductService(IFetchProductsUseCase fetchProductsUseCase, IStoreWrapper storeWrapper) { }
 
 	[CompilerGenerated]
-	public override void add_OnProductsFetched(Action<List`1<Product>> value) { }
+	public void add_OnProductsFetched(Action<List<Product>> value) { }
 
 	[CompilerGenerated]
-	public override void add_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
+	public void add_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
 
 	private void CheckStoreConnectionState() { }
 
-	public override void FetchProducts(List<ProductDefinition> productDefinitions, IRetryPolicy retryPolicy) { }
+	public void FetchProducts(List<ProductDefinition> productDefinitions, IRetryPolicy retryPolicy) { }
 
 	[NullableContext(2)]
-	public override IAppleStoreExtendedProductService get_Apple() { }
+	public IAppleStoreExtendedProductService get_Apple() { }
 
-	public override ReadOnlyObservableCollection<Product> GetProducts() { }
+	public ReadOnlyObservableCollection<Product> GetProducts() { }
 
 	private void HandleProductsFetched(List<Product> fetchedProducts) { }
 
 	private void HandleProductsFetchFailed(List<ProductDefinition> fetchedProducts, string reason) { }
 
 	[CompilerGenerated]
-	public override void remove_OnProductsFetched(Action<List`1<Product>> value) { }
+	public void remove_OnProductsFetched(Action<List<Product>> value) { }
 
 	[CompilerGenerated]
-	public override void remove_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
+	public void remove_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
 
 }

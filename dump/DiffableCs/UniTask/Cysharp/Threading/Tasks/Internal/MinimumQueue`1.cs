@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks.Internal;
 
-internal class MinimumQueue
+internal class MinimumQueue`1
 {
 	private T[] array; //Field offset: 0x0
 	private int head; //Field offset: 0x0

@@ -2,7 +2,7 @@ namespace MoonSharp.Interpreter.Interop.Converters;
 
 internal static class StringConversions
 {
-	public enum StringSubtype : int
+	internal enum StringSubtype
 	{
 		None = 0,
 		String = 1,

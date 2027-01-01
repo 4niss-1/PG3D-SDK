@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d709b9f7808db9ce0d26 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/VertexFlags.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "VertexFlags"sv, "internal enum VertexFlags : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "VertexFlags"sv, "internal enum VertexFlags"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.VertexFlags"sv, "enum_value"sv, "IsSolid"sv, "IsSolid = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UIR.VertexFlags"sv, "enum_value"sv, "IsText"sv, "IsText = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.UIR.VertexFlags"sv, "enum_value"sv, "IsTextured"sv, "IsTextured = 2,"sv, ""sv, 7, -1},

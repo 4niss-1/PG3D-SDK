@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/G
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine"sv, "struct"sv, "GraphicsBufferHandle"sv, "public struct GraphicsBufferHandle : IEquatable<GraphicsBufferHandle>"sv, "[IsReadOnly] [NativeClass(\"GfxBufferID\")] [NativeHeader(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 6, -1},
     {"UnityEngine.GraphicsBufferHandle"sv, "field"sv, "value"sv, "public readonly uint value; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.GraphicsBufferHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.GraphicsBufferHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(GraphicsBufferHandle other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.GraphicsBufferHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.GraphicsBufferHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.GraphicsBufferHandle"sv, "method"sv, "Equals"sv, "public bool Equals(GraphicsBufferHandle other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.GraphicsBufferHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
 }};
 }

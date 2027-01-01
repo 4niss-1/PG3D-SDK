@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.UIR;
 
 [Flags]
-internal enum EntryFlags : ushort
+internal enum EntryFlags
 {
 	UsesTextCoreSettings = 1,
 	IsPremultiplied = 2,

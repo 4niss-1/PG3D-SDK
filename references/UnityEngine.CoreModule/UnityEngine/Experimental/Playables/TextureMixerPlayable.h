@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/E
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Experimental.Playables"sv, "struct"sv, "TextureMixerPlayable"sv, "public struct TextureMixerPlayable : IPlayable, IEquatable<TextureMixerPlayable>"sv, "[NativeHeader(\"Runtime/Director/Core/HPlayable.h\")] [NativeHeader(\"Runtime/Export/Director/TextureMixerPlayable.bindings.h\")] [NativeHeader(\"Runtime/Graphics/Director/TextureMixerPlayable.h\")] [RequiredByNativeCode] [StaticAccessor(\"TextureMixerPlayableBindings\", StaticAccessorType::DoubleColon (2))]"sv, 8, -1},
     {"UnityEngine.Experimental.Playables.TextureMixerPlayable"sv, "field"sv, "m_Handle"sv, "private PlayableHandle m_Handle; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"UnityEngine.Experimental.Playables.TextureMixerPlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(TextureMixerPlayable other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Experimental.Playables.TextureMixerPlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Experimental.Playables.TextureMixerPlayable"sv, "method"sv, "Equals"sv, "public bool Equals(TextureMixerPlayable other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Experimental.Playables.TextureMixerPlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 14, -1},
 }};
 }

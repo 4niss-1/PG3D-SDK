@@ -8,7 +8,7 @@ public class LicFileLicenseProvider : LicenseProvider
 		[CompilerGenerated]
 		private readonly string <LicenseKey>k__BackingField; //Field offset: 0x18
 
-		public virtual string LicenseKey
+		public override string LicenseKey
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -16,20 +16,20 @@ public class LicFileLicenseProvider : LicenseProvider
 
 		public LicFileLicense(LicFileLicenseProvider owner, string key) { }
 
-		public virtual void Dispose() { }
+		public override void Dispose() { }
 
 		[CompilerGenerated]
-		public virtual string get_LicenseKey() { }
+		public override string get_LicenseKey() { }
 
 	}
 
 
 	public LicFileLicenseProvider() { }
 
-	protected override string GetKey(Type type) { }
+	protected virtual string GetKey(Type type) { }
 
-	public virtual License GetLicense(LicenseContext context, Type type, object instance, bool allowExceptions) { }
+	public override License GetLicense(LicenseContext context, Type type, object instance, bool allowExceptions) { }
 
-	protected override bool IsKeyValid(string key, Type type) { }
+	protected virtual bool IsKeyValid(string key, Type type) { }
 
 }

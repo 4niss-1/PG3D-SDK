@@ -25,16 +25,16 @@ internal class StoreOverrideReverseLookupService : IStoreOverrideReverseLookupSe
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1, 1})]
-		public AsyncTaskMethodBuilder<Dictionary`2<String, StoreOverrideMatch>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<Dictionary<string, StoreOverrideMatch>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public StoreOverrideReverseLookupService <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1, 1})]
-		private TaskAwaiter<Dictionary`2<String, StoreOverrideMatch>> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<Dictionary<string, StoreOverrideMatch>> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -49,14 +49,14 @@ internal class StoreOverrideReverseLookupService : IStoreOverrideReverseLookupSe
 		[Nullable(0)]
 		public StoreOverrideReverseLookupService <>4__this; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1, 1})]
-		private Task<Dictionary`2<String, StoreOverrideMatch>> <task>5__2; //Field offset: 0x30
+		private Task<Dictionary<string, StoreOverrideMatch>> <task>5__2; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1, 1})]
-		private TaskAwaiter<Dictionary`2<String, StoreOverrideMatch>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<Dictionary<string, StoreOverrideMatch>> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -64,7 +64,7 @@ internal class StoreOverrideReverseLookupService : IStoreOverrideReverseLookupSe
 	private readonly string m_Store; //Field offset: 0x18
 	private readonly object m_Lock; //Field offset: 0x20
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1, 1})]
-	private Task<Dictionary`2<String, StoreOverrideMatch>> m_FetchTask; //Field offset: 0x28
+	private Task<Dictionary<string, StoreOverrideMatch>> m_FetchTask; //Field offset: 0x28
 	[Nullable(2)]
 	private IStoreOverrideLookupClient m_Client; //Field offset: 0x30
 
@@ -73,13 +73,13 @@ internal class StoreOverrideReverseLookupService : IStoreOverrideReverseLookupSe
 	internal StoreOverrideReverseLookupService(string store, Func<IStoreOverrideLookupClient> clientFactory) { }
 
 	[AsyncStateMachine(typeof(<FetchAll>d__8))]
-	private Task<Dictionary`2<String, StoreOverrideMatch>> FetchAll() { }
+	private Task<Dictionary<string, StoreOverrideMatch>> FetchAll() { }
 
 	[NullableContext(2)]
 	private static ProductType MapProductType(string backendType) { }
 
 	[AsyncStateMachine(typeof(<ResolveAsync>d__7))]
 	[NullableContext(2)]
-	public override Task<ResolvedUSku> ResolveAsync(string nativeId) { }
+	public Task<ResolvedUSku> ResolveAsync(string nativeId) { }
 
 }

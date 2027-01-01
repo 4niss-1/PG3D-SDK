@@ -1,7 +1,7 @@
 namespace System.Reflection.PortableExecutable;
 
 [Flags]
-internal enum PEStreamOptions : int
+internal enum PEStreamOptions
 {
 	Default = 0,
 	LeaveOpen = 1,

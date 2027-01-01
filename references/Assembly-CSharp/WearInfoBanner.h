@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "WearInfoBanner"sv, "internal sealed class WearInfoBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"WearInfoBanner"sv, "field"sv, "wearInfoUI"sv, "private WearInfoUI wearInfoUI; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"WearInfoBanner"sv, "method"sv, "WearInfoBanner"sv, "public WearInfoBanner() { }"sv, ""sv, 8, -1},
-    {"WearInfoBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"WearInfoBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
-    {"WearInfoBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
-    {"WearInfoBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 16, -1},
-    {"WearInfoBanner"sv, "method"sv, "丗丟丕丕丘丟不不丐"sv, "internal static void 丗丟丕丕丘丟不不丐(七丗丛丁丗与三不万 丒丙丙丟丛丆且万丒, BankBannersHolder 丒下丏丂丅丈一丘下 = null) { }"sv, ""sv, 18, -1},
-    {"WearInfoBanner"sv, "method"sv, "东丞三业丗丕丂丈东"sv, "private void 东丞三业丗丕丂丈东() { }"sv, ""sv, 20, -1},
+    {"WearInfoBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"WearInfoBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 12, -1},
+    {"WearInfoBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 14, -1},
+    {"WearInfoBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 16, -1},
+    {"WearInfoBanner"sv, "method"sv, "丄下与丆丘一丛丆丏"sv, "internal static void 丄下与丆丘一丛丆丏(丅万丟丂丆丙且一丂 丁三七业丂一丅丐世, BankBannersHolder 丙丅丁七丌下丅丆丑 = null) { }"sv, ""sv, 18, -1},
+    {"WearInfoBanner"sv, "method"sv, "丘七丙丈丅世下丂丒"sv, "private void 丘七丙丈丅世下丂丒() { }"sv, ""sv, 20, -1},
 }};
 }

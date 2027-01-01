@@ -2,19 +2,19 @@
 
 internal sealed class GotToNextLevel : MonoBehaviour
 {
-	internal static GotToNextLevel 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private static string 丙三丞业丘三丏丘丛; //Field offset: 0x8
+	internal static GotToNextLevel 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private static string 丞丘丛丂一且丆丙丂; //Field offset: 0x8
 	[SerializeField]
 	private string nextSceneName; //Field offset: 0x20
-	private Action 丕丄丌世丕东丒丒东; //Field offset: 0x28
-	private GameObject 丟丁不丈下丂丙与丆; //Field offset: 0x30
-	private Player_move_c 丘丏丅丁丘专且丟七; //Field offset: 0x38
-	private bool 丏丁丒且丛丛万业世; //Field offset: 0x40
+	private Action 丝丑不丁上丝不三丟; //Field offset: 0x28
+	private GameObject 不丒世丂东丈丑上丟; //Field offset: 0x30
+	private Player_move_c 丟丕丑万丈丒丑丕七; //Field offset: 0x38
+	private bool 三与丞上万丑丝丞丈; //Field offset: 0x40
 	[CompilerGenerated]
-	private EventHandler 三丙丗不丅丘丘丟丏; //Field offset: 0x48
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x50
+	private EventHandler 上丈世一丛七丏万且; //Field offset: 0x48
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x50
 
-	public event EventHandler 三丙丗不丅丘丘丟丏
+	public event EventHandler 上丈世一丛七丏万且
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -25,7 +25,7 @@ internal sealed class GotToNextLevel : MonoBehaviour
 	public GotToNextLevel() { }
 
 	[CompilerGenerated]
-	public void add_Invoked(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	public void add_Invoked(EventHandler 丁丗世下七丒丑丏丒) { }
 
 	private void Awake() { }
 
@@ -42,21 +42,21 @@ internal sealed class GotToNextLevel : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_Invoked(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	public void remove_Invoked(EventHandler 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
+	private void 万丛丟丐丁一丅丐丝() { }
+
 	[CompilerGenerated]
-	private void 丅丗丒与丆且丐东下() { }
+	private void 丒丘丐丐丏丗丈丘万() { }
 
-	private void 丆丝七丏业丝丄万丈() { }
+	internal static void 且丘一与三丑丗丁丙() { }
 
-	internal static void 三丏一丁丘世东丈业() { }
+	private void 业丗七丅业丘世且丒() { }
 
-	private void 下丒丙丈丛上丌丏丕() { }
-
-	private void 丘丝丝一丁丑丈丝丙() { }
+	private void 丛业丛丗业丞七上丄() { }
 
 }

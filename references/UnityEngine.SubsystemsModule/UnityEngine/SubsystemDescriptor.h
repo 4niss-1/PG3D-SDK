@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.SubsystemsModule/UnityEn
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine"sv, "class"sv, "SubsystemDescriptor"sv, "public abstract class SubsystemDescriptor : ISubsystemDescriptor"sv, "[Obsolete(\"Use SubsystemDescriptorWithProvider instead.\", False)]"sv, 4, -1},
     {"UnityEngine.SubsystemDescriptor"sv, "field"sv, "<id>k__BackingField"sv, "private string <id>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 8, 16},
-    {"UnityEngine.SubsystemDescriptor"sv, "property"sv, "id"sv, "public override string id"sv, ""sv, 10, -1},
+    {"UnityEngine.SubsystemDescriptor"sv, "property"sv, "id"sv, "public string id"sv, ""sv, 10, -1},
     {"UnityEngine.SubsystemDescriptor.id"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UnityEngine.SubsystemDescriptor"sv, "method"sv, "SubsystemDescriptor"sv, "protected SubsystemDescriptor() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.SubsystemDescriptor"sv, "method"sv, "get_id"sv, "public override string get_id() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"UnityEngine.SubsystemDescriptor"sv, "method"sv, "get_id"sv, "public string get_id() { }"sv, "[CompilerGenerated]"sv, 19, -1},
 }};
 }

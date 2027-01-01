@@ -25,7 +25,7 @@ internal class LinkOutSessionIdProvider : ILinkOutSessionIdProvider
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public LinkOutSessionIdProvider <>4__this; //Field offset: 0x20
 		[Nullable(0)]
@@ -41,12 +41,12 @@ internal class LinkOutSessionIdProvider : ILinkOutSessionIdProvider
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<PlayerIdentity> <>u__1; //Field offset: 0x58
 		[Nullable(0)]
-		private TaskAwaiter<String> <>u__2; //Field offset: 0x60
+		private TaskAwaiter<string> <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -55,7 +55,7 @@ internal class LinkOutSessionIdProvider : ILinkOutSessionIdProvider
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public LinkOutSessionIdProvider <>4__this; //Field offset: 0x20
 		[Nullable(0)]
@@ -65,12 +65,12 @@ internal class LinkOutSessionIdProvider : ILinkOutSessionIdProvider
 		[Nullable(0)]
 		private string <playerId>5__2; //Field offset: 0x38
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x40
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -89,27 +89,27 @@ internal class LinkOutSessionIdProvider : ILinkOutSessionIdProvider
 
 	private TimeSpan CachedIdAge
 	{
-		private get { } //Length: 122
+		 get { } //Length: 122
 	}
 
 	private bool CachedIdAgeIsNegative
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	private bool CachedIdHasExpired
 	{
-		private get { } //Length: 152
+		 get { } //Length: 152
 	}
 
 	private TimeSpan CachedIdTimeUntilExpiry
 	{
-		private get { } //Length: 152
+		 get { } //Length: 152
 	}
 
 	private bool HasCachedId
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	private static LinkOutSessionIdProvider() { }
@@ -125,7 +125,7 @@ internal class LinkOutSessionIdProvider : ILinkOutSessionIdProvider
 	private void Clear() { }
 
 	[AsyncStateMachine(typeof(<FetchAndStoreWithNoRetries>d__25))]
-	private Task<String> FetchAndStoreWithNoRetries(string playerId, IPlayerData playerData, Func<DeviceInfo> deviceInfoFactory) { }
+	private Task<string> FetchAndStoreWithNoRetries(string playerId, IPlayerData playerData, Func<DeviceInfo> deviceInfoFactory) { }
 
 	private TimeSpan get_CachedIdAge() { }
 
@@ -138,7 +138,7 @@ internal class LinkOutSessionIdProvider : ILinkOutSessionIdProvider
 	private bool get_HasCachedId() { }
 
 	[AsyncStateMachine(typeof(<GetLinkOutSessionId>d__22))]
-	public override Task<String> GetLinkOutSessionId(IPlayerData playerData, Func<DeviceInfo> deviceInfoFactory) { }
+	public Task<string> GetLinkOutSessionId(IPlayerData playerData, Func<DeviceInfo> deviceInfoFactory) { }
 
 	private void LogVerbose(string message, string className = "LinkOutSessionIdProvider", string callerName = "") { }
 

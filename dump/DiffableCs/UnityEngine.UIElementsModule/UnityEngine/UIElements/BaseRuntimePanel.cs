@@ -47,31 +47,31 @@ internal abstract class BaseRuntimePanel : Panel
 	internal event Action drawsInCamerasChanged
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
 	internal bool drawsInCameras
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 125
+		 get { } //Length: 10
+		 set { } //Length: 125
 	}
 
 	internal float pixelsPerUnit
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 9
+		 get { } //Length: 11
+		 set { } //Length: 9
 	}
 
 	internal int screenRenderingHeight
 	{
-		internal get { } //Length: 233
+		 get { } //Length: 233
 	}
 
 	internal int screenRenderingWidth
 	{
-		internal get { } //Length: 233
+		 get { } //Length: 233
 	}
 
 	public Func<Vector2, Vector3> screenToPanelSpace
@@ -80,7 +80,7 @@ internal abstract class BaseRuntimePanel : Panel
 		 set { } //Length: 132
 	}
 
-	public override GameObject selectableGameObject
+	public GameObject selectableGameObject
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
@@ -95,9 +95,9 @@ internal abstract class BaseRuntimePanel : Panel
 	internal int targetDisplay
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	private static BaseRuntimePanel() { }
@@ -112,7 +112,7 @@ internal abstract class BaseRuntimePanel : Panel
 
 	private void AssignPanelToComponents(BaseRuntimePanel panel) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	internal bool get_drawsInCameras() { }
 
@@ -124,7 +124,7 @@ internal abstract class BaseRuntimePanel : Panel
 
 	public Func<Vector2, Vector3> get_screenToPanelSpace() { }
 
-	public override GameObject get_selectableGameObject() { }
+	public GameObject get_selectableGameObject() { }
 
 	public float get_sortingPriority() { }
 
@@ -147,7 +147,7 @@ internal abstract class BaseRuntimePanel : Panel
 	[CompilerGenerated]
 	internal void remove_drawsInCamerasChanged(Action value) { }
 
-	public virtual void Render() { }
+	public override void Render() { }
 
 	internal Vector3 ScreenToPanel(Vector2 screen) { }
 
@@ -159,13 +159,13 @@ internal abstract class BaseRuntimePanel : Panel
 
 	public void set_screenToPanelSpace(Func<Vector2, Vector3> value) { }
 
-	public override void set_selectableGameObject(GameObject value) { }
+	public void set_selectableGameObject(GameObject value) { }
 
 	public void set_sortingPriority(float value) { }
 
 	[CompilerGenerated]
 	internal void set_targetDisplay(int value) { }
 
-	internal override void Update() { }
+	internal virtual void Update() { }
 
 }

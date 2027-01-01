@@ -2,7 +2,7 @@ namespace System.Xml.Serialization;
 
 public class XmlSerializer
 {
-	public class SerializerData
+	internal class SerializerData
 	{
 		public MethodInfo ReaderMethod; //Field offset: 0x10
 		public Type WriterType; //Field offset: 0x18
@@ -28,38 +28,38 @@ public class XmlSerializer
 
 	internal XmlMapping Mapping
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static XmlSerializer() { }
 
 	public XmlSerializer(Type type, XmlAttributeOverrides overrides, Type[] extraTypes, XmlRootAttribute root, string defaultNamespace) { }
 
-	protected override XmlSerializationReader CreateReader() { }
+	protected virtual XmlSerializationReader CreateReader() { }
 
 	private XmlSerializationReader CreateReader(XmlMapping typeMapping) { }
 
 	private XmlSerializationWriter CreateWriter(XmlMapping typeMapping) { }
 
-	protected override XmlSerializationWriter CreateWriter() { }
+	protected virtual XmlSerializationWriter CreateWriter() { }
 
 	public object Deserialize(TextReader textReader) { }
 
 	public object Deserialize(XmlReader xmlReader) { }
 
-	protected override object Deserialize(XmlSerializationReader reader) { }
+	protected virtual object Deserialize(XmlSerializationReader reader) { }
 
 	internal XmlMapping get_Mapping() { }
 
-	internal override void OnUnknownAttribute(XmlAttributeEventArgs e) { }
+	internal virtual void OnUnknownAttribute(XmlAttributeEventArgs e) { }
 
-	internal override void OnUnknownElement(XmlElementEventArgs e) { }
+	internal virtual void OnUnknownElement(XmlElementEventArgs e) { }
 
-	internal override void OnUnknownNode(XmlNodeEventArgs e) { }
+	internal virtual void OnUnknownNode(XmlNodeEventArgs e) { }
 
-	internal override void OnUnreferencedObject(UnreferencedObjectEventArgs e) { }
+	internal virtual void OnUnreferencedObject(UnreferencedObjectEventArgs e) { }
 
-	protected override void Serialize(object o, XmlSerializationWriter writer) { }
+	protected virtual void Serialize(object o, XmlSerializationWriter writer) { }
 
 	public void Serialize(TextWriter textWriter, object o) { }
 

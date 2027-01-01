@@ -4,20 +4,20 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public sealed class Coroutine : YieldInstruction
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(Coroutine coroutine) { }
+		public static nint ConvertToNative(Coroutine coroutine) { }
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	private Coroutine() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[FreeFunction("Coroutine::CleanupCoroutineGC", True)]
-	private static void ReleaseCoroutine(IntPtr ptr) { }
+	private static void ReleaseCoroutine(nint ptr) { }
 
 }

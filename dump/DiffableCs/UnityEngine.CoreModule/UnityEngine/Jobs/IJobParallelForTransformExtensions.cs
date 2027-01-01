@@ -3,29 +3,29 @@ namespace UnityEngine.Jobs;
 [Extension]
 public static class IJobParallelForTransformExtensions
 {
-	public struct TransformParallelForLoopStruct
+	internal struct TransformParallelForLoopStruct`1
 	{
-		internal sealed class ExecuteJobFunction : MulticastDelegate
+		public delegate ExecuteJobFunction
 		{
 
-			public ExecuteJobFunction(object object, IntPtr method) { }
+			public ExecuteJobFunction(object object, nint method) { }
 
-			public override void Invoke(ref T jobData, IntPtr additionalPtr, IntPtr bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
+			public virtual void Invoke(ref T jobData, nint additionalPtr, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
 
 		}
 
 		private struct TransformJobData
 		{
-			public IntPtr TransformAccessArray; //Field offset: 0x0
+			public nint TransformAccessArray; //Field offset: 0x0
 			public int IsReadOnly; //Field offset: 0x0
 
 		}
 
-		internal static readonly SharedStatic<IntPtr> jobReflectionData; //Field offset: 0x0
+		internal static readonly SharedStatic<nint> jobReflectionData; //Field offset: 0x0
 
 		private static TransformParallelForLoopStruct`1() { }
 
-		public static void Execute(ref T jobData, IntPtr jobData2, IntPtr bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
+		public static void Execute(ref T jobData, nint jobData2, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
 
 		[BurstDiscard]
 		internal static void Initialize() { }
@@ -33,7 +33,7 @@ public static class IJobParallelForTransformExtensions
 	}
 
 
-	private static IntPtr GetReflectionData() { }
+	private static nint GetReflectionData() { }
 
 	[Extension]
 	public static JobHandle Schedule(T jobData, TransformAccessArray transforms, JobHandle dependsOn = null) { }

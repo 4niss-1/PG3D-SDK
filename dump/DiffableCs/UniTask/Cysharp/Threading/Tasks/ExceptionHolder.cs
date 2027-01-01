@@ -7,7 +7,7 @@ internal class ExceptionHolder
 
 	public ExceptionHolder(ExceptionDispatchInfo exception) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public ExceptionDispatchInfo GetException() { }
 

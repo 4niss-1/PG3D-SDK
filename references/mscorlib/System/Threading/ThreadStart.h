@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_65e3c2add600b030406a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/ThreadStart.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Threading"sv, "class"sv, "ThreadStart"sv, "public sealed class ThreadStart : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Threading.ThreadStart"sv, "method"sv, "ThreadStart"sv, "public ThreadStart(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Threading.ThreadStart"sv, "method"sv, "Invoke"sv, "public override void Invoke() { }"sv, ""sv, 8, -1},
+    {"System.Threading"sv, "property"sv, "ThreadStart"sv, "public delegate ThreadStart"sv, ""sv, 3, -1},
+    {"System.Threading.ThreadStart"sv, "method"sv, "ThreadStart"sv, "public ThreadStart(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Threading.ThreadStart"sv, "method"sv, "Invoke"sv, "public virtual void Invoke() { }"sv, ""sv, 8, -1},
 }};
 }

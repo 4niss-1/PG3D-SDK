@@ -4,7 +4,7 @@ internal sealed class ChunkedMemoryStream : Stream
 {
 	private sealed class MemoryChunk
 	{
-		internal readonly Byte[] _buffer; //Field offset: 0x10
+		internal readonly byte[] _buffer; //Field offset: 0x10
 		internal int _freeOffset; //Field offset: 0x18
 		internal MemoryChunk _next; //Field offset: 0x20
 
@@ -16,27 +16,27 @@ internal sealed class ChunkedMemoryStream : Stream
 	private MemoryChunk _currentChunk; //Field offset: 0x30
 	private int _totalLength; //Field offset: 0x38
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 62
 		 set { } //Length: 62
@@ -44,28 +44,28 @@ internal sealed class ChunkedMemoryStream : Stream
 
 	private void AppendChunk(long count) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
-	public Byte[] ToArray() { }
+	public byte[] ToArray() { }
 
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void Write(byte[] buffer, int offset, int count) { }
 
 }

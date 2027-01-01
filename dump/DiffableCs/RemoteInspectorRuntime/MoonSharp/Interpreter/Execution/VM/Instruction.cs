@@ -6,7 +6,7 @@ internal class Instruction
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<SymbolRef, String> <>9__9_0; //Field offset: 0x8
+		public static Func<SymbolRef, string> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -41,10 +41,10 @@ internal class Instruction
 
 	private static DynValue ReadValue(BinaryReader rd, Table envTable) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal void WriteBinary(BinaryWriter wr, int baseAddress, Dictionary<SymbolRef, Int32> symbolMap) { }
+	internal void WriteBinary(BinaryWriter wr, int baseAddress, Dictionary<SymbolRef, int> symbolMap) { }
 
-	private static void WriteSymbol(BinaryWriter wr, SymbolRef symbolRef, Dictionary<SymbolRef, Int32> symbolMap) { }
+	private static void WriteSymbol(BinaryWriter wr, SymbolRef symbolRef, Dictionary<SymbolRef, int> symbolMap) { }
 
 }

@@ -1,7 +1,7 @@
 namespace MoonSharp.Interpreter.Debugging;
 
 [Flags]
-internal enum DebuggerCaps : int
+internal enum DebuggerCaps
 {
 	CanDebugSourceCode = 1,
 	CanDebugByteCode = 2,

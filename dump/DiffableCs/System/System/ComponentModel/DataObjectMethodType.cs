@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum DataObjectMethodType : int
+public enum DataObjectMethodType
 {
 	Fill = 0,
 	Select = 1,

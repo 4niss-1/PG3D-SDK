@@ -55,7 +55,7 @@ inline constexpr std::array<Declaration, 61> declarations{{
     {"UnityEngine.UIElements.StyleSheets.BaseStyleMatcher"sv, "method"sv, "MatchKeyword"sv, "protected abstract bool MatchKeyword(string keyword) { }"sv, ""sv, 94, -1},
     {"UnityEngine.UIElements.StyleSheets.BaseStyleMatcher"sv, "method"sv, "MatchLength"sv, "protected abstract bool MatchLength() { }"sv, ""sv, 96, -1},
     {"UnityEngine.UIElements.StyleSheets.BaseStyleMatcher"sv, "method"sv, "MatchMany"sv, "private int MatchMany(Expression exp) { }"sv, ""sv, 98, -1},
-    {"UnityEngine.UIElements.StyleSheets.BaseStyleMatcher"sv, "method"sv, "MatchManyByOrder"sv, "private int MatchManyByOrder(Expression exp, Int32* matchOrder) { }"sv, ""sv, 100, -1},
+    {"UnityEngine.UIElements.StyleSheets.BaseStyleMatcher"sv, "method"sv, "MatchManyByOrder"sv, "private int MatchManyByOrder(Expression exp, int* matchOrder) { }"sv, ""sv, 100, -1},
     {"UnityEngine.UIElements.StyleSheets.BaseStyleMatcher"sv, "method"sv, "MatchMaterialPropertyValue"sv, "protected abstract bool MatchMaterialPropertyValue() { }"sv, ""sv, 102, -1},
     {"UnityEngine.UIElements.StyleSheets.BaseStyleMatcher"sv, "method"sv, "MatchNumber"sv, "protected abstract bool MatchNumber(Expression exp) { }"sv, ""sv, 104, -1},
     {"UnityEngine.UIElements.StyleSheets.BaseStyleMatcher"sv, "method"sv, "MatchOr"sv, "private bool MatchOr(Expression exp) { }"sv, ""sv, 106, -1},

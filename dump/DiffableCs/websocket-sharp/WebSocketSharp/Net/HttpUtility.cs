@@ -2,7 +2,7 @@ namespace WebSocketSharp.Net;
 
 internal sealed class HttpUtility
 {
-	private static Char[] _hexChars; //Field offset: 0x0
+	private static char[] _hexChars; //Field offset: 0x0
 	private static object _sync; //Field offset: 0x8
 
 	private static HttpUtility() { }

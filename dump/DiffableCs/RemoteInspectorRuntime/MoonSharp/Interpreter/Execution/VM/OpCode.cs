@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.Execution.VM;
 
-internal enum OpCode : int
+internal enum OpCode
 {
 	Nop = 0,
 	Debug = 1,

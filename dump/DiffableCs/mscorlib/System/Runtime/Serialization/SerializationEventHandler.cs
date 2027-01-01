@@ -1,10 +1,10 @@
 namespace System.Runtime.Serialization;
 
-public sealed class SerializationEventHandler : MulticastDelegate
+public delegate SerializationEventHandler
 {
 
-	public SerializationEventHandler(object object, IntPtr method) { }
+	public SerializationEventHandler(object object, nint method) { }
 
-	public override void Invoke(StreamingContext context) { }
+	public virtual void Invoke(StreamingContext context) { }
 
 }

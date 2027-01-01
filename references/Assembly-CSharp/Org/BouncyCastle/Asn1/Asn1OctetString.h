@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn1/Asn1OctetString.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "Asn1OctetString"sv, "public abstract class Asn1OctetString : Asn1Object, Asn1OctetStringParser, IAsn1Convertible"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "field"sv, "str"sv, "internal Byte[] str; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "field"sv, "str"sv, "internal byte[] str; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "property"sv, "Parser"sv, "public Asn1OctetStringParser Parser"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Asn1.Asn1OctetString.Parser"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "Asn1OctetString"sv, "internal Asn1OctetString(Byte[] str) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "Asn1OctetString"sv, "internal Asn1OctetString(byte[] str) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "Asn1OctetString"sv, "internal Asn1OctetString(Asn1Encodable obj) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "Asn1Equals"sv, "protected virtual bool Asn1Equals(Asn1Object asn1Object) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "Asn1GetHashCode"sv, "protected virtual int Asn1GetHashCode() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "Asn1Equals"sv, "protected override bool Asn1Equals(Asn1Object asn1Object) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "Asn1GetHashCode"sv, "protected override int Asn1GetHashCode() { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "get_Parser"sv, "public Asn1OctetStringParser get_Parser() { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "GetInstance"sv, "public static Asn1OctetString GetInstance(Asn1TaggedObject obj, bool isExplicit) { }"sv, ""sv, 22, -1},
     {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "GetInstance"sv, "public static Asn1OctetString GetInstance(object obj) { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "GetOctets"sv, "public override Byte[] GetOctets() { }"sv, ""sv, 26, -1},
-    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "GetOctetStream"sv, "public override Stream GetOctetStream() { }"sv, ""sv, 28, -1},
-    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 30, -1},
+    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "GetOctets"sv, "public virtual byte[] GetOctets() { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "GetOctetStream"sv, "public Stream GetOctetStream() { }"sv, ""sv, 28, -1},
+    {"Org.BouncyCastle.Asn1.Asn1OctetString"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 30, -1},
 }};
 }

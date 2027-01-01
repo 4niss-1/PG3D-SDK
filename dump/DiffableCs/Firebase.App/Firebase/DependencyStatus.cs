@@ -1,6 +1,6 @@
 namespace Firebase;
 
-public enum DependencyStatus : int
+public enum DependencyStatus
 {
 	Available = 0,
 	UnavailableDisabled = 1,

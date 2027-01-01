@@ -17,10 +17,10 @@ public class PseudoLocale : Locale
 
 	public List<IPseudoLocalizationMethod> get_Methods() { }
 
-	public override string GetPseudoString(string input) { }
+	public virtual string GetPseudoString(string input) { }
 
 	internal void Reset() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -4,8 +4,8 @@
 [RequireComponent(typeof(UIToggle))]
 public class RilisoftAlphaToggle : MonoBehaviour
 {
-	private UIToggle 且丂丘万下丂丙不丌; //Field offset: 0x20
-	private UISprite 丘丞三万丐丝丅丏一; //Field offset: 0x28
+	private UIToggle 丒丏丂东万东丏三丁; //Field offset: 0x20
+	private UISprite 丞丑丅丕丘丌不丛丈; //Field offset: 0x28
 	[Range(0, 1)]
 	public float alphaOffState; //Field offset: 0x30
 	[Range(0, 1)]

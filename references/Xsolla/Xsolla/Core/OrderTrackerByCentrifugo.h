@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Xsolla.Core.OrderTrackerByCentrifugo"sv, "method"sv, "OnError"sv, "private void OnError() { }"sv, ""sv, 13, -1},
     {"Xsolla.Core.OrderTrackerByCentrifugo"sv, "method"sv, "OnOrderStatusUpdate"sv, "private void OnOrderStatusUpdate(OrderStatusData data) { }"sv, ""sv, 15, -1},
     {"Xsolla.Core.OrderTrackerByCentrifugo"sv, "method"sv, "ReplaceSelfByShortPolling"sv, "private void ReplaceSelfByShortPolling() { }"sv, ""sv, 17, -1},
-    {"Xsolla.Core.OrderTrackerByCentrifugo"sv, "method"sv, "Start"sv, "public virtual void Start() { }"sv, ""sv, 19, -1},
-    {"Xsolla.Core.OrderTrackerByCentrifugo"sv, "method"sv, "Stop"sv, "public virtual void Stop() { }"sv, ""sv, 21, -1},
+    {"Xsolla.Core.OrderTrackerByCentrifugo"sv, "method"sv, "Start"sv, "public override void Start() { }"sv, ""sv, 19, -1},
+    {"Xsolla.Core.OrderTrackerByCentrifugo"sv, "method"sv, "Stop"sv, "public override void Stop() { }"sv, ""sv, 21, -1},
 }};
 }

@@ -2,8 +2,8 @@
 
 public class FortCraftDetailsController : MonoBehaviour
 {
-	private 上丙丄丙丌丂世丌三 丌与万丈丄丕与丒丙; //Field offset: 0x20
-	private int 世七丅丗万上丐且万; //Field offset: 0x28
+	private 世丗七丟丂丒丞丒下 一三丞丏丞丑丙丏与; //Field offset: 0x20
+	private int 丈丄丙丄丘与丝世丌; //Field offset: 0x28
 	[SerializeField]
 	private GameObject checkMark; //Field offset: 0x30
 	[SerializeField]
@@ -13,9 +13,9 @@ public class FortCraftDetailsController : MonoBehaviour
 	[SerializeField]
 	private UILabel labelPrice; //Field offset: 0x48
 	[CompilerGenerated]
-	private Action 丁丙丞丞丛与丂一丗; //Field offset: 0x50
+	private Action 丐一丗世一上下丏东; //Field offset: 0x50
 
-	public event Action 丁丙丞丞丛与丂一丗
+	public event Action 丐一丗世一上下丏东
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -26,16 +26,16 @@ public class FortCraftDetailsController : MonoBehaviour
 	public FortCraftDetailsController() { }
 
 	[CompilerGenerated]
-	public void add_OnClicked(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnClicked(Action 丁丗世下七丒丑丏丒) { }
 
 	public void HidePrice() { }
 
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_OnClicked(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnClicked(Action 丁丗世下七丒丑丏丒) { }
 
-	public void SetPrice(上丙丄丙丌丂世丌三 丂丛且丒且丈上不东) { }
+	public void SetPrice(世丗七丟丂丒丞丒下 丂一丈七丈丂且丂丑) { }
 
 	private void Update() { }
 

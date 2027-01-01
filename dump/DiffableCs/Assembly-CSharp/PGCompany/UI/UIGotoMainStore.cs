@@ -1,6 +1,6 @@
 namespace PGCompany.UI;
 
-internal sealed class UIGotoMainStore : ViewComponent<Object>
+internal sealed class UIGotoMainStore
 {
 	[SerializeField]
 	private string _mainStoreSection; //Field offset: 0x30
@@ -9,8 +9,8 @@ internal sealed class UIGotoMainStore : ViewComponent<Object>
 
 	public void U_Click() { }
 
-	private void 丂不三不三丐丐丒丏() { }
+	private void 丄丟丞丗丑丝业丆万() { }
 
-	protected virtual void 不万丐业丄丘丁不丝() { }
+	protected override void 且丄丞丑不下与丄三() { }
 
 }

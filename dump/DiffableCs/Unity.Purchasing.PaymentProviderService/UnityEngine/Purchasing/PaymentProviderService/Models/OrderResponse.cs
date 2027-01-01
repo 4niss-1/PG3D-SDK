@@ -33,7 +33,7 @@ internal class OrderResponse
 	[CompilerGenerated]
 	private readonly string <CustomReferenceId>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
-	private readonly Dictionary<String, String> <Metadata>k__BackingField; //Field offset: 0xA8
+	private readonly Dictionary<string, string> <Metadata>k__BackingField; //Field offset: 0xA8
 	[CompilerGenerated]
 	private readonly DateTime <CreatedAt>k__BackingField; //Field offset: 0xB0
 	[CompilerGenerated]
@@ -97,7 +97,7 @@ internal class OrderResponse
 
 	[DataMember(Name = "metadata", EmitDefaultValue = False)]
 	[Preserve]
-	public Dictionary<String, String> Metadata
+	public Dictionary<string, string> Metadata
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -176,7 +176,7 @@ internal class OrderResponse
 	}
 
 	[Preserve]
-	public OrderResponse(Guid id, string status, DateTime createdAt, DateTime updatedAt, Guid projectId = null, Guid environmentId = null, string playerId = null, string paymentProvider = null, string paymentProviderResourceId = null, string url = null, string uiMode = null, OrderResponseEmbeddedInfo embeddedInfo = null, List<OrderResponseLineItemsInner> lineItems = null, Nullable<DateTime> fulfilledAt = null, Nullable<DateTime> revokedAt = null, string customReferenceId = null, Dictionary<String, String> metadata = null) { }
+	public OrderResponse(Guid id, string status, DateTime createdAt, DateTime updatedAt, Guid projectId = null, Guid environmentId = null, string playerId = null, string paymentProvider = null, string paymentProviderResourceId = null, string url = null, string uiMode = null, OrderResponseEmbeddedInfo embeddedInfo = null, List<OrderResponseLineItemsInner> lineItems = null, Nullable<DateTime> fulfilledAt = null, Nullable<DateTime> revokedAt = null, string customReferenceId = null, Dictionary<string, string> metadata = null) { }
 
 	[CompilerGenerated]
 	public DateTime get_CreatedAt() { }
@@ -200,7 +200,7 @@ internal class OrderResponse
 	public List<OrderResponseLineItemsInner> get_LineItems() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, String> get_Metadata() { }
+	public Dictionary<string, string> get_Metadata() { }
 
 	[CompilerGenerated]
 	public string get_PaymentProvider() { }

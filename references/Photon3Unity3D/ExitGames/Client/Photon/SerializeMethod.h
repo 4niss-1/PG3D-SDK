@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_458e2db81075c2bf55fb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Photon/SerializeMethod.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"ExitGames.Client.Photon"sv, "class"sv, "SerializeMethod"sv, "public sealed class SerializeMethod : MulticastDelegate"sv, ""sv, 3, -1},
-    {"ExitGames.Client.Photon.SerializeMethod"sv, "method"sv, "SerializeMethod"sv, "public SerializeMethod(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"ExitGames.Client.Photon.SerializeMethod"sv, "method"sv, "Invoke"sv, "public override Byte[] Invoke(object customObject) { }"sv, ""sv, 8, -1},
+    {"ExitGames.Client.Photon"sv, "property"sv, "SerializeMethod"sv, "public delegate SerializeMethod"sv, ""sv, 3, -1},
+    {"ExitGames.Client.Photon.SerializeMethod"sv, "method"sv, "SerializeMethod"sv, "public SerializeMethod(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"ExitGames.Client.Photon.SerializeMethod"sv, "method"sv, "Invoke"sv, "public virtual byte[] Invoke(object customObject) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Drawing.Point.X"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 10, -1},
     {"System.Drawing.Point"sv, "property"sv, "Y"sv, "public int Y"sv, ""sv, 13, -1},
     {"System.Drawing.Point.Y"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 15, -1},
-    {"System.Drawing.Point"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 18, -1},
-    {"System.Drawing.Point"sv, "method"sv, "Equals"sv, "public override bool Equals(Point other) { }"sv, ""sv, 20, -1},
+    {"System.Drawing.Point"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 18, -1},
+    {"System.Drawing.Point"sv, "method"sv, "Equals"sv, "public bool Equals(Point other) { }"sv, ""sv, 20, -1},
     {"System.Drawing.Point"sv, "method"sv, "get_X"sv, "public int get_X() { }"sv, ""sv, 22, -1},
     {"System.Drawing.Point"sv, "method"sv, "get_Y"sv, "public int get_Y() { }"sv, ""sv, 24, -1},
-    {"System.Drawing.Point"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 26, -1},
+    {"System.Drawing.Point"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 26, -1},
     {"System.Drawing.Point"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(Point left, Point right) { }"sv, ""sv, 28, -1},
-    {"System.Drawing.Point"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 30, -1},
+    {"System.Drawing.Point"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 30, -1},
 }};
 }

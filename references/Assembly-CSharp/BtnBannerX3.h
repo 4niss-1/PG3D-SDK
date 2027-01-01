@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/BtnBannerX3.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "BtnBannerX3"sv, "public class BtnBannerX3 : ButtonBannerBase"sv, ""sv, 3, -1},
     {"BtnBannerX3"sv, "method"sv, "BtnBannerX3"sv, "public BtnBannerX3() { }"sv, ""sv, 6, -1},
-    {"BtnBannerX3"sv, "method"sv, "BannerIsActive"sv, "public virtual bool BannerIsActive() { }"sv, ""sv, 8, -1},
-    {"BtnBannerX3"sv, "method"sv, "OnChangeLocalize"sv, "public virtual void OnChangeLocalize() { }"sv, ""sv, 10, -1},
-    {"BtnBannerX3"sv, "method"sv, "OnClickButton"sv, "public virtual void OnClickButton() { }"sv, ""sv, 12, -1},
-    {"BtnBannerX3"sv, "method"sv, "OnHide"sv, "public virtual void OnHide() { }"sv, ""sv, 14, -1},
-    {"BtnBannerX3"sv, "method"sv, "OnShow"sv, "public virtual void OnShow() { }"sv, ""sv, 16, -1},
+    {"BtnBannerX3"sv, "method"sv, "BannerIsActive"sv, "public override bool BannerIsActive() { }"sv, ""sv, 8, -1},
+    {"BtnBannerX3"sv, "method"sv, "OnChangeLocalize"sv, "public override void OnChangeLocalize() { }"sv, ""sv, 10, -1},
+    {"BtnBannerX3"sv, "method"sv, "OnClickButton"sv, "public override void OnClickButton() { }"sv, ""sv, 12, -1},
+    {"BtnBannerX3"sv, "method"sv, "OnHide"sv, "public override void OnHide() { }"sv, ""sv, 14, -1},
+    {"BtnBannerX3"sv, "method"sv, "OnShow"sv, "public override void OnShow() { }"sv, ""sv, 16, -1},
 }};
 }

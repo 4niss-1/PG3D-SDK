@@ -58,7 +58,7 @@ internal struct NumberBuffer
 	private byte _b49; //Field offset: 0x36
 	private byte _b50; //Field offset: 0x37
 
-	public Span<Byte> Digits
+	public Span<byte> Digits
 	{
 		 get { } //Length: 73
 	}
@@ -68,10 +68,10 @@ internal struct NumberBuffer
 		 get { } //Length: 434
 	}
 
-	public Span<Byte> get_Digits() { }
+	public Span<byte> get_Digits() { }
 
 	public int get_NumDigits() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

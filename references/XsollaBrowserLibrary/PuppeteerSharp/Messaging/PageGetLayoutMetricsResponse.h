@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/PageGetLayoutMetricsResponse.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "PageGetLayoutMetricsResponse"sv, "internal class PageGetLayoutMetricsResponse"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Messaging.PageGetLayoutMetricsResponse"sv, "class"sv, "Rect"sv, "internal class Rect"sv, ""sv, 5, -1},
+    {"PuppeteerSharp.Messaging.PageGetLayoutMetricsResponse"sv, "class"sv, "Rect"sv, "public class Rect"sv, ""sv, 5, -1},
     {"PuppeteerSharp.Messaging.PageGetLayoutMetricsResponse.Rect"sv, "field"sv, "<Width>k__BackingField"sv, "private decimal <Width>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
     {"PuppeteerSharp.Messaging.PageGetLayoutMetricsResponse.Rect"sv, "field"sv, "<Height>k__BackingField"sv, "private decimal <Height>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 10, 32},
     {"PuppeteerSharp.Messaging.PageGetLayoutMetricsResponse.Rect"sv, "property"sv, "Height"sv, "public decimal Height"sv, ""sv, 12, -1},

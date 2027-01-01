@@ -7,7 +7,7 @@ public struct TileChangeData
 	[SerializeField]
 	private Vector3Int m_Position; //Field offset: 0x0
 	[SerializeField]
-	private object m_TileAsset; //Field offset: 0x10
+	private Object m_TileAsset; //Field offset: 0x10
 	[SerializeField]
 	private Color m_Color; //Field offset: 0x18
 	[SerializeField]

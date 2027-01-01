@@ -34,7 +34,7 @@ public class NetworkCredential : ICredentials
 
 	public string get_UserName() { }
 
-	public override NetworkCredential GetCredential(Uri uri, string authType) { }
+	public NetworkCredential GetCredential(Uri uri, string authType) { }
 
 	internal string InternalGetDomain() { }
 

@@ -7,6 +7,6 @@ public class COMException : ExternalException
 
 	protected COMException(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

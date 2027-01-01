@@ -6,6 +6,6 @@ internal class InstanceMethodCallExpression : MethodCallExpression, IArgumentPro
 
 	public InstanceMethodCallExpression(MethodInfo method, Expression instance) { }
 
-	internal virtual Expression GetInstance() { }
+	internal override Expression GetInstance() { }
 
 }

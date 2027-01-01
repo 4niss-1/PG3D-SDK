@@ -18,6 +18,6 @@ public class KeyUsage : DerBitString
 
 	public static KeyUsage GetInstance(object obj) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

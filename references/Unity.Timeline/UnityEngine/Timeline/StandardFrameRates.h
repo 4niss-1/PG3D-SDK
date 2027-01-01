@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3e83349d78687abf9d5b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/StandardFrameRates.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.Timeline"sv, "enum"sv, "StandardFrameRates"sv, "public enum StandardFrameRates : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Timeline"sv, "enum"sv, "StandardFrameRates"sv, "public enum StandardFrameRates"sv, ""sv, 3, -1},
     {"UnityEngine.Timeline.StandardFrameRates"sv, "enum_value"sv, "Fps24"sv, "Fps24 = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Timeline.StandardFrameRates"sv, "enum_value"sv, "Fps23_97"sv, "Fps23_97 = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.StandardFrameRates"sv, "enum_value"sv, "Fps25"sv, "Fps25 = 2,"sv, ""sv, 7, -1},

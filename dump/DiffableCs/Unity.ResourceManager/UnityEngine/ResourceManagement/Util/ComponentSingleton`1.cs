@@ -1,7 +1,7 @@
 namespace UnityEngine.ResourceManagement.Util;
 
 [ExecuteInEditMode]
-public abstract class ComponentSingleton : MonoBehaviour
+public abstract class ComponentSingleton`1 : MonoBehaviour
 {
 	private static T s_Instance; //Field offset: 0x0
 
@@ -29,6 +29,6 @@ public abstract class ComponentSingleton : MonoBehaviour
 
 	public static T get_Instance() { }
 
-	protected override string GetGameObjectName() { }
+	protected virtual string GetGameObjectName() { }
 
 }

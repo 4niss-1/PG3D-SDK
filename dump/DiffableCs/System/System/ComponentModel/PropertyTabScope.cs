@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum PropertyTabScope : int
+public enum PropertyTabScope
 {
 	Static = 0,
 	Global = 1,

@@ -1,6 +1,6 @@
 namespace System.Xml.XPath;
 
-public enum XPathNodeType : int
+public enum XPathNodeType
 {
 	Root = 0,
 	Element = 1,

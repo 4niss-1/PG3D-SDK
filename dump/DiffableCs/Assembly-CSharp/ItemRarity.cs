@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum ItemRarity : int
+public enum ItemRarity
 {
 	Common = 0,
 	Uncommon = 1,

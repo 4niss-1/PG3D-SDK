@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class FocusInEvent : FocusEventBase<FocusInEvent>
+public class FocusInEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -20,10 +20,10 @@ public class FocusInEvent : FocusEventBase<FocusInEvent>
 
 	public FocusInEvent() { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
 }

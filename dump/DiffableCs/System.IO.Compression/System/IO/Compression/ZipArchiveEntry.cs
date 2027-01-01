@@ -6,7 +6,7 @@ public class ZipArchiveEntry
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Int64, Int64, UInt32, Stream, ZipArchiveEntry, EventHandler> <>9__69_0; //Field offset: 0x8
+		public static Action<long, long, uint, Stream, ZipArchiveEntry, EventHandler> <>9__69_0; //Field offset: 0x8
 		public static EventHandler <>9__72_0; //Field offset: 0x10
 		public static Action<ZipArchiveEntry> <>9__73_0; //Field offset: 0x18
 
@@ -23,13 +23,13 @@ public class ZipArchiveEntry
 	}
 
 	[Flags]
-	private enum BitFlagValues : ushort
+	private enum BitFlagValues
 	{
 		DataDescriptor = 8,
 		UnicodeFileName = 2048,
 	}
 
-	public enum CompressionMethodValues : ushort
+	internal enum CompressionMethodValues
 	{
 		Stored = 0,
 		Deflate = 8,
@@ -48,27 +48,27 @@ public class ZipArchiveEntry
 		private bool _usedZip64inLH; //Field offset: 0x48
 		private bool _canWrite; //Field offset: 0x49
 
-		public virtual bool CanRead
+		public override bool CanRead
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual bool CanSeek
+		public override bool CanSeek
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual bool CanWrite
+		public override bool CanWrite
 		{
 			 get { } //Length: 5
 		}
 
-		public virtual long Length
+		public override long Length
 		{
 			 get { } //Length: 85
 		}
 
-		public virtual long Position
+		public override long Position
 		{
 			 get { } //Length: 26
 			 set { } //Length: 85
@@ -76,31 +76,31 @@ public class ZipArchiveEntry
 
 		public DirectToArchiveWriterStream(CheckSumAndSizeWriteStream crcSizeStream, ZipArchiveEntry entry) { }
 
-		protected virtual void Dispose(bool disposing) { }
+		protected override void Dispose(bool disposing) { }
 
-		public virtual void Flush() { }
+		public override void Flush() { }
 
-		public virtual bool get_CanRead() { }
+		public override bool get_CanRead() { }
 
-		public virtual bool get_CanSeek() { }
+		public override bool get_CanSeek() { }
 
-		public virtual bool get_CanWrite() { }
+		public override bool get_CanWrite() { }
 
-		public virtual long get_Length() { }
+		public override long get_Length() { }
 
-		public virtual long get_Position() { }
+		public override long get_Position() { }
 
-		public virtual int Read(Byte[] buffer, int offset, int count) { }
+		public override int Read(byte[] buffer, int offset, int count) { }
 
-		public virtual long Seek(long offset, SeekOrigin origin) { }
+		public override long Seek(long offset, SeekOrigin origin) { }
 
-		public virtual void set_Position(long value) { }
+		public override void set_Position(long value) { }
 
-		public virtual void SetLength(long value) { }
+		public override void SetLength(long value) { }
 
 		private void ThrowIfDisposed() { }
 
-		public virtual void Write(Byte[] buffer, int offset, int count) { }
+		public override void Write(byte[] buffer, int offset, int count) { }
 
 	}
 
@@ -120,19 +120,19 @@ public class ZipArchiveEntry
 	private long _compressedSize; //Field offset: 0x40
 	private long _uncompressedSize; //Field offset: 0x48
 	private long _offsetOfLocalHeader; //Field offset: 0x50
-	private Nullable<Int64> _storedOffsetOfCompressedData; //Field offset: 0x58
+	private Nullable<long> _storedOffsetOfCompressedData; //Field offset: 0x58
 	private uint _crc32; //Field offset: 0x68
-	private Byte[][] _compressedBytes; //Field offset: 0x70
+	private byte[][] _compressedBytes; //Field offset: 0x70
 	private MemoryStream _storedUncompressedData; //Field offset: 0x78
 	private bool _currentlyOpenForWrite; //Field offset: 0x80
 	private bool _everOpenedForWrite; //Field offset: 0x81
 	private Stream _outstandingWriteStream; //Field offset: 0x88
 	private uint _externalFileAttr; //Field offset: 0x90
 	private string _storedEntryName; //Field offset: 0x98
-	private Byte[] _storedEntryNameBytes; //Field offset: 0xA0
+	private byte[] _storedEntryNameBytes; //Field offset: 0xA0
 	private List<ZipGenericExtraField> _cdUnknownExtraFields; //Field offset: 0xA8
 	private List<ZipGenericExtraField> _lhUnknownExtraFields; //Field offset: 0xB0
-	private Byte[] _fileComment; //Field offset: 0xB8
+	private byte[] _fileComment; //Field offset: 0xB8
 	private Nullable<CompressionLevel> _compressionLevel; //Field offset: 0xC0
 
 	public ZipArchive Archive
@@ -147,8 +147,8 @@ public class ZipArchiveEntry
 
 	private CompressionMethodValues CompressionMethod
 	{
-		private get { } //Length: 5
-		private set { } //Length: 72
+		 get { } //Length: 5
+		 set { } //Length: 72
 	}
 
 	[CLSCompliant(False)]
@@ -159,7 +159,7 @@ public class ZipArchiveEntry
 
 	internal bool EverOpenedForWrite
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public int ExternalAttributes
@@ -168,7 +168,7 @@ public class ZipArchiveEntry
 		 set { } //Length: 122
 	}
 
-	public private string FullName
+	public string FullName
 	{
 		 get { } //Length: 8
 		private set { } //Length: 517
@@ -192,12 +192,12 @@ public class ZipArchiveEntry
 
 	private long OffsetOfCompressedData
 	{
-		private get { } //Length: 326
+		 get { } //Length: 326
 	}
 
 	private MemoryStream UncompressedData
 	{
-		private get { } //Length: 440
+		 get { } //Length: 440
 	}
 
 	private static ZipArchiveEntry() { }
@@ -212,11 +212,11 @@ public class ZipArchiveEntry
 
 	private void CloseStreams() { }
 
-	private string DecodeEntryName(Byte[] entryNameBytes) { }
+	private string DecodeEntryName(byte[] entryNameBytes) { }
 
 	public void Delete() { }
 
-	private Byte[] EncodeEntryName(string entryName, out bool isUTF8) { }
+	private byte[] EncodeEntryName(string entryName, out bool isUTF8) { }
 
 	public ZipArchive get_Archive() { }
 
@@ -278,7 +278,7 @@ public class ZipArchiveEntry
 
 	internal void ThrowIfNotOpenable(bool needToUncompress, bool needToLoadIntoMemory) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void UnloadStreams() { }
 

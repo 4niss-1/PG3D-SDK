@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanTankGameObjectPoint.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "ClanTankGameObjectPoint"sv, "public class ClanTankGameObjectPoint : ClanTankPlaceableItemPoint"sv, ""sv, 3, -1},
-    {"ClanTankGameObjectPoint"sv, "field"sv, "三丁万万与丘下下世"sv, "private readonly string 三丁万万与丘下下世; //Field offset: 0xA0"sv, ""sv, 5, 160},
+    {"ClanTankGameObjectPoint"sv, "field"sv, "上且一下丐丕东丛丛"sv, "private readonly string 上且一下丐丕东丛丛; //Field offset: 0xA0"sv, ""sv, 5, 160},
     {"ClanTankGameObjectPoint"sv, "field"sv, "itemGameObject"sv, "public GameObject itemGameObject; //Field offset: 0xA8"sv, ""sv, 6, 168},
     {"ClanTankGameObjectPoint"sv, "field"sv, "rarityColor"sv, "private Renderer rarityColor; //Field offset: 0xB0"sv, "[SerializeField]"sv, 8, 176},
-    {"ClanTankGameObjectPoint"sv, "property"sv, "且万丛丒七三丐丌不"sv, "protected override string 且万丛丒七三丐丌不"sv, ""sv, 10, -1},
-    {"ClanTankGameObjectPoint.且万丛丒七三丐丌不"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 12, -1},
+    {"ClanTankGameObjectPoint"sv, "property"sv, "丐且且上下丟三丁业"sv, "protected virtual string 丐且且上下丟三丁业"sv, ""sv, 10, -1},
+    {"ClanTankGameObjectPoint.丐且且上下丟三丁业"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 12, -1},
     {"ClanTankGameObjectPoint"sv, "method"sv, "ClanTankGameObjectPoint"sv, "public ClanTankGameObjectPoint() { }"sv, ""sv, 15, -1},
-    {"ClanTankGameObjectPoint"sv, "method"sv, "Init"sv, "public virtual void Init(ClanTankBuildBase 丆下丄与丟三世丄业, int 丄丂丞世专上丏业丌) { }"sv, ""sv, 17, -1},
-    {"ClanTankGameObjectPoint"sv, "method"sv, "Setup"sv, "public virtual bool Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }"sv, ""sv, 19, -1},
-    {"ClanTankGameObjectPoint"sv, "method"sv, "丁丅万丟丐丐且丗不"sv, "protected void 丁丅万丟丐丐且丗不() { }"sv, ""sv, 21, -1},
-    {"ClanTankGameObjectPoint"sv, "method"sv, "丌专丑与不上丟丘一"sv, "protected override string 丌专丑与不上丟丘一() { }"sv, ""sv, 23, -1},
-    {"ClanTankGameObjectPoint"sv, "method"sv, "丕丑丑丗东且丛一丏"sv, "private void 丕丑丑丗东且丛一丏() { }"sv, ""sv, 25, -1},
-    {"ClanTankGameObjectPoint"sv, "method"sv, "丘上丏丞丗三下上丄"sv, "private void 丘上丏丞丗三下上丄() { }"sv, ""sv, 27, -1},
+    {"ClanTankGameObjectPoint"sv, "method"sv, "Init"sv, "public override void Init(ClanTankBuildBase 丂世丄丘丐丞专世七, int 与一东专丐丑七不丟) { }"sv, ""sv, 17, -1},
+    {"ClanTankGameObjectPoint"sv, "method"sv, "Setup"sv, "public override bool Setup(PlaceableItemSettings 丁东东一专业丐丘丆) { }"sv, ""sv, 19, -1},
+    {"ClanTankGameObjectPoint"sv, "method"sv, "丄不丈丐专丁业丂且"sv, "protected virtual string 丄不丈丐专丁业丂且() { }"sv, ""sv, 21, -1},
+    {"ClanTankGameObjectPoint"sv, "method"sv, "丈丙专丄一丈丝不丏"sv, "private void 丈丙专丄一丈丝不丏() { }"sv, ""sv, 23, -1},
+    {"ClanTankGameObjectPoint"sv, "method"sv, "不与七一与丐上丛万"sv, "protected void 不与七一与丐上丛万() { }"sv, ""sv, 25, -1},
+    {"ClanTankGameObjectPoint"sv, "method"sv, "世万丒东丗丏三万丁"sv, "private void 世万丒东丗丏三万丁() { }"sv, ""sv, 27, -1},
 }};
 }

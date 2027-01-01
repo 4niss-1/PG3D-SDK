@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "mscorlib/System/IO/UnexceptionalStre
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.IO"sv, "class"sv, "UnexceptionalStreamWriter"sv, "internal class UnexceptionalStreamWriter : StreamWriter"sv, ""sv, 3, -1},
     {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "UnexceptionalStreamWriter"sv, "public UnexceptionalStreamWriter(Stream stream, Encoding encoding) { }"sv, ""sv, 6, -1},
-    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Flush"sv, "public virtual void Flush() { }"sv, ""sv, 8, -1},
-    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Write"sv, "public virtual void Write(Char[] buffer, int index, int count) { }"sv, ""sv, 10, -1},
-    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Write"sv, "public virtual void Write(char value) { }"sv, ""sv, 12, -1},
-    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Write"sv, "public virtual void Write(Char[] value) { }"sv, ""sv, 14, -1},
-    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Write"sv, "public virtual void Write(string value) { }"sv, ""sv, 16, -1},
+    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Flush"sv, "public override void Flush() { }"sv, ""sv, 8, -1},
+    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Write"sv, "public override void Write(char[] buffer, int index, int count) { }"sv, ""sv, 10, -1},
+    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Write"sv, "public override void Write(char value) { }"sv, ""sv, 12, -1},
+    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Write"sv, "public override void Write(char[] value) { }"sv, ""sv, 14, -1},
+    {"System.IO.UnexceptionalStreamWriter"sv, "method"sv, "Write"sv, "public override void Write(string value) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -3,29 +3,29 @@
 public abstract class BaseArmoryCell : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丝东且不上丌不丏
+	private sealed class 业丐丌丘下丝丟不丝
 	{
 		public BaseArmoryCell <>4__this; //Field offset: 0x10
 		public int request; //Field offset: 0x18
 
-		public 七丝东且不上丌不丏() { }
+		public 业丐丌丘下丝丟不丝() { }
 
-		internal void 一世丑丛丏丟东丑丐(Texture loaded) { }
+		internal bool 丕丒丛丏丟与丘丑丁(EggIncubatorProgress e) { }
 
-		internal bool 丏三一丒丘丑丙丘专(EggIncubatorProgress e) { }
+		internal void 丟丗专丕下丁业业丅(Texture loaded) { }
 
 	}
 
-	private const string 丞专东丆与七且丒丌; //Field offset: 0x0
-	protected const string 丞业上丈丞丂专丂丗; //Field offset: 0x0
+	private const string 丄一世世七丕且丙丐; //Field offset: 0x0
+	protected const string 丗丗且丗三七丁东丙; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<BaseArmoryCell> 丟七上不丑丏一丗七; //Field offset: 0x0
+	private static Action<BaseArmoryCell> 且专丟不与丛下丘业; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<BaseArmoryCell> 业丑丄东丄不丞丅丕; //Field offset: 0x8
+	private static Action<BaseArmoryCell> 下丕丑丑业且一丛丘; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action<BaseArmoryCell> 不上上丏丘一丝丛不; //Field offset: 0x10
-	private static Shader 丌丝丟丙上下万丗丟; //Field offset: 0x18
-	private static Shader 且与丕丂一丘丐丕上; //Field offset: 0x20
+	private static Action<BaseArmoryCell> 七业丙丘丄丁世丕丐; //Field offset: 0x10
+	private static Shader 东丛东丅且与丈业业; //Field offset: 0x18
+	private static Shader 不七三七三丙七丑丂; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _godlikeDivisionGui; //Field offset: 0x20
 	[SerializeField]
@@ -45,71 +45,71 @@ public abstract class BaseArmoryCell : MonoBehaviour
 	[SerializeField]
 	private string _itemId; //Field offset: 0x68
 	[CompilerGenerated]
-	private CategoryNames <专丅下丟丏丅丒丄丏>k__BackingField; //Field offset: 0x70
-	protected 丅丅下不下世丅丁专 丈丘丁丄丁上丝丒丂; //Field offset: 0x78
+	private CategoryNames <丕丏东丒丕专丙丘上>k__BackingField; //Field offset: 0x70
+	protected 世丈丄丅丅上丗下丂 丛丌丏与万丏丞不与; //Field offset: 0x78
 	[CompilerGenerated]
-	private bool <万下丙丁下业且丌丕>k__BackingField; //Field offset: 0x80
-	private int 丒丟丟丏三专丟丑丆; //Field offset: 0x84
+	private bool <丒三一丄业专丈且下>k__BackingField; //Field offset: 0x80
+	private int 下丐丒丗丂丌丛丕丑; //Field offset: 0x84
 
-	internal static event Action<BaseArmoryCell> 不上上丏丘一丝丛不
+	internal static event Action<BaseArmoryCell> 七业丙丘丄丁世丕丐
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 223
+		 add { } //Length: 223
 		[CompilerGenerated]
-		internal remove { } //Length: 223
+		 remove { } //Length: 223
 	}
 
-	internal static event Action<BaseArmoryCell> 业丑丄东丄不丞丅丕
+	internal static event Action<BaseArmoryCell> 下丕丑丑业且一丛丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 223
+		 add { } //Length: 223
 		[CompilerGenerated]
-		internal remove { } //Length: 223
+		 remove { } //Length: 223
 	}
 
-	internal static event Action<BaseArmoryCell> 丟七上不丑丏一丗七
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 215
-		[CompilerGenerated]
-		internal remove { } //Length: 215
-	}
-
-	protected static Shader 丁万丁丅丘丘丛专业
-	{
-		 get { } //Length: 208
-	}
-
-	public string 丁丟丒七丘与上丈且
-	{
-		 get { } //Length: 5
-		 set { } //Length: 13
-	}
-
-	public UIBasicSprite 丂丒与丆丐丛丐丆丞
-	{
-		 get { } //Length: 107
-	}
-
-	internal bool 上丌丞与七丌丙丆下
+	internal static event Action<BaseArmoryCell> 且专丟不与丛下丘业
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 remove { } //Length: 215
 	}
 
-	protected static Shader 不不且且丏丙与丛丏
+	internal bool 七丌丈丟丈东丌东丗
 	{
-		 get { } //Length: 208
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 7
 	}
 
-	public CategoryNames 且业丗世丗三下万一
+	public CategoryNames 上丆丏丅世丏丄万丑
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
+	}
+
+	protected static Shader 丌丝万三世丑专业丒
+	{
+		 get { } //Length: 208
+	}
+
+	protected static Shader 业上业丟丗丅且丄不
+	{
+		 get { } //Length: 208
+	}
+
+	public UIBasicSprite 东下与三业万丆丂下
+	{
+		 get { } //Length: 107
+	}
+
+	public string 丟丑丄丘丄丑丒与下
+	{
+		 get { } //Length: 5
+		protected set { } //Length: 13
 	}
 
 	protected BaseArmoryCell() { }
@@ -121,67 +121,67 @@ public abstract class BaseArmoryCell : MonoBehaviour
 
 	public string get_ItemId() { }
 
-	public override void HandleToggleClicked(UIToggle 上丙与丟丑丈丄丞万) { }
+	public virtual void HandleToggleClicked(UIToggle 丘一丑业丝下丂世丕) { }
 
-	protected override void OnClick() { }
+	protected virtual void OnClick() { }
 
-	protected override void OnDoubleClick() { }
+	protected virtual void OnDoubleClick() { }
 
-	public override void OnPostSelect() { }
+	public virtual void OnPostSelect() { }
 
-	public override void OnReuseWhenExists() { }
+	public virtual void OnReuseWhenExists() { }
 
-	public override void OnStartUse() { }
+	public virtual void OnStartUse() { }
 
-	public override void Setup(丅丅下不下世丅丁专 丂丛且丒且丈上不东, bool 丛丄丑万不丌不丁且, bool 丛业丒丕丄不丐上业, bool 三不丐丄丘丘丟丏万) { }
+	public virtual void Setup(世丈丄丅丅上丗下丂 丂一丈七丈丂且丂丑, bool 丟专丂七丁万丛与七, bool 下丂丘丌丙不世丛丞, bool 七业丘丈与丟丁丏且) { }
 
-	public override void UnloadIcons() { }
-
-	[CompilerGenerated]
-	protected void 一丞与丕丕丆业丏不(CategoryNames 丒丂丐丘丂三丅丐丕) { }
+	public virtual void UnloadIcons() { }
 
 	[CompilerGenerated]
-	internal static void 丁丑丐七丕世丏业丝(Action<BaseArmoryCell> 丒丂丐丘丂三丅丐丕) { }
-
-	protected void 丂丟东丏丘丑丑丄丏() { }
-
-	protected static Shader 丅丈丘上丌丕上丘世() { }
+	internal static void 一世丞丞丐且且丙丅(Action<BaseArmoryCell> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丅东丙七丟丑丂丟丄(Action<BaseArmoryCell> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丂不丅万丕专丌丐丆(bool 丁丗世下七丒丑丏丒) { }
 
-	protected private void 丈下丕丂世下七东丈() { }
-
-	[CompilerGenerated]
-	internal static void 丌与丛丞丅丗丈丗专(Action<BaseArmoryCell> 丒丂丐丘丂三丅丐丕) { }
-
-	protected override void 丌丐一丐上东七丅七() { }
+	protected void 丆上下三丂世丒丏丁(string 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丌丞丈东与丄丛丐丘(Action<BaseArmoryCell> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 不丒丝丑丞丗丛与丛(Texture 三不世丛丟丄丘专丙) { }
-
-	protected void 与丏丈丏丕丛丕东丆(string 丒丂丐丘丂三丅丐丕) { }
-
-	protected void 丐丈丝上丁上丕且丒() { }
+	internal bool 万丆丄专三丛业上世() { }
 
 	[CompilerGenerated]
-	internal bool 丒丙丁东世丆丅与丗() { }
+	internal static void 万丗丑与专丕丂丂丐(Action<BaseArmoryCell> 丁丗世下七丒丑丏丒) { }
+
+	protected void 丈与丗丕丗万一不东() { }
+
+	protected virtual void 上丌丗丗丒三且一丅() { }
+
+	private void 与下丑业丒丞与丛丗(Texture 丁丘丛丘万东丝丙丏) { }
 
 	[CompilerGenerated]
-	internal void 丕东一丒丅丅且上且(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丏丝丘三万丒万丏丗(Action<BaseArmoryCell> 丁丗世下七丒丑丏丒) { }
 
-	protected static Shader 世丟七万丙与丛丅世() { }
-
-	internal void 业丙丐丙不一三与丌() { }
+	protected void 丐与丞下专丆丅丑世() { }
 
 	[CompilerGenerated]
-	internal static void 东丏丘丏丄丆丐丟丙(Action<BaseArmoryCell> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 世一且丟丞丑万丞三(Action<BaseArmoryCell> 丁丗世下七丒丑丏丒) { }
+
+	internal void 世丈丟丐万丘丗丈丐() { }
 
 	[CompilerGenerated]
-	internal static void 丝丄三丙万业丕丛万(Action<BaseArmoryCell> 丒丂丐丘丂三丅丐丕) { }
+	protected void 世丝东七一丐丂专丆(CategoryNames 丁丗世下七丒丑丏丒) { }
 
-	protected override void 丝上丅东丟丂业丝七() { }
+	protected internal void 丘丁丐丄与丕丄世上() { }
+
+	[CompilerGenerated]
+	internal static void 丘下丐下丄东丙七七(Action<BaseArmoryCell> 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal static void 业丝丘丅丌上丒丘万(Action<BaseArmoryCell> 丁丗世下七丒丑丏丒) { }
+
+	protected virtual void 丝丆专丑一丝丘丌丅() { }
+
+	protected static Shader 丝万丒丐丅东与丒丟() { }
+
+	protected static Shader 丝丌东丒丈丅丁丒丅() { }
 
 }

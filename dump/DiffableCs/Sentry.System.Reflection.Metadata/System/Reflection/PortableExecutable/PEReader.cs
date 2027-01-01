@@ -33,7 +33,7 @@ internal sealed class PEReader : IDisposable
 
 	internal static PdbChecksumDebugDirectoryData DecodePdbChecksumDebugDirectoryData(AbstractMemoryBlock block) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	public bool get_IsLoadedImage() { }

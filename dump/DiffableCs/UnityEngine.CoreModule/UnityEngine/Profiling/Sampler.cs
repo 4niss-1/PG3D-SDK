@@ -5,7 +5,7 @@ namespace UnityEngine.Profiling;
 public class Sampler
 {
 	internal static Sampler s_InvalidSampler; //Field offset: 0x0
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	public bool isValid
 	{
@@ -16,7 +16,7 @@ public class Sampler
 
 	internal Sampler() { }
 
-	internal Sampler(IntPtr ptr) { }
+	internal Sampler(nint ptr) { }
 
 	public bool get_isValid() { }
 

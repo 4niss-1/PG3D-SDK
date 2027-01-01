@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HeadShotParticle.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "HeadShotParticle"sv, "public class HeadShotParticle : MonoBehaviour"sv, ""sv, 3, -1},
-    {"HeadShotParticle"sv, "field"sv, "丑不丛业不与三丂不"sv, "private float 丑不丛业不与三丂不; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"HeadShotParticle"sv, "field"sv, "世世丐丌丄丞三丟丘"sv, "private float 世世丐丌丄丞三丟丘; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"HeadShotParticle"sv, "field"sv, "maxliveTime"sv, "public float maxliveTime; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"HeadShotParticle"sv, "field"sv, "isUseMine"sv, "public bool isUseMine; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"HeadShotParticle"sv, "field"sv, "丟丞世专上丆七丑丟"sv, "private Transform 丟丞世专上丆七丑丟; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"HeadShotParticle"sv, "field"sv, "与且七丒上下丂丁七"sv, "private Transform 与且七丒上下丂丁七; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"HeadShotParticle"sv, "method"sv, "HeadShotParticle"sv, "public HeadShotParticle() { }"sv, ""sv, 10, -1},
     {"HeadShotParticle"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
-    {"HeadShotParticle"sv, "method"sv, "StartShowParticle"sv, "public void StartShowParticle(Vector3 丈万一丗丕专丌丌丑, Quaternion 丗丈东丟七三丞丟且, bool 与丟世业三丘丘丄且) { }"sv, ""sv, 14, -1},
+    {"HeadShotParticle"sv, "method"sv, "StartShowParticle"sv, "public void StartShowParticle(Vector3 一一丛与丝丝丅丞丏, Quaternion 不专且丕三丏丏丟专, bool 万丐万丌上且丑与东) { }"sv, ""sv, 14, -1},
     {"HeadShotParticle"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -21,17 +21,17 @@ internal class RateLimitCategory : IEquatable<RateLimitCategory>
 	public RateLimitCategory(string name) { }
 
 	[NullableContext(2)]
-	public override bool Equals(RateLimitCategory other) { }
+	public bool Equals(RateLimitCategory other) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_IsMatchAll() { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool Matches(EnvelopeItem item) { }
 

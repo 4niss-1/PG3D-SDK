@@ -15,6 +15,6 @@ public class UIFoldout : Toggle
 
 	public void SetState(bool state, bool rebuildLayout) { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-public struct AsyncValueTaskMethodBuilder
+public struct AsyncValueTaskMethodBuilder`1
 {
 	private AsyncTaskMethodBuilder<TResult> _methodBuilder; //Field offset: 0x0
 	private TResult _result; //Field offset: 0x0

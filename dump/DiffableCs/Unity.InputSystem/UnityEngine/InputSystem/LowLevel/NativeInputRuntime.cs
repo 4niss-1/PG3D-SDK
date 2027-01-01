@@ -16,7 +16,7 @@ internal class NativeInputRuntime : IInputRuntime
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass13_0
 	{
-		public Func<InputUpdateType, Boolean> value; //Field offset: 0x10
+		public Func<InputUpdateType, bool> value; //Field offset: 0x10
 
 		public <>c__DisplayClass13_0() { }
 
@@ -40,100 +40,100 @@ internal class NativeInputRuntime : IInputRuntime
 	private Action m_ShutdownMethod; //Field offset: 0x18
 	private InputUpdateDelegate m_OnUpdate; //Field offset: 0x20
 	private Action<InputUpdateType> m_OnBeforeUpdate; //Field offset: 0x28
-	private Func<InputUpdateType, Boolean> m_OnShouldRunUpdate; //Field offset: 0x30
+	private Func<InputUpdateType, bool> m_OnShouldRunUpdate; //Field offset: 0x30
 	private bool m_DidCallOnShutdown; //Field offset: 0x38
-	private Action<Boolean> m_FocusChangedMethod; //Field offset: 0x40
+	private Action<bool> m_FocusChangedMethod; //Field offset: 0x40
 
-	public override double currentTime
+	public double currentTime
 	{
 		 get { } //Length: 64
 	}
 
-	public override double currentTimeForFixedUpdate
+	public double currentTimeForFixedUpdate
 	{
 		 get { } //Length: 96
 	}
 
-	public override double currentTimeOffsetToRealtimeSinceStartup
+	public double currentTimeOffsetToRealtimeSinceStartup
 	{
 		 get { } //Length: 64
 	}
 
-	public override bool isPlayerFocused
+	public bool isPlayerFocused
 	{
 		 get { } //Length: 64
 	}
 
-	public override bool normalizeScrollWheelDelta
-	{
-		 get { } //Length: 64
-		 set { } //Length: 73
-	}
-
-	public override Action<InputUpdateType> onBeforeUpdate
-	{
-		 get { } //Length: 5
-		 set { } //Length: 318
-	}
-
-	public override Action<Int32, String> onDeviceDiscovered
+	public bool normalizeScrollWheelDelta
 	{
 		 get { } //Length: 64
 		 set { } //Length: 73
 	}
 
-	public override Action<Boolean> onPlayerFocusChanged
-	{
-		 get { } //Length: 5
-		 set { } //Length: 256
-	}
-
-	public override Func<InputUpdateType, Boolean> onShouldRunUpdate
+	public Action<InputUpdateType> onBeforeUpdate
 	{
 		 get { } //Length: 5
 		 set { } //Length: 318
 	}
 
-	public override Action onShutdown
+	public Action<int, string> onDeviceDiscovered
+	{
+		 get { } //Length: 64
+		 set { } //Length: 73
+	}
+
+	public Action<bool> onPlayerFocusChanged
 	{
 		 get { } //Length: 5
 		 set { } //Length: 256
 	}
 
-	public override InputUpdateDelegate onUpdate
+	public Func<InputUpdateType, bool> onShouldRunUpdate
+	{
+		 get { } //Length: 5
+		 set { } //Length: 318
+	}
+
+	public Action onShutdown
+	{
+		 get { } //Length: 5
+		 set { } //Length: 256
+	}
+
+	public InputUpdateDelegate onUpdate
 	{
 		 get { } //Length: 5
 		 set { } //Length: 313
 	}
 
-	public override float pollingFrequency
+	public float pollingFrequency
 	{
 		 get { } //Length: 64
 		 set { } //Length: 80
 	}
 
-	public override bool runInBackground
+	public bool runInBackground
 	{
 		 get { } //Length: 81
 		 set { } //Length: 4
 	}
 
-	public override ScreenOrientation screenOrientation
+	public ScreenOrientation screenOrientation
 	{
 		 get { } //Length: 7
 	}
 
-	public override Vector2 screenSize
+	public Vector2 screenSize
 	{
 		 get { } //Length: 55
 	}
 
-	public override float scrollWheelDeltaPerTick
+	public float scrollWheelDeltaPerTick
 	{
 		 get { } //Length: 64
 	}
 
-	public override float unscaledGameTime
+	public float unscaledGameTime
 	{
 		 get { } //Length: 7
 	}
@@ -142,43 +142,43 @@ internal class NativeInputRuntime : IInputRuntime
 
 	public NativeInputRuntime() { }
 
-	public override int AllocateDeviceId() { }
+	public int AllocateDeviceId() { }
 
-	public override long DeviceCommand(int deviceId, InputDeviceCommand* commandPtr) { }
+	public long DeviceCommand(int deviceId, InputDeviceCommand* commandPtr) { }
 
-	public override double get_currentTime() { }
+	public double get_currentTime() { }
 
-	public override double get_currentTimeForFixedUpdate() { }
+	public double get_currentTimeForFixedUpdate() { }
 
-	public override double get_currentTimeOffsetToRealtimeSinceStartup() { }
+	public double get_currentTimeOffsetToRealtimeSinceStartup() { }
 
-	public override bool get_isPlayerFocused() { }
+	public bool get_isPlayerFocused() { }
 
-	public override bool get_normalizeScrollWheelDelta() { }
+	public bool get_normalizeScrollWheelDelta() { }
 
-	public override Action<InputUpdateType> get_onBeforeUpdate() { }
+	public Action<InputUpdateType> get_onBeforeUpdate() { }
 
-	public override Action<Int32, String> get_onDeviceDiscovered() { }
+	public Action<int, string> get_onDeviceDiscovered() { }
 
-	public override Action<Boolean> get_onPlayerFocusChanged() { }
+	public Action<bool> get_onPlayerFocusChanged() { }
 
-	public override Func<InputUpdateType, Boolean> get_onShouldRunUpdate() { }
+	public Func<InputUpdateType, bool> get_onShouldRunUpdate() { }
 
-	public override Action get_onShutdown() { }
+	public Action get_onShutdown() { }
 
-	public override InputUpdateDelegate get_onUpdate() { }
+	public InputUpdateDelegate get_onUpdate() { }
 
-	public override float get_pollingFrequency() { }
+	public float get_pollingFrequency() { }
 
-	public override bool get_runInBackground() { }
+	public bool get_runInBackground() { }
 
-	public override ScreenOrientation get_screenOrientation() { }
+	public ScreenOrientation get_screenOrientation() { }
 
-	public override Vector2 get_screenSize() { }
+	public Vector2 get_screenSize() { }
 
-	public override float get_scrollWheelDeltaPerTick() { }
+	public float get_scrollWheelDeltaPerTick() { }
 
-	public override float get_unscaledGameTime() { }
+	public float get_unscaledGameTime() { }
 
 	private void OnFocusChanged(bool focus) { }
 
@@ -186,26 +186,26 @@ internal class NativeInputRuntime : IInputRuntime
 
 	private bool OnWantsToShutdown() { }
 
-	public override void QueueEvent(InputEvent* ptr) { }
+	public void QueueEvent(InputEvent* ptr) { }
 
-	public override void set_normalizeScrollWheelDelta(bool value) { }
+	public void set_normalizeScrollWheelDelta(bool value) { }
 
-	public override void set_onBeforeUpdate(Action<InputUpdateType> value) { }
+	public void set_onBeforeUpdate(Action<InputUpdateType> value) { }
 
-	public override void set_onDeviceDiscovered(Action<Int32, String> value) { }
+	public void set_onDeviceDiscovered(Action<int, string> value) { }
 
-	public override void set_onPlayerFocusChanged(Action<Boolean> value) { }
+	public void set_onPlayerFocusChanged(Action<bool> value) { }
 
-	public override void set_onShouldRunUpdate(Func<InputUpdateType, Boolean> value) { }
+	public void set_onShouldRunUpdate(Func<InputUpdateType, bool> value) { }
 
-	public override void set_onShutdown(Action value) { }
+	public void set_onShutdown(Action value) { }
 
-	public override void set_onUpdate(InputUpdateDelegate value) { }
+	public void set_onUpdate(InputUpdateDelegate value) { }
 
-	public override void set_pollingFrequency(float value) { }
+	public void set_pollingFrequency(float value) { }
 
-	public override void set_runInBackground(bool value) { }
+	public void set_runInBackground(bool value) { }
 
-	public override void Update(InputUpdateType updateType) { }
+	public void Update(InputUpdateType updateType) { }
 
 }

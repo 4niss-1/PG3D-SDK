@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Settings;
 
-public enum FallbackBehavior : int
+public enum FallbackBehavior
 {
 	UseProjectSettings = 0,
 	DontUseFallback = 1,

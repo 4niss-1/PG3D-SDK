@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum Instrumenter : int
+public enum Instrumenter
 {
 	Sentry = 0,
 	OpenTelemetry = 1,

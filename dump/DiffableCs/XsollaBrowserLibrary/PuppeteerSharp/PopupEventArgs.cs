@@ -5,7 +5,7 @@ internal class PopupEventArgs : EventArgs
 	[CompilerGenerated]
 	private IPage <PopupPage>k__BackingField; //Field offset: 0x10
 
-	public internal IPage PopupPage
+	public IPage PopupPage
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

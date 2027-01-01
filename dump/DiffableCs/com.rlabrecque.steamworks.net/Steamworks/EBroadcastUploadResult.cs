@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EBroadcastUploadResult : int
+public enum EBroadcastUploadResult
 {
 	k_EBroadcastUploadResultNone = 0,
 	k_EBroadcastUploadResultOK = 1,

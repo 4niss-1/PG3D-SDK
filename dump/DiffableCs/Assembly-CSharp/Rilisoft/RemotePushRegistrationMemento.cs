@@ -25,11 +25,11 @@ internal struct RemotePushRegistrationMemento : IEquatable<RemotePushRegistratio
 		 get { } //Length: 27
 	}
 
-	public RemotePushRegistrationMemento(string 三三丁丟丛世丆专丐, DateTime 丘丆丁与业东丛三三, string 不丘丗丈丌丗万上与) { }
+	public RemotePushRegistrationMemento(string 丌丅丕丒与业上三丄, DateTime 丗丁丗一七七丛专一, string 东丛丟丐丆丁丗不丗) { }
 
-	public override bool Equals(RemotePushRegistrationMemento 丑丙与与万不世丈三) { }
+	public bool Equals(RemotePushRegistrationMemento 丆丘丒丘与丝丗丗万) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
 	public string get_RegistrationId() { }
 
@@ -37,6 +37,6 @@ internal struct RemotePushRegistrationMemento : IEquatable<RemotePushRegistratio
 
 	public string get_Version() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

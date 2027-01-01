@@ -3,9 +3,9 @@
 internal sealed class TaskHubMigrationView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丕专丘上丝丁一与丏; //Field offset: 0x50
+	private Action 丁丟与丆一丟丙专丆; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 下七丕业东丁丆丕专; //Field offset: 0x58
+	private Action 丂丆丁上一丝下丄丌; //Field offset: 0x58
 	[SerializeField]
 	private List<GameObject> enableOnShow; //Field offset: 0x60
 	[SerializeField]
@@ -18,22 +18,22 @@ internal sealed class TaskHubMigrationView : PGBehaviour
 	private List<ItemListUI> itemListUI_FirstEnter; //Field offset: 0x80
 	[SerializeField]
 	private List<ItemListUI> itemListUI_Migration; //Field offset: 0x88
-	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x90
+	private IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x90
 
-	internal event Action 下七丕业东丁丆丕专
+	internal event Action 丁丟与丆一丟丙专丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action 丕专丘上丝丁一与丏
+	internal event Action 丂丆丁上一丝下丄丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public TaskHubMigrationView() { }
@@ -45,19 +45,19 @@ internal sealed class TaskHubMigrationView : PGBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	internal void 一三丁丛一不上丞七(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 万七丅丝丗丙丏丏丟(bool 丟丁丈世丒丌上世丄) { }
-
-	internal void 下丘丕万丕丒丁丏三() { }
+	internal void 与世万丁丞世一丐三(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 下业东下丟丟上不丗(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 专万丒东业丐丙丘一(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 不业三丐丙一丏三万(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丙丅丘丏丄丘丌丝与(Action 丁丗世下七丒丑丏丒) { }
+
+	internal void 丛丅丅下丆丐丆业丆() { }
 
 	[CompilerGenerated]
-	internal void 丘业丒专万丛丟丆丒(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丛丌丟丕一三丐丛丘(Action 丁丗世下七丒丑丏丒) { }
+
+	internal void 丟与与丈不专丙三丅(bool 业专丅专丂丙丘丁丐) { }
 
 }

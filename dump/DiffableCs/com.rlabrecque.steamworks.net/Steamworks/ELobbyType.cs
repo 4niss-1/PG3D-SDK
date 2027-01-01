@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ELobbyType : int
+public enum ELobbyType
 {
 	k_ELobbyTypePrivate = 0,
 	k_ELobbyTypeFriendsOnly = 1,

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_79fab066338f25c074db {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/DynamicObjectSegments/UsingTheirs/RemoteInspector/RemotePropertyFormatter`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector"sv, "class"sv, "RemotePropertyFormatter"sv, "public class RemotePropertyFormatter : Formatter<TTypeResolver, RemoteProperty>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemotePropertyFormatter"sv, "method"sv, "RemotePropertyFormatter`1"sv, "public RemotePropertyFormatter`1() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemotePropertyFormatter"sv, "method"sv, "Deserialize"sv, "public virtual RemoteProperty Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemotePropertyFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemotePropertyFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, RemoteProperty value) { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector"sv, "class"sv, "RemotePropertyFormatter`1"sv, "public class RemotePropertyFormatter`1"sv, ""sv, 3, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemotePropertyFormatter`1"sv, "method"sv, "RemotePropertyFormatter`1"sv, "public RemotePropertyFormatter`1() { }"sv, ""sv, 6, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemotePropertyFormatter`1"sv, "method"sv, "Deserialize"sv, "public override RemoteProperty Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemotePropertyFormatter`1"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemotePropertyFormatter`1"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, RemoteProperty value) { }"sv, ""sv, 12, -1},
 }};
 }

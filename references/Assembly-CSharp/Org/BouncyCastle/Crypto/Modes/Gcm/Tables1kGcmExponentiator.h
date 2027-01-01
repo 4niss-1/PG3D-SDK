@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables1kGcmExponentiator"sv, "field"sv, "lookupPowX2"sv, "private IList lookupPowX2; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables1kGcmExponentiator"sv, "method"sv, "Tables1kGcmExponentiator"sv, "public Tables1kGcmExponentiator() { }"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables1kGcmExponentiator"sv, "method"sv, "EnsureAvailable"sv, "private void EnsureAvailable(int bit) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables1kGcmExponentiator"sv, "method"sv, "ExponentiateX"sv, "public override void ExponentiateX(long pow, Byte[] output) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables1kGcmExponentiator"sv, "method"sv, "Init"sv, "public override void Init(Byte[] x) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables1kGcmExponentiator"sv, "method"sv, "ExponentiateX"sv, "public void ExponentiateX(long pow, byte[] output) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables1kGcmExponentiator"sv, "method"sv, "Init"sv, "public void Init(byte[] x) { }"sv, ""sv, 13, -1},
 }};
 }

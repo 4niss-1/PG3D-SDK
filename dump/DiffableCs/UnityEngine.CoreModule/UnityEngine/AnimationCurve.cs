@@ -5,17 +5,17 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public class AnimationCurve : IEquatable<AnimationCurve>
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static AnimationCurve ConvertToManaged(IntPtr ptr) { }
+		public static AnimationCurve ConvertToManaged(nint ptr) { }
 
-		public static IntPtr ConvertToNative(AnimationCurve animationCurve) { }
+		public static nint ConvertToNative(AnimationCurve animationCurve) { }
 
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.ParticleSystemModule"})]
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 	private bool m_RequiresNativeCleanup; //Field offset: 0x18
 
 	public Keyframe Item
@@ -55,80 +55,80 @@ public class AnimationCurve : IEquatable<AnimationCurve>
 	public AnimationCurve() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.ParticleSystemModule"})]
-	internal AnimationCurve(IntPtr ptr, bool ownMemory) { }
+	internal AnimationCurve(nint ptr, bool ownMemory) { }
 
 	public int AddKey(Keyframe key) { }
 
 	[FreeFunction("AnimationCurveBindings::AddKeySmoothTangents", HasExplicitThis = True, IsThreadSafe = True)]
 	public int AddKey(float time, float value) { }
 
-	private static int AddKey_Injected(IntPtr _unity_self, float time, float value) { }
+	private static int AddKey_Injected(nint _unity_self, float time, float value) { }
 
 	[NativeMethod("AddKey", IsThreadSafe = True)]
 	private int AddKey_Internal(Keyframe key) { }
 
-	private static int AddKey_Internal_Injected(IntPtr _unity_self, in Keyframe key) { }
+	private static int AddKey_Internal_Injected(nint _unity_self, in Keyframe key) { }
 
 	[FreeFunction("AnimationCurveBindings::ClearKeys", HasExplicitThis = True, IsThreadSafe = True)]
 	public void ClearKeys() { }
 
-	private static void ClearKeys_Injected(IntPtr _unity_self) { }
+	private static void ClearKeys_Injected(nint _unity_self) { }
 
 	public void CopyFrom(AnimationCurve other) { }
 
 	public static AnimationCurve EaseInOut(float timeStart, float valueStart, float timeEnd, float valueEnd) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public override bool Equals(AnimationCurve other) { }
+	public bool Equals(AnimationCurve other) { }
 
 	[ThreadSafe]
 	public float Evaluate(float time) { }
 
-	private static float Evaluate_Injected(IntPtr _unity_self, float time) { }
+	private static float Evaluate_Injected(nint _unity_self, float time) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public Keyframe get_Item(int index) { }
 
 	[FreeFunction("AnimationCurveBindings::GetKeysArray", HasExplicitThis = True, IsThreadSafe = True)]
 	public Keyframe[] get_keys() { }
 
-	private static void get_keys_Injected(IntPtr _unity_self, out BlittableArrayWrapper ret) { }
+	private static void get_keys_Injected(nint _unity_self, out BlittableArrayWrapper ret) { }
 
 	[NativeMethod("GetKeyCount", IsThreadSafe = True)]
 	public int get_length() { }
 
-	private static int get_length_Injected(IntPtr _unity_self) { }
+	private static int get_length_Injected(nint _unity_self) { }
 
 	[FreeFunction("AnimationCurveBindings::GetHashCode", HasExplicitThis = True, IsThreadSafe = True)]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private static int GetHashCode_Injected(IntPtr _unity_self) { }
+	private static int GetHashCode_Injected(nint _unity_self) { }
 
 	[FreeFunction("AnimationCurveBindings::GetKey", HasExplicitThis = True, IsThreadSafe = True)]
 	[NativeThrows]
 	private Keyframe GetKey(int index) { }
 
-	private static void GetKey_Injected(IntPtr _unity_self, int index, out Keyframe ret) { }
+	private static void GetKey_Injected(nint _unity_self, int index, out Keyframe ret) { }
 
 	[FreeFunction("AnimationCurveBindings::Internal_CopyFrom", HasExplicitThis = True, IsThreadSafe = True)]
-	private void Internal_CopyFrom(IntPtr other) { }
+	private void Internal_CopyFrom(nint other) { }
 
-	private static void Internal_CopyFrom_Injected(IntPtr _unity_self, IntPtr other) { }
+	private static void Internal_CopyFrom_Injected(nint _unity_self, nint other) { }
 
 	[FreeFunction("AnimationCurveBindings::Internal_Create", IsThreadSafe = True)]
-	private static IntPtr Internal_Create(Keyframe[] keys) { }
+	private static nint Internal_Create(Keyframe[] keys) { }
 
-	private static IntPtr Internal_Create_Injected(ref ManagedSpanWrapper keys) { }
+	private static nint Internal_Create_Injected(ref ManagedSpanWrapper keys) { }
 
 	[FreeFunction("AnimationCurveBindings::Internal_Destroy", IsThreadSafe = True)]
-	private static void Internal_Destroy(IntPtr ptr) { }
+	private static void Internal_Destroy(nint ptr) { }
 
 	[FreeFunction("AnimationCurveBindings::Internal_Equals", HasExplicitThis = True, IsThreadSafe = True)]
-	private bool Internal_Equals(IntPtr other) { }
+	private bool Internal_Equals(nint other) { }
 
-	private static bool Internal_Equals_Injected(IntPtr _unity_self, IntPtr other) { }
+	private static bool Internal_Equals_Injected(nint _unity_self, nint other) { }
 
 	public static AnimationCurve Linear(float timeStart, float valueStart, float timeEnd, float valueEnd) { }
 
@@ -136,33 +136,33 @@ public class AnimationCurve : IEquatable<AnimationCurve>
 	[NativeThrows]
 	public int MoveKey(int index, Keyframe key) { }
 
-	private static int MoveKey_Injected(IntPtr _unity_self, int index, in Keyframe key) { }
+	private static int MoveKey_Injected(nint _unity_self, int index, in Keyframe key) { }
 
 	[FreeFunction("AnimationCurveBindings::RemoveKey", HasExplicitThis = True, IsThreadSafe = True)]
 	[NativeThrows]
 	public void RemoveKey(int index) { }
 
-	private static void RemoveKey_Injected(IntPtr _unity_self, int index) { }
+	private static void RemoveKey_Injected(nint _unity_self, int index) { }
 
 	[FreeFunction("AnimationCurveBindings::SetKeysWithSpan", HasExplicitThis = True, IsThreadSafe = True)]
 	public void set_keys(Keyframe[] value) { }
 
-	private static void set_keys_Injected(IntPtr _unity_self, ref ManagedSpanWrapper value) { }
+	private static void set_keys_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
 
 	[NativeMethod("SetPostInfinity", IsThreadSafe = True)]
 	public void set_postWrapMode(WrapMode value) { }
 
-	private static void set_postWrapMode_Injected(IntPtr _unity_self, WrapMode value) { }
+	private static void set_postWrapMode_Injected(nint _unity_self, WrapMode value) { }
 
 	[NativeMethod("SetPreInfinity", IsThreadSafe = True)]
 	public void set_preWrapMode(WrapMode value) { }
 
-	private static void set_preWrapMode_Injected(IntPtr _unity_self, WrapMode value) { }
+	private static void set_preWrapMode_Injected(nint _unity_self, WrapMode value) { }
 
 	[FreeFunction("AnimationCurveBindings::SmoothTangents", HasExplicitThis = True, IsThreadSafe = True)]
 	[NativeThrows]
 	public void SmoothTangents(int index, float weight) { }
 
-	private static void SmoothTangents_Injected(IntPtr _unity_self, int index, float weight) { }
+	private static void SmoothTangents_Injected(nint _unity_self, int index, float weight) { }
 
 }

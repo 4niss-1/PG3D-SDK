@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal struct LargeArrayBuilder
+internal struct LargeArrayBuilder`1
 {
 	private readonly int _maxCapacity; //Field offset: 0x0
 	private T[] _first; //Field offset: 0x0

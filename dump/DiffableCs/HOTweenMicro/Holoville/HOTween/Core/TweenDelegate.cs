@@ -2,57 +2,57 @@ namespace Holoville.HOTween.Core;
 
 public static class TweenDelegate
 {
-	internal sealed class EaseFunc : MulticastDelegate
+	public delegate EaseFunc
 	{
 
-		public EaseFunc(object object, IntPtr method) { }
+		public EaseFunc(object object, nint method) { }
 
-		public override float Invoke(float elapsed, float startValue, float changeValue, float duration, float overshootOrAmplitude, float period) { }
+		public virtual float Invoke(float elapsed, float startValue, float changeValue, float duration, float overshootOrAmplitude, float period) { }
 
 	}
 
-	public sealed class FilterFunc : MulticastDelegate
+	internal delegate FilterFunc
 	{
 
-		public FilterFunc(object object, IntPtr method) { }
+		public FilterFunc(object object, nint method) { }
 
-		public override void Invoke(int p_index, bool p_optionalBool) { }
+		public virtual void Invoke(int p_index, bool p_optionalBool) { }
 
 	}
 
-	internal sealed class HOAction : MulticastDelegate
+	public delegate HOAction`1
 	{
 
-		public HOAction`1(object object, IntPtr method) { }
+		public HOAction`1(object object, nint method) { }
 
-		public override void Invoke(T p_newValue) { }
+		public virtual void Invoke(T p_newValue) { }
 
 	}
 
-	internal sealed class HOFunc : MulticastDelegate
+	public delegate HOFunc`1
 	{
 
-		public HOFunc`1(object object, IntPtr method) { }
+		public HOFunc`1(object object, nint method) { }
 
-		public override T Invoke() { }
+		public virtual T Invoke() { }
 
 	}
 
-	internal sealed class TweenCallback : MulticastDelegate
+	public delegate TweenCallback
 	{
 
-		public TweenCallback(object object, IntPtr method) { }
+		public TweenCallback(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	internal sealed class TweenCallbackWParms : MulticastDelegate
+	public delegate TweenCallbackWParms
 	{
 
-		public TweenCallbackWParms(object object, IntPtr method) { }
+		public TweenCallbackWParms(object object, nint method) { }
 
-		public override void Invoke(TweenEvent p_callbackData) { }
+		public virtual void Invoke(TweenEvent p_callbackData) { }
 
 	}
 

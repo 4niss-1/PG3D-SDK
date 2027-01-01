@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/Int64Converter.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.ComponentModel"sv, "class"sv, "Int64Converter"sv, "public class Int64Converter : BaseNumberConverter"sv, ""sv, 3, -1},
-    {"System.ComponentModel.Int64Converter"sv, "property"sv, "TargetType"sv, "internal virtual Type TargetType"sv, ""sv, 6, -1},
-    {"System.ComponentModel.Int64Converter.TargetType"sv, "accessor"sv, "get"sv, "internal get { } //Length: 50"sv, ""sv, 8, -1},
+    {"System.ComponentModel.Int64Converter"sv, "property"sv, "TargetType"sv, "internal override Type TargetType"sv, ""sv, 6, -1},
+    {"System.ComponentModel.Int64Converter.TargetType"sv, "accessor"sv, "get"sv, "get { } //Length: 50"sv, ""sv, 8, -1},
     {"System.ComponentModel.Int64Converter"sv, "method"sv, "Int64Converter"sv, "public Int64Converter() { }"sv, ""sv, 11, -1},
-    {"System.ComponentModel.Int64Converter"sv, "method"sv, "FromString"sv, "internal virtual object FromString(string value, int radix) { }"sv, ""sv, 13, -1},
-    {"System.ComponentModel.Int64Converter"sv, "method"sv, "FromString"sv, "internal virtual object FromString(string value, NumberFormatInfo formatInfo) { }"sv, ""sv, 15, -1},
-    {"System.ComponentModel.Int64Converter"sv, "method"sv, "get_TargetType"sv, "internal virtual Type get_TargetType() { }"sv, ""sv, 17, -1},
-    {"System.ComponentModel.Int64Converter"sv, "method"sv, "ToString"sv, "internal virtual string ToString(object value, NumberFormatInfo formatInfo) { }"sv, ""sv, 19, -1},
+    {"System.ComponentModel.Int64Converter"sv, "method"sv, "FromString"sv, "internal override object FromString(string value, int radix) { }"sv, ""sv, 13, -1},
+    {"System.ComponentModel.Int64Converter"sv, "method"sv, "FromString"sv, "internal override object FromString(string value, NumberFormatInfo formatInfo) { }"sv, ""sv, 15, -1},
+    {"System.ComponentModel.Int64Converter"sv, "method"sv, "get_TargetType"sv, "internal override Type get_TargetType() { }"sv, ""sv, 17, -1},
+    {"System.ComponentModel.Int64Converter"sv, "method"sv, "ToString"sv, "internal override string ToString(object value, NumberFormatInfo formatInfo) { }"sv, ""sv, 19, -1},
 }};
 }

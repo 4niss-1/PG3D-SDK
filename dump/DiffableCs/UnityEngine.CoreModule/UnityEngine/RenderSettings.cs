@@ -3,7 +3,7 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Camera/RenderSettings.h")]
 [NativeHeader("Runtime/Graphics/QualitySettingsTypes.h")]
 [StaticAccessor("GetRenderSettings()", StaticAccessorType::Dot (0))]
-public sealed class RenderSettings : object
+public sealed class RenderSettings : Object
 {
 
 	public static Color ambientEquatorColor
@@ -76,7 +76,7 @@ public sealed class RenderSettings : object
 	[NativeProperty("GeneratedSkyboxReflection")]
 	internal static Cubemap defaultReflection
 	{
-		internal get { } //Length: 84
+		 get { } //Length: 84
 	}
 
 	public static DefaultReflectionMode defaultReflectionMode
@@ -150,8 +150,8 @@ public sealed class RenderSettings : object
 
 	internal static Texture2D haloTexture
 	{
-		internal get { } //Length: 84
-		internal set { } //Length: 107
+		 get { } //Length: 84
+		 set { } //Length: 107
 	}
 
 	public static int reflectionBounces
@@ -176,8 +176,8 @@ public sealed class RenderSettings : object
 	[NativeProperty("DefaultSpotCookie")]
 	internal static Texture2D spotCookieTexture
 	{
-		internal get { } //Length: 84
-		internal set { } //Length: 107
+		 get { } //Length: 84
+		 set { } //Length: 107
 	}
 
 	public static Color subtractiveShadowColor
@@ -225,11 +225,11 @@ public sealed class RenderSettings : object
 
 	public static Texture get_customReflectionTexture() { }
 
-	private static IntPtr get_customReflectionTexture_Injected() { }
+	private static nint get_customReflectionTexture_Injected() { }
 
 	internal static Cubemap get_defaultReflection() { }
 
-	private static IntPtr get_defaultReflection_Injected() { }
+	private static nint get_defaultReflection_Injected() { }
 
 	public static DefaultReflectionMode get_defaultReflectionMode() { }
 
@@ -257,7 +257,7 @@ public sealed class RenderSettings : object
 
 	internal static Texture2D get_haloTexture() { }
 
-	private static IntPtr get_haloTexture_Injected() { }
+	private static nint get_haloTexture_Injected() { }
 
 	public static int get_reflectionBounces() { }
 
@@ -265,11 +265,11 @@ public sealed class RenderSettings : object
 
 	public static Material get_skybox() { }
 
-	private static IntPtr get_skybox_Injected() { }
+	private static nint get_skybox_Injected() { }
 
 	internal static Texture2D get_spotCookieTexture() { }
 
-	private static IntPtr get_spotCookieTexture_Injected() { }
+	private static nint get_spotCookieTexture_Injected() { }
 
 	public static Color get_subtractiveShadowColor() { }
 
@@ -277,12 +277,12 @@ public sealed class RenderSettings : object
 
 	public static Light get_sun() { }
 
-	private static IntPtr get_sun_Injected() { }
+	private static nint get_sun_Injected() { }
 
 	[FreeFunction("GetRenderSettings")]
-	internal static object GetRenderSettings() { }
+	internal static Object GetRenderSettings() { }
 
-	private static IntPtr GetRenderSettings_Injected() { }
+	private static nint GetRenderSettings_Injected() { }
 
 	[StaticAccessor("RenderSettingsScripting", StaticAccessorType::DoubleColon (2))]
 	internal static void Reset() { }
@@ -319,7 +319,7 @@ public sealed class RenderSettings : object
 	[NativeThrows]
 	public static void set_customReflectionTexture(Texture value) { }
 
-	private static void set_customReflectionTexture_Injected(IntPtr value) { }
+	private static void set_customReflectionTexture_Injected(nint value) { }
 
 	public static void set_defaultReflectionMode(DefaultReflectionMode value) { }
 
@@ -347,7 +347,7 @@ public sealed class RenderSettings : object
 
 	internal static void set_haloTexture(Texture2D value) { }
 
-	private static void set_haloTexture_Injected(IntPtr value) { }
+	private static void set_haloTexture_Injected(nint value) { }
 
 	public static void set_reflectionBounces(int value) { }
 
@@ -355,11 +355,11 @@ public sealed class RenderSettings : object
 
 	public static void set_skybox(Material value) { }
 
-	private static void set_skybox_Injected(IntPtr value) { }
+	private static void set_skybox_Injected(nint value) { }
 
 	internal static void set_spotCookieTexture(Texture2D value) { }
 
-	private static void set_spotCookieTexture_Injected(IntPtr value) { }
+	private static void set_spotCookieTexture_Injected(nint value) { }
 
 	public static void set_subtractiveShadowColor(Color value) { }
 
@@ -367,6 +367,6 @@ public sealed class RenderSettings : object
 
 	public static void set_sun(Light value) { }
 
-	private static void set_sun_Injected(IntPtr value) { }
+	private static void set_sun_Injected(nint value) { }
 
 }

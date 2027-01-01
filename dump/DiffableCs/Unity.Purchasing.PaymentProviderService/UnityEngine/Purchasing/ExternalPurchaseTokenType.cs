@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum ExternalPurchaseTokenType : int
+public enum ExternalPurchaseTokenType
 {
 	Acquisition = 0,
 	Services = 1,

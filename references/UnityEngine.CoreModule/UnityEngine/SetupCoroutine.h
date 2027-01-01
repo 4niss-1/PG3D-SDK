@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/S
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine"sv, "class"sv, "SetupCoroutine"sv, "internal class SetupCoroutine"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.SetupCoroutine"sv, "method"sv, "InvokeMember"sv, "public static object InvokeMember(object behaviour, string name, object variable) { }"sv, "[RequiredByNativeCode]"sv, 8, -1},
-    {"UnityEngine.SetupCoroutine"sv, "method"sv, "InvokeMoveNext"sv, "public static void InvokeMoveNext(IEnumerator enumerator, IntPtr returnValueAddress) { }"sv, "[RequiredByNativeCode]"sv, 11, -1},
+    {"UnityEngine.SetupCoroutine"sv, "method"sv, "InvokeMoveNext"sv, "public static void InvokeMoveNext(IEnumerator enumerator, nint returnValueAddress) { }"sv, "[RequiredByNativeCode]"sv, 11, -1},
 }};
 }

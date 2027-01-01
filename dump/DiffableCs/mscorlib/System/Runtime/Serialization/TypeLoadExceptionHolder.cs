@@ -6,7 +6,7 @@ internal class TypeLoadExceptionHolder
 
 	internal string TypeName
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal TypeLoadExceptionHolder(string typeName) { }

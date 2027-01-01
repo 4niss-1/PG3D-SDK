@@ -4,7 +4,7 @@ public struct DeltaStateEvent : IInputEventTypeInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <stateData>e__FixedBuffer
+	public struct <stateData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -17,7 +17,7 @@ public struct DeltaStateEvent : IInputEventTypeInfo
 	[FixedBuffer(typeof(byte), 1)]
 	internal <stateData>e__FixedBuffer stateData; //Field offset: 0x1C
 
-	public Void* deltaState
+	public void* deltaState
 	{
 		 get { } //Length: 5
 	}
@@ -27,22 +27,22 @@ public struct DeltaStateEvent : IInputEventTypeInfo
 		 get { } //Length: 8
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 6
 	}
 
 	public static DeltaStateEvent* From(InputEventPtr ptr) { }
 
-	public static NativeArray<Byte> From(InputControl control, out InputEventPtr eventPtr, Allocator allocator = 2) { }
+	public static NativeArray<byte> From(InputControl control, out InputEventPtr eventPtr, Allocator allocator = 2) { }
 
 	internal static DeltaStateEvent* FromUnchecked(InputEventPtr ptr) { }
 
-	public Void* get_deltaState() { }
+	public void* get_deltaState() { }
 
 	public uint get_deltaStateSizeInBytes() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 	public InputEventPtr ToEventPtr() { }
 

@@ -1,9 +1,9 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class MotionBlurRenderer : PostProcessEffectRenderer<MotionBlur>
+internal sealed class MotionBlurRenderer
 {
-	private enum Pass : int
+	private enum Pass
 	{
 		VelocitySetup = 0,
 		TileMax1 = 1,
@@ -18,8 +18,8 @@ internal sealed class MotionBlurRenderer : PostProcessEffectRenderer<MotionBlur>
 
 	private void CreateTemporaryRT(PostProcessRenderContext context, int nameID, int width, int height, RenderTextureFormat RTFormat) { }
 
-	public virtual DepthTextureMode GetCameraFlags() { }
+	public override DepthTextureMode GetCameraFlags() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 }

@@ -2,7 +2,7 @@ namespace TMPro;
 
 public static class TMP_FontUtilities
 {
-	private static List<Int32> k_searchedFontAssets; //Field offset: 0x0
+	private static List<int> k_searchedFontAssets; //Field offset: 0x0
 
 	public static TMP_FontAsset SearchForCharacter(TMP_FontAsset font, uint unicode, out TMP_Character character) { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6c977f295a4464b15e02 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/DateTimeKind.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System"sv, "enum"sv, "DateTimeKind"sv, "public enum DateTimeKind : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "DateTimeKind"sv, "public enum DateTimeKind"sv, ""sv, 3, -1},
     {"System.DateTimeKind"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 0,"sv, ""sv, 5, -1},
     {"System.DateTimeKind"sv, "enum_value"sv, "Utc"sv, "Utc = 1,"sv, ""sv, 6, -1},
     {"System.DateTimeKind"sv, "enum_value"sv, "Local"sv, "Local = 2,"sv, ""sv, 7, -1},

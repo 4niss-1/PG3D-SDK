@@ -3,45 +3,7 @@
 public class VehicleView : TransportViewBase
 {
 	[CompilerGenerated]
-	private sealed class 东世丕下丙万丁丅上 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public VehicleView <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 东世丕下丙万丁丅上(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丞丁下不丞丗三七丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丂三万丞丆丘七丟 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -49,47 +11,85 @@ public class VehicleView : TransportViewBase
 		private Color <col>5__2; //Field offset: 0x28
 		private float <f>5__3; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丞丁下不丞丗三七丞(int <>1__state) { }
+		public 丂丂三万丞丆丘七丟(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private Material 万世东丄丘东且丘丂; //Field offset: 0xB0
+	[CompilerGenerated]
+	private sealed class 丆三专丛丂与七丅丞 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public VehicleView <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丆三专丛丂与七丅丞(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private Material 丆丝上东丘丗与丄上; //Field offset: 0xB0
 	public GameObject[] brakeHalo; //Field offset: 0xB8
-	private bool 丐丝与丞上世且丈丈; //Field offset: 0xC0
+	private bool 丆丅丁下业丌丆业丐; //Field offset: 0xC0
 	public Material carMat; //Field offset: 0xC8
 	public Renderer[] carRenderers; //Field offset: 0xD0
 	public LayerMask ground; //Field offset: 0xD8
-	private RaycastHit 丒丑与丅丕丒上上一; //Field offset: 0xDC
-	private bool 万丏丆下丕下丄丏丘; //Field offset: 0x108
-	private Vector3[] 专下业丌丐不丌一三; //Field offset: 0x110
-	private bool 与丑丟丑丐丟丛丑丕; //Field offset: 0x118
+	private RaycastHit 丙丌丐丅专世丝丙丐; //Field offset: 0xDC
+	private bool 丟一丝三东与丕丑丞; //Field offset: 0x108
+	private Vector3[] 不丗丂丄万丛丅万丝; //Field offset: 0x110
+	private bool 丘丗下且丛丞下丏丑; //Field offset: 0x118
 	public ParticleSystem[] particles; //Field offset: 0x120
 	[Header("Visual Paramas")]
 	public Color[] randomColors; //Field offset: 0x128
@@ -105,32 +105,32 @@ public class VehicleView : TransportViewBase
 	private bool isDisableStoppingAnimation; //Field offset: 0x161
 	[SerializeField]
 	private float minSpeedAnimation; //Field offset: 0x164
-	private List<Animation> 丝丂丛七业七丝三万; //Field offset: 0x168
+	private List<Animation> 专东七上丁丙丂丏丟; //Field offset: 0x168
 	public float AnimationSpeedMultipler; //Field offset: 0x170
-	private Single[] 丒丈与丁七丌丌丄丈; //Field offset: 0x178
+	private float[] 丛丛丗丗丟专一丌业; //Field offset: 0x178
 	[SerializeField]
 	private List<Animation> otherAnimationToStopWhenKilled; //Field offset: 0x180
 	[SerializeField]
 	private GameObject[] disableForRacingObjects; //Field offset: 0x188
-	private Dictionary<Transform, VehicleWheelVisualParameters> 丘丛丘丑丅不世丄一; //Field offset: 0x190
-	internal int 丂三丁丑专丁下且丕; //Field offset: 0x198
-	private bool 丄上下丒丄丛东丈专; //Field offset: 0x19C
-	private float 丞丘专世丂且丛丞一; //Field offset: 0x1A0
+	private Dictionary<Transform, VehicleWheelVisualParameters> 丙丆丙丑上与丒丂丘; //Field offset: 0x190
+	internal int 丛丑七丅丄丗七丝丛; //Field offset: 0x198
+	private bool 丄丏丂丙丄专丂与七; //Field offset: 0x19C
+	private float 一不丐丏丁且丟丞丌; //Field offset: 0x1A0
 
-	public private float 丄丑丛一专丗一丑丅
+	public float 丆丝丆丕一下丅业业
 	{
 		 get { } //Length: 9
 		private set { } //Length: 9
 	}
 
-	internal virtual Material 世丞丝世丙丄丁一万
+	internal override Material 上上丈丛不与丙丌万
 	{
-		internal get { } //Length: 51
+		 get { } //Length: 51
 	}
 
 	public VehicleView() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	public void ChangeSkin() { }
 
@@ -138,36 +138,36 @@ public class VehicleView : TransportViewBase
 
 	public void Stop() { }
 
-	public void UpdateVisuals(bool 丏万丈丞丁专丘与三, float 万丙上丗丙丅七丄丕, float 丝丆丘且业业丐丆丁, float 丛丅丕三与业丆丞丁, bool 丞丌丒丈丑一丕丛丌, bool 不丂丒万且丅不不专 = false) { }
+	public void UpdateVisuals(bool 东东丟丁丛丘万丛上, float 东丗丞万丄丞丁丁丏, float 丝丝丞三业丑丁丞丈, float 丁万丙丆丅与万丅一, bool 万与下丏丘丅丌丌丒, bool 丈丛丘世世丌上丕丝 = false) { }
 
-	internal virtual Material 一丐且丂与不丄丟丂() { }
+	private void 一丈丘丏丐一丈丟世() { }
 
-	internal void 一丞三丒业七且丏丅() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 丄丐七丈万丛丕丁丒(bool 东东丟丁丛丘万丛上, float 东丗丞万丄丞丁丁丏, float 丝丝丞三业丑丁丞丈) { }
 
-	private void 丅七丑下且丝丄丑丛(float 丛丅丕三与业丆丞丁, bool 丏万丈丞丁专丘与三, bool 丞丌丒丈丑一丕丛丌, bool 不丂丒万且丅不不专 = false) { }
+	private void 丄丑丌丙丞上上下一() { }
 
-	[IteratorStateMachine(typeof(丞丁下不丞丗三七丞))]
-	private IEnumerator 丆丐且与世丆丏不丝() { }
+	internal override void 丆丞业丘东一不丈七(float 上丒丝丏业丌丂丆上) { }
 
-	[IteratorStateMachine(typeof(东世丕下丙万丁丅上))]
-	private IEnumerator 丆丟丞与七万丐丒丁() { }
+	private void 丌一业世丄上世万丈(float 丁丗世下七丒丑丏丒) { }
 
-	internal void 丈东三丈专丂丁丅丝(int 丗东万丗且与丂丙丒) { }
+	[IteratorStateMachine(typeof(丆三专丛丂与七丅丞))]
+	private IEnumerator 与三专七丟丏专丂万() { }
 
-	internal virtual void 三不三丄一丒与丄丄(float 七且东丗丙丕万丌丐) { }
+	internal void 丑丂万专丅七丑丌丅(int 丛丁丁三东上丄丑丆) { }
 
-	internal virtual void 上万丑丈丏丌丙不丐() { }
+	private void 丑七世三一丒丘东丐(bool 东东丟丁丛丘万丛上, float 东丗丞万丄丞丁丁丏, float 丝丝丞三业丑丁丞丈) { }
 
-	private void 下丗丗业丑丗丙丏三(bool 丏万丈丞丁专丘与三, float 万丙上丗丙丅七丄丕, float 丝丆丘且业业丐丆丁) { }
+	[IteratorStateMachine(typeof(丂丂三万丞丆丘七丟))]
+	private IEnumerator 专专丙丏丄丅一丑丆() { }
 
-	private void 丏不三与丆丝丟一丁() { }
+	private void 丕丌丕丁万上丙丟丅(float 丁万丙丆丅与万丅一, bool 东东丟丁丛丘万丛上, bool 万与下丏丘丅丌丌丒, bool 丈丛丘世世丌上丕丝 = false) { }
 
-	private void 丏业且丞丞丕七三丈(float 丒丂丐丘丂三丅丐丕) { }
+	internal void 世丒下上一不且不丟() { }
 
-	private void 且丁丆与与丂万丘与(bool 丏万丈丞丁专丘与三, float 万丙上丗丙丅七丄丕, float 丝丆丘且业业丐丆丁) { }
+	internal override Material 丙七丗下丘不丟丞世() { }
 
-	private void 丞丘丏丏三丁丁不丞() { }
+	internal override void 丝丏丁丙下且丄七丛() { }
 
 }

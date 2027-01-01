@@ -1,6 +1,6 @@
 namespace System.Buffers;
 
-internal sealed class ReadOnlySequenceDebugView
+internal sealed class ReadOnlySequenceDebugView`1
 {
 
 }

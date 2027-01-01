@@ -13,7 +13,7 @@ internal abstract class CollectionVirtualizationController
 	public abstract int firstVisibleIndex
 	{
 		 get { } //Length: 0
-		 set { } //Length: 0
+		protected set { } //Length: 0
 	}
 
 	public abstract int visibleItemCount

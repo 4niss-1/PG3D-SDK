@@ -4,9 +4,9 @@ namespace System.Xml.XPath;
 public abstract class XPathNavigator : XPathItem, ICloneable, IXmlNamespaceResolver
 {
 	internal static readonly XPathNavigatorKeyComparer comparer; //Field offset: 0x0
-	internal static readonly Char[] NodeTypeLetter; //Field offset: 0x8
-	internal static readonly Char[] UniqueIdTbl; //Field offset: 0x10
-	internal static readonly Int32[] ContentKindMasks; //Field offset: 0x18
+	internal static readonly char[] NodeTypeLetter; //Field offset: 0x8
+	internal static readonly char[] UniqueIdTbl; //Field offset: 0x10
+	internal static readonly int[] ContentKindMasks; //Field offset: 0x18
 
 	public abstract string LocalName
 	{
@@ -33,52 +33,52 @@ public abstract class XPathNavigator : XPathItem, ICloneable, IXmlNamespaceResol
 		 get { } //Length: 0
 	}
 
-	public override IXmlSchemaInfo SchemaInfo
+	public virtual IXmlSchemaInfo SchemaInfo
 	{
 		 get { } //Length: 57
 	}
 
-	public virtual object TypedValue
+	public override object TypedValue
 	{
 		 get { } //Length: 493
 	}
 
-	public override object UnderlyingObject
+	public virtual object UnderlyingObject
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool ValueAsBoolean
+	public override bool ValueAsBoolean
 	{
 		 get { } //Length: 485
 	}
 
-	public virtual DateTime ValueAsDateTime
+	public override DateTime ValueAsDateTime
 	{
 		 get { } //Length: 485
 	}
 
-	public virtual double ValueAsDouble
+	public override double ValueAsDouble
 	{
 		 get { } //Length: 485
 	}
 
-	public virtual int ValueAsInt
+	public override int ValueAsInt
 	{
 		 get { } //Length: 485
 	}
 
-	public virtual long ValueAsLong
+	public override long ValueAsLong
 	{
 		 get { } //Length: 485
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 219
 	}
 
-	public virtual XmlSchemaType XmlType
+	public override XmlSchemaType XmlType
 	{
 		 get { } //Length: 147
 	}
@@ -99,48 +99,48 @@ public abstract class XPathNavigator : XPathItem, ICloneable, IXmlNamespaceResol
 
 	public abstract string get_Prefix() { }
 
-	public override IXmlSchemaInfo get_SchemaInfo() { }
+	public virtual IXmlSchemaInfo get_SchemaInfo() { }
 
-	public virtual object get_TypedValue() { }
+	public override object get_TypedValue() { }
 
-	public override object get_UnderlyingObject() { }
+	public virtual object get_UnderlyingObject() { }
 
-	public virtual bool get_ValueAsBoolean() { }
+	public override bool get_ValueAsBoolean() { }
 
-	public virtual DateTime get_ValueAsDateTime() { }
+	public override DateTime get_ValueAsDateTime() { }
 
-	public virtual double get_ValueAsDouble() { }
+	public override double get_ValueAsDouble() { }
 
-	public virtual int get_ValueAsInt() { }
+	public override int get_ValueAsInt() { }
 
-	public virtual long get_ValueAsLong() { }
+	public override long get_ValueAsLong() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	public virtual XmlSchemaType get_XmlType() { }
+	public override XmlSchemaType get_XmlType() { }
 
-	public override IDictionary<String, String> GetNamespacesInScope(XmlNamespaceScope scope) { }
+	public virtual IDictionary<string, string> GetNamespacesInScope(XmlNamespaceScope scope) { }
 
 	public abstract bool IsSamePosition(XPathNavigator other) { }
 
 	internal static bool IsText(XPathNodeType type) { }
 
-	public override string LookupNamespace(string prefix) { }
+	public virtual string LookupNamespace(string prefix) { }
 
-	public override string LookupPrefix(string namespaceURI) { }
+	public virtual string LookupPrefix(string namespaceURI) { }
 
 	public abstract bool MoveToFirstNamespace(XPathNamespaceScope namespaceScope) { }
 
-	public override bool MoveToNamespace(string name) { }
+	public virtual bool MoveToNamespace(string name) { }
 
 	public abstract bool MoveToNextNamespace(XPathNamespaceScope namespaceScope) { }
 
 	public abstract bool MoveToParent() { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public virtual object ValueAs(Type returnType, IXmlNamespaceResolver nsResolver) { }
+	public override object ValueAs(Type returnType, IXmlNamespaceResolver nsResolver) { }
 
 }

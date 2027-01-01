@@ -5,7 +5,7 @@ namespace Newtonsoft.Json.Converters;
 internal class XTextWrapper : XObjectWrapper
 {
 
-	public virtual IXmlNode ParentNode
+	public override IXmlNode ParentNode
 	{
 		 get { } //Length: 164
 	}
@@ -14,10 +14,10 @@ internal class XTextWrapper : XObjectWrapper
 	private XText Text
 	{
 		[NullableContext(1)]
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 113
 		 set { } //Length: 161
@@ -26,13 +26,13 @@ internal class XTextWrapper : XObjectWrapper
 	[NullableContext(1)]
 	public XTextWrapper(XText text) { }
 
-	public virtual IXmlNode get_ParentNode() { }
+	public override IXmlNode get_ParentNode() { }
 
 	[NullableContext(1)]
 	private XText get_Text() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual void set_Value(string value) { }
+	public override void set_Value(string value) { }
 
 }

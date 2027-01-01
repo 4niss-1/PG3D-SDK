@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/GUILayout.cs"sv;
 inline constexpr std::array<Declaration, 58> declarations{{
     {"UnityEngine"sv, "class"sv, "GUILayout"sv, "public class GUILayout"sv, ""sv, 3, -1},
-    {"UnityEngine.GUILayout"sv, "class"sv, "HorizontalScope"sv, "internal class HorizontalScope : Scope"sv, ""sv, 5, -1},
+    {"UnityEngine.GUILayout"sv, "class"sv, "HorizontalScope"sv, "public class HorizontalScope : Scope"sv, ""sv, 5, -1},
     {"UnityEngine.GUILayout.HorizontalScope"sv, "method"sv, "HorizontalScope"sv, "public HorizontalScope(GUILayoutOption[] options) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.GUILayout.HorizontalScope"sv, "method"sv, "CloseScope"sv, "protected virtual void CloseScope() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.GUILayout.HorizontalScope"sv, "method"sv, "CloseScope"sv, "protected override void CloseScope() { }"sv, ""sv, 10, -1},
     {"UnityEngine.GUILayout"sv, "class"sv, "LayoutedWindow"sv, "private sealed class LayoutedWindow"sv, ""sv, 14, -1},
     {"UnityEngine.GUILayout.LayoutedWindow"sv, "field"sv, "m_Func"sv, "private readonly WindowFunction m_Func; //Field offset: 0x10"sv, ""sv, 16, 16},
     {"UnityEngine.GUILayout.LayoutedWindow"sv, "field"sv, "m_ScreenRect"sv, "private readonly Rect m_ScreenRect; //Field offset: 0x18"sv, ""sv, 17, 24},
@@ -59,11 +59,11 @@ inline constexpr std::array<Declaration, 58> declarations{{
     {"UnityEngine.GUILayout"sv, "method"sv, "TextField"sv, "public static string TextField(string text, GUIStyle style, GUILayoutOption[] options) { }"sv, ""sv, 102, -1},
     {"UnityEngine.GUILayout"sv, "method"sv, "TextField"sv, "public static string TextField(string text, GUILayoutOption[] options) { }"sv, ""sv, 104, -1},
     {"UnityEngine.GUILayout"sv, "method"sv, "Toggle"sv, "public static bool Toggle(bool value, string text, GUILayoutOption[] options) { }"sv, ""sv, 106, -1},
-    {"UnityEngine.GUILayout"sv, "method"sv, "Toolbar"sv, "public static int Toolbar(int selected, GUIContent[] contents, Boolean[] enabled, GUIStyle style, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }"sv, ""sv, 108, -1},
+    {"UnityEngine.GUILayout"sv, "method"sv, "Toolbar"sv, "public static int Toolbar(int selected, GUIContent[] contents, bool[] enabled, GUIStyle style, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }"sv, ""sv, 108, -1},
     {"UnityEngine.GUILayout"sv, "method"sv, "Toolbar"sv, "public static int Toolbar(int selected, GUIContent[] contents, GUIStyle style, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }"sv, ""sv, 110, -1},
     {"UnityEngine.GUILayout"sv, "method"sv, "Toolbar"sv, "public static int Toolbar(int selected, GUIContent[] contents, GUIStyle style, GUILayoutOption[] options) { }"sv, ""sv, 112, -1},
-    {"UnityEngine.GUILayout"sv, "method"sv, "Toolbar"sv, "public static int Toolbar(int selected, String[] texts, GUILayoutOption[] options) { }"sv, ""sv, 114, -1},
-    {"UnityEngine.GUILayout"sv, "method"sv, "Toolbar"sv, "internal static int Toolbar(int selected, GUIContent[] contents, Boolean[] enabled, GUIStyle style, GUIStyle firstStyle, GUIStyle midStyle, GUIStyle lastStyle, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }"sv, ""sv, 116, -1},
+    {"UnityEngine.GUILayout"sv, "method"sv, "Toolbar"sv, "public static int Toolbar(int selected, string[] texts, GUILayoutOption[] options) { }"sv, ""sv, 114, -1},
+    {"UnityEngine.GUILayout"sv, "method"sv, "Toolbar"sv, "internal static int Toolbar(int selected, GUIContent[] contents, bool[] enabled, GUIStyle style, GUIStyle firstStyle, GUIStyle midStyle, GUIStyle lastStyle, ToolbarButtonSize buttonSize, GUILayoutOption[] options) { }"sv, ""sv, 116, -1},
     {"UnityEngine.GUILayout"sv, "method"sv, "Width"sv, "public static GUILayoutOption Width(float width) { }"sv, ""sv, 118, -1},
     {"UnityEngine.GUILayout"sv, "method"sv, "Window"sv, "public static Rect Window(int id, Rect screenRect, WindowFunction func, string text, GUILayoutOption[] options) { }"sv, ""sv, 120, -1},
 }};

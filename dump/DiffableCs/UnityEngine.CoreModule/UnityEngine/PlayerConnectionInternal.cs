@@ -24,30 +24,30 @@ internal class PlayerConnectionInternal : IPlayerEditorConnectionNative
 	private static void RegisterInternal_Injected(ref ManagedSpanWrapper messageId) { }
 
 	[FreeFunction("PlayerConnection_Bindings::SendMessage")]
-	private static void SendMessage(string messageId, Byte[] data, int playerId) { }
+	private static void SendMessage(string messageId, byte[] data, int playerId) { }
 
 	private static void SendMessage_Injected(ref ManagedSpanWrapper messageId, ref ManagedSpanWrapper data, int playerId) { }
 
 	[FreeFunction("PlayerConnection_Bindings::TrySendMessage")]
-	private static bool TrySendMessage(string messageId, Byte[] data, int playerId) { }
+	private static bool TrySendMessage(string messageId, byte[] data, int playerId) { }
 
 	private static bool TrySendMessage_Injected(ref ManagedSpanWrapper messageId, ref ManagedSpanWrapper data, int playerId) { }
 
-	private override void UnityEngine.IPlayerEditorConnectionNative.DisconnectAll() { }
+	private void UnityEngine.IPlayerEditorConnectionNative.DisconnectAll() { }
 
-	private override void UnityEngine.IPlayerEditorConnectionNative.Initialize() { }
+	private void UnityEngine.IPlayerEditorConnectionNative.Initialize() { }
 
-	private override bool UnityEngine.IPlayerEditorConnectionNative.IsConnected() { }
+	private bool UnityEngine.IPlayerEditorConnectionNative.IsConnected() { }
 
-	private override void UnityEngine.IPlayerEditorConnectionNative.Poll() { }
+	private void UnityEngine.IPlayerEditorConnectionNative.Poll() { }
 
-	private override void UnityEngine.IPlayerEditorConnectionNative.RegisterInternal(Guid messageId) { }
+	private void UnityEngine.IPlayerEditorConnectionNative.RegisterInternal(Guid messageId) { }
 
-	private override void UnityEngine.IPlayerEditorConnectionNative.SendMessage(Guid messageId, Byte[] data, int playerId) { }
+	private void UnityEngine.IPlayerEditorConnectionNative.SendMessage(Guid messageId, byte[] data, int playerId) { }
 
-	private override bool UnityEngine.IPlayerEditorConnectionNative.TrySendMessage(Guid messageId, Byte[] data, int playerId) { }
+	private bool UnityEngine.IPlayerEditorConnectionNative.TrySendMessage(Guid messageId, byte[] data, int playerId) { }
 
-	private override void UnityEngine.IPlayerEditorConnectionNative.UnregisterInternal(Guid messageId) { }
+	private void UnityEngine.IPlayerEditorConnectionNative.UnregisterInternal(Guid messageId) { }
 
 	[FreeFunction("PlayerConnection_Bindings::UnregisterInternal")]
 	private static void UnregisterInternal(string messageId) { }

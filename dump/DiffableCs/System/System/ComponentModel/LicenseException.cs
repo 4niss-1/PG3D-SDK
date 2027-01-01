@@ -22,6 +22,6 @@ public class LicenseException : SystemException
 
 	public Type get_LicensedType() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

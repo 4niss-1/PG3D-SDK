@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AudioSourceCurveType : int
+public enum AudioSourceCurveType
 {
 	CustomRolloff = 0,
 	SpatialBlend = 1,

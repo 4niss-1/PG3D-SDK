@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.Experimental;
 
 [EventCategory(EventCategory::EnterLeave (4))]
-public class PointerOutLinkTagEvent : PointerEventBase<PointerOutLinkTagEvent>
+public class PointerOutLinkTagEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,11 +21,11 @@ public class PointerOutLinkTagEvent : PointerEventBase<PointerOutLinkTagEvent>
 
 	public PointerOutLinkTagEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	public static PointerOutLinkTagEvent GetPooled(IPointerEvent evt, string linkID) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

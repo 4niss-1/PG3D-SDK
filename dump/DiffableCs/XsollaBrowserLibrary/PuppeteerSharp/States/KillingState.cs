@@ -12,10 +12,10 @@ internal class KillingState : State
 		public State fromState; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -23,10 +23,10 @@ internal class KillingState : State
 	public KillingState(StateManager stateManager) { }
 
 	[AsyncStateMachine(typeof(<EnterFromAsync>d__1))]
-	public virtual Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
+	public override Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
 
-	public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
+	public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
 
-	public virtual Task KillAsync(LauncherBase p) { }
+	public override Task KillAsync(LauncherBase p) { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary"sv, "class"sv, "BinaryMethodCall"sv, "internal sealed class BinaryMethodCall"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodCall"sv, "field"sv, "methodName"sv, "private string methodName; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodCall"sv, "field"sv, "typeName"sv, "private string typeName; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodCall"sv, "field"sv, "args"sv, "private Object[] args; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodCall"sv, "field"sv, "args"sv, "private object[] args; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodCall"sv, "field"sv, "callContext"sv, "private object callContext; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodCall"sv, "field"sv, "argTypes"sv, "private Type[] argTypes; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodCall"sv, "field"sv, "bArgsPrimitive"sv, "private bool bArgsPrimitive; //Field offset: 0x38"sv, ""sv, 10, 56},

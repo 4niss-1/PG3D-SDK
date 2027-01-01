@@ -48,6 +48,6 @@ internal abstract class BillingClientBase : IBillingClientBase
 	[CompilerGenerated]
 	protected void set_m_BillingClient(AndroidJavaObject value) { }
 
-	public override void StartConnection(IBillingClientStateListener billingClientStateListener) { }
+	public void StartConnection(IBillingClientStateListener billingClientStateListener) { }
 
 }

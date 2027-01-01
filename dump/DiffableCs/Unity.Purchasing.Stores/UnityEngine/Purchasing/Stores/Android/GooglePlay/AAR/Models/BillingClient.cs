@@ -27,15 +27,15 @@ internal sealed class BillingClient : BillingClientBase, IBillingClient, IBillin
 	[Preserve]
 	internal BillingClient(IGooglePurchasesUpdatedListener googlePurchasesUpdatedListener, IUtil util, ITelemetryDiagnostics telemetryDiagnostics) { }
 
-	public override void AcknowledgePurchase(string purchaseToken, Action<IGoogleBillingResult> onAcknowledge) { }
+	public void AcknowledgePurchase(string purchaseToken, Action<IGoogleBillingResult> onAcknowledge) { }
 
 	private static AndroidJavaObject BuildSubscriptionUpdateParams(string oldPurchaseToken, GooglePlayReplacementMode replacementMode) { }
 
-	public override void ConsumeAsync(string purchaseToken, Action<IGoogleBillingResult> onConsume) { }
+	public void ConsumeAsync(string purchaseToken, Action<IGoogleBillingResult> onConsume) { }
 
 	private static AndroidJavaClass GetAcknowledgePurchaseParamsClass() { }
 
-	public override void GetBillingConfigAsync(Action<IGoogleBillingResult, String> onBillingConfigResponse) { }
+	public void GetBillingConfigAsync(Action<IGoogleBillingResult, string> onBillingConfigResponse) { }
 
 	private static AndroidJavaClass GetBillingConfigParamsClass() { }
 
@@ -55,21 +55,21 @@ internal sealed class BillingClient : BillingClientBase, IBillingClient, IBillin
 
 	private static AndroidJavaClass GetSubscriptionUpdateParamClass() { }
 
-	public override AndroidJavaObject LaunchBillingFlow(AndroidJavaObject productDetails, string oldPurchaseToken, Nullable<GooglePlayReplacementMode> replacementMode) { }
+	public AndroidJavaObject LaunchBillingFlow(AndroidJavaObject productDetails, string oldPurchaseToken, Nullable<GooglePlayReplacementMode> replacementMode) { }
 
 	private AndroidJavaObject MakeBillingFlowParams(AndroidJavaObject productDetailsParamsList, string oldPurchaseToken, Nullable<GooglePlayReplacementMode> replacementMode) { }
 
 	private static AndroidJavaObject PendingPurchasesParams() { }
 
-	public override void QueryProductDetailsAsync(List<String> products, string type, Action<IGoogleBillingResult, List`1<AndroidJavaObject>> onProductDetailsResponseAction) { }
+	public void QueryProductDetailsAsync(List<string> products, string type, Action<IGoogleBillingResult, List<AndroidJavaObject>> onProductDetailsResponseAction) { }
 
-	private static AndroidJavaObject QueryProductDetailsParams(List<String> products, string type) { }
+	private static AndroidJavaObject QueryProductDetailsParams(List<string> products, string type) { }
 
 	private static AndroidJavaObject QueryProductDetailsParamsProduct(string type, string product) { }
 
-	private static AndroidJavaObject QueryProductDetailsParamsProductList(List<String> products, string type) { }
+	private static AndroidJavaObject QueryProductDetailsParamsProductList(List<string> products, string type) { }
 
-	public override void QueryPurchasesAsync(string productType, Action<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> onQueryPurchasesResponse) { }
+	public void QueryPurchasesAsync(string productType, Action<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> onQueryPurchasesResponse) { }
 
 	private static AndroidJavaObject QueryPurchasesParams(string productType) { }
 

@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Comparers;
 
-internal class UInt64EqualityComparer : IEqualityComparer<UInt64>
+internal class UInt64EqualityComparer : IEqualityComparer<ulong>
 {
 
 	public UInt64EqualityComparer() { }
 
-	public override bool Equals(ulong x, ulong y) { }
+	public bool Equals(ulong x, ulong y) { }
 
-	public override int GetHashCode(ulong obj) { }
+	public int GetHashCode(ulong obj) { }
 
 }

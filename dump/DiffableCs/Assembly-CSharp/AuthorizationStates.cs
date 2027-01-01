@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum AuthorizationStates : int
+public enum AuthorizationStates
 {
 	None = 0,
 	Authorized = 1,

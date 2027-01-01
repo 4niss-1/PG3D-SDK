@@ -6,8 +6,8 @@ internal class ListViewReorderableDragAndDropController : BaseReorderableDragAnd
 
 	public ListViewReorderableDragAndDropController(BaseListView view) { }
 
-	public virtual DragVisualMode HandleDragAndDrop(IListDragAndDropArgs args) { }
+	public override DragVisualMode HandleDragAndDrop(IListDragAndDropArgs args) { }
 
-	public virtual void OnDrop(IListDragAndDropArgs args) { }
+	public override void OnDrop(IListDragAndDropArgs args) { }
 
 }

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UnityAnalyticsModule/UnityEngine/RemoteConfigSettings.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine"sv, "class"sv, "RemoteConfigSettings"sv, "public class RemoteConfigSettings"sv, "[ExcludeFromDocs] [NativeHeader(\"Modules/UnityAnalytics/RemoteSettings/RemoteSettings.h\")] [NativeHeader(\"UnityAnalyticsScriptingClasses.h\")] [NativeHeader(\"Modules/UnityAnalyticsCommon/Public/UnityAnalyticsCommon.h\")]"sv, 7, -1},
-    {"UnityEngine.RemoteConfigSettings"sv, "field"sv, "m_Ptr"sv, "internal IntPtr m_Ptr; //Field offset: 0x10"sv, ""sv, 9, 16},
-    {"UnityEngine.RemoteConfigSettings"sv, "field"sv, "Updated"sv, "private Action<Boolean> Updated; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 12, 24},
+    {"UnityEngine.RemoteConfigSettings"sv, "field"sv, "m_Ptr"sv, "internal nint m_Ptr; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"UnityEngine.RemoteConfigSettings"sv, "field"sv, "Updated"sv, "private Action<bool> Updated; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 12, 24},
     {"UnityEngine.RemoteConfigSettings"sv, "method"sv, "RemoteConfigSettingsUpdated"sv, "internal static void RemoteConfigSettingsUpdated(RemoteConfigSettings rcs, bool wasLastUpdatedFromServer) { }"sv, "[RequiredByNativeCode]"sv, 15, -1},
 }};
 }

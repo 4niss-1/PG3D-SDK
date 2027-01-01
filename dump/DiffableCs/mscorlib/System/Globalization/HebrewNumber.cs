@@ -2,7 +2,7 @@ namespace System.Globalization;
 
 internal class HebrewNumber
 {
-	private enum HebrewToken : short
+	private enum HebrewToken
 	{
 		Invalid = -1,
 		Digit400 = 0,
@@ -26,7 +26,7 @@ internal class HebrewNumber
 
 	}
 
-	public enum HS : sbyte
+	internal enum HS
 	{
 		_err = -1,
 		Start = 0,

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ERemoteStorageLocalFileChange : int
+public enum ERemoteStorageLocalFileChange
 {
 	k_ERemoteStorageLocalFileChange_Invalid = 0,
 	k_ERemoteStorageLocalFileChange_FileUpdated = 1,

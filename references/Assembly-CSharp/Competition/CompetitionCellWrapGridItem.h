@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Competition/CompetitionCellWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Competition"sv, "class"sv, "CompetitionCellWrapGridItem"sv, "internal sealed class CompetitionCellWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
-    {"Competition.CompetitionCellWrapGridItem"sv, "field"sv, "且专专丅与丒丛七业"sv, "private 丕丑丟丞丏丅丒丞丂 且专专丅与丒丛七业; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"Competition.CompetitionCellWrapGridItem"sv, "field"sv, "丏丌丑丞专且万下丒"sv, "private 丁下丘丐丏三丑丂丑 丏丌丑丞专且万下丒; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"Competition.CompetitionCellWrapGridItem"sv, "field"sv, "_cellUi"sv, "private CompetitionCell _cellUi; //Field offset: 0x38"sv, "[SerializeField]"sv, 7, 56},
-    {"Competition.CompetitionCellWrapGridItem"sv, "property"sv, "丅世丗丈东丌丏丑丛"sv, "internal 丕丑丟丞丏丅丒丞丂 丅世丗丈东丌丏丑丛"sv, ""sv, 9, -1},
-    {"Competition.CompetitionCellWrapGridItem.丅世丗丈东丌丏丑丛"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"Competition.CompetitionCellWrapGridItem"sv, "property"sv, "丄丛丕丂东丟丅且万"sv, "internal 丁下丘丐丏三丑丂丑 丄丛丕丂东丟丅且万"sv, ""sv, 9, -1},
+    {"Competition.CompetitionCellWrapGridItem.丄丛丕丂东丟丅且万"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "CompetitionCellWrapGridItem"sv, "public CompetitionCellWrapGridItem() { }"sv, ""sv, 14, -1},
-    {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且三专不丗不丄下丙) { }"sv, ""sv, 16, -1},
-    {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "世万业丈丘不业丗东"sv, "internal 丕丑丟丞丏丅丒丞丂 世万业丈丘不业丗东() { }"sv, ""sv, 18, -1},
+    {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public override void UpdateContent(object 丒丑丐丐丙三丙丐丅) { }"sv, ""sv, 16, -1},
+    {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "世丘七万丛丅七丒下"sv, "internal 丁下丘丐丏三丑丂丑 世丘七万丛丅七丒下() { }"sv, ""sv, 18, -1},
 }};
 }

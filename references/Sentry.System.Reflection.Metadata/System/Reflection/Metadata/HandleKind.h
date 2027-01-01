@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a11e6e12c71a06ac98c7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/Metadata/HandleKind.cs"sv;
 inline constexpr std::array<Declaration, 38> declarations{{
-    {"System.Reflection.Metadata"sv, "enum"sv, "HandleKind"sv, "internal enum HandleKind : byte"sv, ""sv, 3, -1},
+    {"System.Reflection.Metadata"sv, "enum"sv, "HandleKind"sv, "internal enum HandleKind"sv, ""sv, 3, -1},
     {"System.Reflection.Metadata.HandleKind"sv, "enum_value"sv, "ModuleDefinition"sv, "ModuleDefinition = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.Metadata.HandleKind"sv, "enum_value"sv, "TypeReference"sv, "TypeReference = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.Metadata.HandleKind"sv, "enum_value"sv, "TypeDefinition"sv, "TypeDefinition = 2,"sv, ""sv, 7, -1},

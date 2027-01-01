@@ -4,6 +4,6 @@ namespace UnityEngine.Purchasing.Interfaces;
 internal interface IRestoreTransactionsUseCase
 {
 
-	public void RestoreTransactions(Action<Boolean, String> callback) { }
+	public void RestoreTransactions(Action<bool, string> callback) { }
 
 }

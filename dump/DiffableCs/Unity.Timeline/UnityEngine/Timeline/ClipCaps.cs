@@ -1,7 +1,7 @@
 namespace UnityEngine.Timeline;
 
 [Flags]
-public enum ClipCaps : int
+public enum ClipCaps
 {
 	None = 0,
 	Looping = 1,

@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "CreateHandle"sv, "private static PlayableHandle CreateHandle(PlayableGraph graph, int inputCount = 0) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "CreateHandleInternal"sv, "private static bool CreateHandleInternal(PlayableGraph graph, ref PlayableHandle handle) { }"sv, "[NativeThrows]"sv, 22, -1},
     {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "CreateHandleInternal_Injected"sv, "private static bool CreateHandleInternal_Injected(in PlayableGraph graph, ref PlayableHandle handle) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(AnimationLayerMixerPlayable other) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "Equals"sv, "public bool Equals(AnimationLayerMixerPlayable other) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 28, -1},
     {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "op_Implicit"sv, "public static Playable op_Implicit(AnimationLayerMixerPlayable playable) { }"sv, ""sv, 30, -1},
     {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "SetLayerMaskFromAvatarMask"sv, "public void SetLayerMaskFromAvatarMask(uint layerIndex, AvatarMask mask) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "SetLayerMaskFromAvatarMaskInternal"sv, "private static void SetLayerMaskFromAvatarMaskInternal(ref PlayableHandle handle, uint layerIndex, AvatarMask mask) { }"sv, "[NativeThrows]"sv, 35, -1},
-    {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "SetLayerMaskFromAvatarMaskInternal_Injected"sv, "private static void SetLayerMaskFromAvatarMaskInternal_Injected(ref PlayableHandle handle, uint layerIndex, IntPtr mask) { }"sv, ""sv, 37, -1},
+    {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "SetLayerMaskFromAvatarMaskInternal_Injected"sv, "private static void SetLayerMaskFromAvatarMaskInternal_Injected(ref PlayableHandle handle, uint layerIndex, nint mask) { }"sv, ""sv, 37, -1},
     {"UnityEngine.Animations.AnimationLayerMixerPlayable"sv, "method"sv, "SetSingleLayerOptimizationInternal"sv, "private static void SetSingleLayerOptimizationInternal(ref PlayableHandle handle, bool value) { }"sv, "[NativeThrows]"sv, 40, -1},
 }};
 }

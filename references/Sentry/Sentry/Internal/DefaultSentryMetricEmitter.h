@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry.Internal.DefaultSentryMetricEmitter"sv, "field"sv, "_clock"sv, "private readonly ISystemClock _clock; //Field offset: 0x20"sv, "[Nullable(1)]"sv, 10, 32},
     {"Sentry.Internal.DefaultSentryMetricEmitter"sv, "field"sv, "_batchProcessor"sv, "private readonly BatchProcessor<SentryMetric> _batchProcessor; //Field offset: 0x28"sv, "[Nullable(1)]"sv, 12, 40},
     {"Sentry.Internal.DefaultSentryMetricEmitter"sv, "method"sv, "DefaultSentryMetricEmitter"sv, "internal DefaultSentryMetricEmitter(IHub hub, SentryOptions options, ISystemClock clock, int batchCount, TimeSpan batchInterval) { }"sv, "[NullableContext(1)]"sv, 15, -1},
-    {"Sentry.Internal.DefaultSentryMetricEmitter"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 17, -1},
-    {"Sentry.Internal.DefaultSentryMetricEmitter"sv, "method"sv, "Flush"sv, "protected private virtual void Flush() { }"sv, ""sv, 19, -1},
+    {"Sentry.Internal.DefaultSentryMetricEmitter"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 17, -1},
+    {"Sentry.Internal.DefaultSentryMetricEmitter"sv, "method"sv, "Flush"sv, "protected internal override void Flush() { }"sv, ""sv, 19, -1},
 }};
 }

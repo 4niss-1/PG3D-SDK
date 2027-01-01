@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ProbeAdjustmentVolume.cs"sv;
 inline constexpr std::array<Declaration, 48> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "ProbeAdjustmentVolume"sv, "public class ProbeAdjustmentVolume : MonoBehaviour, ISerializationCallbackReceiver"sv, "[AddComponentMenu(\"Rendering/Probe Adjustment Volume\")] [ExecuteAlways]"sv, 5, -1},
-    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "enum"sv, "Mode"sv, "internal enum Mode : int"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "enum"sv, "Mode"sv, "public enum Mode"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Mode"sv, "enum_value"sv, "InvalidateProbes"sv, "InvalidateProbes = 0,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Mode"sv, "enum_value"sv, "OverrideValidityThreshold"sv, "OverrideValidityThreshold = 1,"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Mode"sv, "enum_value"sv, "ApplyVirtualOffset"sv, "ApplyVirtualOffset = 2,"sv, ""sv, 11, -1},
@@ -18,14 +18,14 @@ inline constexpr std::array<Declaration, 48> declarations{{
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Mode"sv, "enum_value"sv, "OverrideSampleCount"sv, "OverrideSampleCount = 5,"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Mode"sv, "enum_value"sv, "OverrideRenderingLayerMask"sv, "OverrideRenderingLayerMask = 6,"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Mode"sv, "enum_value"sv, "IntensityScale"sv, "IntensityScale = 99,"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "enum"sv, "RenderingLayerMaskOperation"sv, "internal enum RenderingLayerMaskOperation : int"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "enum"sv, "RenderingLayerMaskOperation"sv, "public enum RenderingLayerMaskOperation"sv, ""sv, 19, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.RenderingLayerMaskOperation"sv, "enum_value"sv, "Override"sv, "Override = 0,"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.RenderingLayerMaskOperation"sv, "enum_value"sv, "Add"sv, "Add = 1,"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.RenderingLayerMaskOperation"sv, "enum_value"sv, "Remove"sv, "Remove = 2,"sv, ""sv, 23, -1},
-    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "enum"sv, "Shape"sv, "internal enum Shape : int"sv, ""sv, 26, -1},
+    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "enum"sv, "Shape"sv, "public enum Shape"sv, ""sv, 26, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Shape"sv, "enum_value"sv, "Box"sv, "Box = 0,"sv, ""sv, 28, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Shape"sv, "enum_value"sv, "Sphere"sv, "Sphere = 1,"sv, ""sv, 29, -1},
-    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "enum"sv, "Version"sv, "private enum Version : int"sv, ""sv, 32, -1},
+    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "enum"sv, "Version"sv, "private enum Version"sv, ""sv, 32, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Version"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 34, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Version"sv, "enum_value"sv, "Mode"sv, "Mode = 1,"sv, ""sv, 35, -1},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume.Version"sv, "enum_value"sv, "Count"sv, "Count = 2,"sv, ""sv, 36, -1},
@@ -54,7 +54,7 @@ inline constexpr std::array<Declaration, 48> declarations{{
     {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "field"sv, "invalidateProbes"sv, "public bool invalidateProbes; //Field offset: 0x98"sv, "[Obsolete(\"This field is only kept for migration purpose. Use mode instead. #from(2023.1)\")]"sv, 88, 152},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "field"sv, "overrideDilationThreshold"sv, "public bool overrideDilationThreshold; //Field offset: 0x99"sv, "[Obsolete(\"This field is only kept for migration purpose. Use mode instead. #from(2023.1)\")]"sv, 90, 153},
     {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "method"sv, "ProbeAdjustmentVolume"sv, "public ProbeAdjustmentVolume() { }"sv, ""sv, 92, -1},
-    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize"sv, "private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }"sv, ""sv, 94, -1},
-    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize"sv, "private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }"sv, ""sv, 96, -1},
+    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize"sv, "private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }"sv, ""sv, 94, -1},
+    {"UnityEngine.Rendering.ProbeAdjustmentVolume"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize"sv, "private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }"sv, ""sv, 96, -1},
 }};
 }

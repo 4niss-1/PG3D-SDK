@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_34928a96690db5b8063d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/ListFormatter`2.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "ListFormatter"sv, "internal class ListFormatter : Formatter<TTypeResolver, IList`1<T>>"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
-    {"ZeroFormatter.Formatters.ListFormatter"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, T> formatter; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ZeroFormatter.Formatters.ListFormatter"sv, "method"sv, "ListFormatter`2"sv, "public ListFormatter`2() { }"sv, "[Preserve]"sv, 9, -1},
-    {"ZeroFormatter.Formatters.ListFormatter"sv, "method"sv, "Deserialize"sv, "public virtual IList<T> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 11, -1},
-    {"ZeroFormatter.Formatters.ListFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 13, -1},
-    {"ZeroFormatter.Formatters.ListFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, IList<T> value) { }"sv, ""sv, 15, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "ListFormatter`2"sv, "internal class ListFormatter`2"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
+    {"ZeroFormatter.Formatters.ListFormatter`2"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, T> formatter; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ZeroFormatter.Formatters.ListFormatter`2"sv, "method"sv, "ListFormatter`2"sv, "public ListFormatter`2() { }"sv, "[Preserve]"sv, 9, -1},
+    {"ZeroFormatter.Formatters.ListFormatter`2"sv, "method"sv, "Deserialize"sv, "public override IList<T> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 11, -1},
+    {"ZeroFormatter.Formatters.ListFormatter`2"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 13, -1},
+    {"ZeroFormatter.Formatters.ListFormatter`2"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, IList<T> value) { }"sv, ""sv, 15, -1},
 }};
 }

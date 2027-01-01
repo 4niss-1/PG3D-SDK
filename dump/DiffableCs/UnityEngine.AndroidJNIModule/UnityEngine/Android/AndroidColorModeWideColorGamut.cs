@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidColorModeWideColorGamut : int
+public enum AndroidColorModeWideColorGamut
 {
 	Undefined = 0,
 	No = 1,

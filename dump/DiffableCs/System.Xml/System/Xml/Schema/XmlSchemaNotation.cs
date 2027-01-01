@@ -15,10 +15,10 @@ public class XmlSchemaNotation : XmlSchemaAnnotated
 	}
 
 	[XmlIgnore]
-	internal virtual string NameAttribute
+	internal override string NameAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlAttribute("public")]
@@ -31,8 +31,8 @@ public class XmlSchemaNotation : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlQualifiedName QualifiedName
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlAttribute("system")]
@@ -46,7 +46,7 @@ public class XmlSchemaNotation : XmlSchemaAnnotated
 
 	public string get_Name() { }
 
-	internal virtual string get_NameAttribute() { }
+	internal override string get_NameAttribute() { }
 
 	public string get_Public() { }
 
@@ -56,7 +56,7 @@ public class XmlSchemaNotation : XmlSchemaAnnotated
 
 	public void set_Name(string value) { }
 
-	internal virtual void set_NameAttribute(string value) { }
+	internal override void set_NameAttribute(string value) { }
 
 	public void set_Public(string value) { }
 

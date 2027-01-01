@@ -24,80 +24,80 @@ public static class Utf8Formatter
 
 	}
 
-	private static readonly UInt32[] DayAbbreviations; //Field offset: 0x0
-	private static readonly UInt32[] DayAbbreviationsLowercase; //Field offset: 0x8
-	private static readonly UInt32[] MonthAbbreviations; //Field offset: 0x10
-	private static readonly UInt32[] MonthAbbreviationsLowercase; //Field offset: 0x18
+	private static readonly uint[] DayAbbreviations; //Field offset: 0x0
+	private static readonly uint[] DayAbbreviationsLowercase; //Field offset: 0x8
+	private static readonly uint[] MonthAbbreviations; //Field offset: 0x10
+	private static readonly uint[] MonthAbbreviationsLowercase; //Field offset: 0x18
 
 	private static Utf8Formatter() { }
 
-	public static bool TryFormat(long value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(long value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
 	[CLSCompliant(False)]
-	public static bool TryFormat(ulong value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(ulong value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
-	public static bool TryFormat(byte value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(byte value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
-	public static bool TryFormat(TimeSpan value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(TimeSpan value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
-	public static bool TryFormat(Guid value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(Guid value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
-	public static bool TryFormat(decimal value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(decimal value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
-	public static bool TryFormat(bool value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(bool value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
-	public static bool TryFormat(DateTime value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(DateTime value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
-	public static bool TryFormat(DateTimeOffset value, Span<Byte> destination, out int bytesWritten, StandardFormat format = null) { }
+	public static bool TryFormat(DateTimeOffset value, Span<byte> destination, out int bytesWritten, StandardFormat format = null) { }
 
-	private static bool TryFormatDateTimeG(DateTime value, TimeSpan offset, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatDateTimeG(DateTime value, TimeSpan offset, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatDateTimeL(DateTime value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatDateTimeL(DateTime value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatDateTimeO(DateTime value, TimeSpan offset, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatDateTimeO(DateTime value, TimeSpan offset, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatDateTimeR(DateTime value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatDateTimeR(DateTime value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatDecimalE(ref NumberBuffer number, Span<Byte> destination, out int bytesWritten, byte precision, byte exponentSymbol) { }
+	private static bool TryFormatDecimalE(ref NumberBuffer number, Span<byte> destination, out int bytesWritten, byte precision, byte exponentSymbol) { }
 
-	private static bool TryFormatDecimalF(ref NumberBuffer number, Span<Byte> destination, out int bytesWritten, byte precision) { }
+	private static bool TryFormatDecimalF(ref NumberBuffer number, Span<byte> destination, out int bytesWritten, byte precision) { }
 
-	private static bool TryFormatDecimalG(ref NumberBuffer number, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatDecimalG(ref NumberBuffer number, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatInt32MultipleDigits(int value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatInt32MultipleDigits(int value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatInt64(long value, ulong mask, Span<Byte> destination, out int bytesWritten, StandardFormat format) { }
+	private static bool TryFormatInt64(long value, ulong mask, Span<byte> destination, out int bytesWritten, StandardFormat format) { }
 
-	private static bool TryFormatInt64D(long value, byte precision, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatInt64D(long value, byte precision, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatInt64Default(long value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatInt64Default(long value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatInt64LessThanNegativeBillionMaxUInt(long value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatInt64LessThanNegativeBillionMaxUInt(long value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatInt64MoreThanNegativeBillionMaxUInt(long value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatInt64MoreThanNegativeBillionMaxUInt(long value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatInt64MultipleDigits(long value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatInt64MultipleDigits(long value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatInt64N(long value, byte precision, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatInt64N(long value, byte precision, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatUInt32MultipleDigits(uint value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatUInt32MultipleDigits(uint value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatUInt32SingleDigit(uint value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatUInt32SingleDigit(uint value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatUInt64(ulong value, Span<Byte> destination, out int bytesWritten, StandardFormat format) { }
+	private static bool TryFormatUInt64(ulong value, Span<byte> destination, out int bytesWritten, StandardFormat format) { }
 
-	private static bool TryFormatUInt64D(ulong value, byte precision, Span<Byte> destination, bool insertNegationSign, out int bytesWritten) { }
+	private static bool TryFormatUInt64D(ulong value, byte precision, Span<byte> destination, bool insertNegationSign, out int bytesWritten) { }
 
-	private static bool TryFormatUInt64Default(ulong value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatUInt64Default(ulong value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatUInt64LessThanBillionMaxUInt(ulong value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatUInt64LessThanBillionMaxUInt(ulong value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatUInt64MoreThanBillionMaxUInt(ulong value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatUInt64MoreThanBillionMaxUInt(ulong value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatUInt64MultipleDigits(ulong value, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatUInt64MultipleDigits(ulong value, Span<byte> destination, out int bytesWritten) { }
 
-	private static bool TryFormatUInt64N(ulong value, byte precision, Span<Byte> destination, bool insertNegationSign, out int bytesWritten) { }
+	private static bool TryFormatUInt64N(ulong value, byte precision, Span<byte> destination, bool insertNegationSign, out int bytesWritten) { }
 
-	private static bool TryFormatUInt64X(ulong value, byte precision, bool useLower, Span<Byte> destination, out int bytesWritten) { }
+	private static bool TryFormatUInt64X(ulong value, byte precision, bool useLower, Span<byte> destination, out int bytesWritten) { }
 
 }

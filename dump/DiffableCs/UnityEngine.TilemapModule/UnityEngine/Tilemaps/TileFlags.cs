@@ -1,7 +1,7 @@
 namespace UnityEngine.Tilemaps;
 
 [Flags]
-public enum TileFlags : int
+public enum TileFlags
 {
 	None = 0,
 	LockColor = 1,

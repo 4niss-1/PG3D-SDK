@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/RSAParameters.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Security.Cryptography"sv, "struct"sv, "RSAParameters"sv, "public struct RSAParameters"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "Exponent"sv, "public Byte[] Exponent; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "Modulus"sv, "public Byte[] Modulus; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "P"sv, "public Byte[] P; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "Q"sv, "public Byte[] Q; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "DP"sv, "public Byte[] DP; //Field offset: 0x20"sv, ""sv, 10, 32},
-    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "DQ"sv, "public Byte[] DQ; //Field offset: 0x28"sv, ""sv, 11, 40},
-    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "InverseQ"sv, "public Byte[] InverseQ; //Field offset: 0x30"sv, ""sv, 12, 48},
-    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "D"sv, "public Byte[] D; //Field offset: 0x38"sv, ""sv, 13, 56},
+    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "Exponent"sv, "public byte[] Exponent; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "Modulus"sv, "public byte[] Modulus; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "P"sv, "public byte[] P; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "Q"sv, "public byte[] Q; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "DP"sv, "public byte[] DP; //Field offset: 0x20"sv, ""sv, 10, 32},
+    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "DQ"sv, "public byte[] DQ; //Field offset: 0x28"sv, ""sv, 11, 40},
+    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "InverseQ"sv, "public byte[] InverseQ; //Field offset: 0x30"sv, ""sv, 12, 48},
+    {"System.Security.Cryptography.RSAParameters"sv, "field"sv, "D"sv, "public byte[] D; //Field offset: 0x38"sv, ""sv, 13, 56},
 }};
 }

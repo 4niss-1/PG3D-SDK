@@ -17,7 +17,7 @@ public abstract class TraceListener : MarshalByRefObject, IDisposable
 		 set { } //Length: 179
 	}
 
-	public override bool IsThreadSafe
+	public virtual bool IsThreadSafe
 	{
 		 get { } //Length: 3
 	}
@@ -30,13 +30,13 @@ public abstract class TraceListener : MarshalByRefObject, IDisposable
 
 	protected TraceListener(string name) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Flush() { }
+	public virtual void Flush() { }
 
-	public override bool get_IsThreadSafe() { }
+	public virtual bool get_IsThreadSafe() { }
 
 	protected bool get_NeedIndent() { }
 
@@ -48,7 +48,7 @@ public abstract class TraceListener : MarshalByRefObject, IDisposable
 
 	public abstract void Write(string message) { }
 
-	protected override void WriteIndent() { }
+	protected virtual void WriteIndent() { }
 
 	public abstract void WriteLine(string message) { }
 

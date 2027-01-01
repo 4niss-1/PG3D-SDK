@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/XmlReaderSettings.cs"sv;
 inline constexpr std::array<Declaration, 128> declarations{{
     {"System.Xml"sv, "class"sv, "XmlReaderSettings"sv, "public sealed class XmlReaderSettings"sv, ""sv, 3, -1},
-    {"System.Xml.XmlReaderSettings"sv, "field"sv, "s_enableLegacyXmlSettings"sv, "private static Nullable<Boolean> s_enableLegacyXmlSettings; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Xml.XmlReaderSettings"sv, "field"sv, "s_enableLegacyXmlSettings"sv, "private static Nullable<bool> s_enableLegacyXmlSettings; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Xml.XmlReaderSettings"sv, "field"sv, "useAsync"sv, "private bool useAsync; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Xml.XmlReaderSettings"sv, "field"sv, "nameTable"sv, "private XmlNameTable nameTable; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Xml.XmlReaderSettings"sv, "field"sv, "xmlResolver"sv, "private XmlResolver xmlResolver; //Field offset: 0x20"sv, ""sv, 8, 32},
@@ -55,8 +55,8 @@ inline constexpr std::array<Declaration, 128> declarations{{
     {"System.Xml.XmlReaderSettings.IgnoreWhitespace"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 72, -1},
     {"System.Xml.XmlReaderSettings.IgnoreWhitespace"sv, "accessor"sv, "set"sv, "set { } //Length: 77"sv, ""sv, 73, -1},
     {"System.Xml.XmlReaderSettings"sv, "property"sv, "IsXmlResolverSet"sv, "internal bool IsXmlResolverSet"sv, ""sv, 76, -1},
-    {"System.Xml.XmlReaderSettings.IsXmlResolverSet"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 79, -1},
-    {"System.Xml.XmlReaderSettings.IsXmlResolverSet"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, "[CompilerGenerated]"sv, 81, -1},
+    {"System.Xml.XmlReaderSettings.IsXmlResolverSet"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 79, -1},
+    {"System.Xml.XmlReaderSettings.IsXmlResolverSet"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 81, -1},
     {"System.Xml.XmlReaderSettings"sv, "property"sv, "LineNumberOffset"sv, "public int LineNumberOffset"sv, ""sv, 84, -1},
     {"System.Xml.XmlReaderSettings.LineNumberOffset"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 86, -1},
     {"System.Xml.XmlReaderSettings.LineNumberOffset"sv, "accessor"sv, "set"sv, "set { } //Length: 75"sv, ""sv, 87, -1},
@@ -73,7 +73,7 @@ inline constexpr std::array<Declaration, 128> declarations{{
     {"System.Xml.XmlReaderSettings.NameTable"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 110, -1},
     {"System.Xml.XmlReaderSettings.NameTable"sv, "accessor"sv, "set"sv, "set { } //Length: 88"sv, ""sv, 111, -1},
     {"System.Xml.XmlReaderSettings"sv, "property"sv, "ReadOnly"sv, "internal bool ReadOnly"sv, ""sv, 114, -1},
-    {"System.Xml.XmlReaderSettings.ReadOnly"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, ""sv, 116, -1},
+    {"System.Xml.XmlReaderSettings.ReadOnly"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 116, -1},
     {"System.Xml.XmlReaderSettings"sv, "property"sv, "Schemas"sv, "public XmlSchemaSet Schemas"sv, ""sv, 119, -1},
     {"System.Xml.XmlReaderSettings.Schemas"sv, "accessor"sv, "get"sv, "get { } //Length: 105"sv, ""sv, 121, -1},
     {"System.Xml.XmlReaderSettings.Schemas"sv, "accessor"sv, "set"sv, "set { } //Length: 88"sv, ""sv, 122, -1},

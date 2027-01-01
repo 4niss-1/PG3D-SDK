@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ReflectionOnlyType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System"sv, "class"sv, "ReflectionOnlyType"sv, "internal class ReflectionOnlyType : RuntimeType"sv, ""sv, 3, -1},
-    {"System.ReflectionOnlyType"sv, "property"sv, "TypeHandle"sv, "public virtual RuntimeTypeHandle TypeHandle"sv, ""sv, 6, -1},
+    {"System.ReflectionOnlyType"sv, "property"sv, "TypeHandle"sv, "public override RuntimeTypeHandle TypeHandle"sv, ""sv, 6, -1},
     {"System.ReflectionOnlyType.TypeHandle"sv, "accessor"sv, "get"sv, "get { } //Length: 95"sv, ""sv, 8, -1},
     {"System.ReflectionOnlyType"sv, "method"sv, "ReflectionOnlyType"sv, "private ReflectionOnlyType() { }"sv, ""sv, 11, -1},
-    {"System.ReflectionOnlyType"sv, "method"sv, "get_TypeHandle"sv, "public virtual RuntimeTypeHandle get_TypeHandle() { }"sv, ""sv, 13, -1},
+    {"System.ReflectionOnlyType"sv, "method"sv, "get_TypeHandle"sv, "public override RuntimeTypeHandle get_TypeHandle() { }"sv, ""sv, 13, -1},
 }};
 }

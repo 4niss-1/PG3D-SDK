@@ -17,7 +17,7 @@ public struct PoseState : IInputStateTypeInfo
 	[InputControl(displayName = "Angular Velocity", noisy = True)]
 	public Vector3 angularVelocity; //Field offset: 0x30
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 77
 	}
@@ -26,6 +26,6 @@ public struct PoseState : IInputStateTypeInfo
 
 	public PoseState(bool isTracked, InputTrackingState trackingState, Vector3 position, Quaternion rotation, Vector3 velocity, Vector3 angularVelocity) { }
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 }

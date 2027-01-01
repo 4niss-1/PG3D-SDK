@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a6737296cca023207dfe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/StyleSheets/StyleEnumType.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
-    {"UnityEngine.UIElements.StyleSheets"sv, "enum"sv, "StyleEnumType"sv, "internal enum StyleEnumType : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
+    {"UnityEngine.UIElements.StyleSheets"sv, "enum"sv, "StyleEnumType"sv, "internal enum StyleEnumType"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
     {"UnityEngine.UIElements.StyleSheets.StyleEnumType"sv, "enum_value"sv, "Align"sv, "Align = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.StyleSheets.StyleEnumType"sv, "enum_value"sv, "Axis"sv, "Axis = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.StyleSheets.StyleEnumType"sv, "enum_value"sv, "BackgroundPositionKeyword"sv, "BackgroundPositionKeyword = 2,"sv, ""sv, 8, -1},

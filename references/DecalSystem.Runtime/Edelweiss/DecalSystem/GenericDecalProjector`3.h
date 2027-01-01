@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_3c45f0bf002d99b0fa2b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "DecalSystem.Runtime/Edelweiss/DecalSystem/GenericDecalProjector`3.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"Edelweiss.DecalSystem"sv, "class"sv, "GenericDecalProjector"sv, "public abstract class GenericDecalProjector : GenericDecalProjectorBase"sv, ""sv, 3, -1},
+    {"Edelweiss.DecalSystem"sv, "class"sv, "GenericDecalProjector`3"sv, "public abstract class GenericDecalProjector`3 : GenericDecalProjectorBase"sv, ""sv, 3, -1},
 }};
 }

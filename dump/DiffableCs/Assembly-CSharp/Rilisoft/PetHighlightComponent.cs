@@ -3,45 +3,7 @@ namespace Rilisoft;
 public class PetHighlightComponent : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄下东丛丁丑丁世下 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public PetHighlightComponent <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丄下东丛丁丑丁世下(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上丛与下业上丈万丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丌三东丌与丞丝丄 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -51,47 +13,85 @@ public class PetHighlightComponent : MonoBehaviour
 		private float <elapsedTime>5__4; //Field offset: 0x30
 		private float <sinceLastWrite>5__5; //Field offset: 0x34
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上丛与下业上丈万丄(int <>1__state) { }
+		public 丆丌三东丌与丞丝丄(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly int 丑丈丕丁一万丟丆世; //Field offset: 0x0
-	private Color 与丑丅丝下且万与业; //Field offset: 0x20
-	[丟世世三下一七丆丄]
-	private Texture 不与丄丒三丟丌丙丁; //Field offset: 0x30
-	private Coroutine 业世丂且丑下世丟专; //Field offset: 0x38
-	private bool 世业专下下丘丁丄一; //Field offset: 0x40
+	[CompilerGenerated]
+	private sealed class 上三上丌与丘丆丛丐 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public PetHighlightComponent <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 上三上丌与丘丆丛丐(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private static readonly int 东丙丌丏丘一丄专丅; //Field offset: 0x0
+	private Color 丌与丙丅三七丅万丄; //Field offset: 0x20
+	[三且丅丄专丈且丂丂]
+	private Texture 与业丑丐且丟业丛丒; //Field offset: 0x30
+	private Coroutine 丒下丗世丞一丗业丝; //Field offset: 0x38
+	private bool 下与丂丙丟丛与世与; //Field offset: 0x40
 	[SerializeField]
 	private Texture2D _damageTexture; //Field offset: 0x48
-	private Coroutine 万上丟丐丙丑丈东丞; //Field offset: 0x50
-	private bool 丏丌丌丅丌七丏丛万; //Field offset: 0x58
+	private Coroutine 专丁丘丌丒丅三专万; //Field offset: 0x50
+	private bool 丝世业丕丌丑丐丂不; //Field offset: 0x58
 	[SerializeField]
 	private Color _immortalColor; //Field offset: 0x5C
 	[SerializeField]
@@ -110,20 +110,20 @@ public class PetHighlightComponent : MonoBehaviour
 
 	private void OnDisable() { }
 
-	[IteratorStateMachine(typeof(上丛与下业上丈万丄))]
-	private IEnumerator 丈不丘上业上丞丏丕() { }
+	[IteratorStateMachine(typeof(丆丌三东丌与丞丝丄))]
+	private IEnumerator 一丏不丒下丞丙丁丅() { }
 
-	internal void 三丝一丒丑丆且丟丗() { }
+	private void 丄丛丏不三丒下三丟() { }
 
-	private void 不业东三丑世丅丘丅(Color 丌丆丗丙专丄东与丕) { }
+	private void 下世丞下且上丟上下(Color 一丁专丄丑专丄七丐) { }
 
-	private void 不丞世世丛丒丆丄丂() { }
+	internal void 丏丐丛丈与丐丑与丘() { }
 
-	internal void 丏丘丆丞丞丗不丛丞(float 丄且丙丐上丞丅且丅) { }
+	[IteratorStateMachine(typeof(上三上丌与丘丆丛丐))]
+	private IEnumerator 丏丙业丌丐不丁丕丑() { }
 
-	internal void 丑丗丐丁丄丅丑上丒() { }
+	internal void 东丘且丏丈三丗七丝(float 丐业丁丞不丕且与七) { }
 
-	[IteratorStateMachine(typeof(丄下东丛丁丑丁世下))]
-	private IEnumerator 丘一丞世上业七万专() { }
+	internal void 丟丗丕一不丒丆丌丁() { }
 
 }

@@ -1,10 +1,10 @@
 namespace PuppeteerSharp.Transport;
 
-internal sealed class WebSocketFactory : MulticastDelegate
+internal delegate WebSocketFactory
 {
 
-	public WebSocketFactory(object object, IntPtr method) { }
+	public WebSocketFactory(object object, nint method) { }
 
-	public override Task<WebSocket> Invoke(Uri url, IConnectionOptions options, CancellationToken cancellationToken) { }
+	public virtual Task<WebSocket> Invoke(Uri url, IConnectionOptions options, CancellationToken cancellationToken) { }
 
 }

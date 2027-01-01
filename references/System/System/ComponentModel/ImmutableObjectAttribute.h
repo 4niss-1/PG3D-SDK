@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.ComponentModel.ImmutableObjectAttribute.Immutable"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
     {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "ImmutableObjectAttribute"sv, "private static ImmutableObjectAttribute() { }"sv, ""sv, 18, -1},
     {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "ImmutableObjectAttribute"sv, "public ImmutableObjectAttribute(bool immutable) { }"sv, ""sv, 20, -1},
-    {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "get_Immutable"sv, "public bool get_Immutable() { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 27, -1},
-    {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 29, -1},
+    {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 27, -1},
+    {"System.ComponentModel.ImmutableObjectAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 29, -1},
 }};
 }

@@ -12,6 +12,6 @@ internal static class FileStreamReadLightUp
 	[NullableContext(1)]
 	internal static bool IsFileStream(Stream stream) { }
 
-	internal static bool TryReadFile(Stream stream, Byte* buffer, long start, int size) { }
+	internal static bool TryReadFile(Stream stream, byte* buffer, long start, int size) { }
 
 }

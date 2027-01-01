@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Cryptography/MD2Managed.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Mono.Security.Cryptography"sv, "class"sv, "MD2Managed"sv, "public class MD2Managed : MD2"sv, ""sv, 3, -1},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "PI_SUBST"sv, "private static readonly Byte[] PI_SUBST; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "state"sv, "private Byte[] state; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "checksum"sv, "private Byte[] checksum; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "buffer"sv, "private Byte[] buffer; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "PI_SUBST"sv, "private static readonly byte[] PI_SUBST; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "state"sv, "private byte[] state; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "checksum"sv, "private byte[] checksum; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "buffer"sv, "private byte[] buffer; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "count"sv, "private int count; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "x"sv, "private Byte[] x; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "field"sv, "x"sv, "private byte[] x; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "MD2Managed"sv, "private static MD2Managed() { }"sv, ""sv, 12, -1},
     {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "MD2Managed"sv, "public MD2Managed() { }"sv, ""sv, 14, -1},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "HashCore"sv, "protected virtual void HashCore(Byte[] array, int ibStart, int cbSize) { }"sv, ""sv, 16, -1},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "HashFinal"sv, "protected virtual Byte[] HashFinal() { }"sv, ""sv, 18, -1},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "Initialize"sv, "public virtual void Initialize() { }"sv, ""sv, 20, -1},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "MD2Transform"sv, "private void MD2Transform(Byte[] state, Byte[] checksum, Byte[] block, int index) { }"sv, ""sv, 22, -1},
-    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "Padding"sv, "private Byte[] Padding(int nLength) { }"sv, ""sv, 24, -1},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "HashCore"sv, "protected override void HashCore(byte[] array, int ibStart, int cbSize) { }"sv, ""sv, 16, -1},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "HashFinal"sv, "protected override byte[] HashFinal() { }"sv, ""sv, 18, -1},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "Initialize"sv, "public override void Initialize() { }"sv, ""sv, 20, -1},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "MD2Transform"sv, "private void MD2Transform(byte[] state, byte[] checksum, byte[] block, int index) { }"sv, ""sv, 22, -1},
+    {"Mono.Security.Cryptography.MD2Managed"sv, "method"sv, "Padding"sv, "private byte[] Padding(int nLength) { }"sv, ""sv, 24, -1},
 }};
 }

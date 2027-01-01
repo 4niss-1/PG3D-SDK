@@ -15,26 +15,26 @@ internal sealed class AggregateNode : ExpressionNode
 
 	internal AggregateNode(DataTable table, FunctionId aggregateType, string columnName, bool local, string relationName) { }
 
-	internal virtual void Bind(DataTable table, List<DataColumn> list) { }
+	internal override void Bind(DataTable table, List<DataColumn> list) { }
 
 	internal static void Bind(DataRelation relation, List<DataColumn> list) { }
 
-	internal virtual bool DependsOn(DataColumn column) { }
+	internal override bool DependsOn(DataColumn column) { }
 
-	internal virtual object Eval() { }
+	internal override object Eval() { }
 
-	internal virtual object Eval(DataRow row, DataRowVersion version) { }
+	internal override object Eval(DataRow row, DataRowVersion version) { }
 
-	internal virtual object Eval(Int32[] records) { }
+	internal override object Eval(int[] records) { }
 
-	internal virtual bool HasLocalAggregate() { }
+	internal override bool HasLocalAggregate() { }
 
-	internal virtual bool HasRemoteAggregate() { }
+	internal override bool HasRemoteAggregate() { }
 
-	internal virtual bool IsConstant() { }
+	internal override bool IsConstant() { }
 
-	internal virtual bool IsTableConstant() { }
+	internal override bool IsTableConstant() { }
 
-	internal virtual ExpressionNode Optimize() { }
+	internal override ExpressionNode Optimize() { }
 
 }

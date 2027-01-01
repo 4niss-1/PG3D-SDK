@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Prng/IRandomGenerator.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto.Prng"sv, "interface"sv, "IRandomGenerator"sv, "public interface IRandomGenerator"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Prng.IRandomGenerator"sv, "method"sv, "AddSeedMaterial"sv, "public void AddSeedMaterial(Byte[] seed) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.Prng.IRandomGenerator"sv, "method"sv, "AddSeedMaterial"sv, "public void AddSeedMaterial(byte[] seed) { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Prng.IRandomGenerator"sv, "method"sv, "AddSeedMaterial"sv, "public void AddSeedMaterial(long seed) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Prng.IRandomGenerator"sv, "method"sv, "NextBytes"sv, "public void NextBytes(Byte[] bytes) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Prng.IRandomGenerator"sv, "method"sv, "NextBytes"sv, "public void NextBytes(Byte[] bytes, int start, int len) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Crypto.Prng.IRandomGenerator"sv, "method"sv, "NextBytes"sv, "public void NextBytes(byte[] bytes) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Prng.IRandomGenerator"sv, "method"sv, "NextBytes"sv, "public void NextBytes(byte[] bytes, int start, int len) { }"sv, ""sv, 12, -1},
 }};
 }

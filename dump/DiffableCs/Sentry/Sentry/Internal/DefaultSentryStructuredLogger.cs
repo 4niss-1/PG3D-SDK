@@ -11,10 +11,10 @@ internal sealed class DefaultSentryStructuredLogger : SentryStructuredLogger, ID
 
 	internal DefaultSentryStructuredLogger(IHub hub, SentryOptions options, ISystemClock clock, int batchCount, TimeSpan batchInterval) { }
 
-	protected private virtual void CaptureLog(SentryLog log) { }
+	protected internal override void CaptureLog(SentryLog log) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected private virtual void Flush() { }
+	protected internal override void Flush() { }
 
 }

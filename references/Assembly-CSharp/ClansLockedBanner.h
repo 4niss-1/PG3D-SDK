@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ClansLockedBanner"sv, "public class ClansLockedBanner : BannerWindow"sv, ""sv, 3, -1},
     {"ClansLockedBanner"sv, "field"sv, "levelRequiredLabel"sv, "private UILabel levelRequiredLabel; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
     {"ClansLockedBanner"sv, "method"sv, "ClansLockedBanner"sv, "public ClansLockedBanner() { }"sv, ""sv, 8, -1},
-    {"ClansLockedBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 10, -1},
+    {"ClansLockedBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 10, -1},
     {"ClansLockedBanner"sv, "method"sv, "U_CloseClick"sv, "public void U_CloseClick() { }"sv, ""sv, 12, -1},
 }};
 }

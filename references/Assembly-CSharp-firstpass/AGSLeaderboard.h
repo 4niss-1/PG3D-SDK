@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"AGSLeaderboard"sv, "method"sv, "AGSLeaderboard"sv, "public AGSLeaderboard() { }"sv, ""sv, 11, -1},
     {"AGSLeaderboard"sv, "method"sv, "fromHashtable"sv, "public static AGSLeaderboard fromHashtable(Hashtable hashtable) { }"sv, ""sv, 13, -1},
     {"AGSLeaderboard"sv, "method"sv, "GetBlankLeaderboard"sv, "public static AGSLeaderboard GetBlankLeaderboard() { }"sv, ""sv, 15, -1},
-    {"AGSLeaderboard"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 17, -1},
+    {"AGSLeaderboard"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 17, -1},
 }};
 }

@@ -8,18 +8,18 @@ namespace pg3d::sdk_reference::file_237392abd21a7b4cbadd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/__f__AnonymousType4`2.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {""sv, "class"sv, "<>f__AnonymousType4"sv, "internal sealed class <>f__AnonymousType4"sv, "[CompilerGenerated]"sv, 4, -1},
-    {"<>f__AnonymousType4"sv, "field"sv, "<AmmoInClip>i__Field"sv, "private readonly <AmmoInClip>j__TPar <AmmoInClip>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
-    {"<>f__AnonymousType4"sv, "field"sv, "<AmmoInBackpack>i__Field"sv, "private readonly <AmmoInBackpack>j__TPar <AmmoInBackpack>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 0},
-    {"<>f__AnonymousType4"sv, "property"sv, "AmmoInBackpack"sv, "public <AmmoInBackpack>j__TPar AmmoInBackpack"sv, ""sv, 11, -1},
-    {"<>f__AnonymousType4.AmmoInBackpack"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 13, -1},
-    {"<>f__AnonymousType4"sv, "property"sv, "AmmoInClip"sv, "public <AmmoInClip>j__TPar AmmoInClip"sv, ""sv, 16, -1},
-    {"<>f__AnonymousType4.AmmoInClip"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 18, -1},
-    {"<>f__AnonymousType4"sv, "method"sv, "<>f__AnonymousType4`2"sv, "public <>f__AnonymousType4`2(<AmmoInClip>j__TPar AmmoInClip, <AmmoInBackpack>j__TPar AmmoInBackpack) { }"sv, "[DebuggerHidden]"sv, 22, -1},
-    {"<>f__AnonymousType4"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, "[DebuggerHidden]"sv, 25, -1},
-    {"<>f__AnonymousType4"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[DebuggerHidden]"sv, 28, -1},
-    {"<>f__AnonymousType4"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[DebuggerHidden]"sv, 31, -1},
-    {"<>f__AnonymousType4"sv, "method"sv, "丅一一且丌七丘丄世"sv, "public <AmmoInClip>j__TPar 丅一一且丌七丘丄世() { }"sv, ""sv, 33, -1},
-    {"<>f__AnonymousType4"sv, "method"sv, "丘业丌业下丄三一丏"sv, "public <AmmoInBackpack>j__TPar 丘业丌业下丄三一丏() { }"sv, ""sv, 35, -1},
+    {""sv, "class"sv, "<>f__AnonymousType4`2"sv, "internal sealed class <>f__AnonymousType4`2"sv, "[CompilerGenerated]"sv, 4, -1},
+    {"<>f__AnonymousType4`2"sv, "field"sv, "<AmmoInClip>i__Field"sv, "private readonly <AmmoInClip>j__TPar <AmmoInClip>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
+    {"<>f__AnonymousType4`2"sv, "field"sv, "<AmmoInBackpack>i__Field"sv, "private readonly <AmmoInBackpack>j__TPar <AmmoInBackpack>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 0},
+    {"<>f__AnonymousType4`2"sv, "property"sv, "AmmoInBackpack"sv, "public <AmmoInBackpack>j__TPar AmmoInBackpack"sv, ""sv, 11, -1},
+    {"<>f__AnonymousType4`2.AmmoInBackpack"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 13, -1},
+    {"<>f__AnonymousType4`2"sv, "property"sv, "AmmoInClip"sv, "public <AmmoInClip>j__TPar AmmoInClip"sv, ""sv, 16, -1},
+    {"<>f__AnonymousType4`2.AmmoInClip"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 18, -1},
+    {"<>f__AnonymousType4`2"sv, "method"sv, "<>f__AnonymousType4`2"sv, "public <>f__AnonymousType4`2(<AmmoInClip>j__TPar AmmoInClip, <AmmoInBackpack>j__TPar AmmoInBackpack) { }"sv, "[DebuggerHidden]"sv, 22, -1},
+    {"<>f__AnonymousType4`2"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, "[DebuggerHidden]"sv, 25, -1},
+    {"<>f__AnonymousType4`2"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[DebuggerHidden]"sv, 28, -1},
+    {"<>f__AnonymousType4`2"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[DebuggerHidden]"sv, 31, -1},
+    {"<>f__AnonymousType4`2"sv, "method"sv, "万丟丒丙丂世不一丈"sv, "public <AmmoInClip>j__TPar 万丟丒丙丂世不一丈() { }"sv, ""sv, 33, -1},
+    {"<>f__AnonymousType4`2"sv, "method"sv, "丌一丅上且七丞丐万"sv, "public <AmmoInBackpack>j__TPar 丌一丅上且七丞丐万() { }"sv, ""sv, 35, -1},
 }};
 }

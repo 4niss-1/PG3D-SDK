@@ -3,47 +3,47 @@ namespace PGCompany;
 internal class TaskBookTaskView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丞丑丐万丛丏丏丙且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑专丘丘世下丄且丌 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TaskBookTaskView <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丞丑丐万丛丏丏丙且(int <>1__state) { }
+		public 丑专丘丘世下丄且丌(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[SerializeField]
 	private CompoundTagBehaviour _compoundTagBehaviour; //Field offset: 0x20
-	private 万丏不世丌三三丐且 三且万丝万丐上丘丞; //Field offset: 0x28
-	private Coroutine 丌丑丑丒万专丘下三; //Field offset: 0x30
+	private 丝丟与丝丝且丂世丕 丞丅上丈丘丅丗丑万; //Field offset: 0x28
+	private Coroutine 万三丑丆三丏丄丛丑; //Field offset: 0x30
 	[SerializeField]
 	private NewTaskInTaskbookGuiNotification _notification; //Field offset: 0x38
 	[SerializeField]
@@ -61,9 +61,9 @@ internal class TaskBookTaskView : MonoBehaviour
 	[SerializeField]
 	private TweenAlpha _tweenAlpha; //Field offset: 0x70
 
-	internal GameTaskView 丑丑业七万丞丌丐不
+	internal GameTaskView 丝丕丕丄丟丝且业丄
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public TaskBookTaskView() { }
@@ -72,15 +72,15 @@ internal class TaskBookTaskView : MonoBehaviour
 
 	public void U_Move() { }
 
-	internal void 万东丈丕丕丒万上专(万丏不世丌三三丐且 丗三丞丑丐业与丄丐, int 丗东丏万丘丏丈丈丕 = 0) { }
+	private void 一七丁丐丅七三三三() { }
 
-	internal GameTaskView 三丑东丂丆丌丁一丅() { }
+	internal void 丁七丂丑丒丁丘丆丘(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁, int 丝丂且丛丕上东丏世 = 0) { }
 
-	[IteratorStateMachine(typeof(丞丑丐万丛丏丏丙且))]
-	private IEnumerator 丑丗三丐上丕世业丄() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	internal GameTaskView 丏丄东七丌丄丆丆丙() { }
 
-	private void 丗丞丝与一东丂七丂() { }
+	[IteratorStateMachine(typeof(丑专丘丘世下丄且丌))]
+	private IEnumerator 丗下一世万丒丛丈丕() { }
 
 }

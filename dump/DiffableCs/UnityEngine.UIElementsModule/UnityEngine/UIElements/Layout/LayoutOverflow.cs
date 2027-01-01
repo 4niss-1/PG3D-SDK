@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutOverflow : int
+internal enum LayoutOverflow
 {
 	Visible = 0,
 	Hidden = 1,

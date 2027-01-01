@@ -10,7 +10,7 @@ internal static class SerializableExtensions
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public ISystemClock clock; //Field offset: 0x20
 		[Nullable(0)]
@@ -26,12 +26,12 @@ internal static class SerializableExtensions
 		private StreamReader <reader>5__4; //Field offset: 0x50
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x58
 		[Nullable(0)]
-		private ConfiguredTaskAwaiter<String> <>u__2; //Field offset: 0x68
+		private ConfiguredTaskAwaiter<string> <>u__2; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -41,6 +41,6 @@ internal static class SerializableExtensions
 
 	[AsyncStateMachine(typeof(<SerializeToStringAsync>d__0))]
 	[Extension]
-	public static Task<String> SerializeToStringAsync(ISerializable serializable, IDiagnosticLogger logger, ISystemClock clock = null, CancellationToken cancellationToken = null) { }
+	public static Task<string> SerializeToStringAsync(ISerializable serializable, IDiagnosticLogger logger, ISystemClock clock = null, CancellationToken cancellationToken = null) { }
 
 }

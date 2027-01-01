@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AudioDataLoadState : int
+public enum AudioDataLoadState
 {
 	Unloaded = 0,
 	Loading = 1,

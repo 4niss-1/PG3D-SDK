@@ -6,14 +6,14 @@ namespace Unity.Hierarchy;
 [RequiredByNativeCode]
 public sealed class HierarchyFlattened : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToUnmanaged(HierarchyFlattened hierarchyFlattened) { }
+		public static nint ConvertToUnmanaged(HierarchyFlattened hierarchyFlattened) { }
 
 	}
 
-	internal struct Enumerator
+	public struct Enumerator
 	{
 		private readonly HierarchyFlattened m_HierarchyFlattened; //Field offset: 0x0
 		private readonly ReadOnlyNativeVector<HierarchyFlattenedNode> m_FlattenedNodes; //Field offset: 0x8
@@ -34,7 +34,7 @@ public sealed class HierarchyFlattened : IDisposable
 
 	}
 
-	private IntPtr m_Ptr; //Field offset: 0x10
+	private nint m_Ptr; //Field offset: 0x10
 	internal readonly Hierarchy m_Hierarchy; //Field offset: 0x18
 	private ReadOnlyNativeVector<HierarchyFlattenedNode> m_FlattenedNodes; //Field offset: 0x20
 	private int m_Version; //Field offset: 0x30
@@ -59,38 +59,38 @@ public sealed class HierarchyFlattened : IDisposable
 
 	internal int Version
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public HierarchyFlattened(Hierarchy hierarchy) { }
 
-	private HierarchyFlattened(IntPtr nativePtr, Hierarchy hierarchy, IntPtr flattenedNodesPtr, int flattenedNodesCount, int version) { }
+	private HierarchyFlattened(nint nativePtr, Hierarchy hierarchy, nint flattenedNodesPtr, int flattenedNodesCount, int version) { }
 
 	[NativeMethod(IsThreadSafe = True, ThrowsException = True)]
 	public bool Contains(in HierarchyNode node) { }
 
-	private static bool Contains_Injected(IntPtr _unity_self, in HierarchyNode node) { }
+	private static bool Contains_Injected(nint _unity_self, in HierarchyNode node) { }
 
 	[FreeFunction("HierarchyFlattenedBindings::Create", IsThreadSafe = True)]
-	private static IntPtr Create(IntPtr handlePtr, Hierarchy hierarchy, out IntPtr nodesPtr, out int nodesCount, out int version) { }
+	private static nint Create(nint handlePtr, Hierarchy hierarchy, out nint nodesPtr, out int nodesCount, out int version) { }
 
-	private static IntPtr Create_Injected(IntPtr handlePtr, IntPtr hierarchy, out IntPtr nodesPtr, out int nodesCount, out int version) { }
+	private static nint Create_Injected(nint handlePtr, nint hierarchy, out nint nodesPtr, out int nodesCount, out int version) { }
 
 	[RequiredByNativeCode]
-	private static IntPtr CreateHierarchyFlattened(IntPtr nativePtr, IntPtr hierarchyPtr, IntPtr flattenedNodesPtr, int flattenedNodesCount, int version) { }
+	private static nint CreateHierarchyFlattened(nint nativePtr, nint hierarchyPtr, nint flattenedNodesPtr, int flattenedNodesCount, int version) { }
 
 	[FreeFunction("HierarchyFlattenedBindings::Destroy", IsThreadSafe = True)]
-	private static void Destroy(IntPtr nativePtr) { }
+	private static void Destroy(nint nativePtr) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
 	public HierarchyFlattenedChildrenEnumerable EnumerateChildren(in HierarchyNode node) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	internal static HierarchyFlattened FromIntPtr(IntPtr handlePtr) { }
+	internal static HierarchyFlattened FromIntPtr(nint handlePtr) { }
 
 	public bool get_IsCreated() { }
 
@@ -99,7 +99,7 @@ public sealed class HierarchyFlattened : IDisposable
 	[NativeMethod("UpdateNeeded", IsThreadSafe = True)]
 	public bool get_UpdateNeeded() { }
 
-	private static bool get_UpdateNeeded_Injected(IntPtr _unity_self) { }
+	private static bool get_UpdateNeeded_Injected(nint _unity_self) { }
 
 	internal int get_Version() { }
 
@@ -108,14 +108,14 @@ public sealed class HierarchyFlattened : IDisposable
 	[NativeMethod(IsThreadSafe = True, ThrowsException = True)]
 	public int IndexOf(in HierarchyNode node) { }
 
-	private static int IndexOf_Injected(IntPtr _unity_self, in HierarchyNode node) { }
+	private static int IndexOf_Injected(nint _unity_self, in HierarchyNode node) { }
 
 	[NativeMethod(IsThreadSafe = True)]
 	public void Update() { }
 
-	private static void Update_Injected(IntPtr _unity_self) { }
+	private static void Update_Injected(nint _unity_self) { }
 
 	[RequiredByNativeCode]
-	private static void UpdateHierarchyFlattened(IntPtr handlePtr, IntPtr flattenedNodesPtr, int flattenedNodesCount, int version) { }
+	private static void UpdateHierarchyFlattened(nint handlePtr, nint flattenedNodesPtr, int flattenedNodesCount, int version) { }
 
 }

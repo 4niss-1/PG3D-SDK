@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core/Unity/Services/Core/ExternalUserIdProperty.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Unity.Services.Core"sv, "class"sv, "ExternalUserIdProperty"sv, "internal class ExternalUserIdProperty"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.ExternalUserIdProperty"sv, "field"sv, "UserIdChanged"sv, "private Action<String> UserIdChanged; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"Unity.Services.Core.ExternalUserIdProperty"sv, "field"sv, "UserIdChanged"sv, "private Action<string> UserIdChanged; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Unity.Services.Core.ExternalUserIdProperty"sv, "field"sv, "m_UserId"sv, "private string m_UserId; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"Unity.Services.Core.ExternalUserIdProperty"sv, "property"sv, "UserId"sv, "public string UserId"sv, ""sv, 9, -1},
     {"Unity.Services.Core.ExternalUserIdProperty.UserId"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},

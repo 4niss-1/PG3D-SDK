@@ -3,8 +3,8 @@ namespace System.Data.Common;
 internal abstract class DataStorage
 {
 	private static readonly Type[] s_storageClassType; //Field offset: 0x0
-	private static readonly Func<Type, Tuple`4<Boolean, Boolean, Boolean, Boolean>> s_inspectTypeForInterfaces; //Field offset: 0x8
-	private static readonly ConcurrentDictionary<Type, Tuple`4<Boolean, Boolean, Boolean, Boolean>> s_typeImplementsInterface; //Field offset: 0x10
+	private static readonly Func<Type, Tuple<bool, bool, bool, bool>> s_inspectTypeForInterfaces; //Field offset: 0x8
+	private static readonly ConcurrentDictionary<Type, Tuple<bool, bool, bool, bool>> s_typeImplementsInterface; //Field offset: 0x10
 	internal readonly DataColumn _column; //Field offset: 0x10
 	internal readonly DataTable _table; //Field offset: 0x18
 	internal readonly Type _dataType; //Field offset: 0x20
@@ -19,12 +19,12 @@ internal abstract class DataStorage
 
 	internal DataSetDateTime DateTimeMode
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	internal IFormatProvider FormatProvider
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	private static DataStorage() { }
@@ -35,9 +35,9 @@ internal abstract class DataStorage
 
 	protected DataStorage(DataColumn column, Type type, object defaultValue, object nullValue, StorageType storageType) { }
 
-	public override object Aggregate(Int32[] recordNos, AggregateType kind) { }
+	public virtual object Aggregate(int[] recordNos, AggregateType kind) { }
 
-	public object AggregateCount(Int32[] recordNos) { }
+	public object AggregateCount(int[] recordNos) { }
 
 	public abstract int Compare(int recordNo1, int recordNo2) { }
 
@@ -47,11 +47,11 @@ internal abstract class DataStorage
 
 	public abstract string ConvertObjectToXml(object value) { }
 
-	public override void ConvertObjectToXml(object value, XmlWriter xmlWriter, XmlRootAttribute xmlAttrib) { }
+	public virtual void ConvertObjectToXml(object value, XmlWriter xmlWriter, XmlRootAttribute xmlAttrib) { }
 
-	public override object ConvertValue(object value) { }
+	public virtual object ConvertValue(object value) { }
 
-	public override object ConvertXmlToObject(XmlReader xmlReader, XmlRootAttribute xmlAttrib) { }
+	public virtual object ConvertXmlToObject(XmlReader xmlReader, XmlRootAttribute xmlAttrib) { }
 
 	public abstract object ConvertXmlToObject(string s) { }
 
@@ -83,7 +83,7 @@ internal abstract class DataStorage
 
 	internal static StorageType GetStorageType(Type dataType) { }
 
-	public override int GetStringLength(int record) { }
+	public virtual int GetStringLength(int record) { }
 
 	internal static Type GetType(string value) { }
 
@@ -95,9 +95,9 @@ internal abstract class DataStorage
 
 	internal static bool ImplementsINullableValue(StorageType typeCode, Type dataType) { }
 
-	private static Tuple<Boolean, Boolean, Boolean, Boolean> InspectTypeForInterfaces(Type dataType) { }
+	private static Tuple<bool, bool, bool, bool> InspectTypeForInterfaces(Type dataType) { }
 
-	public override bool IsNull(int recordNo) { }
+	public virtual bool IsNull(int recordNo) { }
 
 	public static bool IsObjectNull(object value) { }
 
@@ -113,7 +113,7 @@ internal abstract class DataStorage
 
 	public abstract void Set(int recordNo, object value) { }
 
-	public override void SetCapacity(int capacity) { }
+	public virtual void SetCapacity(int capacity) { }
 
 	protected void SetNullBit(int recordNo, bool flag) { }
 

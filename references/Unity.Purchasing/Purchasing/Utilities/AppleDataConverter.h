@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing/Purchasing/Utilitie
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Purchasing.Utilities"sv, "class"sv, "AppleDataConverter"sv, "internal class AppleDataConverter"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Purchasing.Utilities.AppleDataConverter"sv, "method"sv, "AppleDataConverter"sv, "public AppleDataConverter() { }"sv, ""sv, 8, -1},
-    {"Purchasing.Utilities.AppleDataConverter"sv, "method"sv, "ConvertAppleProductDetailsResponseToSubscriptionInfoMap"sv, "internal Dictionary<String, IAppleSubscriptionInfo> ConvertAppleProductDetailsResponseToSubscriptionInfoMap(AppleProductDetailsResponse appleProductDetailsResponse) { }"sv, ""sv, 10, -1},
+    {"Purchasing.Utilities.AppleDataConverter"sv, "method"sv, "ConvertAppleProductDetailsResponseToSubscriptionInfoMap"sv, "internal Dictionary<string, IAppleSubscriptionInfo> ConvertAppleProductDetailsResponseToSubscriptionInfoMap(AppleProductDetailsResponse appleProductDetailsResponse) { }"sv, ""sv, 10, -1},
     {"Purchasing.Utilities.AppleDataConverter"sv, "method"sv, "ConvertAppleSubscriptionInfoResponseToSubscriptionInfo"sv, "internal IAppleSubscriptionInfo ConvertAppleSubscriptionInfoResponseToSubscriptionInfo(AppleSubscriptionInfoResponse response) { }"sv, ""sv, 12, -1},
 }};
 }

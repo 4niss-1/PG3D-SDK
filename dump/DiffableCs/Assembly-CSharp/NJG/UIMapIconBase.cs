@@ -3,64 +3,64 @@ namespace NJG;
 public class UIMapIconBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丒世丐丝丞丞丅丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙专丂丄不丅三不丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public UIMapIconBase <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丒世丐丝丞丞丅丌(int <>1__state) { }
+		public 丙专丂丄不丅三不丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static List<UIMapIconBase> 丝下丟专且业丆丌丕; //Field offset: 0x0
+	private static List<UIMapIconBase> 丅万丈万丑丝丄丛丞; //Field offset: 0x0
 	public NJGMapItem item; //Field offset: 0x20
 	public bool isValid; //Field offset: 0x28
 	public bool isMapIcon; //Field offset: 0x29
 	public bool isVisible; //Field offset: 0x2A
-	public object collider; //Field offset: 0x30
-	private Transform 业专丑万丘丂丑世七; //Field offset: 0x38
-	protected bool 下一丘丆专丙丏丑不; //Field offset: 0x40
-	protected bool 丅与丛丞东丗丈丕丂; //Field offset: 0x41
-	protected Vector3 三丑世七丙丘专丒丌; //Field offset: 0x44
-	private float 三丝上丕东一下丛丒; //Field offset: 0x50
-	protected bool 丞专丕下丗丝一丁丞; //Field offset: 0x54
-	protected bool 丈丟专一丁丏丁丂丂; //Field offset: 0x55
+	public Object collider; //Field offset: 0x30
+	private Transform 丑上丁丞专丏下丘丝; //Field offset: 0x38
+	protected bool 世不上丁且丒专丒七; //Field offset: 0x40
+	protected bool 丗且丁丘丐丁丗丆丙; //Field offset: 0x41
+	protected Vector3 丆丄丁丝丁三丅丛万; //Field offset: 0x44
+	private float 丆丗一丅丙丕业七东; //Field offset: 0x50
+	protected bool 丈上丙丄丑丙丂东丂; //Field offset: 0x54
+	protected bool 专丄一丘与丆丒丏万; //Field offset: 0x55
 
-	public float 丌丌丏丁一下丕丑业
+	public float 丁上丈丛丌丄专丏丆
 	{
 		 get { } //Length: 6
 		 set { } //Length: 6
 	}
 
-	public Transform 东丙七丁一丟丗世丑
+	public Transform 与上丏与下丛不东下
 	{
 		 get { } //Length: 124
 	}
@@ -75,29 +75,29 @@ public class UIMapIconBase : MonoBehaviour
 
 	private void OnDisable() { }
 
-	public override void OnEnable() { }
+	public virtual void OnEnable() { }
 
-	public override void Select() { }
+	public virtual void Select() { }
 
-	public void set_alpha(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_alpha(float 丁丗世下七丒丑丏丒) { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
-	public override void UnSelect() { }
+	public virtual void UnSelect() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	protected void 不丝丄丄丏丅丕与不() { }
+	protected virtual void 一上丌上丗丒三丐丘() { }
 
-	[IteratorStateMachine(typeof(万丒世丐丝丞丞丅丌))]
-	protected IEnumerator 丏业三世丅一上丆丒() { }
+	protected void 丌丑丅丐丑七丌丝下() { }
 
-	protected void 丗不丂丟上一丅丐世() { }
+	[IteratorStateMachine(typeof(丙专丂丄不丅三不丘))]
+	protected IEnumerator 不丞丅丟丐不三丝专() { }
 
-	protected override void 且上一丙且不东与丑() { }
+	protected virtual void 丐且上丐丘万丗业丅() { }
 
-	protected override void 丛丁丁丐丛世三业丈() { }
+	protected void 丒丁世丐丒专上丙与() { }
 
-	protected override void 丝不上下丒万丞丘丛() { }
+	protected virtual void 东丙丘丑丙丟丞三东() { }
 
 }

@@ -10,10 +10,10 @@ internal class IndexExpression : Expression, IVariable
 
 	public IndexExpression(Expression baseExp, string name, ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
-	public override void CompileAssignment(ByteCode bc, int stackofs, int tupleidx) { }
+	public void CompileAssignment(ByteCode bc, int stackofs, int tupleidx) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
 }

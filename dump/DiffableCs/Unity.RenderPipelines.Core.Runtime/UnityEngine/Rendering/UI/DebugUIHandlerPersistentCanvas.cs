@@ -37,6 +37,6 @@ internal class DebugUIHandlerPersistentCanvas : MonoBehaviour
 
 	internal void Toggle(Value widget, string displayName = null) { }
 
-	internal void Toggle(ValueTuple widget, Nullable<Int32> forceTupleIndex = null) { }
+	internal void Toggle(ValueTuple widget, Nullable<int> forceTupleIndex = null) { }
 
 }

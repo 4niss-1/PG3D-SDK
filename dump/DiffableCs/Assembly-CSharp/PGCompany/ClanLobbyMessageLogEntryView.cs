@@ -7,6 +7,6 @@ public class ClanLobbyMessageLogEntryView : DynamicStringWrapGridItem
 
 	public ClanLobbyMessageLogEntryView() { }
 
-	public virtual void UpdateContent(string 且三专不丗不丄下丙) { }
+	public override void UpdateContent(string 丒丑丐丐丙三丙丐丅) { }
 
 }

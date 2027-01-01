@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"RewardsListFirstAnimation"sv, "field"sv, "scrollViewHelpers"sv, "private List<ScrollViewHelper> scrollViewHelpers; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"RewardsListFirstAnimation"sv, "method"sv, "RewardsListFirstAnimation"sv, "public RewardsListFirstAnimation() { }"sv, ""sv, 8, -1},
     {"RewardsListFirstAnimation"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
-    {"RewardsListFirstAnimation"sv, "method"sv, "丁上丈丙东丛下下丘"sv, "private void 丁上丈丙东丛下下丘() { }"sv, ""sv, 12, -1},
-    {"RewardsListFirstAnimation"sv, "method"sv, "丏业丗丛且世丈丕丙"sv, "internal void 丏业丗丛且世丈丕丙() { }"sv, ""sv, 14, -1},
-    {"RewardsListFirstAnimation"sv, "method"sv, "业丝丆丙与丘丞一丈"sv, "private void 业丝丆丙与丘丞一丈() { }"sv, ""sv, 16, -1},
+    {"RewardsListFirstAnimation"sv, "method"sv, "三丘丞丐上丌丑丒丗"sv, "internal void 三丘丞丐上丌丑丒丗() { }"sv, ""sv, 12, -1},
+    {"RewardsListFirstAnimation"sv, "method"sv, "且丘丛丆丒丝丘专丌"sv, "private void 且丘丛丆丒丝丘专丌() { }"sv, ""sv, 14, -1},
+    {"RewardsListFirstAnimation"sv, "method"sv, "丞专丛万世下丒东东"sv, "private void 丞专丛万世下丒东东() { }"sv, ""sv, 16, -1},
 }};
 }

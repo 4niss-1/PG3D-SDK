@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Steamworks.RemoteStorageFileShareResult_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.RemoteStorageFileShareResult_t"sv, "field"sv, "m_eResult"sv, "public EResult m_eResult; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.RemoteStorageFileShareResult_t"sv, "field"sv, "m_hFile"sv, "public UGCHandle_t m_hFile; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Steamworks.RemoteStorageFileShareResult_t"sv, "field"sv, "m_rgchFilename_"sv, "private Byte[] m_rgchFilename_; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"Steamworks.RemoteStorageFileShareResult_t"sv, "field"sv, "m_rgchFilename_"sv, "private byte[] m_rgchFilename_; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Steamworks.RemoteStorageFileShareResult_t"sv, "property"sv, "m_rgchFilename"sv, "public string m_rgchFilename"sv, ""sv, 11, -1},
     {"Steamworks.RemoteStorageFileShareResult_t.m_rgchFilename"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 13, -1},
     {"Steamworks.RemoteStorageFileShareResult_t.m_rgchFilename"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 14, -1},

@@ -39,8 +39,8 @@ public class Clickable : PointerManipulator
 
 	internal bool acceptClicksIfDisabled
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 107
+		 get { } //Length: 5
+		 set { } //Length: 107
 	}
 
 	protected bool active
@@ -53,10 +53,10 @@ public class Clickable : PointerManipulator
 
 	private InvokePolicy invokePolicy
 	{
-		private get { } //Length: 11
+		 get { } //Length: 11
 	}
 
-	public private Vector2 lastMousePosition
+	public Vector2 lastMousePosition
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
@@ -104,15 +104,15 @@ public class Clickable : PointerManipulator
 
 	private void OnTimer(TimerState timerState) { }
 
-	protected override void ProcessCancelEvent(EventBase evt, int pointerId) { }
+	protected virtual void ProcessCancelEvent(EventBase evt, int pointerId) { }
 
-	protected override void ProcessDownEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
+	protected virtual void ProcessDownEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
 
-	protected override void ProcessMoveEvent(EventBase evt, Vector2 localPosition) { }
+	protected virtual void ProcessMoveEvent(EventBase evt, Vector2 localPosition) { }
 
-	protected override void ProcessUpEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
+	protected virtual void ProcessUpEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
 
-	protected virtual void RegisterCallbacksOnTarget() { }
+	protected override void RegisterCallbacksOnTarget() { }
 
 	[CompilerGenerated]
 	public void remove_clicked(Action value) { }
@@ -132,6 +132,6 @@ public class Clickable : PointerManipulator
 
 	internal void SimulateSingleClick(EventBase evt, int delayMs = 100) { }
 
-	protected virtual void UnregisterCallbacksFromTarget() { }
+	protected override void UnregisterCallbacksFromTarget() { }
 
 }

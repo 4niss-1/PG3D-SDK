@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal enum JoinType : int
+internal enum JoinType
 {
 	CreateRoom = 0,
 	JoinRoom = 1,

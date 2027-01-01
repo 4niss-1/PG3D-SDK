@@ -32,8 +32,8 @@ public class PropertyRule : IValidationRule
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass72_0
 	{
-		public Func<IValidationContext, Boolean> condition; //Field offset: 0x10
-		public Func<IValidationContext, Boolean> original; //Field offset: 0x18
+		public Func<IValidationContext, bool> condition; //Field offset: 0x10
+		public Func<IValidationContext, bool> original; //Field offset: 0x18
 
 		public <>c__DisplayClass72_0() { }
 
@@ -45,20 +45,20 @@ public class PropertyRule : IValidationRule
 	private struct <InvokePropertyValidatorAsync>d__68 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<IEnumerable`1<ValidationFailure>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<IEnumerable<ValidationFailure>> <>t__builder; //Field offset: 0x8
 		public IValidationContext context; //Field offset: 0x20
 		public PropertyRule <>4__this; //Field offset: 0x28
 		public string propertyName; //Field offset: 0x30
 		public IPropertyValidator validator; //Field offset: 0x38
 		public CancellationToken cancellation; //Field offset: 0x40
 		private PropertyValidatorContext <propertyContext>5__2; //Field offset: 0x48
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x50
-		private TaskAwaiter<IEnumerable`1<ValidationFailure>> <>u__2; //Field offset: 0x58
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x50
+		private TaskAwaiter<IEnumerable<ValidationFailure>> <>u__2; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -66,19 +66,19 @@ public class PropertyRule : IValidationRule
 	private struct <RunDependentRulesAsync>d__67 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<IEnumerable`1<ValidationFailure>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<IEnumerable<ValidationFailure>> <>t__builder; //Field offset: 0x8
 		public PropertyRule <>4__this; //Field offset: 0x20
 		public CancellationToken cancellation; //Field offset: 0x28
 		public IValidationContext context; //Field offset: 0x30
 		private List<ValidationFailure> <failures>5__2; //Field offset: 0x38
 		private Enumerator<IValidationRule> <>7__wrap2; //Field offset: 0x40
 		private List<ValidationFailure> <>7__wrap3; //Field offset: 0x58
-		private TaskAwaiter<IEnumerable`1<ValidationFailure>> <>u__1; //Field offset: 0x60
+		private TaskAwaiter<IEnumerable<ValidationFailure>> <>u__1; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -99,16 +99,16 @@ public class PropertyRule : IValidationRule
 		private IEnumerator<ValidationFailure> <>7__wrap6; //Field offset: 0x78
 		private Enumerator<IValidationRule> <>7__wrap7; //Field offset: 0x80
 
-		private override ValidationFailure System.Collections.Generic.IEnumerator<FluentValidation.Results.ValidationFailure>.Current
+		private ValidationFailure System.Collections.Generic.IEnumerator<FluentValidation.Results.ValidationFailure>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -122,25 +122,25 @@ public class PropertyRule : IValidationRule
 
 		private void <>m__Finally4() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<ValidationFailure> System.Collections.Generic.IEnumerable<FluentValidation.Results.ValidationFailure>.GetEnumerator() { }
+		private IEnumerator<ValidationFailure> System.Collections.Generic.IEnumerable<FluentValidation.Results.ValidationFailure>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override ValidationFailure System.Collections.Generic.IEnumerator<FluentValidation.Results.ValidationFailure>.get_Current() { }
+		private ValidationFailure System.Collections.Generic.IEnumerator<FluentValidation.Results.ValidationFailure>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -148,22 +148,22 @@ public class PropertyRule : IValidationRule
 	private struct <ValidateAsync>d__66 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<IEnumerable`1<ValidationFailure>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<IEnumerable<ValidationFailure>> <>t__builder; //Field offset: 0x8
 		public IValidationContext context; //Field offset: 0x20
 		public PropertyRule <>4__this; //Field offset: 0x28
 		public CancellationToken cancellation; //Field offset: 0x30
 		private string <propertyName>5__2; //Field offset: 0x38
 		private CascadeMode <cascade>5__3; //Field offset: 0x40
 		private List<ValidationFailure> <failures>5__4; //Field offset: 0x48
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x50
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x50
 		private Enumerator<IPropertyValidator> <>7__wrap4; //Field offset: 0x58
-		private TaskAwaiter<IEnumerable`1<ValidationFailure>> <>u__2; //Field offset: 0x70
+		private TaskAwaiter<IEnumerable<ValidationFailure>> <>u__2; //Field offset: 0x70
 		private List<ValidationFailure> <>7__wrap5; //Field offset: 0x78
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -171,34 +171,34 @@ public class PropertyRule : IValidationRule
 	private Func<CascadeMode> _cascadeModeThunk; //Field offset: 0x18
 	private string _propertyDisplayName; //Field offset: 0x20
 	private string _propertyName; //Field offset: 0x28
-	private String[] _ruleSet; //Field offset: 0x30
-	private Func<IValidationContext, Boolean> _condition; //Field offset: 0x38
-	private Func<IValidationContext, CancellationToken, Task`1<Boolean>> _asyncCondition; //Field offset: 0x40
+	private string[] _ruleSet; //Field offset: 0x30
+	private Func<IValidationContext, bool> _condition; //Field offset: 0x38
+	private Func<IValidationContext, CancellationToken, Task<bool>> _asyncCondition; //Field offset: 0x40
 	[CompilerGenerated]
 	private readonly MemberInfo <Member>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private readonly Func<Object, Object> <PropertyFunc>k__BackingField; //Field offset: 0x50
+	private readonly Func<object, object> <PropertyFunc>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private readonly LambdaExpression <Expression>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
 	private IStringSource <DisplayName>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action<Object, IEnumerable`1<ValidationFailure>> <OnFailure>k__BackingField; //Field offset: 0x68
+	private Action<object, IEnumerable<ValidationFailure>> <OnFailure>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
 	private readonly Type <TypeToValidate>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
-	private Func<MessageBuilderContext, String> <MessageBuilder>k__BackingField; //Field offset: 0x78
+	private Func<MessageBuilderContext, string> <MessageBuilder>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
 	private List<IValidationRule> <DependentRules>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
-	private Func<Object, Object> <Transformer>k__BackingField; //Field offset: 0x88
+	private Func<object, object> <Transformer>k__BackingField; //Field offset: 0x88
 
 	public IPropertyValidator CurrentValidator
 	{
 		 get { } //Length: 58
 	}
 
-	public private List<IValidationRule> DependentRules
+	public List<IValidationRule> DependentRules
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -220,19 +220,19 @@ public class PropertyRule : IValidationRule
 		 get { } //Length: 5
 	}
 
-	public Func<MessageBuilderContext, String> MessageBuilder
+	public Func<MessageBuilderContext, string> MessageBuilder
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public Action<Object, IEnumerable`1<ValidationFailure>> OnFailure
+	public Action<object, IEnumerable<ValidationFailure>> OnFailure
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public Func<Object, Object> PropertyFunc
+	public Func<object, object> PropertyFunc
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -244,31 +244,31 @@ public class PropertyRule : IValidationRule
 		 set { } //Length: 54
 	}
 
-	public override String[] RuleSets
+	public string[] RuleSets
 	{
 		 get { } //Length: 5
 	}
 
-	public Func<Object, Object> Transformer
+	public Func<object, object> Transformer
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public override IEnumerable<IPropertyValidator> Validators
+	public IEnumerable<IPropertyValidator> Validators
 	{
 		 get { } //Length: 5
 	}
 
-	public PropertyRule(MemberInfo member, Func<Object, Object> propertyFunc, LambdaExpression expression, Func<CascadeMode> cascadeModeThunk, Type typeToValidate, Type containerType) { }
+	public PropertyRule(MemberInfo member, Func<object, object> propertyFunc, LambdaExpression expression, Func<CascadeMode> cascadeModeThunk, Type typeToValidate, Type containerType) { }
 
 	public void AddValidator(IPropertyValidator validator) { }
 
-	public override void ApplyCondition(Func<PropertyValidatorContext, Boolean> predicate, ApplyConditionTo applyConditionTo = 0) { }
+	public void ApplyCondition(Func<PropertyValidatorContext, bool> predicate, ApplyConditionTo applyConditionTo = 0) { }
 
-	public override void ApplySharedCondition(Func<IValidationContext, Boolean> condition) { }
+	public void ApplySharedCondition(Func<IValidationContext, bool> condition) { }
 
-	public static PropertyRule Create(Expression<Func`2<T, TProperty>> expression, Func<CascadeMode> cascadeModeThunk, bool bypassCache = false) { }
+	public static PropertyRule Create(Expression<Func<T, TProperty>> expression, Func<CascadeMode> cascadeModeThunk, bool bypassCache = false) { }
 
 	public IPropertyValidator get_CurrentValidator() { }
 
@@ -282,32 +282,32 @@ public class PropertyRule : IValidationRule
 	public LambdaExpression get_Expression() { }
 
 	[CompilerGenerated]
-	public Func<MessageBuilderContext, String> get_MessageBuilder() { }
+	public Func<MessageBuilderContext, string> get_MessageBuilder() { }
 
 	[CompilerGenerated]
-	public Action<Object, IEnumerable`1<ValidationFailure>> get_OnFailure() { }
+	public Action<object, IEnumerable<ValidationFailure>> get_OnFailure() { }
 
 	[CompilerGenerated]
-	public Func<Object, Object> get_PropertyFunc() { }
+	public Func<object, object> get_PropertyFunc() { }
 
 	public string get_PropertyName() { }
 
-	public override String[] get_RuleSets() { }
+	public string[] get_RuleSets() { }
 
 	[CompilerGenerated]
-	public Func<Object, Object> get_Transformer() { }
+	public Func<object, object> get_Transformer() { }
 
-	public override IEnumerable<IPropertyValidator> get_Validators() { }
+	public IEnumerable<IPropertyValidator> get_Validators() { }
 
 	public string GetDisplayName(ICommonContext context) { }
 
-	protected override IEnumerable<ValidationFailure> InvokePropertyValidator(IValidationContext context, IPropertyValidator validator, string propertyName) { }
+	protected virtual IEnumerable<ValidationFailure> InvokePropertyValidator(IValidationContext context, IPropertyValidator validator, string propertyName) { }
 
 	[AsyncStateMachine(typeof(<InvokePropertyValidatorAsync>d__68))]
-	protected override Task<IEnumerable`1<ValidationFailure>> InvokePropertyValidatorAsync(IValidationContext context, IPropertyValidator validator, string propertyName, CancellationToken cancellation) { }
+	protected virtual Task<IEnumerable<ValidationFailure>> InvokePropertyValidatorAsync(IValidationContext context, IPropertyValidator validator, string propertyName, CancellationToken cancellation) { }
 
 	[AsyncStateMachine(typeof(<RunDependentRulesAsync>d__67))]
-	private Task<IEnumerable`1<ValidationFailure>> RunDependentRulesAsync(IValidationContext context, CancellationToken cancellation) { }
+	private Task<IEnumerable<ValidationFailure>> RunDependentRulesAsync(IValidationContext context, CancellationToken cancellation) { }
 
 	[CompilerGenerated]
 	private void set_DependentRules(List<IValidationRule> value) { }
@@ -318,9 +318,9 @@ public class PropertyRule : IValidationRule
 	public void set_PropertyName(string value) { }
 
 	[IteratorStateMachine(typeof(<Validate>d__65))]
-	public override IEnumerable<ValidationFailure> Validate(IValidationContext context) { }
+	public virtual IEnumerable<ValidationFailure> Validate(IValidationContext context) { }
 
 	[AsyncStateMachine(typeof(<ValidateAsync>d__66))]
-	public override Task<IEnumerable`1<ValidationFailure>> ValidateAsync(IValidationContext context, CancellationToken cancellation) { }
+	public virtual Task<IEnumerable<ValidationFailure>> ValidateAsync(IValidationContext context, CancellationToken cancellation) { }
 
 }

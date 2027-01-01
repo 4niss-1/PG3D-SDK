@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "StoreConnectionFailureDescription"sv, "public class StoreConnectionFailureDescription : IRetryableRequestFailureDescription"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "field"sv, "message"sv, "public string message; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "field"sv, "isRetryable"sv, "public bool isRetryable; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "property"sv, "IsRetryable"sv, "public override bool IsRetryable"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "property"sv, "IsRetryable"sv, "public bool IsRetryable"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.StoreConnectionFailureDescription.IsRetryable"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "property"sv, "Message"sv, "public string Message"sv, ""sv, 15, -1},
     {"UnityEngine.Purchasing.StoreConnectionFailureDescription.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "method"sv, "StoreConnectionFailureDescription"sv, "public StoreConnectionFailureDescription(string message, bool isRetryable = false) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "method"sv, "get_IsRetryable"sv, "public override bool get_IsRetryable() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "method"sv, "get_IsRetryable"sv, "public bool get_IsRetryable() { }"sv, ""sv, 22, -1},
     {"UnityEngine.Purchasing.StoreConnectionFailureDescription"sv, "method"sv, "get_Message"sv, "public string get_Message() { }"sv, ""sv, 24, -1},
 }};
 }

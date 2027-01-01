@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2cde3d77e34b28ec43c7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Text/NormalizationCheck.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Text"sv, "enum"sv, "NormalizationCheck"sv, "internal enum NormalizationCheck : int"sv, ""sv, 3, -1},
+    {"System.Text"sv, "enum"sv, "NormalizationCheck"sv, "internal enum NormalizationCheck"sv, ""sv, 3, -1},
     {"System.Text.NormalizationCheck"sv, "enum_value"sv, "Yes"sv, "Yes = 0,"sv, ""sv, 5, -1},
     {"System.Text.NormalizationCheck"sv, "enum_value"sv, "No"sv, "No = 1,"sv, ""sv, 6, -1},
     {"System.Text.NormalizationCheck"sv, "enum_value"sv, "Maybe"sv, "Maybe = 2,"sv, ""sv, 7, -1},

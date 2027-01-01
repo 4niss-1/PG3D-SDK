@@ -4,14 +4,14 @@ namespace System.Text.RegularExpressions;
 [Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct RegexWriter
 {
-	private ValueListBuilder<Int32> _emitted; //Field offset: 0x0
-	private ValueListBuilder<Int32> _intStack; //Field offset: 0x20
-	private readonly Dictionary<String, Int32> _stringHash; //Field offset: 0x40
-	private readonly List<String> _stringTable; //Field offset: 0x48
+	private ValueListBuilder<int> _emitted; //Field offset: 0x0
+	private ValueListBuilder<int> _intStack; //Field offset: 0x20
+	private readonly Dictionary<string, int> _stringHash; //Field offset: 0x40
+	private readonly List<string> _stringTable; //Field offset: 0x48
 	private Hashtable _caps; //Field offset: 0x50
 	private int _trackCount; //Field offset: 0x58
 
-	private RegexWriter(Span<Int32> emittedSpan, Span<Int32> intStackSpan) { }
+	private RegexWriter(Span<int> emittedSpan, Span<int> intStackSpan) { }
 
 	public void Dispose() { }
 

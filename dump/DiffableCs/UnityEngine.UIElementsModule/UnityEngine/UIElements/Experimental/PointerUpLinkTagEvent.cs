@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Experimental;
 
-public class PointerUpLinkTagEvent : PointerEventBase<PointerUpLinkTagEvent>
+public class PointerUpLinkTagEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -25,24 +25,24 @@ public class PointerUpLinkTagEvent : PointerEventBase<PointerUpLinkTagEvent>
 	private string linkID
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private string linkText
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private static PointerUpLinkTagEvent() { }
 
 	public PointerUpLinkTagEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	public static PointerUpLinkTagEvent GetPooled(IPointerEvent evt, string linkID, string linkText) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

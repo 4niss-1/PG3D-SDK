@@ -2,16 +2,16 @@
 
 public class ClockSceneController : MonoBehaviour
 {
-	internal enum 丑丟丞丝丝丝丄丂丗 : int
+	public enum 丆丟丈七且不丞下专
 	{
 		minutes = 0,
 		hour = 1,
 	}
 
-	public 丑丟丞丝丝丝丄丂丗 type; //Field offset: 0x20
-	private Transform 不丘丘丏东丂东丅世; //Field offset: 0x28
+	public 丆丟丈七且不丞下专 type; //Field offset: 0x20
+	private Transform 一丂七丘丘丟丅丛下; //Field offset: 0x28
 	public DisableObjectFromTimer bats; //Field offset: 0x30
-	private int 丏与丏丈上世丑丕世; //Field offset: 0x38
+	private int 丕不丌万东一丝丏丝; //Field offset: 0x38
 
 	public ClockSceneController() { }
 
@@ -19,6 +19,6 @@ public class ClockSceneController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 不丟丁丙东上丟三丝() { }
+	private void 万丒丙丂三丝丝世丟() { }
 
 }

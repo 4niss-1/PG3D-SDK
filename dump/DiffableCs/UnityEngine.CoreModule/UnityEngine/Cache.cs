@@ -13,7 +13,7 @@ public struct Cache : IEquatable<Cache>
 
 	internal int handle
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public long maximumAvailableStorageSpace
@@ -44,9 +44,9 @@ public struct Cache : IEquatable<Cache>
 	[NativeThrows]
 	internal static void Cache_SetMaximumDiskSpaceAvailable(int handle, long value) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(Cache other) { }
+	public bool Equals(Cache other) { }
 
 	internal int get_handle() { }
 
@@ -54,7 +54,7 @@ public struct Cache : IEquatable<Cache>
 
 	public bool get_valid() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_expirationDelay(int value) { }
 

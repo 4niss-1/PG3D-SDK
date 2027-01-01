@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.LeaderboardNewYear2023"sv, "class"sv, "GmhLeaderboardTabController"sv, "internal sealed class GmhLeaderboardTabController : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "field"sv, "_twoTabsContainer"sv, "private GmhTournamentLeaderboardTabPanel _twoTabsContainer; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "field"sv, "_threeTabsContainer"sv, "private GmhTournamentLeaderboardTabPanel _threeTabsContainer; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "field"sv, "丒七上且丆丁丌三丙"sv, "private bool 丒七上且丆丁丌三丙; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "field"sv, "丆东丐且不万与丂专"sv, "private bool 丆东丐且不万与丂专; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "method"sv, "GmhLeaderboardTabController"sv, "public GmhLeaderboardTabController() { }"sv, ""sv, 11, -1},
     {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
-    {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "method"sv, "丕与丘丟丑丝丘丙丆"sv, "internal void 丕与丘丟丑丝丘丙丆() { }"sv, ""sv, 17, -1},
-    {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "method"sv, "业与丆丐不与丁丑与"sv, "private void 业与丆丐不与丁丑与() { }"sv, ""sv, 19, -1},
+    {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "method"sv, "丐丏上万丁与丄丐丙"sv, "private void 丐丏上万丁与丄丐丙() { }"sv, ""sv, 17, -1},
+    {"PGCompany.LeaderboardNewYear2023.GmhLeaderboardTabController"sv, "method"sv, "业专丏丅丟丆丁丞丅"sv, "internal void 业专丏丅丟丆丁丞丅() { }"sv, ""sv, 19, -1},
 }};
 }

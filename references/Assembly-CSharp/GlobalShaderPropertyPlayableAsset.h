@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"GlobalShaderPropertyPlayableAsset"sv, "field"sv, "originalValue"sv, "public float originalValue; //Field offset: 0x1C"sv, ""sv, 6, 28},
     {"GlobalShaderPropertyPlayableAsset"sv, "field"sv, "propertyName"sv, "public string propertyName; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"GlobalShaderPropertyPlayableAsset"sv, "method"sv, "GlobalShaderPropertyPlayableAsset"sv, "public GlobalShaderPropertyPlayableAsset() { }"sv, ""sv, 9, -1},
-    {"GlobalShaderPropertyPlayableAsset"sv, "method"sv, "CreatePlayable"sv, "public virtual Playable CreatePlayable(PlayableGraph 丂专丌丙丈下丌丟丟, GameObject 业不丈丒丏上丌丏业) { }"sv, ""sv, 11, -1},
+    {"GlobalShaderPropertyPlayableAsset"sv, "method"sv, "CreatePlayable"sv, "public override Playable CreatePlayable(PlayableGraph 三丑丏七丕丞丅下丑, GameObject 丛丆丙丅丅丈丅三不) { }"sv, ""sv, 11, -1},
 }};
 }

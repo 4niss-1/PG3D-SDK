@@ -12,8 +12,8 @@ internal class ArrayMemberDescriptor : ObjectCallbackMemberDescriptor, IWireable
 
 	private static object ArrayIndexerSet(object arrayObj, ScriptExecutionContext ctx, CallbackArguments args) { }
 
-	private static Int32[] BuildArrayIndices(CallbackArguments args, int count) { }
+	private static int[] BuildArrayIndices(CallbackArguments args, int count) { }
 
-	public override void PrepareForWiring(Table t) { }
+	public void PrepareForWiring(Table t) { }
 
 }

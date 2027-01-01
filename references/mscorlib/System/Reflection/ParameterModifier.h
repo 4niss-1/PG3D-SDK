@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/ParameterModifier.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System.Reflection"sv, "struct"sv, "ParameterModifier"sv, "public struct ParameterModifier"sv, "[DefaultMember(\"Item\")] [IsReadOnly]"sv, 5, -1},
-    {"System.Reflection.ParameterModifier"sv, "field"sv, "_byRef"sv, "private readonly Boolean[] _byRef; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"System.Reflection.ParameterModifier"sv, "field"sv, "_byRef"sv, "private readonly bool[] _byRef; //Field offset: 0x0"sv, ""sv, 7, 0},
 }};
 }

@@ -8,6 +8,6 @@ public sealed class EmptyEnumerable : IEnumerable
 
 	private EmptyEnumerable() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 }

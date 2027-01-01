@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal abstract class RenderGraphResourcePool : IRenderGraphResourcePool
+internal abstract class RenderGraphResourcePool`1 : IRenderGraphResourcePool
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -24,18 +24,18 @@ internal abstract class RenderGraphResourcePool : IRenderGraphResourcePool
 	}
 
 	private const int kStaleResourceLifetime; //Field offset: 0x0
-	private static List<Int32> s_ToRemoveList; //Field offset: 0x0
+	private static List<int> s_ToRemoveList; //Field offset: 0x0
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"resource", "frameIndex"})]
-	protected Dictionary<Int32, SortedList`2<Int32, ValueTuple`2<Type, Int32>>> m_ResourcePool; //Field offset: 0x0
-	private List<ValueTuple`2<Int32, Type>> m_FrameAllocatedResources; //Field offset: 0x0
+	protected Dictionary<int, SortedList<int, ValueTuple<Type, int>>> m_ResourcePool; //Field offset: 0x0
+	private List<ValueTuple<int, Type>> m_FrameAllocatedResources; //Field offset: 0x0
 
 	private static RenderGraphResourcePool`1() { }
 
 	protected RenderGraphResourcePool`1() { }
 
-	public virtual void CheckFrameAllocation(bool onException, int frameIndex) { }
+	public override void CheckFrameAllocation(bool onException, int frameIndex) { }
 
-	public virtual void Cleanup() { }
+	public override void Cleanup() { }
 
 	public float GetMemorySizeInMB() { }
 
@@ -49,9 +49,9 @@ internal abstract class RenderGraphResourcePool : IRenderGraphResourcePool
 
 	protected abstract int GetSortIndex(Type res) { }
 
-	public virtual void LogResources(RenderGraphLogger logger) { }
+	public override void LogResources(RenderGraphLogger logger) { }
 
-	public virtual void PurgeUnusedResources(int currentFrameIndex) { }
+	public override void PurgeUnusedResources(int currentFrameIndex) { }
 
 	[Conditional("DEVELOPMENT_BUILD")]
 	[Conditional("UNITY_EDITOR")]

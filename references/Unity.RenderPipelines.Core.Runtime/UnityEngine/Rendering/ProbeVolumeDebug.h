@@ -41,7 +41,7 @@ inline constexpr std::array<Declaration, 35> declarations{{
     {"UnityEngine.Rendering.ProbeVolumeDebug"sv, "field"sv, "visibleLayers"sv, "public byte visibleLayers; //Field offset: 0x5C"sv, ""sv, 34, 92},
     {"UnityEngine.Rendering.ProbeVolumeDebug"sv, "method"sv, "ProbeVolumeDebug"sv, "public ProbeVolumeDebug() { }"sv, ""sv, 36, -1},
     {"UnityEngine.Rendering.ProbeVolumeDebug"sv, "method"sv, "<GetReset>b__32_0"sv, "private void <GetReset>b__32_0() { }"sv, "[CompilerGenerated]"sv, 39, -1},
-    {"UnityEngine.Rendering.ProbeVolumeDebug"sv, "method"sv, "GetReset"sv, "public override Action GetReset() { }"sv, ""sv, 41, -1},
+    {"UnityEngine.Rendering.ProbeVolumeDebug"sv, "method"sv, "GetReset"sv, "public Action GetReset() { }"sv, ""sv, 41, -1},
     {"UnityEngine.Rendering.ProbeVolumeDebug"sv, "method"sv, "Init"sv, "private void Init() { }"sv, ""sv, 43, -1},
 }};
 }

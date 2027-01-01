@@ -2,11 +2,11 @@ namespace Sentry.Internal.JsonConverters;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal class UIntPtrNullableJsonConverter : JsonConverter<Nullable`1<UIntPtr>>
+internal class UIntPtrNullableJsonConverter
 {
 
 	public UIntPtrNullableJsonConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, Nullable<UIntPtr> value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, Nullable<nuint> value, JsonSerializerOptions options) { }
 
 }

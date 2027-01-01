@@ -5,106 +5,106 @@ internal sealed class SignatureConstructedGenericType : SignatureType
 	private readonly Type _genericTypeDefinition; //Field offset: 0x18
 	private readonly Type[] _genericTypeArguments; //Field offset: 0x20
 
-	public virtual bool ContainsGenericParameters
+	public sealed override bool ContainsGenericParameters
 	{
 		 get { } //Length: 153
 	}
 
-	internal virtual SignatureType ElementType
+	internal sealed override SignatureType ElementType
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual int GenericParameterPosition
+	public sealed override int GenericParameterPosition
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual Type[] GenericTypeArguments
+	public sealed override Type[] GenericTypeArguments
 	{
 		 get { } //Length: 119
 	}
 
-	public virtual bool IsConstructedGenericType
+	public sealed override bool IsConstructedGenericType
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool IsGenericMethodParameter
+	public sealed override bool IsGenericMethodParameter
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool IsGenericParameter
+	public sealed override bool IsGenericParameter
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool IsGenericTypeDefinition
+	public sealed override bool IsGenericTypeDefinition
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool IsSZArray
+	public sealed override bool IsSZArray
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool IsVariableBoundArray
+	public sealed override bool IsVariableBoundArray
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual string Name
+	public sealed override string Name
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual string Namespace
+	public sealed override string Namespace
 	{
 		 get { } //Length: 42
 	}
 
 	internal SignatureConstructedGenericType(Type genericTypeDefinition, Type[] typeArguments) { }
 
-	public virtual bool get_ContainsGenericParameters() { }
+	public sealed override bool get_ContainsGenericParameters() { }
 
-	internal virtual SignatureType get_ElementType() { }
+	internal sealed override SignatureType get_ElementType() { }
 
-	public virtual int get_GenericParameterPosition() { }
+	public sealed override int get_GenericParameterPosition() { }
 
-	public virtual Type[] get_GenericTypeArguments() { }
+	public sealed override Type[] get_GenericTypeArguments() { }
 
-	public virtual bool get_IsConstructedGenericType() { }
+	public sealed override bool get_IsConstructedGenericType() { }
 
-	public virtual bool get_IsGenericMethodParameter() { }
+	public sealed override bool get_IsGenericMethodParameter() { }
 
-	public virtual bool get_IsGenericParameter() { }
+	public sealed override bool get_IsGenericParameter() { }
 
-	public virtual bool get_IsGenericTypeDefinition() { }
+	public sealed override bool get_IsGenericTypeDefinition() { }
 
-	public virtual bool get_IsSZArray() { }
+	public sealed override bool get_IsSZArray() { }
 
-	public virtual bool get_IsVariableBoundArray() { }
+	public sealed override bool get_IsVariableBoundArray() { }
 
-	public virtual string get_Name() { }
+	public sealed override string get_Name() { }
 
-	public virtual string get_Namespace() { }
+	public sealed override string get_Namespace() { }
 
-	public virtual int GetArrayRank() { }
+	public sealed override int GetArrayRank() { }
 
-	public virtual Type[] GetGenericArguments() { }
+	public sealed override Type[] GetGenericArguments() { }
 
-	public virtual Type GetGenericTypeDefinition() { }
+	public sealed override Type GetGenericTypeDefinition() { }
 
-	protected virtual bool HasElementTypeImpl() { }
+	protected sealed override bool HasElementTypeImpl() { }
 
-	protected virtual bool IsArrayImpl() { }
+	protected sealed override bool IsArrayImpl() { }
 
-	protected virtual bool IsByRefImpl() { }
+	protected sealed override bool IsByRefImpl() { }
 
-	protected virtual bool IsPointerImpl() { }
+	protected sealed override bool IsPointerImpl() { }
 
-	public virtual string ToString() { }
+	public sealed override string ToString() { }
 
 }

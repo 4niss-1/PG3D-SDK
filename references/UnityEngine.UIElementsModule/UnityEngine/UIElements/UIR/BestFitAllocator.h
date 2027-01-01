@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/BestFitAllocator.cs"sv;
 inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.UIElements.UIR"sv, "class"sv, "BestFitAllocator"sv, "internal class BestFitAllocator"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UIR.BestFitAllocator"sv, "class"sv, "Block"sv, "private class Block : LinkedPoolItem<Block>"sv, ""sv, 5, -1},
+    {"UnityEngine.UIElements.UIR.BestFitAllocator"sv, "class"sv, "Block"sv, "private class Block"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UIR.BestFitAllocator.Block"sv, "field"sv, "start"sv, "public uint start; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"UnityEngine.UIElements.UIR.BestFitAllocator.Block"sv, "field"sv, "end"sv, "public uint end; //Field offset: 0x1C"sv, ""sv, 8, 28},
     {"UnityEngine.UIElements.UIR.BestFitAllocator.Block"sv, "field"sv, "prev"sv, "public Block prev; //Field offset: 0x20"sv, ""sv, 9, 32},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.UIElements.UIR.BestFitAllocator.Block.size"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 17, -1},
     {"UnityEngine.UIElements.UIR.BestFitAllocator.Block"sv, "method"sv, "Block"sv, "public Block() { }"sv, ""sv, 20, -1},
     {"UnityEngine.UIElements.UIR.BestFitAllocator.Block"sv, "method"sv, "get_size"sv, "public uint get_size() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.UIElements.UIR.BestFitAllocator"sv, "class"sv, "BlockPool"sv, "private class BlockPool : LinkedPool<Block>"sv, ""sv, 26, -1},
+    {"UnityEngine.UIElements.UIR.BestFitAllocator"sv, "class"sv, "BlockPool"sv, "private class BlockPool"sv, ""sv, 26, -1},
     {"UnityEngine.UIElements.UIR.BestFitAllocator.BlockPool"sv, "method"sv, "BlockPool"sv, "public BlockPool() { }"sv, ""sv, 29, -1},
     {"UnityEngine.UIElements.UIR.BestFitAllocator.BlockPool"sv, "method"sv, "CreateBlock"sv, "private static Block CreateBlock() { }"sv, ""sv, 31, -1},
     {"UnityEngine.UIElements.UIR.BestFitAllocator.BlockPool"sv, "method"sv, "ResetBlock"sv, "private static void ResetBlock(Block block) { }"sv, ""sv, 33, -1},

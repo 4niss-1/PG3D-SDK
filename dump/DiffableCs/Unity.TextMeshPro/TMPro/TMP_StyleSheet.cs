@@ -5,11 +5,11 @@ public class TMP_StyleSheet : ScriptableObject
 {
 	[SerializeField]
 	private List<TMP_Style> m_StyleList; //Field offset: 0x18
-	private Dictionary<Int32, TMP_Style> m_StyleLookupDictionary; //Field offset: 0x20
+	private Dictionary<int, TMP_Style> m_StyleLookupDictionary; //Field offset: 0x20
 
 	internal List<TMP_Style> styles
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public TMP_StyleSheet() { }

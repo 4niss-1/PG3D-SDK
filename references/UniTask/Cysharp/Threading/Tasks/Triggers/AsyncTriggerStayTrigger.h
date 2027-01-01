@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c3ed4a851e3977c81842 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncTriggerStayTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncTriggerStayTrigger"sv, "public sealed class AsyncTriggerStayTrigger : AsyncTriggerBase<Collider>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncTriggerStayTrigger"sv, "public sealed class AsyncTriggerStayTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerStayTrigger"sv, "method"sv, "AsyncTriggerStayTrigger"sv, "public AsyncTriggerStayTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerStayTrigger"sv, "method"sv, "GetOnTriggerStayAsyncHandler"sv, "public IAsyncOnTriggerStayHandler GetOnTriggerStayAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerStayTrigger"sv, "method"sv, "GetOnTriggerStayAsyncHandler"sv, "public IAsyncOnTriggerStayHandler GetOnTriggerStayAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.CloudStorage;
 
-internal class OnPausedListener : AndroidJavaProxy
+internal class OnPausedListener`1 : AndroidJavaProxy
 {
 	private readonly IOnPausedListener<TResult> onPausedListener; //Field offset: 0x0
 

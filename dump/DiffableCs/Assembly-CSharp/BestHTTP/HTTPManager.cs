@@ -6,7 +6,7 @@ public static class HTTPManager
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<HTTPRequest, Boolean> <>9__103_0; //Field offset: 0x8
+		public static Func<HTTPRequest, bool> <>9__103_0; //Field offset: 0x8
 		public static Predicate<HTTPRequest> <>9__103_1; //Field offset: 0x10
 		public static Comparison<HTTPRequest> <>9__103_2; //Field offset: 0x18
 
@@ -51,7 +51,7 @@ public static class HTTPManager
 	[CompilerGenerated]
 	private static TimeSpan <RequestTimeout>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private static Func<String> <RootCacheFolderProvider>k__BackingField; //Field offset: 0x30
+	private static Func<string> <RootCacheFolderProvider>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	private static HTTPProxy <Proxy>k__BackingField; //Field offset: 0x38
 	private static HeartbeatManager heartbeats; //Field offset: 0x40
@@ -63,13 +63,13 @@ public static class HTTPManager
 	[CompilerGenerated]
 	private static bool <UseAlternateSSLDefaultValue>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private static Func<HTTPRequest, X509Certificate, X509Chain, Boolean> <DefaultCertificationValidator>k__BackingField; //Field offset: 0x68
+	private static Func<HTTPRequest, X509Certificate, X509Chain, bool> <DefaultCertificationValidator>k__BackingField; //Field offset: 0x68
 	public static bool TryToMinimizeTCPLatency; //Field offset: 0x70
 	public static int SendBufferSize; //Field offset: 0x74
 	public static int ReceiveBufferSize; //Field offset: 0x78
 	[CompilerGenerated]
 	private static int <MaxPathLength>k__BackingField; //Field offset: 0x7C
-	private static Dictionary<String, List`1<ConnectionBase>> Connections; //Field offset: 0x80
+	private static Dictionary<string, List<ConnectionBase>> Connections; //Field offset: 0x80
 	private static List<ConnectionBase> ActiveConnections; //Field offset: 0x88
 	private static List<ConnectionBase> FreeConnections; //Field offset: 0x90
 	private static List<ConnectionBase> RecycledConnections; //Field offset: 0x98
@@ -103,7 +103,7 @@ public static class HTTPManager
 		 set { } //Length: 110
 	}
 
-	public static Func<HTTPRequest, X509Certificate, X509Chain, Boolean> DefaultCertificationValidator
+	public static Func<HTTPRequest, X509Certificate, X509Chain, bool> DefaultCertificationValidator
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -151,7 +151,7 @@ public static class HTTPManager
 	internal static bool IsQuitting
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 82
+		 get { } //Length: 82
 		[CompilerGenerated]
 		private set { } //Length: 87
 	}
@@ -187,9 +187,9 @@ public static class HTTPManager
 	internal static int MaxPathLength
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
-		internal set { } //Length: 83
+		 set { } //Length: 83
 	}
 
 	public static HTTPProxy Proxy
@@ -208,7 +208,7 @@ public static class HTTPManager
 		 set { } //Length: 85
 	}
 
-	public static Func<String> RootCacheFolderProvider
+	public static Func<string> RootCacheFolderProvider
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -244,7 +244,7 @@ public static class HTTPManager
 	public static ICertificateVerifyer get_DefaultCertificateVerifyer() { }
 
 	[CompilerGenerated]
-	public static Func<HTTPRequest, X509Certificate, X509Chain, Boolean> get_DefaultCertificationValidator() { }
+	public static Func<HTTPRequest, X509Certificate, X509Chain, bool> get_DefaultCertificationValidator() { }
 
 	[CompilerGenerated]
 	public static IClientCredentialsProvider get_DefaultClientCredentialsProvider() { }
@@ -283,7 +283,7 @@ public static class HTTPManager
 	public static TimeSpan get_RequestTimeout() { }
 
 	[CompilerGenerated]
-	public static Func<String> get_RootCacheFolderProvider() { }
+	public static Func<string> get_RootCacheFolderProvider() { }
 
 	[CompilerGenerated]
 	public static bool get_UseAlternateSSLDefaultValue() { }
@@ -328,7 +328,7 @@ public static class HTTPManager
 	public static void set_DefaultCertificateVerifyer(ICertificateVerifyer value) { }
 
 	[CompilerGenerated]
-	public static void set_DefaultCertificationValidator(Func<HTTPRequest, X509Certificate, X509Chain, Boolean> value) { }
+	public static void set_DefaultCertificationValidator(Func<HTTPRequest, X509Certificate, X509Chain, bool> value) { }
 
 	[CompilerGenerated]
 	public static void set_DefaultClientCredentialsProvider(IClientCredentialsProvider value) { }
@@ -365,7 +365,7 @@ public static class HTTPManager
 	public static void set_RequestTimeout(TimeSpan value) { }
 
 	[CompilerGenerated]
-	public static void set_RootCacheFolderProvider(Func<String> value) { }
+	public static void set_RootCacheFolderProvider(Func<string> value) { }
 
 	[CompilerGenerated]
 	public static void set_UseAlternateSSLDefaultValue(bool value) { }

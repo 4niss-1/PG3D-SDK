@@ -2,14 +2,14 @@
 
 internal sealed class ExpView : MonoBehaviour
 {
-	internal static ExpView 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private LevelUpBanner 下业丆丌丅专上丁丘; //Field offset: 0x20
-	private 丟丐丟丒且上专丘丝 丟丏丘丈丒丆丛丙丟; //Field offset: 0x28
+	internal static ExpView 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private LevelUpBanner 丒丗东三丒丐丄不丌; //Field offset: 0x20
+	private 三专七丅万上丗丈丏 上丙丏专丗丕与下专; //Field offset: 0x28
 	[SerializeField]
 	private PrefabHandler _levelUpPanelPrefab; //Field offset: 0x30
 	[SerializeField]
 	internal GameObject LevelUpPanelsContainer; //Field offset: 0x38
-	private 丆丐丛专下丂丗且丗<LevelUpBanner> 丌与上丑丏丑丑万丞; //Field offset: 0x40
+	private 丝丌万丕专专且万丅<LevelUpBanner> 业与下与丒世丝丂丗; //Field offset: 0x40
 	[SerializeField]
 	private GameObject _expProgressContainer; //Field offset: 0x48
 	[SerializeField]
@@ -19,30 +19,30 @@ internal sealed class ExpView : MonoBehaviour
 	public Camera experienceCamera; //Field offset: 0x68
 	public UISprite experienceFrame; //Field offset: 0x70
 
-	internal bool 丆世丘丐丂东三丟丝
+	internal bool 七丄丅与业丈东世丈
 	{
-		internal get { } //Length: 29
-		internal set { } //Length: 120
+		 get { } //Length: 29
+		 set { } //Length: 120
 	}
 
-	internal bool 上丘丒东丌且丁丙一
+	internal bool 丅一丂与丝且与丟丞
 	{
-		internal get { } //Length: 77
+		 get { } //Length: 77
 	}
 
-	private 丆丐丛专下丂丗且丗<LevelUpBanner> 专丅七丙东丏万下与
+	internal LevelUpBanner 上丝且东下丞丆丌丏
 	{
-		private get { } //Length: 176
+		 get { } //Length: 131
 	}
 
-	internal 丟丐丟丒且上专丘丝 世丕上下丐且丞丁丏
+	internal 三专七丅万上丗丈丏 丌丛丙丁丒丗丞丝万
 	{
-		internal get { } //Length: 105
+		 get { } //Length: 105
 	}
 
-	internal LevelUpBanner 丛且丆丈丒三下与丌
+	private 丝丌万丕专专且万丅<LevelUpBanner> 丒丈丏与上丗下丄一
 	{
-		internal get { } //Length: 131
+		 get { } //Length: 176
 	}
 
 	public ExpView() { }
@@ -51,25 +51,25 @@ internal sealed class ExpView : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal void 一世丆丄丒丒一下丝() { }
-
-	internal LevelUpBanner 丂上与且丅丆世丐东() { }
-
-	private 丆丐丛专下丂丗且丗<LevelUpBanner> 丅东丏丘一丕不且与() { }
-
-	internal bool 上世丅下专丅丑东世() { }
-
-	internal 丟丐丟丒且上专丘丝 下丌万业丅东下丙且() { }
-
-	internal void 丏丂一不七且丁丝丙(int 丛丏丏丒丟东丆丅一, int 丗东丗丁丄上七三与) { }
-
-	internal bool 丐丘三不与丛丑丝与() { }
-
-	internal void 丘丏专七三丙丌下丑(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 下丒丐丙与丝专丏不() { }
 
 	[CompilerGenerated]
-	private void 丝下丘丆且丅丑丆万(丅上且丆业不丅丛东 七世丝丄专丙丘与专) { }
+	private void 不丆丟丐且丁丟下丆(丕丐不一七丗世丂且 七丝一丑上下世丏丈) { }
 
-	internal void 丟下且万丅专丕丕下() { }
+	internal bool 不不东东丗且丛一丑() { }
+
+	internal void 丑丆一丛七丗三丌丘() { }
+
+	internal void 丗丗业世丟丆丈不下(bool 丁丗世下七丒丑丏丒) { }
+
+	internal void 且世丄丂丆丄万丆万(int 丛东丘丒丘世丏不丁, int 丟丈丑专丒下丄万丌) { }
+
+	private 丝丌万丕专专且万丅<LevelUpBanner> 丛丑丟丕一丑世专七() { }
+
+	internal 三专七丅万上丗丈丏 丝丐下丂丟丑丐丁丘() { }
+
+	internal bool 丝丘丏丅七丐东丈丐() { }
+
+	internal LevelUpBanner 丞丘不丈业丁丝世丆() { }
 
 }

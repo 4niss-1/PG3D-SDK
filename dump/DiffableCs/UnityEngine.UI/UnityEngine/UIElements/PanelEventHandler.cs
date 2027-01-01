@@ -58,12 +58,12 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 		[CompilerGenerated]
 		private VisualElement <elementUnderPointer>k__BackingField; //Field offset: 0xD0
 
-		public override bool actionKey
+		public bool actionKey
 		{
 			 get { } //Length: 134
 		}
 
-		public private override float altitudeAngle
+		public float altitudeAngle
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -71,12 +71,12 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 6
 		}
 
-		public override bool altKey
+		public bool altKey
 		{
 			 get { } //Length: 11
 		}
 
-		public private override float azimuthAngle
+		public float azimuthAngle
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -84,7 +84,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 6
 		}
 
-		public private override int button
+		public int button
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -92,7 +92,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 4
 		}
 
-		public private override int clickCount
+		public int clickCount
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -100,17 +100,17 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 4
 		}
 
-		public override bool commandKey
+		public bool commandKey
 		{
 			 get { } //Length: 11
 		}
 
-		public override bool ctrlKey
+		public bool ctrlKey
 		{
 			 get { } //Length: 11
 		}
 
-		public private override Vector3 deltaPosition
+		public Vector3 deltaPosition
 		{
 			[CompilerGenerated]
 			 get { } //Length: 19
@@ -118,7 +118,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 16
 		}
 
-		public private override float deltaTime
+		public float deltaTime
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -126,7 +126,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 6
 		}
 
-		public private UIDocument document
+		public UIDocument document
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -134,7 +134,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 19
 		}
 
-		public private VisualElement elementTarget
+		public VisualElement elementTarget
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -142,7 +142,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 19
 		}
 
-		public private VisualElement elementUnderPointer
+		public VisualElement elementUnderPointer
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -150,7 +150,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 19
 		}
 
-		public private override bool isPrimary
+		public bool isPrimary
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -158,7 +158,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 4
 		}
 
-		public private override Vector3 localPosition
+		public Vector3 localPosition
 		{
 			[CompilerGenerated]
 			 get { } //Length: 19
@@ -166,7 +166,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 16
 		}
 
-		public private override EventModifiers modifiers
+		public EventModifiers modifiers
 		{
 			[CompilerGenerated]
 			 get { } //Length: 7
@@ -174,7 +174,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 7
 		}
 
-		public private override PenStatus penStatus
+		public PenStatus penStatus
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -182,7 +182,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 4
 		}
 
-		public private override int pointerId
+		public int pointerId
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -190,7 +190,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 4
 		}
 
-		public private override string pointerType
+		public string pointerType
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -198,7 +198,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 13
 		}
 
-		public private override Vector3 position
+		public Vector3 position
 		{
 			[CompilerGenerated]
 			 get { } //Length: 19
@@ -206,7 +206,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 16
 		}
 
-		public private override int pressedButtons
+		public int pressedButtons
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -214,7 +214,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 4
 		}
 
-		public private override float pressure
+		public float pressure
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -222,7 +222,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 6
 		}
 
-		public private override Vector2 radius
+		public Vector2 radius
 		{
 			[CompilerGenerated]
 			 get { } //Length: 19
@@ -230,7 +230,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 5
 		}
 
-		public private override Vector2 radiusVariance
+		public Vector2 radiusVariance
 		{
 			[CompilerGenerated]
 			 get { } //Length: 25
@@ -238,7 +238,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 8
 		}
 
-		public private Vector3 screenDelta
+		public Vector3 screenDelta
 		{
 			[CompilerGenerated]
 			 get { } //Length: 25
@@ -246,7 +246,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 22
 		}
 
-		public private Vector3 screenPosition
+		public Vector3 screenPosition
 		{
 			[CompilerGenerated]
 			 get { } //Length: 25
@@ -254,12 +254,12 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 22
 		}
 
-		public override bool shiftKey
+		public bool shiftKey
 		{
 			 get { } //Length: 10
 		}
 
-		public private override float tangentialPressure
+		public float tangentialPressure
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -267,7 +267,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 6
 		}
 
-		public private override Vector2 tilt
+		public Vector2 tilt
 		{
 			[CompilerGenerated]
 			 get { } //Length: 19
@@ -275,7 +275,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 5
 		}
 
-		public private override float twist
+		public float twist
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -283,7 +283,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 			private set { } //Length: 6
 		}
 
-		public private Ray worldRay
+		public Ray worldRay
 		{
 			[CompilerGenerated]
 			 get { } //Length: 27
@@ -298,31 +298,31 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 
 		public bool ComputeTarget(BaseRuntimePanel panel) { }
 
-		public override bool get_actionKey() { }
+		public bool get_actionKey() { }
 
 		[CompilerGenerated]
-		public override float get_altitudeAngle() { }
+		public float get_altitudeAngle() { }
 
-		public override bool get_altKey() { }
-
-		[CompilerGenerated]
-		public override float get_azimuthAngle() { }
+		public bool get_altKey() { }
 
 		[CompilerGenerated]
-		public override int get_button() { }
+		public float get_azimuthAngle() { }
 
 		[CompilerGenerated]
-		public override int get_clickCount() { }
-
-		public override bool get_commandKey() { }
-
-		public override bool get_ctrlKey() { }
+		public int get_button() { }
 
 		[CompilerGenerated]
-		public override Vector3 get_deltaPosition() { }
+		public int get_clickCount() { }
+
+		public bool get_commandKey() { }
+
+		public bool get_ctrlKey() { }
 
 		[CompilerGenerated]
-		public override float get_deltaTime() { }
+		public Vector3 get_deltaPosition() { }
+
+		[CompilerGenerated]
+		public float get_deltaTime() { }
 
 		[CompilerGenerated]
 		public UIDocument get_document() { }
@@ -334,37 +334,37 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 		public VisualElement get_elementUnderPointer() { }
 
 		[CompilerGenerated]
-		public override bool get_isPrimary() { }
+		public bool get_isPrimary() { }
 
 		[CompilerGenerated]
-		public override Vector3 get_localPosition() { }
+		public Vector3 get_localPosition() { }
 
 		[CompilerGenerated]
-		public override EventModifiers get_modifiers() { }
+		public EventModifiers get_modifiers() { }
 
 		[CompilerGenerated]
-		public override PenStatus get_penStatus() { }
+		public PenStatus get_penStatus() { }
 
 		[CompilerGenerated]
-		public override int get_pointerId() { }
+		public int get_pointerId() { }
 
 		[CompilerGenerated]
-		public override string get_pointerType() { }
+		public string get_pointerType() { }
 
 		[CompilerGenerated]
-		public override Vector3 get_position() { }
+		public Vector3 get_position() { }
 
 		[CompilerGenerated]
-		public override int get_pressedButtons() { }
+		public int get_pressedButtons() { }
 
 		[CompilerGenerated]
-		public override float get_pressure() { }
+		public float get_pressure() { }
 
 		[CompilerGenerated]
-		public override Vector2 get_radius() { }
+		public Vector2 get_radius() { }
 
 		[CompilerGenerated]
-		public override Vector2 get_radiusVariance() { }
+		public Vector2 get_radiusVariance() { }
 
 		[CompilerGenerated]
 		public Vector3 get_screenDelta() { }
@@ -372,16 +372,16 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 		[CompilerGenerated]
 		public Vector3 get_screenPosition() { }
 
-		public override bool get_shiftKey() { }
+		public bool get_shiftKey() { }
 
 		[CompilerGenerated]
-		public override float get_tangentialPressure() { }
+		public float get_tangentialPressure() { }
 
 		[CompilerGenerated]
-		public override Vector2 get_tilt() { }
+		public Vector2 get_tilt() { }
 
 		[CompilerGenerated]
-		public override float get_twist() { }
+		public float get_twist() { }
 
 		[CompilerGenerated]
 		public Ray get_worldRay() { }
@@ -470,7 +470,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 
 	}
 
-	private enum PointerEventType : int
+	private enum PointerEventType
 	{
 		Default = 0,
 		Down = 1,
@@ -487,20 +487,20 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 
 	private Focusable currentFocusedElement
 	{
-		private get { } //Length: 63
+		 get { } //Length: 63
 	}
 
 	private EventSystem eventSystem
 	{
-		private get { } //Length: 204
+		 get { } //Length: 204
 	}
 
 	private bool isCurrentFocusedPanel
 	{
-		private get { } //Length: 202
+		 get { } //Length: 202
 	}
 
-	public override IPanel panel
+	public IPanel panel
 	{
 		 get { } //Length: 5
 		 set { } //Length: 153
@@ -508,7 +508,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 
 	private GameObject selectableGameObject
 	{
-		private get { } //Length: 18
+		 get { } //Length: 18
 	}
 
 	public PanelEventHandler() { }
@@ -519,7 +519,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 
 	private bool get_isCurrentFocusedPanel() { }
 
-	public override IPanel get_panel() { }
+	public IPanel get_panel() { }
 
 	private GameObject get_selectableGameObject() { }
 
@@ -527,39 +527,39 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 
 	private void LateUpdate() { }
 
-	public override void OnCancel(BaseEventData eventData) { }
+	public void OnCancel(BaseEventData eventData) { }
 
-	public override void OnDeselect(BaseEventData eventData) { }
+	public void OnDeselect(BaseEventData eventData) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
 	private void OnElementBlur(BlurEvent e) { }
 
 	private void OnElementFocus(FocusEvent e) { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public override void OnMove(AxisEventData eventData) { }
+	public void OnMove(AxisEventData eventData) { }
 
 	private void OnPanelDestroyed() { }
 
-	public override void OnPointerClick(PointerEventData eventData) { }
+	public void OnPointerClick(PointerEventData eventData) { }
 
-	public override void OnPointerDown(PointerEventData eventData) { }
+	public void OnPointerDown(PointerEventData eventData) { }
 
-	public override void OnPointerEnter(PointerEventData eventData) { }
+	public void OnPointerEnter(PointerEventData eventData) { }
 
-	public override void OnPointerExit(PointerEventData eventData) { }
+	public void OnPointerExit(PointerEventData eventData) { }
 
-	public override void OnPointerMove(PointerEventData eventData) { }
+	public void OnPointerMove(PointerEventData eventData) { }
 
-	public override void OnPointerUp(PointerEventData eventData) { }
+	public void OnPointerUp(PointerEventData eventData) { }
 
-	public override void OnScroll(PointerEventData eventData) { }
+	public void OnScroll(PointerEventData eventData) { }
 
-	public override void OnSelect(BaseEventData eventData) { }
+	public void OnSelect(BaseEventData eventData) { }
 
-	public override void OnSubmit(BaseEventData eventData) { }
+	public void OnSubmit(BaseEventData eventData) { }
 
 	private void ProcessImguiEvents(Focusable target) { }
 
@@ -581,7 +581,7 @@ public class PanelEventHandler : UIBehaviour, IPointerMoveHandler, IEventSystemH
 
 	private void SendTabEvent(Event e, Direction direction, Focusable target) { }
 
-	public override void set_panel(IPanel value) { }
+	public void set_panel(IPanel value) { }
 
 	private void UnregisterCallbacks() { }
 

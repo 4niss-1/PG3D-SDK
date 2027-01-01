@@ -10,22 +10,22 @@ internal class FtpMethodInfo
 
 	internal bool IsCommandOnly
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool IsDownload
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	internal bool IsUpload
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool ShouldParseForResponseUri
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static FtpMethodInfo() { }

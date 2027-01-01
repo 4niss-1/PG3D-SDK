@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"ClanWarV2RaidResultBanner"sv, "field"sv, "stolenByMyClan"sv, "private List<UILabel> stolenByMyClan; //Field offset: 0x1B8"sv, "[SerializeField]"sv, 10, 440},
     {"ClanWarV2RaidResultBanner"sv, "field"sv, "fuelSpent"sv, "private List<UILabel> fuelSpent; //Field offset: 0x1C0"sv, "[SerializeField]"sv, 12, 448},
     {"ClanWarV2RaidResultBanner"sv, "method"sv, "ClanWarV2RaidResultBanner"sv, "public ClanWarV2RaidResultBanner() { }"sv, ""sv, 14, -1},
-    {"ClanWarV2RaidResultBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 16, -1},
-    {"ClanWarV2RaidResultBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 18, -1},
+    {"ClanWarV2RaidResultBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 16, -1},
+    {"ClanWarV2RaidResultBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 18, -1},
 }};
 }

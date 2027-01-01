@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8c07c057298b8b7618e7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/Provider/Feature.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine.AdaptivePerformance.Provider"sv, "enum"sv, "Feature"sv, "public enum Feature : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.AdaptivePerformance.Provider"sv, "enum"sv, "Feature"sv, "public enum Feature"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.AdaptivePerformance.Provider.Feature"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.AdaptivePerformance.Provider.Feature"sv, "enum_value"sv, "WarningLevel"sv, "WarningLevel = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.AdaptivePerformance.Provider.Feature"sv, "enum_value"sv, "TemperatureLevel"sv, "TemperatureLevel = 2,"sv, ""sv, 8, -1},

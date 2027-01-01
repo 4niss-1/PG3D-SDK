@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamInputType : int
+public enum ESteamInputType
 {
 	k_ESteamInputType_Unknown = 0,
 	k_ESteamInputType_SteamController = 1,

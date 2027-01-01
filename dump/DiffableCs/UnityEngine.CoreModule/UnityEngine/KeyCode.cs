@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum KeyCode : int
+public enum KeyCode
 {
 	None = 0,
 	Backspace = 8,

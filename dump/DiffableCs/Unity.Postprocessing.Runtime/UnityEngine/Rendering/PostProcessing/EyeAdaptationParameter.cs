@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public sealed class EyeAdaptationParameter : ParameterOverride<EyeAdaptation>
+public sealed class EyeAdaptationParameter
 {
 
 	public EyeAdaptationParameter() { }

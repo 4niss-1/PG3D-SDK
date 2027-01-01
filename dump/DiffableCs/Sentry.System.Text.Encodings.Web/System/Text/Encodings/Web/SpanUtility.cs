@@ -9,6 +9,6 @@ internal static class SpanUtility
 
 	public static bool IsValidIndex(Span<T> span, int index) { }
 
-	public static bool TryWriteUInt64LittleEndian(Span<Byte> span, int offset, ulong value) { }
+	public static bool TryWriteUInt64LittleEndian(Span<byte> span, int offset, ulong value) { }
 
 }

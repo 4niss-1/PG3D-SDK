@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortFieldTerrain.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "FortFieldTerrain"sv, "internal sealed class FortFieldTerrain : PGBehaviour"sv, ""sv, 3, -1},
-    {"FortFieldTerrain"sv, "field"sv, "丙不丂丝三世且专下"sv, "private bool 丙不丂丝三世且专下; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"FortFieldTerrain"sv, "field"sv, "丟三世三一丙丈丛三"sv, "private bool 丟三世三一丙丈丛三; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"FortFieldTerrain"sv, "field"sv, "terrainRenderer"sv, "private Renderer terrainRenderer; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"FortFieldTerrain"sv, "field"sv, "zoomDelta"sv, "private float zoomDelta; //Field offset: 0x60"sv, "[Range(0, 1)] [SerializeField]"sv, 10, 96},
-    {"FortFieldTerrain"sv, "field"sv, "丐丂一丛丂上业丌丙"sv, "private string 丐丂一丛丂上业丌丙; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"FortFieldTerrain"sv, "field"sv, "下丁丕丁丞丕上丟丏"sv, "private string 下丁丕丁丞丕上丟丏; //Field offset: 0x70"sv, ""sv, 12, 112},
+    {"FortFieldTerrain"sv, "field"sv, "丗东丄不丗丌丟丄与"sv, "private string 丗东丄不丗丌丟丄与; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"FortFieldTerrain"sv, "field"sv, "且三丘与七丌丗与专"sv, "private string 且三丘与七丌丗与专; //Field offset: 0x70"sv, ""sv, 12, 112},
     {"FortFieldTerrain"sv, "method"sv, "FortFieldTerrain"sv, "public FortFieldTerrain() { }"sv, ""sv, 14, -1},
     {"FortFieldTerrain"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"FortFieldTerrain"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
-    {"FortFieldTerrain"sv, "method"sv, "上丄丁且与丏丅世丅"sv, "private void 上丄丁且与丏丅世丅() { }"sv, ""sv, 20, -1},
-    {"FortFieldTerrain"sv, "method"sv, "丏下与专专且丘且丟"sv, "private void 丏下与专专且丘且丟() { }"sv, ""sv, 22, -1},
+    {"FortFieldTerrain"sv, "method"sv, "不专一不业东东东丗"sv, "private void 不专一不业东东东丗() { }"sv, ""sv, 20, -1},
+    {"FortFieldTerrain"sv, "method"sv, "丑不下丞上世丙业丝"sv, "private void 丑不下丞上世丙业丝() { }"sv, ""sv, 22, -1},
 }};
 }

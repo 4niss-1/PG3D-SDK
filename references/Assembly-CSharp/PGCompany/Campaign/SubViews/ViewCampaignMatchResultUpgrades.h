@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_c6e88b8741a59395659f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/SubViews/ViewCampaignMatchResultUpgrades.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultUpgrades"sv, "internal class ViewCampaignMatchResultUpgrades : ViewComponent<东丄丕上丅丁丘丘丛>"sv, ""sv, 3, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "field"sv, "三下丏丕且丅丏丅丟"sv, "private 上东丄丝丄下丐东且<专丏世东丐丒丆丁丟> 三下丏丕且丅丏丅丟; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultUpgrades"sv, "internal class ViewCampaignMatchResultUpgrades"sv, ""sv, 3, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "field"sv, "一丌世丁丝不丐丄丐"sv, "private 丟丛丐丌丑丗丑丙丝<东世与丐丆丗丘上丈> 一丌世丁丝不丐丄丐; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "ViewCampaignMatchResultUpgrades"sv, "public ViewCampaignMatchResultUpgrades() { }"sv, ""sv, 7, -1},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 11, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "不万丐业丄丘丁不丝"sv, "protected virtual void 不万丐业丄丘丁不丝() { }"sv, ""sv, 13, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 15, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "丗东丞丞丈且丆丟丂"sv, "private void 丗东丞丞丈且丆丟丂() { }"sv, ""sv, 17, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "东丘丕三七丈与丂丏"sv, "private void 东丘丕三七丈与丂丏(专丏世东丐丒丆丁丟 丅丆丏丄七丂丑世七) { }"sv, ""sv, 19, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 13, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "专丁丑上万丂万丞一"sv, "private void 专丁丑上万丂万丞一(东世与丐丆丗丘上丈 丛且丈丕丅上下世不) { }"sv, ""sv, 15, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "且丄丞丑不下与丄三"sv, "protected override void 且丄丞丑不下与丄三() { }"sv, ""sv, 17, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultUpgrades"sv, "method"sv, "丕丞一丞丑丏丑丌与"sv, "private void 丕丞一丞丑丏丑丌与() { }"sv, ""sv, 19, -1},
 }};
 }

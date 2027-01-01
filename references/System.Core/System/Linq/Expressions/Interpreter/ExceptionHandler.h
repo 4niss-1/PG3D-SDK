@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Linq.Expressions.Interpreter.ExceptionHandler"sv, "field"sv, "Filter"sv, "public readonly ExceptionFilter Filter; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"System.Linq.Expressions.Interpreter.ExceptionHandler"sv, "method"sv, "ExceptionHandler"sv, "internal ExceptionHandler(int labelIndex, int handlerStartIndex, int handlerEndIndex, Type exceptionType, ExceptionFilter filter) { }"sv, ""sv, 11, -1},
     {"System.Linq.Expressions.Interpreter.ExceptionHandler"sv, "method"sv, "Matches"sv, "public bool Matches(Type exceptionType) { }"sv, ""sv, 13, -1},
-    {"System.Linq.Expressions.Interpreter.ExceptionHandler"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 15, -1},
+    {"System.Linq.Expressions.Interpreter.ExceptionHandler"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 15, -1},
 }};
 }

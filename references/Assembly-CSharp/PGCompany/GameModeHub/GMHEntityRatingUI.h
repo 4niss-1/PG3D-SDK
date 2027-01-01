@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.GameModeHub.GMHEntityRatingUI.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Action<SlideDot> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.GameModeHub.GMHEntityRatingUI.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.GameModeHub.GMHEntityRatingUI.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.GameModeHub.GMHEntityRatingUI.<>c"sv, "method"sv, "丙丙丗业一丟丂专丏"sv, "internal void 丙丙丗业一丟丂专丏(SlideDot x) { }"sv, ""sv, 15, -1},
+    {"PGCompany.GameModeHub.GMHEntityRatingUI.<>c"sv, "method"sv, "丞且丁丁一丈丑丘丒"sv, "internal void 丞且丁丁一丈丑丘丒(SlideDot x) { }"sv, ""sv, 15, -1},
     {"PGCompany.GameModeHub.GMHEntityRatingUI"sv, "field"sv, "indicators"sv, "private List<SlideDot> indicators; //Field offset: 0x58"sv, "[SerializeField]"sv, 20, 88},
     {"PGCompany.GameModeHub.GMHEntityRatingUI"sv, "method"sv, "GMHEntityRatingUI"sv, "public GMHEntityRatingUI() { }"sv, ""sv, 22, -1},
-    {"PGCompany.GameModeHub.GMHEntityRatingUI"sv, "method"sv, "Setup"sv, "public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }"sv, ""sv, 24, -1},
+    {"PGCompany.GameModeHub.GMHEntityRatingUI"sv, "method"sv, "Setup"sv, "public override void Setup(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }"sv, ""sv, 24, -1},
 }};
 }

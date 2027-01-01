@@ -1,6 +1,6 @@
 namespace ZeroFormatter.Segments;
 
-internal struct DictionaryEntry
+internal struct DictionaryEntry`3
 {
 	public readonly int HashCode; //Field offset: 0x0
 	public readonly int Next; //Field offset: 0x0
@@ -9,7 +9,7 @@ internal struct DictionaryEntry
 
 	public DictionaryEntry`3(int hashCode, int next, TKey key, TValue value) { }
 
-	public int Serialize(ref Byte[] bytes, int offset) { }
+	public int Serialize(ref byte[] bytes, int offset) { }
 
 	public DictionaryEntry<TTypeResolver, TKey, TValue> WithNext(int next) { }
 

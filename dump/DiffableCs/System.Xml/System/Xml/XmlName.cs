@@ -15,12 +15,12 @@ internal class XmlName : IXmlSchemaInfo
 		 get { } //Length: 4
 	}
 
-	public override bool IsDefault
+	public virtual bool IsDefault
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsNil
+	public virtual bool IsNil
 	{
 		 get { } //Length: 3
 	}
@@ -30,7 +30,7 @@ internal class XmlName : IXmlSchemaInfo
 		 get { } //Length: 5
 	}
 
-	public override XmlSchemaSimpleType MemberType
+	public virtual XmlSchemaSimpleType MemberType
 	{
 		 get { } //Length: 3
 	}
@@ -55,22 +55,22 @@ internal class XmlName : IXmlSchemaInfo
 		 get { } //Length: 5
 	}
 
-	public override XmlSchemaAttribute SchemaAttribute
+	public virtual XmlSchemaAttribute SchemaAttribute
 	{
 		 get { } //Length: 3
 	}
 
-	public override XmlSchemaElement SchemaElement
+	public virtual XmlSchemaElement SchemaElement
 	{
 		 get { } //Length: 3
 	}
 
-	public override XmlSchemaType SchemaType
+	public virtual XmlSchemaType SchemaType
 	{
 		 get { } //Length: 3
 	}
 
-	public override XmlSchemaValidity Validity
+	public virtual XmlSchemaValidity Validity
 	{
 		 get { } //Length: 3
 	}
@@ -79,17 +79,17 @@ internal class XmlName : IXmlSchemaInfo
 
 	public static XmlName Create(string prefix, string localName, string ns, int hashCode, XmlDocument ownerDoc, XmlName next, IXmlSchemaInfo schemaInfo) { }
 
-	public override bool Equals(IXmlSchemaInfo schemaInfo) { }
+	public virtual bool Equals(IXmlSchemaInfo schemaInfo) { }
 
 	public int get_HashCode() { }
 
-	public override bool get_IsDefault() { }
+	public virtual bool get_IsDefault() { }
 
-	public override bool get_IsNil() { }
+	public virtual bool get_IsNil() { }
 
 	public string get_LocalName() { }
 
-	public override XmlSchemaSimpleType get_MemberType() { }
+	public virtual XmlSchemaSimpleType get_MemberType() { }
 
 	public string get_Name() { }
 
@@ -99,13 +99,13 @@ internal class XmlName : IXmlSchemaInfo
 
 	public string get_Prefix() { }
 
-	public override XmlSchemaAttribute get_SchemaAttribute() { }
+	public virtual XmlSchemaAttribute get_SchemaAttribute() { }
 
-	public override XmlSchemaElement get_SchemaElement() { }
+	public virtual XmlSchemaElement get_SchemaElement() { }
 
-	public override XmlSchemaType get_SchemaType() { }
+	public virtual XmlSchemaType get_SchemaType() { }
 
-	public override XmlSchemaValidity get_Validity() { }
+	public virtual XmlSchemaValidity get_Validity() { }
 
 	public static int GetHashCode(string name) { }
 

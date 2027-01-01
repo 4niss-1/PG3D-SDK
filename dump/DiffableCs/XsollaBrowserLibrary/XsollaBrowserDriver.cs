@@ -10,10 +10,10 @@ internal class XsollaBrowserDriver : IBrowserDriver, IDisposable
 		public XsollaBrowserDriver <>4__this; //Field offset: 0x20
 		private TaskAwaiter<IBrowser> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -29,13 +29,13 @@ internal class XsollaBrowserDriver : IBrowserDriver, IDisposable
 		private TaskAwaiter<IBrowser> <>u__1; //Field offset: 0x48
 		private TaskAwaiter<IPage> <>u__2; //Field offset: 0x50
 		private TaskAwaiter <>u__3; //Field offset: 0x58
-		private TaskAwaiter<String> <>u__4; //Field offset: 0x60
+		private TaskAwaiter<string> <>u__4; //Field offset: 0x60
 		private TaskAwaiter<JObject> <>u__5; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -49,37 +49,37 @@ internal class XsollaBrowserDriver : IBrowserDriver, IDisposable
 		public XsollaBrowserDriver <>4__this; //Field offset: 0x30
 		private TaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	private IBrowserDriver driverCommands; //Field offset: 0x10
-	public Action<String> LogEvent; //Field offset: 0x18
-	public Action<Int32> FetchingProgressEvent; //Field offset: 0x20
+	public Action<string> LogEvent; //Field offset: 0x18
+	public Action<int> FetchingProgressEvent; //Field offset: 0x20
 	private readonly LaunchBrowserOptions launchBrowserOptions; //Field offset: 0x28
 	private readonly BrowserFetcherOptions browserFetcherOptions; //Field offset: 0x30
 	private readonly Thread driverThread; //Field offset: 0x38
 	private bool needToBeClosed; //Field offset: 0x40
 
-	public override IBrowserInput Input
+	public IBrowserInput Input
 	{
 		 get { } //Length: 106
 	}
 
-	public override IBrowserNavigation Navigate
+	public IBrowserNavigation Navigate
 	{
 		 get { } //Length: 109
 	}
 
-	public override IBrowserQuery Query
+	public IBrowserQuery Query
 	{
 		 get { } //Length: 109
 	}
 
-	public override IBrowserRender Render
+	public IBrowserRender Render
 	{
 		 get { } //Length: 109
 	}
@@ -92,18 +92,18 @@ internal class XsollaBrowserDriver : IBrowserDriver, IDisposable
 	[AsyncStateMachine(typeof(<CreateBrowserPage>d__21))]
 	private Task<IBrowser> CreateBrowserPage() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[AsyncStateMachine(typeof(<DriverThread>d__17))]
 	private void DriverThread() { }
 
-	public override IBrowserInput get_Input() { }
+	public IBrowserInput get_Input() { }
 
-	public override IBrowserNavigation get_Navigate() { }
+	public IBrowserNavigation get_Navigate() { }
 
-	public override IBrowserQuery get_Query() { }
+	public IBrowserQuery get_Query() { }
 
-	public override IBrowserRender get_Render() { }
+	public IBrowserRender get_Render() { }
 
 	private IBrowserDriver GetBrowserDriver() { }
 

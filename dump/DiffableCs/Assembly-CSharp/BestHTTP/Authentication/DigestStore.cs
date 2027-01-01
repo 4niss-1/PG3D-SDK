@@ -13,13 +13,13 @@ public static class DigestStore
 
 	}
 
-	private static Dictionary<String, Digest> Digests; //Field offset: 0x0
+	private static Dictionary<string, Digest> Digests; //Field offset: 0x0
 	private static object Locker; //Field offset: 0x8
-	private static String[] SupportedAlgorithms; //Field offset: 0x10
+	private static string[] SupportedAlgorithms; //Field offset: 0x10
 
 	private static DigestStore() { }
 
-	public static string FindBest(List<String> authHeaders) { }
+	public static string FindBest(List<string> authHeaders) { }
 
 	public static Digest Get(Uri uri) { }
 

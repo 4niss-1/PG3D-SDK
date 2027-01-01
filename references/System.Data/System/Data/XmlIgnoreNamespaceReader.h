@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/XmlIgnoreNamespaceReader.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Data"sv, "class"sv, "XmlIgnoreNamespaceReader"sv, "internal sealed class XmlIgnoreNamespaceReader : XmlNodeReader"sv, ""sv, 3, -1},
-    {"System.Data.XmlIgnoreNamespaceReader"sv, "field"sv, "_namespacesToIgnore"sv, "private List<String> _namespacesToIgnore; //Field offset: 0x30"sv, ""sv, 5, 48},
-    {"System.Data.XmlIgnoreNamespaceReader"sv, "method"sv, "XmlIgnoreNamespaceReader"sv, "internal XmlIgnoreNamespaceReader(XmlDocument xdoc, String[] namespacesToIgnore) { }"sv, ""sv, 7, -1},
-    {"System.Data.XmlIgnoreNamespaceReader"sv, "method"sv, "MoveToFirstAttribute"sv, "public virtual bool MoveToFirstAttribute() { }"sv, ""sv, 9, -1},
-    {"System.Data.XmlIgnoreNamespaceReader"sv, "method"sv, "MoveToNextAttribute"sv, "public virtual bool MoveToNextAttribute() { }"sv, ""sv, 11, -1},
+    {"System.Data.XmlIgnoreNamespaceReader"sv, "field"sv, "_namespacesToIgnore"sv, "private List<string> _namespacesToIgnore; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"System.Data.XmlIgnoreNamespaceReader"sv, "method"sv, "XmlIgnoreNamespaceReader"sv, "internal XmlIgnoreNamespaceReader(XmlDocument xdoc, string[] namespacesToIgnore) { }"sv, ""sv, 7, -1},
+    {"System.Data.XmlIgnoreNamespaceReader"sv, "method"sv, "MoveToFirstAttribute"sv, "public override bool MoveToFirstAttribute() { }"sv, ""sv, 9, -1},
+    {"System.Data.XmlIgnoreNamespaceReader"sv, "method"sv, "MoveToNextAttribute"sv, "public override bool MoveToNextAttribute() { }"sv, ""sv, 11, -1},
 }};
 }

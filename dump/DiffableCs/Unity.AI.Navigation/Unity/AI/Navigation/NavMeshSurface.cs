@@ -139,7 +139,7 @@ public class NavMeshSurface : MonoBehaviour
 
 	internal NavMeshDataInstance navMeshDataInstance
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public bool overrideTileSize
@@ -186,7 +186,7 @@ public class NavMeshSurface : MonoBehaviour
 
 	public void AddData() { }
 
-	private void AppendModifierVolumes(ref List<NavMeshBuildSource>& sources) { }
+	private void AppendModifierVolumes(ref List<NavMeshBuildSource> sources) { }
 
 	public void BuildNavMesh() { }
 

@@ -5,17 +5,17 @@ internal class CoreDiagnostics
 	[CompilerGenerated]
 	private static CoreDiagnostics <Instance>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private readonly IDictionary<String, String> <CoreTags>k__BackingField; //Field offset: 0x10
+	private readonly IDictionary<string, string> <CoreTags>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private IDiagnosticsComponentProvider <DiagnosticsComponentProvider>k__BackingField; //Field offset: 0x18
 
 	internal IDiagnosticsComponentProvider DiagnosticsComponentProvider
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public internal static CoreDiagnostics Instance
+	public static CoreDiagnostics Instance
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54

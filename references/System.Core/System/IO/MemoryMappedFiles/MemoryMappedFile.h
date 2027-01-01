@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.IO.MemoryMappedFiles.MemoryMappedFile"sv, "method"sv, "MemoryMappedFile"sv, "private MemoryMappedFile() { }"sv, ""sv, 9, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedFile"sv, "method"sv, "CreateFromFile"sv, "public static MemoryMappedFile CreateFromFile(FileStream fileStream, string mapName, long capacity, MemoryMappedFileAccess access, HandleInheritability inheritability, bool leaveOpen) { }"sv, ""sv, 11, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedFile"sv, "method"sv, "CreateViewAccessor"sv, "public MemoryMappedViewAccessor CreateViewAccessor(long offset, long size, MemoryMappedFileAccess access) { }"sv, ""sv, 13, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMappedFile"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 15, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMappedFile"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 17, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMappedFile"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 15, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMappedFile"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 17, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedFile"sv, "method"sv, "GetFileAccess"sv, "internal static FileAccess GetFileAccess(MemoryMappedFileAccess access) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -4,20 +4,20 @@ internal class Group : AstNode
 {
 	private AstNode _groupNode; //Field offset: 0x10
 
-	public virtual XPathResultType ReturnType
+	public override XPathResultType ReturnType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual AstType Type
+	public override AstType Type
 	{
 		 get { } //Length: 6
 	}
 
 	public Group(AstNode groupNode) { }
 
-	public virtual XPathResultType get_ReturnType() { }
+	public override XPathResultType get_ReturnType() { }
 
-	public virtual AstType get_Type() { }
+	public override AstType get_Type() { }
 
 }

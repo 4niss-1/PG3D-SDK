@@ -15,18 +15,18 @@ internal sealed class Bounds2D
 
 	public Bounds2D(IList<Vector2> points) { }
 
-	public Bounds2D(IList<Vector2> points, IList<Int32> indexes) { }
+	public Bounds2D(IList<Vector2> points, IList<int> indexes) { }
 
 	public static Vector2 Center(IList<Vector2> points) { }
 
-	public static Vector2 Center(IList<Vector2> points, IList<Int32> indexes) { }
+	public static Vector2 Center(IList<Vector2> points, IList<int> indexes) { }
 
 	public Vector2 get_size() { }
 
 	public void SetWithPoints(IList<Vector2> points) { }
 
-	public void SetWithPoints(IList<Vector2> points, IList<Int32> indexes) { }
+	public void SetWithPoints(IList<Vector2> points, IList<int> indexes) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

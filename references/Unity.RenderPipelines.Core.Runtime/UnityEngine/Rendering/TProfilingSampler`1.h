@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_f28c9912d7705fc1e7f8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/TProfilingSampler`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "TProfilingSampler"sv, "internal class TProfilingSampler : ProfilingSampler"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.TProfilingSampler"sv, "field"sv, "samples"sv, "internal static Dictionary<TEnum, TProfilingSampler`1<TEnum>> samples; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Rendering.TProfilingSampler"sv, "method"sv, "TProfilingSampler`1"sv, "private static TProfilingSampler`1() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.TProfilingSampler"sv, "method"sv, "TProfilingSampler`1"sv, "public TProfilingSampler`1(string name) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "TProfilingSampler`1"sv, "internal class TProfilingSampler`1 : ProfilingSampler"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.TProfilingSampler`1"sv, "field"sv, "samples"sv, "internal static Dictionary<TEnum, TProfilingSampler<TEnum>> samples; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Rendering.TProfilingSampler`1"sv, "method"sv, "TProfilingSampler`1"sv, "private static TProfilingSampler`1() { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering.TProfilingSampler`1"sv, "method"sv, "TProfilingSampler`1"sv, "public TProfilingSampler`1(string name) { }"sv, ""sv, 9, -1},
 }};
 }

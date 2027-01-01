@@ -51,9 +51,9 @@ public class TextMeshPro : TMP_Text, ILayoutElement
 	private Matrix4x4 m_EnvMapMatrix; //Field offset: 0x73C
 	private Vector3[] m_RectTransformCorners; //Field offset: 0x780
 	private bool m_isRegisteredForEvents; //Field offset: 0x788
-	private Dictionary<Int32, Int32> materialIndexPairs; //Field offset: 0x790
+	private Dictionary<int, int> materialIndexPairs; //Field offset: 0x790
 
-	public virtual event Action<TMP_TextInfo> OnPreRenderText
+	public override event Action<TMP_TextInfo> OnPreRenderText
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -61,7 +61,7 @@ public class TextMeshPro : TMP_Text, ILayoutElement
 		 remove { } //Length: 186
 	}
 
-	public virtual bool autoSizeTextContainer
+	public override bool autoSizeTextContainer
 	{
 		 get { } //Length: 8
 		 set { } //Length: 348
@@ -73,7 +73,7 @@ public class TextMeshPro : TMP_Text, ILayoutElement
 		 set { } //Length: 14
 	}
 
-	public virtual Mesh mesh
+	public override Mesh mesh
 	{
 		 get { } //Length: 193
 	}
@@ -116,35 +116,35 @@ public class TextMeshPro : TMP_Text, ILayoutElement
 	public TextMeshPro() { }
 
 	[CompilerGenerated]
-	public virtual void add_OnPreRenderText(Action<TMP_TextInfo> value) { }
+	public override void add_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public override void CalculateLayoutInputHorizontal() { }
+	public void CalculateLayoutInputHorizontal() { }
 
-	public override void CalculateLayoutInputVertical() { }
+	public void CalculateLayoutInputVertical() { }
 
-	public virtual void ClearMesh(bool updateMesh) { }
+	public override void ClearMesh(bool updateMesh) { }
 
-	public virtual void ComputeMarginSize() { }
+	public override void ComputeMarginSize() { }
 
 	private void CreateMaterialInstance() { }
 
-	protected virtual void DestroySubMeshObjects() { }
+	protected override void DestroySubMeshObjects() { }
 
 	private void DisableMasking() { }
 
 	private void EnableMasking() { }
 
-	public virtual void ForceMeshUpdate(bool ignoreActiveState = false, bool forceTextReparsing = false) { }
+	public override void ForceMeshUpdate(bool ignoreActiveState = false, bool forceTextReparsing = false) { }
 
-	protected override void GenerateTextMesh() { }
+	protected virtual void GenerateTextMesh() { }
 
-	public virtual bool get_autoSizeTextContainer() { }
+	public override bool get_autoSizeTextContainer() { }
 
 	public MaskingTypes get_maskType() { }
 
-	public virtual Mesh get_mesh() { }
+	public override Mesh get_mesh() { }
 
 	public MeshFilter get_meshFilter() { }
 
@@ -158,42 +158,42 @@ public class TextMeshPro : TMP_Text, ILayoutElement
 
 	public Transform get_transform() { }
 
-	protected virtual Bounds GetCompoundBounds() { }
+	protected override Bounds GetCompoundBounds() { }
 
-	protected virtual Material GetMaterial(Material mat) { }
+	protected override Material GetMaterial(Material mat) { }
 
-	protected virtual Material[] GetMaterials(Material[] mats) { }
+	protected override Material[] GetMaterials(Material[] mats) { }
 
-	protected virtual Material[] GetSharedMaterials() { }
+	protected override Material[] GetSharedMaterials() { }
 
-	protected virtual Vector3[] GetTextContainerLocalCorners() { }
+	protected override Vector3[] GetTextContainerLocalCorners() { }
 
-	public virtual TMP_TextInfo GetTextInfo(string text) { }
+	public override TMP_TextInfo GetTextInfo(string text) { }
 
-	internal virtual void InternalUpdate() { }
+	internal override void InternalUpdate() { }
 
-	protected virtual void LoadFontAsset() { }
+	protected override void LoadFontAsset() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	private void OnPreRenderObject() { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
-	public virtual void Rebuild(CanvasUpdate update) { }
+	public override void Rebuild(CanvasUpdate update) { }
 
 	[CompilerGenerated]
-	public virtual void remove_OnPreRenderText(Action<TMP_TextInfo> value) { }
+	public override void remove_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
-	public virtual void set_autoSizeTextContainer(bool value) { }
+	public override void set_autoSizeTextContainer(bool value) { }
 
 	public void set_maskType(MaskingTypes value) { }
 
@@ -201,19 +201,19 @@ public class TextMeshPro : TMP_Text, ILayoutElement
 
 	public void set_sortingOrder(int value) { }
 
-	protected virtual void SetActiveSubMeshes(bool state) { }
+	protected override void SetActiveSubMeshes(bool state) { }
 
 	protected void SetActiveSubTextObjectRenderers(bool state) { }
 
-	public virtual void SetAllDirty() { }
+	public override void SetAllDirty() { }
 
-	internal virtual int SetArraySizes(TextProcessingElement[] textProcessingArray) { }
+	internal override int SetArraySizes(TextProcessingElement[] textProcessingArray) { }
 
-	protected virtual void SetCulling() { }
+	protected override void SetCulling() { }
 
-	protected virtual void SetFaceColor(Color32 color) { }
+	protected override void SetFaceColor(Color32 color) { }
 
-	public virtual void SetLayoutDirty() { }
+	public override void SetLayoutDirty() { }
 
 	public void SetMask(MaskingTypes type, Vector4 maskCoords) { }
 
@@ -225,35 +225,35 @@ public class TextMeshPro : TMP_Text, ILayoutElement
 
 	private void SetMaskCoordinates(Vector4 coords, float softX, float softY) { }
 
-	public virtual void SetMaterialDirty() { }
+	public override void SetMaterialDirty() { }
 
 	private void SetMeshFilters(bool state) { }
 
-	protected virtual void SetOutlineColor(Color32 color) { }
+	protected override void SetOutlineColor(Color32 color) { }
 
-	protected virtual void SetOutlineThickness(float thickness) { }
+	protected override void SetOutlineThickness(float thickness) { }
 
 	private void SetPerspectiveCorrection() { }
 
-	protected virtual void SetShaderDepth() { }
+	protected override void SetShaderDepth() { }
 
-	protected virtual void SetSharedMaterial(Material mat) { }
+	protected override void SetSharedMaterial(Material mat) { }
 
-	protected virtual void SetSharedMaterials(Material[] materials) { }
+	protected override void SetSharedMaterials(Material[] materials) { }
 
-	public virtual void SetVerticesDirty() { }
+	public override void SetVerticesDirty() { }
 
 	private void UpdateEnvMapMatrix() { }
 
 	public void UpdateFontAsset() { }
 
-	public virtual void UpdateGeometry(Mesh mesh, int index) { }
+	public override void UpdateGeometry(Mesh mesh, int index) { }
 
 	private void UpdateMask() { }
 
-	protected virtual void UpdateMaterial() { }
+	protected override void UpdateMaterial() { }
 
-	public virtual void UpdateMeshPadding() { }
+	public override void UpdateMeshPadding() { }
 
 	private void UpdateSDFScale(float scaleDelta) { }
 
@@ -261,9 +261,9 @@ public class TextMeshPro : TMP_Text, ILayoutElement
 
 	internal void UpdateSubMeshSortingOrder(int order) { }
 
-	public virtual void UpdateVertexData(TMP_VertexDataUpdateFlags flags) { }
+	public override void UpdateVertexData(TMP_VertexDataUpdateFlags flags) { }
 
-	public virtual void UpdateVertexData() { }
+	public override void UpdateVertexData() { }
 
 	private void ValidateEnvMapProperty() { }
 

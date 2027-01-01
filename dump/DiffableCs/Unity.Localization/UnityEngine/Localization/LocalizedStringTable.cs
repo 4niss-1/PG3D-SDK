@@ -1,9 +1,9 @@
 namespace UnityEngine.Localization;
 
-public class LocalizedStringTable : LocalizedTable<StringTable, StringTableEntry>
+public class LocalizedStringTable
 {
 
-	protected virtual LocalizedDatabase<StringTable, StringTableEntry> Database
+	protected override LocalizedDatabase<StringTable, StringTableEntry> Database
 	{
 		 get { } //Length: 48
 	}
@@ -12,6 +12,6 @@ public class LocalizedStringTable : LocalizedTable<StringTable, StringTableEntry
 
 	public LocalizedStringTable(TableReference tableReference) { }
 
-	protected virtual LocalizedDatabase<StringTable, StringTableEntry> get_Database() { }
+	protected override LocalizedDatabase<StringTable, StringTableEntry> get_Database() { }
 
 }

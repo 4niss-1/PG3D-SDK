@@ -5,11 +5,11 @@ internal struct LayoutDataStore : IDisposable
 	private struct Chunk
 	{
 		[NativeDisableUnsafePtrRestriction]
-		public Byte* Buffer; //Field offset: 0x0
+		public byte* Buffer; //Field offset: 0x0
 
 	}
 
-	public struct ComponentDataStore : IDisposable
+	internal struct ComponentDataStore : IDisposable
 	{
 		public readonly MemoryLabel MemoryLabel; //Field offset: 0x0
 		public int Size; //Field offset: 0x10
@@ -20,9 +20,9 @@ internal struct LayoutDataStore : IDisposable
 
 		public ComponentDataStore(int size, MemoryLabel allocLabel) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public Byte* GetComponentDataPtr(int index) { }
+		public byte* GetComponentDataPtr(int index) { }
 
 		public void ResizeCapacity(int capacity) { }
 
@@ -34,7 +34,7 @@ internal struct LayoutDataStore : IDisposable
 		public int NextFreeIndex; //Field offset: 0x4
 		public int ComponentCount; //Field offset: 0x8
 		[NativeDisableUnsafePtrRestriction]
-		public Int32* Versions; //Field offset: 0x10
+		public int* Versions; //Field offset: 0x10
 		[NativeDisableUnsafePtrRestriction]
 		public ComponentDataStore* Components; //Field offset: 0x18
 
@@ -47,26 +47,26 @@ internal struct LayoutDataStore : IDisposable
 
 	public LayoutDataStore(ComponentType[] components, ReadOnlySpan<MemoryLabel> labels, int initialCapacity, Allocator allocator) { }
 
-	private LayoutHandle Allocate(Byte** data, int count) { }
+	private LayoutHandle Allocate(byte** data, int count) { }
 
 	public LayoutHandle Allocate(in T0 component0) { }
 
 	public LayoutHandle Allocate(in T0 component0, in T1 component1, in T2 component2, in T3 component3) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public bool Exists(in LayoutHandle handle) { }
 
 	public void Free(in LayoutHandle handle) { }
 
 	[IsReadOnly]
-	internal Void* GetComponentDataPtr(int index, int componentIndex) { }
+	internal void* GetComponentDataPtr(int index, int componentIndex) { }
 
 	private static int GetNextFreeIndex(ComponentDataStore* ptr, int index) { }
 
 	private void IncreaseCapacity() { }
 
-	private static Void* ResizeArray(Void* fromPtr, long fromCount, long toCount, long size, int align, MemoryLabel label) { }
+	private static void* ResizeArray(void* fromPtr, long fromCount, long toCount, long size, int align, MemoryLabel label) { }
 
 	private void ResizeCapacity(int capacity) { }
 

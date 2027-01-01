@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Asn1.X509.Time"sv, "method"sv, "GetInstance"sv, "public static Time GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Asn1.X509.Time"sv, "method"sv, "GetInstance"sv, "public static Time GetInstance(object obj) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Asn1.X509.Time"sv, "method"sv, "GetTime"sv, "public string GetTime() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Asn1.X509.Time"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Asn1.X509.Time"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Asn1.X509.Time"sv, "method"sv, "ToDateTime"sv, "public DateTime ToDateTime() { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Asn1.X509.Time"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Asn1.X509.Time"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 21, -1},
 }};
 }

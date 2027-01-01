@@ -11,6 +11,6 @@ public sealed class BoxCollider2D : Collider2D
 
 	public void set_size(Vector2 value) { }
 
-	private static void set_size_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_size_Injected(nint _unity_self, in Vector2 value) { }
 
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
 [Flags]
-public enum InputUpdateType : int
+public enum InputUpdateType
 {
 	None = 0,
 	Dynamic = 1,

@@ -1,6 +1,6 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public enum LifecycleChangeType : int
+public enum LifecycleChangeType
 {
 	Created = 0,
 	Destroyed = 1,

@@ -4,7 +4,7 @@ namespace Microsoft.Extensions.Options;
 public static class OptionsMonitorExtensions
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass0_0
+	private sealed class <>c__DisplayClass0_0`1
 	{
 		public Action<TOptions> listener; //Field offset: 0x0
 

@@ -7,7 +7,7 @@ internal class GlobalScopeStackContainer : IScopeStackContainer
 	private KeyValuePair<Scope, ISentryClient>[] <Stack>k__BackingField; //Field offset: 0x10
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 0, 1, 1})]
-	public override KeyValuePair<Scope, ISentryClient>[] Stack
+	public KeyValuePair<Scope, ISentryClient>[] Stack
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,9 +18,9 @@ internal class GlobalScopeStackContainer : IScopeStackContainer
 	public GlobalScopeStackContainer() { }
 
 	[CompilerGenerated]
-	public override KeyValuePair<Scope, ISentryClient>[] get_Stack() { }
+	public KeyValuePair<Scope, ISentryClient>[] get_Stack() { }
 
 	[CompilerGenerated]
-	public override void set_Stack(KeyValuePair<Scope, ISentryClient>[] value) { }
+	public void set_Stack(KeyValuePair<Scope, ISentryClient>[] value) { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class JsonObjectConverter : JsonConverter<JsonObject>
+internal sealed class JsonObjectConverter
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
@@ -16,8 +16,8 @@ internal sealed class JsonObjectConverter : JsonConverter<JsonObject>
 
 	public JsonObjectConverter() { }
 
-	internal virtual void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
+	internal override void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
 
-	public virtual void Write(Utf8JsonWriter writer, JsonObject value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, JsonObject value, JsonSerializerOptions options) { }
 
 }

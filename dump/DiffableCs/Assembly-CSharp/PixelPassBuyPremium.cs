@@ -3,11 +3,11 @@
 internal sealed class PixelPassBuyPremium : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丝丒丝丂丅丄丛丘万; //Field offset: 0x0
+	private static Action 丑不三丅丞专丅丕丟; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丆与丟丒丌且丐丁丑; //Field offset: 0x8
+	private static Action 三且丂下丄世一丏业; //Field offset: 0x8
 	[CompilerGenerated]
-	private Action 丁东丏丌丒丌丗丙丗; //Field offset: 0x50
+	private Action 世丛丗丙丆丑丗与丆; //Field offset: 0x50
 	[SerializeField]
 	private float lerpParam; //Field offset: 0x58
 	[SerializeField]
@@ -38,39 +38,39 @@ internal sealed class PixelPassBuyPremium : PGBehaviour
 	private SimpleTweenePlayer leftAnitation; //Field offset: 0xB0
 	[SerializeField]
 	private GameObject disableOnOpen; //Field offset: 0xB8
-	private Transform 一丌专丕丞丁丂丅丗; //Field offset: 0xC0
-	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0xC8
-	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0xD0
-	private bool 丒丝且三且丅丏一业; //Field offset: 0xD8
-	private bool 丝丗业丕丙丗丕业下; //Field offset: 0xD9
+	private Transform 丂丝丂丑与丁下丄丗; //Field offset: 0xC0
+	private 东丒丗三丒丈下一专 不丁丌丝上与丅世一; //Field offset: 0xC8
+	private IDisposable 丏上七万与丒丄丂丌; //Field offset: 0xD0
+	private bool 业丟丈业丘丈万与三; //Field offset: 0xD8
+	private bool 东不丐丌丛下东一丆; //Field offset: 0xD9
 
-	internal event Action 丁东丏丌丒丌丗丙丗
+	internal static event Action 三且丂下丄世一丏业
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 184
 	}
 
-	internal static event Action 丆与丟丒丌且丐丁丑
+	internal static event Action 丑不三丅丞专丅丕丟
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 180
 	}
 
-	internal static event Action 丝丒丝丂丅丄丛丘万
+	internal event Action 世丛丗丙丆丑丗与丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 158
 	}
 
-	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
+	internal 东丒丗三丒丈下一专 丅专一丌丈东三丁一
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public PixelPassBuyPremium() { }
@@ -83,9 +83,9 @@ internal sealed class PixelPassBuyPremium : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void SelectRight(bool 与世丛丝丕丅丄七丑 = true) { }
+	public void SelectRight(bool 丛丛丌东专丒不且丅 = true) { }
 
-	public void SeletLeft(bool 与世丛丝丕丅丄七丑 = true) { }
+	public void SeletLeft(bool 丛丛丌东专丒不且丅 = true) { }
 
 	public void U_SelectLeft() { }
 
@@ -93,30 +93,30 @@ internal sealed class PixelPassBuyPremium : PGBehaviour
 
 	private void Update() { }
 
-	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
-
-	internal void 丈与且丅丏丘丆丟丙() { }
-
-	internal void 下丘丕万丕丒丁丏三(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙, string 丛丞七不上丘丒丆上) { }
+	[CompilerGenerated]
+	internal static void 一不上七丐丕与万丑(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 不万丈丅专丛下东丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 一且上丂丐丘丟七三(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 丅丞与业世七丂万丂(东丒丗三丒丈下一专 丐丁七丒下丅万丐丆) { }
 
 	[CompilerGenerated]
-	internal static void 不与丗业七丐丞东万(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不业业业世丐丕丁丛(Action 丁丗世下七丒丑丏丒) { }
+
+	internal void 丐丘丞三丟且业丂且() { }
 
 	[CompilerGenerated]
-	internal static void 专丒丐丑丆丞世丞丞(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙) { }
+	internal static void 专丗下丛且丗丙丏与(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丙丄丘丙业丌丄万丐(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 世不万丒丂七丆丏三(Action 丁丗世下七丒丑丏丒) { }
+
+	internal 东丒丗三丒丈下一专 世丕丒丁丁下且丝丁() { }
+
+	internal void 丛丅丅下丆丐丆业丆(东丒丗三丒丈下一专 丐丁七丒下丅万丐丆, string 下丛一世丛不七世丙) { }
 
 	[CompilerGenerated]
-	internal static void 丙三东丁丆丐丌丒丁(Action 丒丂丐丘丂三丅丐丕) { }
-
-	[CompilerGenerated]
-	internal void 丙丞上丝丏一丈丞丙(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丞丟一丟丟下丐丐丆(Action 丁丗世下七丒丑丏丒) { }
 
 }

@@ -2,35 +2,35 @@ namespace UnityEngine.ProBuilder;
 
 internal static class UvUnwrapping
 {
-	public struct UVTransform
+	internal struct UVTransform
 	{
 		public Vector2 translation; //Field offset: 0x0
 		public float rotation; //Field offset: 0x8
 		public Vector2 scale; //Field offset: 0xC
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	private static List<Vector2> s_UVTransformProjectionBuffer; //Field offset: 0x0
 	private static Vector2 s_TempVector2; //Field offset: 0x8
-	private static readonly List<Int32> s_IndexBuffer; //Field offset: 0x10
+	private static readonly List<int> s_IndexBuffer; //Field offset: 0x10
 
 	private static UvUnwrapping() { }
 
-	private static void ApplyUVAnchor(Vector2[] uvs, IList<Int32> indexes, Anchor anchor) { }
+	private static void ApplyUVAnchor(Vector2[] uvs, IList<int> indexes, Anchor anchor) { }
 
-	private static void ApplyUVSettings(Vector2[] uvs, IList<Int32> indexes, AutoUnwrapSettings uvSettings) { }
+	private static void ApplyUVSettings(Vector2[] uvs, IList<int> indexes, AutoUnwrapSettings uvSettings) { }
 
-	internal static UVTransform CalculateDelta(IList<Vector2> src, IList<Int32> srcIndices, IList<Vector2> dst, IList<Int32> dstIndices) { }
+	internal static UVTransform CalculateDelta(IList<Vector2> src, IList<int> srcIndices, IList<Vector2> dst, IList<int> dstIndices) { }
 
-	private static int GetIndex(IList<Int32> collection, int index) { }
+	private static int GetIndex(IList<int> collection, int index) { }
 
-	private static Vector2 GetRotatedSize(IList<Vector2> points, IList<Int32> indices, Vector2 center, float rotation) { }
+	private static Vector2 GetRotatedSize(IList<Vector2> points, IList<int> indices, Vector2 center, float rotation) { }
 
 	internal static void ProjectTextureGroup(ProBuilderMesh mesh, int group, AutoUnwrapSettings unwrapSettings) { }
 
-	private static void ScaleUVs(Vector2[] uvs, IList<Int32> indexes, Vector2 scale, Bounds2D bounds) { }
+	private static void ScaleUVs(Vector2[] uvs, IList<int> indexes, Vector2 scale, Bounds2D bounds) { }
 
 	internal static void Unwrap(ProBuilderMesh mesh, Face face, Vector3 projection = null) { }
 

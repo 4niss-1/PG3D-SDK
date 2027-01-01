@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7c8566054928034a091a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/SocketOptionName.cs"sv;
 inline constexpr std::array<Declaration, 47> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "SocketOptionName"sv, "public enum SocketOptionName : int"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "SocketOptionName"sv, "public enum SocketOptionName"sv, ""sv, 3, -1},
     {"System.Net.Sockets.SocketOptionName"sv, "enum_value"sv, "Debug"sv, "Debug = 1,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.SocketOptionName"sv, "enum_value"sv, "AcceptConnection"sv, "AcceptConnection = 2,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.SocketOptionName"sv, "enum_value"sv, "ReuseAddress"sv, "ReuseAddress = 4,"sv, ""sv, 7, -1},

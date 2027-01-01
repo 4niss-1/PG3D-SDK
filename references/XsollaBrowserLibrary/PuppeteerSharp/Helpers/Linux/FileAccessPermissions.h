@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86d5db904d6dc4e6ab33 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Helpers/Linux/FileAccessPermissions.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"PuppeteerSharp.Helpers.Linux"sv, "enum"sv, "FileAccessPermissions"sv, "internal enum FileAccessPermissions : uint"sv, "[Flags]"sv, 4, -1},
+    {"PuppeteerSharp.Helpers.Linux"sv, "enum"sv, "FileAccessPermissions"sv, "internal enum FileAccessPermissions"sv, "[Flags]"sv, 4, -1},
     {"PuppeteerSharp.Helpers.Linux.FileAccessPermissions"sv, "enum_value"sv, "OtherExecute"sv, "OtherExecute = 1,"sv, ""sv, 6, -1},
     {"PuppeteerSharp.Helpers.Linux.FileAccessPermissions"sv, "enum_value"sv, "OtherWrite"sv, "OtherWrite = 2,"sv, ""sv, 7, -1},
     {"PuppeteerSharp.Helpers.Linux.FileAccessPermissions"sv, "enum_value"sv, "OtherRead"sv, "OtherRead = 4,"sv, ""sv, 8, -1},

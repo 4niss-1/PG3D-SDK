@@ -33,7 +33,7 @@ internal sealed class VisualTreeUpdater : IDisposable
 
 	public VisualTreeUpdater(BaseVisualElementPanel panel) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public IVisualTreeUpdater GetUpdater(VisualTreeUpdatePhase phase) { }
 

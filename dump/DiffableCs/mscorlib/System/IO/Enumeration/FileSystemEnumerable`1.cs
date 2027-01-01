@@ -1,36 +1,36 @@
 namespace System.IO.Enumeration;
 
-public class FileSystemEnumerable : IEnumerable<TResult>, IEnumerable
+public class FileSystemEnumerable`1 : IEnumerable<TResult>, IEnumerable
 {
-	private sealed class DelegateEnumerator : FileSystemEnumerator<TResult>
+	private sealed class DelegateEnumerator
 	{
 		private readonly FileSystemEnumerable<TResult> _enumerable; //Field offset: 0x0
 
 		public DelegateEnumerator(FileSystemEnumerable<TResult> enumerable) { }
 
-		protected virtual bool ShouldIncludeEntry(ref FileSystemEntry entry) { }
+		protected override bool ShouldIncludeEntry(ref FileSystemEntry entry) { }
 
-		protected virtual bool ShouldRecurseIntoEntry(ref FileSystemEntry entry) { }
+		protected override bool ShouldRecurseIntoEntry(ref FileSystemEntry entry) { }
 
-		protected virtual TResult TransformEntry(ref FileSystemEntry entry) { }
-
-	}
-
-	internal sealed class FindPredicate : MulticastDelegate
-	{
-
-		public FindPredicate(object object, IntPtr method) { }
-
-		public override bool Invoke(ref FileSystemEntry entry) { }
+		protected override TResult TransformEntry(ref FileSystemEntry entry) { }
 
 	}
 
-	internal sealed class FindTransform : MulticastDelegate
+	public delegate FindPredicate
 	{
 
-		public FindTransform(object object, IntPtr method) { }
+		public FindPredicate(object object, nint method) { }
 
-		public override TResult Invoke(ref FileSystemEntry entry) { }
+		public virtual bool Invoke(ref FileSystemEntry entry) { }
+
+	}
+
+	public delegate FindTransform
+	{
+
+		public FindTransform(object object, nint method) { }
+
+		public virtual TResult Invoke(ref FileSystemEntry entry) { }
 
 	}
 
@@ -65,11 +65,11 @@ public class FileSystemEnumerable : IEnumerable<TResult>, IEnumerable
 	[CompilerGenerated]
 	public FindPredicate<TResult> get_ShouldRecursePredicate() { }
 
-	public override IEnumerator<TResult> GetEnumerator() { }
+	public IEnumerator<TResult> GetEnumerator() { }
 
 	[CompilerGenerated]
 	public void set_ShouldIncludePredicate(FindPredicate<TResult> value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

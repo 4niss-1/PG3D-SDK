@@ -9,13 +9,13 @@ public struct HHTMLBrowser : IEquatable<HHTMLBrowser>, IComparable<HHTMLBrowser>
 
 	public HHTMLBrowser(uint value) { }
 
-	public override int CompareTo(HHTMLBrowser other) { }
+	public int CompareTo(HHTMLBrowser other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HHTMLBrowser other) { }
+	public bool Equals(HHTMLBrowser other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HHTMLBrowser x, HHTMLBrowser y) { }
 
@@ -25,6 +25,6 @@ public struct HHTMLBrowser : IEquatable<HHTMLBrowser>, IComparable<HHTMLBrowser>
 
 	public static bool op_Inequality(HHTMLBrowser x, HHTMLBrowser y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

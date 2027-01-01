@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Firebase.AppCheck/Firebase/AppCheck/AppCheckUtil.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Firebase.AppCheck"sv, "class"sv, "AppCheckUtil"sv, "internal sealed class AppCheckUtil"sv, ""sv, 3, -1},
-    {"Firebase.AppCheck.AppCheckUtil"sv, "class"sv, "GetTokenFromCSharpDelegate"sv, "public sealed class GetTokenFromCSharpDelegate : MulticastDelegate"sv, ""sv, 5, -1},
-    {"Firebase.AppCheck.AppCheckUtil.GetTokenFromCSharpDelegate"sv, "method"sv, "GetTokenFromCSharpDelegate"sv, "public GetTokenFromCSharpDelegate(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"Firebase.AppCheck.AppCheckUtil.GetTokenFromCSharpDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(string appName, int key) { }"sv, ""sv, 10, -1},
-    {"Firebase.AppCheck.AppCheckUtil"sv, "class"sv, "TokenChangedDelegate"sv, "public sealed class TokenChangedDelegate : MulticastDelegate"sv, ""sv, 14, -1},
-    {"Firebase.AppCheck.AppCheckUtil.TokenChangedDelegate"sv, "method"sv, "TokenChangedDelegate"sv, "public TokenChangedDelegate(object object, IntPtr method) { }"sv, ""sv, 17, -1},
-    {"Firebase.AppCheck.AppCheckUtil.TokenChangedDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(string appName, IntPtr tokenCPtr) { }"sv, ""sv, 19, -1},
+    {"Firebase.AppCheck.AppCheckUtil"sv, "property"sv, "GetTokenFromCSharpDelegate"sv, "internal delegate GetTokenFromCSharpDelegate"sv, ""sv, 5, -1},
+    {"Firebase.AppCheck.AppCheckUtil.GetTokenFromCSharpDelegate"sv, "method"sv, "GetTokenFromCSharpDelegate"sv, "public GetTokenFromCSharpDelegate(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"Firebase.AppCheck.AppCheckUtil.GetTokenFromCSharpDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(string appName, int key) { }"sv, ""sv, 10, -1},
+    {"Firebase.AppCheck.AppCheckUtil"sv, "property"sv, "TokenChangedDelegate"sv, "internal delegate TokenChangedDelegate"sv, ""sv, 14, -1},
+    {"Firebase.AppCheck.AppCheckUtil.TokenChangedDelegate"sv, "method"sv, "TokenChangedDelegate"sv, "public TokenChangedDelegate(object object, nint method) { }"sv, ""sv, 17, -1},
+    {"Firebase.AppCheck.AppCheckUtil.TokenChangedDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(string appName, nint tokenCPtr) { }"sv, ""sv, 19, -1},
     {"Firebase.AppCheck.AppCheckUtil"sv, "method"sv, "FinishGetTokenCallback"sv, "public static void FinishGetTokenCallback(int key, string token, long expireMs, int errorCode, string errorMessage) { }"sv, ""sv, 24, -1},
     {"Firebase.AppCheck.AppCheckUtil"sv, "method"sv, "SetGetTokenCallback"sv, "public static void SetGetTokenCallback(GetTokenFromCSharpDelegate getTokenCallback) { }"sv, ""sv, 26, -1},
 }};

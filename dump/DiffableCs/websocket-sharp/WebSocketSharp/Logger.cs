@@ -4,12 +4,12 @@ public class Logger
 {
 	private string _file; //Field offset: 0x10
 	private LogLevel _level; //Field offset: 0x18
-	private Action<LogData, String> _output; //Field offset: 0x20
+	private Action<LogData, string> _output; //Field offset: 0x20
 	private object _sync; //Field offset: 0x28
 
 	public Logger() { }
 
-	public Logger(LogLevel level, string file, Action<LogData, String> output) { }
+	public Logger(LogLevel level, string file, Action<LogData, string> output) { }
 
 	public void Debug(string message) { }
 

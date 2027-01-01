@@ -18,16 +18,16 @@ public class HMSException : Exception
 	internal AndroidJavaObject JavaException
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public private string WrappedCauseMessage
+	public string WrappedCauseMessage
 	{
 		 get { } //Length: 541
 		private set { } //Length: 3
 	}
 
-	public private string WrappedExceptionMessage
+	public string WrappedExceptionMessage
 	{
 		 get { } //Length: 392
 		private set { } //Length: 3
@@ -56,6 +56,6 @@ public class HMSException : Exception
 
 	private void set_WrappedExceptionMessage(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

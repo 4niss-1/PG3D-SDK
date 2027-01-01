@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Mono.Net.Security"sv, "class"sv, "BufferOffsetSize2"sv, "internal class BufferOffsetSize2 : BufferOffsetSize"sv, ""sv, 3, -1},
     {"Mono.Net.Security.BufferOffsetSize2"sv, "field"sv, "InitialSize"sv, "public readonly int InitialSize; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"Mono.Net.Security.BufferOffsetSize2"sv, "method"sv, "BufferOffsetSize2"sv, "public BufferOffsetSize2(int size) { }"sv, ""sv, 7, -1},
-    {"Mono.Net.Security.BufferOffsetSize2"sv, "method"sv, "AppendData"sv, "public void AppendData(Byte[] buffer, int offset, int size) { }"sv, ""sv, 9, -1},
+    {"Mono.Net.Security.BufferOffsetSize2"sv, "method"sv, "AppendData"sv, "public void AppendData(byte[] buffer, int offset, int size) { }"sv, ""sv, 9, -1},
     {"Mono.Net.Security.BufferOffsetSize2"sv, "method"sv, "MakeRoom"sv, "public void MakeRoom(int size) { }"sv, ""sv, 11, -1},
     {"Mono.Net.Security.BufferOffsetSize2"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 13, -1},
 }};

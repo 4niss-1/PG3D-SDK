@@ -14,7 +14,7 @@ public class Sounds : MonoBehaviour
 	public float detectRadius; //Field offset: 0x54
 	public int damagePerHit; //Field offset: 0x58
 	public int scorePerKill; //Field offset: 0x5C
-	public Single[] attackingSpeedRandomRange; //Field offset: 0x60
+	public float[] attackingSpeedRandomRange; //Field offset: 0x60
 
 	public Sounds() { }
 

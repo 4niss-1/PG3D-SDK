@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum AchievementClassType : int
+public enum AchievementClassType
 {
 	Unknown = 0,
 	KillMobs = 1,

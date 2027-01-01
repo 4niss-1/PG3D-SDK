@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b0d108d1611280a00245 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/GameCirclePopupLocation.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {""sv, "enum"sv, "GameCirclePopupLocation"sv, "public enum GameCirclePopupLocation : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "GameCirclePopupLocation"sv, "public enum GameCirclePopupLocation"sv, ""sv, 3, -1},
     {"GameCirclePopupLocation"sv, "enum_value"sv, "BOTTOM_LEFT"sv, "BOTTOM_LEFT = 0,"sv, ""sv, 5, -1},
     {"GameCirclePopupLocation"sv, "enum_value"sv, "BOTTOM_CENTER"sv, "BOTTOM_CENTER = 1,"sv, ""sv, 6, -1},
     {"GameCirclePopupLocation"sv, "enum_value"sv, "BOTTOM_RIGHT"sv, "BOTTOM_RIGHT = 2,"sv, ""sv, 7, -1},

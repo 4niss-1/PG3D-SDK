@@ -10,7 +10,7 @@ internal class OpacityIdAccelerator : IDisposable
 		public NativeSlice<Vertex> newVerts; //Field offset: 0x10
 		public Color32 opacityData; //Field offset: 0x20
 
-		public override void Execute(int i) { }
+		public void Execute(int i) { }
 
 	}
 
@@ -23,7 +23,7 @@ internal class OpacityIdAccelerator : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x24
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,9 +39,9 @@ internal class OpacityIdAccelerator : IDisposable
 
 	public void CreateJob(NativeSlice<Vertex> oldVerts, NativeSlice<Vertex> newVerts, Color32 opacityData, int vertexCount) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	protected bool get_disposed() { }

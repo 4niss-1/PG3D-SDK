@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Text.Encodings.Web/System/Text/Unicode/UnicodeHelpers.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Text.Unicode"sv, "class"sv, "UnicodeHelpers"sv, "internal static class UnicodeHelpers"sv, ""sv, 3, -1},
-    {"System.Text.Unicode.UnicodeHelpers"sv, "field"sv, "_definedCharacterBitmapBigEndian"sv, "private static UInt32[] _definedCharacterBitmapBigEndian; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Text.Unicode.UnicodeHelpers"sv, "property"sv, "DefinedCharsBitmapSpan"sv, "private static ReadOnlySpan<Byte> DefinedCharsBitmapSpan"sv, ""sv, 7, -1},
-    {"System.Text.Unicode.UnicodeHelpers.DefinedCharsBitmapSpan"sv, "accessor"sv, "get"sv, "private get { } //Length: 76"sv, ""sv, 9, -1},
+    {"System.Text.Unicode.UnicodeHelpers"sv, "field"sv, "_definedCharacterBitmapBigEndian"sv, "private static uint[] _definedCharacterBitmapBigEndian; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Text.Unicode.UnicodeHelpers"sv, "property"sv, "DefinedCharsBitmapSpan"sv, "private static ReadOnlySpan<byte> DefinedCharsBitmapSpan"sv, ""sv, 7, -1},
+    {"System.Text.Unicode.UnicodeHelpers.DefinedCharsBitmapSpan"sv, "accessor"sv, "get"sv, "get { } //Length: 76"sv, ""sv, 9, -1},
     {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "UnicodeHelpers"sv, "private static UnicodeHelpers() { }"sv, ""sv, 12, -1},
-    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "CreateDefinedCharacterBitmapMachineEndian"sv, "private static UInt32[] CreateDefinedCharacterBitmapMachineEndian() { }"sv, ""sv, 14, -1},
-    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "DecodeScalarValueFromUtf8"sv, "public static OperationStatus DecodeScalarValueFromUtf8(ReadOnlySpan<Byte> source, out uint result, out int bytesConsumed) { }"sv, ""sv, 16, -1},
-    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "get_DefinedCharsBitmapSpan"sv, "private static ReadOnlySpan<Byte> get_DefinedCharsBitmapSpan() { }"sv, ""sv, 18, -1},
+    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "CreateDefinedCharacterBitmapMachineEndian"sv, "private static uint[] CreateDefinedCharacterBitmapMachineEndian() { }"sv, ""sv, 14, -1},
+    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "DecodeScalarValueFromUtf8"sv, "public static OperationStatus DecodeScalarValueFromUtf8(ReadOnlySpan<byte> source, out uint result, out int bytesConsumed) { }"sv, ""sv, 16, -1},
+    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "get_DefinedCharsBitmapSpan"sv, "private static ReadOnlySpan<byte> get_DefinedCharsBitmapSpan() { }"sv, ""sv, 18, -1},
 }};
 }

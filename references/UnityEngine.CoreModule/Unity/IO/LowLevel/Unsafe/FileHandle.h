@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/FileHandle.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Unity.IO.LowLevel.Unsafe"sv, "struct"sv, "FileHandle"sv, "public struct FileHandle"sv, "[IsReadOnly]"sv, 4, -1},
-    {"Unity.IO.LowLevel.Unsafe.FileHandle"sv, "field"sv, "fileCommandPtr"sv, "internal readonly IntPtr fileCommandPtr; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 7, 0},
+    {"Unity.IO.LowLevel.Unsafe.FileHandle"sv, "field"sv, "fileCommandPtr"sv, "internal readonly nint fileCommandPtr; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 7, 0},
     {"Unity.IO.LowLevel.Unsafe.FileHandle"sv, "field"sv, "version"sv, "internal readonly int version; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Unity.IO.LowLevel.Unsafe.FileHandle"sv, "property"sv, "JobHandle"sv, "public JobHandle JobHandle"sv, ""sv, 10, -1},
     {"Unity.IO.LowLevel.Unsafe.FileHandle.JobHandle"sv, "accessor"sv, "get"sv, "get { } //Length: 205"sv, ""sv, 12, -1},

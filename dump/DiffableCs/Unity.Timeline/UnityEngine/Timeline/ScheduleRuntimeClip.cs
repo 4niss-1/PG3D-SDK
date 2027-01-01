@@ -14,12 +14,12 @@ internal class ScheduleRuntimeClip : RuntimeClipBase
 		 get { } //Length: 5
 	}
 
-	public virtual double duration
+	public override double duration
 	{
 		 get { } //Length: 74
 	}
 
-	public virtual bool enable
+	public override bool enable
 	{
 		 set { } //Length: 291
 	}
@@ -34,7 +34,7 @@ internal class ScheduleRuntimeClip : RuntimeClipBase
 		 get { } //Length: 11
 	}
 
-	public virtual double start
+	public override double start
 	{
 		 get { } //Length: 125
 	}
@@ -43,21 +43,21 @@ internal class ScheduleRuntimeClip : RuntimeClipBase
 
 	private void Create(TimelineClip clip, Playable clipPlayable, Playable parentMixer, double startDelay, double finishTail) { }
 
-	public virtual void DisableAt(double localTime, double rootDuration, FrameData frameData) { }
+	public override void DisableAt(double localTime, double rootDuration, FrameData frameData) { }
 
-	public virtual void EvaluateAt(double localTime, FrameData frameData) { }
+	public override void EvaluateAt(double localTime, FrameData frameData) { }
 
 	public TimelineClip get_clip() { }
 
-	public virtual double get_duration() { }
+	public override double get_duration() { }
 
 	public Playable get_mixer() { }
 
 	public Playable get_playable() { }
 
-	public virtual double get_start() { }
+	public override double get_start() { }
 
-	public virtual void set_enable(bool value) { }
+	public override void set_enable(bool value) { }
 
 	public void SetTime(double time) { }
 

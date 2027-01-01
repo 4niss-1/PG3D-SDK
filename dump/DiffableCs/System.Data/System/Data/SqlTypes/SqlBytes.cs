@@ -4,18 +4,18 @@ namespace System.Data.SqlTypes;
 [XmlSchemaProvider("GetXsdType")]
 public sealed class SqlBytes : INullable, IXmlSerializable, ISerializable
 {
-	internal Byte[] _rgbBuf; //Field offset: 0x10
+	internal byte[] _rgbBuf; //Field offset: 0x10
 	private long _lCurLen; //Field offset: 0x18
 	internal Stream _stream; //Field offset: 0x20
 	private SqlBytesCharsState _state; //Field offset: 0x28
-	private Byte[] _rgbWorkBuf; //Field offset: 0x30
+	private byte[] _rgbWorkBuf; //Field offset: 0x30
 
-	public Byte[] Buffer
+	public byte[] Buffer
 	{
 		 get { } //Length: 397
 	}
 
-	public override bool IsNull
+	public bool IsNull
 	{
 		 get { } //Length: 8
 	}
@@ -30,14 +30,14 @@ public sealed class SqlBytes : INullable, IXmlSerializable, ISerializable
 		 get { } //Length: 71
 	}
 
-	public Byte[] Value
+	public byte[] Value
 	{
 		 get { } //Length: 565
 	}
 
 	public SqlBytes() { }
 
-	public SqlBytes(Byte[] buffer) { }
+	public SqlBytes(byte[] buffer) { }
 
 	public SqlBytes(SqlBinary value) { }
 
@@ -45,28 +45,28 @@ public sealed class SqlBytes : INullable, IXmlSerializable, ISerializable
 
 	internal bool FStream() { }
 
-	public Byte[] get_Buffer() { }
+	public byte[] get_Buffer() { }
 
-	public override bool get_IsNull() { }
+	public bool get_IsNull() { }
 
 	public long get_Length() { }
 
 	public static SqlBytes get_Null() { }
 
-	public Byte[] get_Value() { }
+	public byte[] get_Value() { }
 
 	public static XmlQualifiedName GetXsdType(XmlSchemaSet schemaSet) { }
 
-	private void SetBuffer(Byte[] buffer) { }
+	private void SetBuffer(byte[] buffer) { }
 
 	public void SetNull() { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader r) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader r) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
 }

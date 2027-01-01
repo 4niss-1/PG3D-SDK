@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"System.ComponentModel.AsyncOperation"sv, "method"sv, "AsyncOperation"sv, "private AsyncOperation(object userSuppliedState, SynchronizationContext syncContext) { }"sv, ""sv, 19, -1},
     {"System.ComponentModel.AsyncOperation"sv, "method"sv, "AsyncOperation"sv, "internal AsyncOperation() { }"sv, ""sv, 21, -1},
     {"System.ComponentModel.AsyncOperation"sv, "method"sv, "CreateOperation"sv, "internal static AsyncOperation CreateOperation(object userSuppliedState, SynchronizationContext syncContext) { }"sv, ""sv, 23, -1},
-    {"System.ComponentModel.AsyncOperation"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 25, -1},
+    {"System.ComponentModel.AsyncOperation"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 25, -1},
     {"System.ComponentModel.AsyncOperation"sv, "method"sv, "get_SynchronizationContext"sv, "public SynchronizationContext get_SynchronizationContext() { }"sv, ""sv, 27, -1},
     {"System.ComponentModel.AsyncOperation"sv, "method"sv, "get_UserSuppliedState"sv, "public object get_UserSuppliedState() { }"sv, ""sv, 29, -1},
     {"System.ComponentModel.AsyncOperation"sv, "method"sv, "OperationCompleted"sv, "public void OperationCompleted() { }"sv, ""sv, 31, -1},

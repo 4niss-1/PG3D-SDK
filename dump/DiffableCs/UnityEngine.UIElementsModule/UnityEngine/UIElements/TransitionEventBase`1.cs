@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::StyleTransition (13))]
-public abstract class TransitionEventBase : EventBase<T>
+public abstract class TransitionEventBase`1
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -16,7 +16,7 @@ public abstract class TransitionEventBase : EventBase<T>
 		 set { } //Length: 6
 	}
 
-	public override StylePropertyNameCollection stylePropertyNames
+	public StylePropertyNameCollection stylePropertyNames
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,11 +25,11 @@ public abstract class TransitionEventBase : EventBase<T>
 	protected TransitionEventBase`1() { }
 
 	[CompilerGenerated]
-	public override StylePropertyNameCollection get_stylePropertyNames() { }
+	public StylePropertyNameCollection get_stylePropertyNames() { }
 
 	public static T GetPooled(StylePropertyName stylePropertyName, double elapsedTime) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

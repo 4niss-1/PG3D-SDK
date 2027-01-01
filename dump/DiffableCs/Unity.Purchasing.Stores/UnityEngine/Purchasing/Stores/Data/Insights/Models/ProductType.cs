@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Stores.Data.Insights.Models;
 
-internal enum ProductType : int
+internal enum ProductType
 {
 	Unspecified = 0,
 	Consumable = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_23013c779350a624aa3d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/CollisionPairEventFlags.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {"UnityEngine"sv, "enum"sv, "CollisionPairEventFlags"sv, "internal enum CollisionPairEventFlags : ushort"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "CollisionPairEventFlags"sv, "internal enum CollisionPairEventFlags"sv, ""sv, 3, -1},
     {"UnityEngine.CollisionPairEventFlags"sv, "enum_value"sv, "SolveContacts"sv, "SolveContacts = 1,"sv, ""sv, 5, -1},
     {"UnityEngine.CollisionPairEventFlags"sv, "enum_value"sv, "ModifyContacts"sv, "ModifyContacts = 2,"sv, ""sv, 6, -1},
     {"UnityEngine.CollisionPairEventFlags"sv, "enum_value"sv, "NotifyTouchFound"sv, "NotifyTouchFound = 4,"sv, ""sv, 7, -1},

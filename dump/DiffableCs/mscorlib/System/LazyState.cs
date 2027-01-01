@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum LazyState : int
+internal enum LazyState
 {
 	NoneViaConstructor = 0,
 	NoneViaFactory = 1,

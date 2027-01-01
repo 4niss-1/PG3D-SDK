@@ -6,17 +6,17 @@ internal class ClientApiClient : BaseApiClient, IClientApiClient
 	private struct <GetPlayerConfigsContentAsync>d__9 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Response`1<List`1<ClientFileWithContent>>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<Response<List<ClientFileWithContent>>> <>t__builder; //Field offset: 0x8
 		public Configuration operationConfiguration; //Field offset: 0x20
 		public ClientApiClient <>4__this; //Field offset: 0x28
 		public GetPlayerConfigsContentRequest request; //Field offset: 0x30
-		private Dictionary<String, Type> <statusCodeToTypeMap>5__2; //Field offset: 0x38
+		private Dictionary<string, Type> <statusCodeToTypeMap>5__2; //Field offset: 0x38
 		private TaskAwaiter<HttpClientResponse> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -33,6 +33,6 @@ internal class ClientApiClient : BaseApiClient, IClientApiClient
 	public Configuration get_Configuration() { }
 
 	[AsyncStateMachine(typeof(<GetPlayerConfigsContentAsync>d__9))]
-	public override Task<Response`1<List`1<ClientFileWithContent>>> GetPlayerConfigsContentAsync(GetPlayerConfigsContentRequest request, Configuration operationConfiguration = null) { }
+	public Task<Response<List<ClientFileWithContent>>> GetPlayerConfigsContentAsync(GetPlayerConfigsContentRequest request, Configuration operationConfiguration = null) { }
 
 }

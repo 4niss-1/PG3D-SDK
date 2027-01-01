@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum ParsingError : int
+internal enum ParsingError
 {
 	None = 0,
 	BadFormat = 1,

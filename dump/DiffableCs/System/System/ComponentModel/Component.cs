@@ -11,20 +11,20 @@ public class Component : MarshalByRefObject, IComponent, IDisposable
 
 	[Browsable(False)]
 	[EditorBrowsable(EditorBrowsableState::Advanced (2))]
-	public override event EventHandler Disposed
+	public event EventHandler Disposed
 	{
 		 add { } //Length: 213
 		 remove { } //Length: 213
 	}
 
-	protected override bool CanRaiseEvents
+	protected virtual bool CanRaiseEvents
 	{
 		 get { } //Length: 3
 	}
 
 	internal bool CanRaiseEventsInternal
 	{
-		internal get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	[Browsable(False)]
@@ -48,7 +48,7 @@ public class Component : MarshalByRefObject, IComponent, IDisposable
 
 	[Browsable(False)]
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Hidden (0))]
-	public override ISite Site
+	public virtual ISite Site
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -58,15 +58,15 @@ public class Component : MarshalByRefObject, IComponent, IDisposable
 
 	public Component() { }
 
-	public override void add_Disposed(EventHandler value) { }
+	public void add_Disposed(EventHandler value) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	protected override bool get_CanRaiseEvents() { }
+	protected virtual bool get_CanRaiseEvents() { }
 
 	internal bool get_CanRaiseEventsInternal() { }
 
@@ -76,14 +76,14 @@ public class Component : MarshalByRefObject, IComponent, IDisposable
 
 	protected EventHandlerList get_Events() { }
 
-	public override ISite get_Site() { }
+	public virtual ISite get_Site() { }
 
-	protected override object GetService(Type service) { }
+	protected virtual object GetService(Type service) { }
 
-	public override void remove_Disposed(EventHandler value) { }
+	public void remove_Disposed(EventHandler value) { }
 
-	public override void set_Site(ISite value) { }
+	public virtual void set_Site(ISite value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

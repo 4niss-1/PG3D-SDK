@@ -2,7 +2,7 @@ namespace System.Text.Json.Nodes;
 
 [DebuggerDisplay("{ToJsonString(),nq}")]
 [DebuggerTypeProxy(typeof(DebugView))]
-internal abstract class JsonValue : JsonValue
+internal abstract class JsonValue`1 : JsonValue
 {
 	[DebuggerDisplay("{Json,nq}")]
 	[ExcludeFromCodeCoverage]

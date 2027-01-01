@@ -18,18 +18,18 @@ internal sealed class ItemView : PGBehaviour
 
 	private void Awake() { }
 
-	private void 丁丘专丗丒下不一七(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	internal void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	private void 七丂万东业专三丅丙(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	private void 丅丕丏丂丑丘三一万(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private void 三七丝下专丂丒丘三(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	private void 丆丂丞丈不丌且专丅(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private void 三丙丐七业丘丘丅丏(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	private void 且丁世业上丞一丗专(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	private void 与丛丈万丅丙世一丅(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private void 丘丛且丄丘世东丅丈(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private void 丟丐丂丗上丙丄丅丒(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
 }

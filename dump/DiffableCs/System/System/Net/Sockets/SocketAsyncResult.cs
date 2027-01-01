@@ -20,14 +20,14 @@ internal sealed class SocketAsyncResult : IOAsyncResult
 	public SocketOperation operation; //Field offset: 0x38
 	private Exception DelayedException; //Field offset: 0x40
 	public EndPoint EndPoint; //Field offset: 0x48
-	public Memory<Byte> Buffer; //Field offset: 0x50
+	public Memory<byte> Buffer; //Field offset: 0x50
 	public int Offset; //Field offset: 0x60
 	public int Size; //Field offset: 0x64
 	public SocketFlags SockFlags; //Field offset: 0x68
 	public Socket AcceptSocket; //Field offset: 0x70
 	public IPAddress[] Addresses; //Field offset: 0x78
 	public int Port; //Field offset: 0x80
-	public IList<ArraySegment`1<Byte>> Buffers; //Field offset: 0x88
+	public IList<ArraySegment<byte>> Buffers; //Field offset: 0x88
 	public bool ReuseSocket; //Field offset: 0x90
 	public int CurrentAddress; //Field offset: 0x94
 	public Socket AcceptedSocket; //Field offset: 0x98
@@ -40,7 +40,7 @@ internal sealed class SocketAsyncResult : IOAsyncResult
 		 get { } //Length: 131
 	}
 
-	public IntPtr Handle
+	public nint Handle
 	{
 		 get { } //Length: 21
 	}
@@ -65,11 +65,11 @@ internal sealed class SocketAsyncResult : IOAsyncResult
 
 	public void Complete(Socket s, int total) { }
 
-	internal virtual void CompleteDisposed() { }
+	internal override void CompleteDisposed() { }
 
 	public SocketError get_ErrorCode() { }
 
-	public IntPtr get_Handle() { }
+	public nint get_Handle() { }
 
 	public void Init(Socket socket, AsyncCallback callback, object state, SocketOperation operation) { }
 

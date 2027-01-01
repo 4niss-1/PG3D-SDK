@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e912c815bb5a8e094e41 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.Unity/Sentry/Unity/ScreenshotQuality.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Sentry.Unity"sv, "enum"sv, "ScreenshotQuality"sv, "public enum ScreenshotQuality : int"sv, ""sv, 3, -1},
+    {"Sentry.Unity"sv, "enum"sv, "ScreenshotQuality"sv, "public enum ScreenshotQuality"sv, ""sv, 3, -1},
     {"Sentry.Unity.ScreenshotQuality"sv, "enum_value"sv, "Full"sv, "Full = 0,"sv, ""sv, 5, -1},
     {"Sentry.Unity.ScreenshotQuality"sv, "enum_value"sv, "High"sv, "High = 1,"sv, ""sv, 6, -1},
     {"Sentry.Unity.ScreenshotQuality"sv, "enum_value"sv, "Medium"sv, "Medium = 2,"sv, ""sv, 7, -1},

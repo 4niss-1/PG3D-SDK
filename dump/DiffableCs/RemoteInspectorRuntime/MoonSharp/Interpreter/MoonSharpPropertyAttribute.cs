@@ -6,7 +6,7 @@ internal sealed class MoonSharpPropertyAttribute : Attribute
 	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x10
 
-	public private string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

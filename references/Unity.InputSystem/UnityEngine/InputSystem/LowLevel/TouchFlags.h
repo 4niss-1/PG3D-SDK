@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_db45567836fa4add64e7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/LowLevel/TouchFlags.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.InputSystem.LowLevel"sv, "enum"sv, "TouchFlags"sv, "internal enum TouchFlags : byte"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.InputSystem.LowLevel"sv, "enum"sv, "TouchFlags"sv, "internal enum TouchFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.InputSystem.LowLevel.TouchFlags"sv, "enum_value"sv, "IndirectTouch"sv, "IndirectTouch = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.LowLevel.TouchFlags"sv, "enum_value"sv, "PrimaryTouch"sv, "PrimaryTouch = 8,"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.LowLevel.TouchFlags"sv, "enum_value"sv, "TapPress"sv, "TapPress = 16,"sv, ""sv, 8, -1},

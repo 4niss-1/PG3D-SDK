@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Experimental.Rendering.XRLayoutStack"sv, "property"sv, "top"sv, "public XRLayout top"sv, ""sv, 7, -1},
     {"UnityEngine.Experimental.Rendering.XRLayoutStack.top"sv, "accessor"sv, "get"sv, "get { } //Length: 68"sv, ""sv, 9, -1},
     {"UnityEngine.Experimental.Rendering.XRLayoutStack"sv, "method"sv, "XRLayoutStack"sv, "public XRLayoutStack() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Experimental.Rendering.XRLayoutStack"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Experimental.Rendering.XRLayoutStack"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Experimental.Rendering.XRLayoutStack"sv, "method"sv, "get_top"sv, "public XRLayout get_top() { }"sv, ""sv, 16, -1},
     {"UnityEngine.Experimental.Rendering.XRLayoutStack"sv, "method"sv, "New"sv, "public XRLayout New() { }"sv, ""sv, 18, -1},
     {"UnityEngine.Experimental.Rendering.XRLayoutStack"sv, "method"sv, "Release"sv, "public void Release() { }"sv, ""sv, 20, -1},

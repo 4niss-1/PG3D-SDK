@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UIDragCamera"sv, "field"sv, "draggableCamera"sv, "public UIDraggableCamera draggableCamera; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UIDragCamera"sv, "method"sv, "UIDragCamera"sv, "public UIDragCamera() { }"sv, ""sv, 9, -1},
     {"UIDragCamera"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"UIDragCamera"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }"sv, ""sv, 13, -1},
-    {"UIDragCamera"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丘丟七丘一一丏丝业) { }"sv, ""sv, 15, -1},
-    {"UIDragCamera"sv, "method"sv, "OnScroll"sv, "private void OnScroll(float 世丙丅丙业丛七丆上) { }"sv, ""sv, 17, -1},
+    {"UIDragCamera"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 丝丛丑七丝丁丌三世) { }"sv, ""sv, 13, -1},
+    {"UIDragCamera"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 七丕业不丒丂且丑丘) { }"sv, ""sv, 15, -1},
+    {"UIDragCamera"sv, "method"sv, "OnScroll"sv, "private void OnScroll(float 丝丛丑七丝丁丌三世) { }"sv, ""sv, 17, -1},
 }};
 }

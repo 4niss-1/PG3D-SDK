@@ -4,17 +4,17 @@ internal class XmlChildNodes : XmlNodeList
 {
 	private XmlNode container; //Field offset: 0x10
 
-	public virtual int Count
+	public override int Count
 	{
 		 get { } //Length: 91
 	}
 
 	public XmlChildNodes(XmlNode container) { }
 
-	public virtual int get_Count() { }
+	public override int get_Count() { }
 
-	public virtual IEnumerator GetEnumerator() { }
+	public override IEnumerator GetEnumerator() { }
 
-	public virtual XmlNode Item(int i) { }
+	public override XmlNode Item(int i) { }
 
 }

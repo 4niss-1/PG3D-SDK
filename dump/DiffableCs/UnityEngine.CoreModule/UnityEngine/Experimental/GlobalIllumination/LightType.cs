@@ -1,6 +1,6 @@
 namespace UnityEngine.Experimental.GlobalIllumination;
 
-public enum LightType : byte
+public enum LightType
 {
 	Directional = 0,
 	Point = 1,

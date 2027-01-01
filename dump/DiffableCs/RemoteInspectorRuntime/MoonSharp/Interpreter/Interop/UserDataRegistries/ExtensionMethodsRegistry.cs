@@ -6,7 +6,7 @@ internal class ExtensionMethodsRegistry
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<MethodInfo, Boolean> <>9__5_0; //Field offset: 0x8
+		public static Func<MethodInfo, bool> <>9__5_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -38,8 +38,8 @@ internal class ExtensionMethodsRegistry
 	}
 
 	private static object s_Lock; //Field offset: 0x0
-	private static MultiDictionary<String, IOverloadableMemberDescriptor> s_Registry; //Field offset: 0x8
-	private static MultiDictionary<String, UnresolvedGenericMethod> s_UnresolvedGenericsRegistry; //Field offset: 0x10
+	private static MultiDictionary<string, IOverloadableMemberDescriptor> s_Registry; //Field offset: 0x8
+	private static MultiDictionary<string, UnresolvedGenericMethod> s_UnresolvedGenericsRegistry; //Field offset: 0x10
 	private static int s_ExtensionMethodChangeVersion; //Field offset: 0x18
 
 	private static ExtensionMethodsRegistry() { }

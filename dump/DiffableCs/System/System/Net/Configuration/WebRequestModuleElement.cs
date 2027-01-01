@@ -9,7 +9,7 @@ public sealed class WebRequestModuleElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -28,7 +28,7 @@ public sealed class WebRequestModuleElement : ConfigurationElement
 
 	public string get_Prefix() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public Type get_Type() { }
 

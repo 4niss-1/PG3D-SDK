@@ -8,18 +8,18 @@ internal class PromotionRewards_InfoUI : StorePromotionInfoUIAbstract
 	private ItemListUI _itemListUi; //Field offset: 0x90
 	[SerializeField]
 	private ScrollViewHelper _scrollViewHelper; //Field offset: 0x98
-	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0xA0
+	private IDisposable 东下丁丞万丁丒七一; //Field offset: 0xA0
 
 	public PromotionRewards_InfoUI() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	private void 丅丂丕丛丐世三下且() { }
+	private void 七且万万万丘丈三丌() { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七, object 七上业丄丙七三丏下 = null, 业丁丕丐丟丘万万丏 万七丆丛丅世且万不 = 0) { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丅东下七世丛丞万七 = 0) { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
 }

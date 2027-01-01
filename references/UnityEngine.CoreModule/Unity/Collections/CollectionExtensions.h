@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Collections/CollectionExtensions.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Unity.Collections"sv, "class"sv, "CollectionExtensions"sv, "internal static class CollectionExtensions"sv, "[Extension] [VisibleToOtherModules]"sv, 5, -1},
-    {"Unity.Collections.CollectionExtensions"sv, "class"sv, "<>c__DisplayClass7_0"sv, "private sealed class <>c__DisplayClass7_0"sv, "[CompilerGenerated]"sv, 8, -1},
-    {"Unity.Collections.CollectionExtensions.<>c__DisplayClass7_0"sv, "field"sv, "serializeElement"sv, "public Func<T, String> serializeElement; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"Unity.Collections.CollectionExtensions.<>c__DisplayClass7_0"sv, "method"sv, "<>c__DisplayClass7_0`1"sv, "public <>c__DisplayClass7_0`1() { }"sv, ""sv, 12, -1},
-    {"Unity.Collections.CollectionExtensions.<>c__DisplayClass7_0"sv, "method"sv, "<SerializedView>b__0"sv, "internal string <SerializedView>b__0(T t) { }"sv, ""sv, 14, -1},
+    {"Unity.Collections.CollectionExtensions"sv, "class"sv, "<>c__DisplayClass7_0`1"sv, "private sealed class <>c__DisplayClass7_0`1"sv, "[CompilerGenerated]"sv, 8, -1},
+    {"Unity.Collections.CollectionExtensions.<>c__DisplayClass7_0`1"sv, "field"sv, "serializeElement"sv, "public Func<T, string> serializeElement; //Field offset: 0x0"sv, ""sv, 10, 0},
+    {"Unity.Collections.CollectionExtensions.<>c__DisplayClass7_0`1"sv, "method"sv, "<>c__DisplayClass7_0`1"sv, "public <>c__DisplayClass7_0`1() { }"sv, ""sv, 12, -1},
+    {"Unity.Collections.CollectionExtensions.<>c__DisplayClass7_0`1"sv, "method"sv, "<SerializedView>b__0"sv, "internal string <SerializedView>b__0(T t) { }"sv, ""sv, 14, -1},
     {"Unity.Collections.CollectionExtensions"sv, "method"sv, "AddToArray"sv, "internal static void AddToArray(ref T[] array, T item) { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 20, -1},
     {"Unity.Collections.CollectionExtensions"sv, "method"sv, "InsertIntoArray"sv, "internal static void InsertIntoArray(ref T[] array, int index, T item) { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 23, -1},
     {"Unity.Collections.CollectionExtensions"sv, "method"sv, "RemoveFromArray"sv, "internal static void RemoveFromArray(ref T[] array, int index) { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\", \"UnityEditor.UIBuilderModule\"})]"sv, 26, -1},
-    {"Unity.Collections.CollectionExtensions"sv, "method"sv, "SerializedView"sv, "internal static string SerializedView(IEnumerable<T> collection, Func<T, String> serializeElement) { }"sv, "[Extension]"sv, 29, -1},
+    {"Unity.Collections.CollectionExtensions"sv, "method"sv, "SerializedView"sv, "internal static string SerializedView(IEnumerable<T> collection, Func<T, string> serializeElement) { }"sv, "[Extension]"sv, 29, -1},
 }};
 }

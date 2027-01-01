@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"CubicId.Sdk.API.Models.LoginRequest"sv, "field"sv, "sessionKey"sv, "public string sessionKey; //Field offset: 0x38"sv, "[JsonProperty(\"session_key\")]"sv, 16, 56},
     {"CubicId.Sdk.API.Models.LoginRequest"sv, "field"sv, "consents"sv, "public ConsentsPayload consents; //Field offset: 0x40"sv, "[JsonProperty(\"consents\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 18, 64},
     {"CubicId.Sdk.API.Models.LoginRequest"sv, "field"sv, "textVersion"sv, "public string textVersion; //Field offset: 0x48"sv, "[JsonProperty(\"text_version\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 20, 72},
-    {"CubicId.Sdk.API.Models.LoginRequest"sv, "property"sv, "newsSubscription"sv, "public Nullable<Boolean> newsSubscription"sv, "[JsonIgnore]"sv, 23, -1},
+    {"CubicId.Sdk.API.Models.LoginRequest"sv, "property"sv, "newsSubscription"sv, "public Nullable<bool> newsSubscription"sv, "[JsonIgnore]"sv, 23, -1},
     {"CubicId.Sdk.API.Models.LoginRequest.newsSubscription"sv, "accessor"sv, "get"sv, "get { } //Length: 15"sv, ""sv, 25, -1},
     {"CubicId.Sdk.API.Models.LoginRequest.newsSubscription"sv, "accessor"sv, "set"sv, "set { } //Length: 14"sv, ""sv, 26, -1},
     {"CubicId.Sdk.API.Models.LoginRequest"sv, "method"sv, "LoginRequest"sv, "public LoginRequest() { }"sv, ""sv, 29, -1},
-    {"CubicId.Sdk.API.Models.LoginRequest"sv, "method"sv, "get_newsSubscription"sv, "public Nullable<Boolean> get_newsSubscription() { }"sv, ""sv, 31, -1},
-    {"CubicId.Sdk.API.Models.LoginRequest"sv, "method"sv, "set_newsSubscription"sv, "public void set_newsSubscription(Nullable<Boolean> value) { }"sv, ""sv, 33, -1},
-    {"CubicId.Sdk.API.Models.LoginRequest"sv, "method"sv, "SetConsent"sv, "internal void SetConsent(CubicIdConsentKind kind, Nullable<Boolean> enabled) { }"sv, ""sv, 35, -1},
+    {"CubicId.Sdk.API.Models.LoginRequest"sv, "method"sv, "get_newsSubscription"sv, "public Nullable<bool> get_newsSubscription() { }"sv, ""sv, 31, -1},
+    {"CubicId.Sdk.API.Models.LoginRequest"sv, "method"sv, "set_newsSubscription"sv, "public void set_newsSubscription(Nullable<bool> value) { }"sv, ""sv, 33, -1},
+    {"CubicId.Sdk.API.Models.LoginRequest"sv, "method"sv, "SetConsent"sv, "internal void SetConsent(CubicIdConsentKind kind, Nullable<bool> enabled) { }"sv, ""sv, 35, -1},
 }};
 }

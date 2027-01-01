@@ -2,7 +2,7 @@ namespace System.Threading;
 
 internal sealed class ThreadPoolWorkQueue
 {
-	public class QueueSegment
+	internal class QueueSegment
 	{
 		internal readonly IThreadPoolWorkItem[] nodes; //Field offset: 0x10
 		private int indexes; //Field offset: 0x18
@@ -23,13 +23,13 @@ internal sealed class ThreadPoolWorkQueue
 
 	}
 
-	public class SparseArray
+	internal class SparseArray`1
 	{
 		private T[] m_array; //Field offset: 0x0
 
 		internal T[] Current
 		{
-			internal get { } //Length: 24
+			 get { } //Length: 24
 		}
 
 		internal SparseArray`1(int initialSize) { }
@@ -42,7 +42,7 @@ internal sealed class ThreadPoolWorkQueue
 
 	}
 
-	public class WorkStealingQueue
+	internal class WorkStealingQueue
 	{
 		internal IThreadPoolWorkItem[] m_array; //Field offset: 0x10
 		private int m_mask; //Field offset: 0x18

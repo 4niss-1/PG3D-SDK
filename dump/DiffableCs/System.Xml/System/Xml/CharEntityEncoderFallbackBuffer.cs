@@ -6,24 +6,24 @@ internal class CharEntityEncoderFallbackBuffer : EncoderFallbackBuffer
 	private string charEntity; //Field offset: 0x38
 	private int charEntityIndex; //Field offset: 0x40
 
-	public virtual int Remaining
+	public override int Remaining
 	{
 		 get { } //Length: 42
 	}
 
 	internal CharEntityEncoderFallbackBuffer(CharEntityEncoderFallback parent) { }
 
-	public virtual bool Fallback(char charUnknown, int index) { }
+	public override bool Fallback(char charUnknown, int index) { }
 
-	public virtual bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }
+	public override bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }
 
-	public virtual int get_Remaining() { }
+	public override int get_Remaining() { }
 
-	public virtual char GetNextChar() { }
+	public override char GetNextChar() { }
 
-	public virtual bool MovePrevious() { }
+	public override bool MovePrevious() { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 	private int SurrogateCharToUtf32(char highSurrogate, char lowSurrogate) { }
 

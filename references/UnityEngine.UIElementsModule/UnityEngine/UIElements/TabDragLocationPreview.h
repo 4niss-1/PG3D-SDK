@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UIElements.TabDragLocationPreview"sv, "field"sv, "horizontalUssClassName"sv, "public static readonly string horizontalUssClassName; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.UIElements.TabDragLocationPreview"sv, "field"sv, "m_Preview"sv, "private VisualElement m_Preview; //Field offset: 0x2C8"sv, ""sv, 9, 712},
     {"UnityEngine.UIElements.TabDragLocationPreview"sv, "property"sv, "preview"sv, "internal VisualElement preview"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.TabDragLocationPreview.preview"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.TabDragLocationPreview.preview"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.TabDragLocationPreview"sv, "method"sv, "TabDragLocationPreview"sv, "private static TabDragLocationPreview() { }"sv, ""sv, 16, -1},
     {"UnityEngine.UIElements.TabDragLocationPreview"sv, "method"sv, "TabDragLocationPreview"sv, "public TabDragLocationPreview() { }"sv, ""sv, 18, -1},
     {"UnityEngine.UIElements.TabDragLocationPreview"sv, "method"sv, "get_preview"sv, "internal VisualElement get_preview() { }"sv, ""sv, 20, -1},

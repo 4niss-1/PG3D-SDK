@@ -63,13 +63,13 @@ public struct Bounds : IEquatable<Bounds>, IFormattable
 	public void Encapsulate(Vector3 point) { }
 
 	[IsReadOnly]
-	public override bool Equals(Bounds other) { }
+	public bool Equals(Bounds other) { }
 
 	[IsReadOnly]
 	public bool Equals(in Bounds other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public void Expand(Vector3 amount) { }
 
@@ -91,7 +91,7 @@ public struct Bounds : IEquatable<Bounds>, IFormattable
 	public Vector3 get_size() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[FreeFunction("BoundsScripting::ClosestPoint", HasExplicitThis = True, IsThreadSafe = True)]
 	[IsReadOnly]
@@ -131,9 +131,9 @@ public struct Bounds : IEquatable<Bounds>, IFormattable
 	public void SetMinMax(in Vector3 min, in Vector3 max) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

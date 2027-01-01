@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GmhTournamentSeasonTimer.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "GmhTournamentSeasonTimer"sv, "public sealed class GmhTournamentSeasonTimer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GmhTournamentSeasonTimer"sv, "field"sv, "且丟上上丕上丌丟丏"sv, "private const float 且丟上上丕上丌丟丏; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"GmhTournamentSeasonTimer"sv, "field"sv, "丑丕丟丌万丐万业丞"sv, "private const float 丑丕丟丌万丐万业丞; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"GmhTournamentSeasonTimer"sv, "field"sv, "noInternetConnectionLabel"sv, "private UILabel noInternetConnectionLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
-    {"GmhTournamentSeasonTimer"sv, "field"sv, "丂丈上丟三业与丞丞"sv, "private float 丂丈上丟三业与丞丞; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"GmhTournamentSeasonTimer"sv, "field"sv, "丝丗一丝丕三专丂七"sv, "private float 丝丗一丝丕三专丂七; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"GmhTournamentSeasonTimer"sv, "field"sv, "timeLeftLabel"sv, "private UILabel timeLeftLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"GmhTournamentSeasonTimer"sv, "field"sv, "useSeasonWordInLabel"sv, "private bool useSeasonWordInLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"GmhTournamentSeasonTimer"sv, "field"sv, "notForOurPlayer"sv, "private bool notForOurPlayer; //Field offset: 0x39"sv, "[SerializeField]"sv, 14, 57},
     {"GmhTournamentSeasonTimer"sv, "method"sv, "GmhTournamentSeasonTimer"sv, "public GmhTournamentSeasonTimer() { }"sv, ""sv, 16, -1},
     {"GmhTournamentSeasonTimer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
     {"GmhTournamentSeasonTimer"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"GmhTournamentSeasonTimer"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "private void 万丈丘丛丕丞与专丘() { }"sv, ""sv, 22, -1},
+    {"GmhTournamentSeasonTimer"sv, "method"sv, "丄丅丑丒丝世下丏丌"sv, "private void 丄丅丑丒丝世下丏丌() { }"sv, ""sv, 22, -1},
 }};
 }

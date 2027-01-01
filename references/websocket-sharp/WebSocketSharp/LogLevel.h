@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_967a5c80789062b50b63 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "websocket-sharp/WebSocketSharp/LogLevel.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"WebSocketSharp"sv, "enum"sv, "LogLevel"sv, "public enum LogLevel : int"sv, ""sv, 3, -1},
+    {"WebSocketSharp"sv, "enum"sv, "LogLevel"sv, "public enum LogLevel"sv, ""sv, 3, -1},
     {"WebSocketSharp.LogLevel"sv, "enum_value"sv, "Trace"sv, "Trace = 0,"sv, ""sv, 5, -1},
     {"WebSocketSharp.LogLevel"sv, "enum_value"sv, "Debug"sv, "Debug = 1,"sv, ""sv, 6, -1},
     {"WebSocketSharp.LogLevel"sv, "enum_value"sv, "Info"sv, "Info = 2,"sv, ""sv, 7, -1},

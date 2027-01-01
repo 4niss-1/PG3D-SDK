@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b2e2c34cff3e3dab9e8b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LightShadowCasterMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "LightShadowCasterMode"sv, "public enum LightShadowCasterMode : int"sv, "[NativeHeader(\"Runtime/Camera/SharedLightData.h\")]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "LightShadowCasterMode"sv, "public enum LightShadowCasterMode"sv, "[NativeHeader(\"Runtime/Camera/SharedLightData.h\")]"sv, 4, -1},
     {"UnityEngine.LightShadowCasterMode"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.LightShadowCasterMode"sv, "enum_value"sv, "NonLightmappedOnly"sv, "NonLightmappedOnly = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.LightShadowCasterMode"sv, "enum_value"sv, "Everything"sv, "Everything = 2,"sv, ""sv, 8, -1},

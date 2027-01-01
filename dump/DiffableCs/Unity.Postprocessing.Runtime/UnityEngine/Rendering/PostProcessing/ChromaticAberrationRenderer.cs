@@ -1,14 +1,14 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class ChromaticAberrationRenderer : PostProcessEffectRenderer<ChromaticAberration>
+internal sealed class ChromaticAberrationRenderer
 {
 	private Texture2D m_InternalSpectralLut; //Field offset: 0x20
 
 	public ChromaticAberrationRenderer() { }
 
-	public virtual void Release() { }
+	public override void Release() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 }

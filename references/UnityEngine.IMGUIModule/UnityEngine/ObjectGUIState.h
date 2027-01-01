@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/ObjectGUIState.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine"sv, "class"sv, "ObjectGUIState"sv, "internal class ObjectGUIState : IDisposable"sv, "[NativeHeader(\"Modules/IMGUI/GUIState.h\")] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 5, -1},
-    {"UnityEngine.ObjectGUIState"sv, "class"sv, "BindingsMarshaller"sv, "public static class BindingsMarshaller"sv, ""sv, 7, -1},
-    {"UnityEngine.ObjectGUIState.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static IntPtr ConvertToNative(ObjectGUIState objectGUIState) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.ObjectGUIState"sv, "field"sv, "m_Ptr"sv, "internal IntPtr m_Ptr; //Field offset: 0x10"sv, ""sv, 14, 16},
+    {"UnityEngine.ObjectGUIState"sv, "class"sv, "BindingsMarshaller"sv, "internal static class BindingsMarshaller"sv, ""sv, 7, -1},
+    {"UnityEngine.ObjectGUIState.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static nint ConvertToNative(ObjectGUIState objectGUIState) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.ObjectGUIState"sv, "field"sv, "m_Ptr"sv, "internal nint m_Ptr; //Field offset: 0x10"sv, ""sv, 14, 16},
     {"UnityEngine.ObjectGUIState"sv, "method"sv, "ObjectGUIState"sv, "public ObjectGUIState() { }"sv, ""sv, 16, -1},
     {"UnityEngine.ObjectGUIState"sv, "method"sv, "Destroy"sv, "private void Destroy() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.ObjectGUIState"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.ObjectGUIState"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.ObjectGUIState"sv, "method"sv, "Internal_Create"sv, "private static IntPtr Internal_Create() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.ObjectGUIState"sv, "method"sv, "Internal_Destroy"sv, "private static void Internal_Destroy(IntPtr ptr) { }"sv, "[NativeMethod(IsThreadSafe = True)]"sv, 27, -1},
+    {"UnityEngine.ObjectGUIState"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.ObjectGUIState"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.ObjectGUIState"sv, "method"sv, "Internal_Create"sv, "private static nint Internal_Create() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.ObjectGUIState"sv, "method"sv, "Internal_Destroy"sv, "private static void Internal_Destroy(nint ptr) { }"sv, "[NativeMethod(IsThreadSafe = True)]"sv, 27, -1},
 }};
 }

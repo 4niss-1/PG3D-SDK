@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.IOSelectorJob"sv, "field"sv, "state"sv, "private IOAsyncResult state; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.IOSelectorJob"sv, "method"sv, "IOSelectorJob"sv, "public IOSelectorJob(IOOperation operation, IOAsyncCallback callback, IOAsyncResult state) { }"sv, ""sv, 9, -1},
     {"System.IOSelectorJob"sv, "method"sv, "MarkDisposed"sv, "public void MarkDisposed() { }"sv, ""sv, 11, -1},
-    {"System.IOSelectorJob"sv, "method"sv, "System.Threading.IThreadPoolWorkItem.ExecuteWorkItem"sv, "private override void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }"sv, ""sv, 13, -1},
-    {"System.IOSelectorJob"sv, "method"sv, "System.Threading.IThreadPoolWorkItem.MarkAborted"sv, "private override void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }"sv, ""sv, 15, -1},
+    {"System.IOSelectorJob"sv, "method"sv, "System.Threading.IThreadPoolWorkItem.ExecuteWorkItem"sv, "private void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }"sv, ""sv, 13, -1},
+    {"System.IOSelectorJob"sv, "method"sv, "System.Threading.IThreadPoolWorkItem.MarkAborted"sv, "private void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }"sv, ""sv, 15, -1},
 }};
 }

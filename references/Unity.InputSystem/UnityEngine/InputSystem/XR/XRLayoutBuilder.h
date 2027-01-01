@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.InputSystem.XR.XRLayoutBuilder.<>c__DisplayClass5_0"sv, "field"sv, "layout"sv, "public XRLayoutBuilder layout; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.InputSystem.XR.XRLayoutBuilder.<>c__DisplayClass5_0"sv, "method"sv, "<>c__DisplayClass5_0"sv, "public <>c__DisplayClass5_0() { }"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.XR.XRLayoutBuilder.<>c__DisplayClass5_0"sv, "method"sv, "<OnFindLayoutForDevice>b__0"sv, "internal InputControlLayout <OnFindLayoutForDevice>b__0() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.InputSystem.XR.XRLayoutBuilder"sv, "field"sv, "poseSubControlNames"sv, "private static readonly String[] poseSubControlNames; //Field offset: 0x0"sv, ""sv, 16, 0},
+    {"UnityEngine.InputSystem.XR.XRLayoutBuilder"sv, "field"sv, "poseSubControlNames"sv, "private static readonly string[] poseSubControlNames; //Field offset: 0x0"sv, ""sv, 16, 0},
     {"UnityEngine.InputSystem.XR.XRLayoutBuilder"sv, "field"sv, "poseSubControlTypes"sv, "private static readonly FeatureType[] poseSubControlTypes; //Field offset: 0x8"sv, ""sv, 17, 8},
     {"UnityEngine.InputSystem.XR.XRLayoutBuilder"sv, "field"sv, "parentLayout"sv, "private string parentLayout; //Field offset: 0x10"sv, ""sv, 18, 16},
     {"UnityEngine.InputSystem.XR.XRLayoutBuilder"sv, "field"sv, "interfaceName"sv, "private string interfaceName; //Field offset: 0x18"sv, ""sv, 19, 24},

@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.AppLinking;
 
 public class SocialCardInfo : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

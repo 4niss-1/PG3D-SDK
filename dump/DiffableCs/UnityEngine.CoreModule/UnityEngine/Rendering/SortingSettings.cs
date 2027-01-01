@@ -16,13 +16,13 @@ public struct SortingSettings : IEquatable<SortingSettings>
 
 	public SortingSettings(Camera camera) { }
 
-	public override bool Equals(SortingSettings other) { }
+	public bool Equals(SortingSettings other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public SortingCriteria get_criteria() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_criteria(SortingCriteria value) { }
 

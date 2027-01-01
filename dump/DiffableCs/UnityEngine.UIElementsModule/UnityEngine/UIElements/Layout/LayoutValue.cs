@@ -19,13 +19,13 @@ internal struct LayoutValue
 
 	public bool Equals(LayoutValue other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public LayoutUnit get_Unit() { }
 
 	public float get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static LayoutValue op_Implicit(float value) { }
 

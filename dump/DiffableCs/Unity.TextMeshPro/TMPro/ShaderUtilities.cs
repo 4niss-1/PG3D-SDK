@@ -79,12 +79,12 @@ public static class ShaderUtilities
 
 	internal static Shader ShaderRef_MobileBitmap
 	{
-		internal get { } //Length: 280
+		 get { } //Length: 280
 	}
 
 	internal static Shader ShaderRef_MobileSDF
 	{
-		internal get { } //Length: 280
+		 get { } //Length: 280
 	}
 
 	private static ShaderUtilities() { }

@@ -17,8 +17,8 @@ public class LeaderboardBtnContainer : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 东丆不上丘丆丝七丒() { }
+	private void 丏万丙上丏七丂万丐() { }
 
 }

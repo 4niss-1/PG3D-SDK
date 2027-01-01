@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_44bda85f55aa5618c107 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Required.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "Required"sv, "public enum Required : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "Required"sv, "public enum Required"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Required"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.Required"sv, "enum_value"sv, "AllowNull"sv, "AllowNull = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Required"sv, "enum_value"sv, "Always"sv, "Always = 2,"sv, ""sv, 7, -1},

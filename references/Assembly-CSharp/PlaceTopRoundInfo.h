@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_3598d6be34b401a9d9d3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlaceTopRoundInfo.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {""sv, "class"sv, "PlaceTopRoundInfo"sv, "internal sealed class PlaceTopRoundInfo : PGBehaviour, 一丕丗丈世丆丘万丒"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "PlaceTopRoundInfo"sv, "internal sealed class PlaceTopRoundInfo : PGBehaviour, 业世丝丄丈七丈万丄"sv, ""sv, 3, -1},
     {"PlaceTopRoundInfo"sv, "field"sv, "_iconName"sv, "private string _iconName; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"PlaceTopRoundInfo"sv, "field"sv, "丗上丌世丗丛丅丈东"sv, "private int 丗上丌世丗丛丅丈东; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"PlaceTopRoundInfo"sv, "field"sv, "七丐专不世上丌丝且"sv, "private int 七丐专不世上丌丝且; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"PlaceTopRoundInfo"sv, "method"sv, "PlaceTopRoundInfo"sv, "public PlaceTopRoundInfo() { }"sv, ""sv, 9, -1},
-    {"PlaceTopRoundInfo"sv, "method"sv, "GetIndexMiniPool"sv, "public override int GetIndexMiniPool() { }"sv, ""sv, 11, -1},
-    {"PlaceTopRoundInfo"sv, "method"sv, "GetInfo"sv, "public override string GetInfo() { }"sv, ""sv, 13, -1},
-    {"PlaceTopRoundInfo"sv, "method"sv, "GetNameSprite"sv, "public override string GetNameSprite() { }"sv, ""sv, 15, -1},
-    {"PlaceTopRoundInfo"sv, "method"sv, "SetIndexMiniPool"sv, "public override void SetIndexMiniPool(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 17, -1},
+    {"PlaceTopRoundInfo"sv, "method"sv, "GetIndexMiniPool"sv, "public int GetIndexMiniPool() { }"sv, ""sv, 11, -1},
+    {"PlaceTopRoundInfo"sv, "method"sv, "GetInfo"sv, "public string GetInfo() { }"sv, ""sv, 13, -1},
+    {"PlaceTopRoundInfo"sv, "method"sv, "GetNameSprite"sv, "public string GetNameSprite() { }"sv, ""sv, 15, -1},
+    {"PlaceTopRoundInfo"sv, "method"sv, "SetIndexMiniPool"sv, "public void SetIndexMiniPool(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 17, -1},
 }};
 }

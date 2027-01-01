@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum ClearFlag : int
+public enum ClearFlag
 {
 	None = 0,
 	Color = 1,

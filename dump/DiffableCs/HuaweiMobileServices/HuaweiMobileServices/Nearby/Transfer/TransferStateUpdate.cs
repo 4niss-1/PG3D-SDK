@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Nearby.Transfer;
 
 public class TransferStateUpdate : JavaObjectWrapper
 {
-	internal static class Status
+	public static class Status
 	{
 		private static AndroidJavaClass androidJavaClass; //Field offset: 0x0
 

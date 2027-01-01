@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/IHasTags.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Sentry"sv, "interface"sv, "IHasTags"sv, "public interface IHasTags"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"Sentry.IHasTags"sv, "property"sv, "Tags"sv, "public IReadOnlyDictionary<String, String> Tags"sv, ""sv, 7, -1},
+    {"Sentry.IHasTags"sv, "property"sv, "Tags"sv, "public IReadOnlyDictionary<string, string> Tags"sv, ""sv, 7, -1},
     {"Sentry.IHasTags.Tags"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
-    {"Sentry.IHasTags"sv, "method"sv, "get_Tags"sv, "public IReadOnlyDictionary<String, String> get_Tags() { }"sv, ""sv, 12, -1},
+    {"Sentry.IHasTags"sv, "method"sv, "get_Tags"sv, "public IReadOnlyDictionary<string, string> get_Tags() { }"sv, ""sv, 12, -1},
     {"Sentry.IHasTags"sv, "method"sv, "SetTag"sv, "public void SetTag(string key, string value) { }"sv, ""sv, 14, -1},
 }};
 }

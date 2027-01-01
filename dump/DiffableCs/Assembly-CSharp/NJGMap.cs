@@ -4,32 +4,32 @@
 [ExecuteInEditMode]
 public class NJGMap : NJGMapBase
 {
-	private static NJGMap 丘丒丌丒专万丒不七; //Field offset: 0x0
+	private static NJGMap 与上丐丅丂业万丒丈; //Field offset: 0x0
 	public UIAtlas atlas; //Field offset: 0x1A8
 	public UISpriteData defaultSprite; //Field offset: 0x1B0
 	public UICamera uiCam; //Field offset: 0x1B8
 
-	public virtual bool 一丞三且丞一丗三丅
-	{
-		 get { } //Length: 187
-	}
-
-	public static NJGMap 三丄丌丛丏丅与丗丏
+	public static NJGMap 丆丐丗丘与丒丟丛万
 	{
 		 get { } //Length: 391
+	}
+
+	public override bool 下丂上丐丕丆丆丁丗
+	{
+		 get { } //Length: 187
 	}
 
 	public NJGMap() { }
 
 	public static NJGMap get_instance() { }
 
-	public virtual bool get_isMouseOver() { }
+	public override bool get_isMouseOver() { }
 
-	public UISpriteData GetArrowSprite(int 丟丆丆丐丝丙万丑且) { }
+	public UISpriteData GetArrowSprite(int 丝下专丂下与丛东丏) { }
 
-	public UISpriteData GetSprite(int 丟丆丆丐丝丙万丑且) { }
+	public UISpriteData GetSprite(int 丝下专丂下与丛东丏) { }
 
-	public UISpriteData GetSpriteBorder(int 丟丆丆丐丝丙万丑且) { }
+	public UISpriteData GetSpriteBorder(int 丝下专丂下与丛东丏) { }
 
 	private void OnDestroy() { }
 

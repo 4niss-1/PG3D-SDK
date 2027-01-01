@@ -1,6 +1,6 @@
 namespace BestHTTP;
 
-public enum SupportedProtocols : int
+public enum SupportedProtocols
 {
 	Unknown = 0,
 	HTTP = 1,

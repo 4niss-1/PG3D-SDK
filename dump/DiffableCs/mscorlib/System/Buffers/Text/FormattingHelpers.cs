@@ -2,7 +2,7 @@ namespace System.Buffers.Text;
 
 internal static class FormattingHelpers
 {
-	internal enum HexCasing : uint
+	public enum HexCasing
 	{
 		Uppercase = 0,
 		Lowercase = 8224,
@@ -21,20 +21,20 @@ internal static class FormattingHelpers
 
 	public static uint DivMod(uint numerator, uint denominator, out uint modulo) { }
 
-	public static void FillWithAsciiZeros(Span<Byte> buffer) { }
+	public static void FillWithAsciiZeros(Span<byte> buffer) { }
 
 	public static char GetSymbolOrDefault(in StandardFormat format, char defaultSymbol) { }
 
-	public static void WriteDigits(ulong value, Span<Byte> buffer) { }
+	public static void WriteDigits(ulong value, Span<byte> buffer) { }
 
-	public static void WriteDigits(uint value, Span<Byte> buffer) { }
+	public static void WriteDigits(uint value, Span<byte> buffer) { }
 
-	public static void WriteDigitsWithGroupSeparator(ulong value, Span<Byte> buffer) { }
+	public static void WriteDigitsWithGroupSeparator(ulong value, Span<byte> buffer) { }
 
-	public static void WriteFourDecimalDigits(uint value, Span<Byte> buffer, int startingIndex = 0) { }
+	public static void WriteFourDecimalDigits(uint value, Span<byte> buffer, int startingIndex = 0) { }
 
-	public static void WriteHexByte(byte value, Span<Byte> buffer, int startingIndex = 0, HexCasing casing = 0) { }
+	public static void WriteHexByte(byte value, Span<byte> buffer, int startingIndex = 0, HexCasing casing = 0) { }
 
-	public static void WriteTwoDecimalDigits(uint value, Span<Byte> buffer, int startingIndex = 0) { }
+	public static void WriteTwoDecimalDigits(uint value, Span<byte> buffer, int startingIndex = 0) { }
 
 }

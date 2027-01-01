@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum MemberTypes : int
+public enum MemberTypes
 {
 	Constructor = 1,
 	Event = 2,

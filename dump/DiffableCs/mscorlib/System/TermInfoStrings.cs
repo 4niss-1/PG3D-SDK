@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum TermInfoStrings : int
+internal enum TermInfoStrings
 {
 	BackTab = 0,
 	Bell = 1,

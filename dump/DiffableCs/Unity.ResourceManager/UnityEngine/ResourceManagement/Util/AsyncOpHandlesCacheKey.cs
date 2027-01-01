@@ -6,12 +6,12 @@ internal sealed class AsyncOpHandlesCacheKey : IOperationCacheKey, IEquatable<IO
 
 	public AsyncOpHandlesCacheKey(IList<AsyncOperationHandle> handles) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(IOperationCacheKey other) { }
+	public bool Equals(IOperationCacheKey other) { }
 
 	private bool Equals(AsyncOpHandlesCacheKey other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

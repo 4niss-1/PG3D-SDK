@@ -9,7 +9,7 @@ internal class MeshGenerationNodeManager : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x28
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ internal class MeshGenerationNodeManager : IDisposable
 
 	public void CreateUnsafeNode(Entry parentEntry, out UnsafeMeshGenerationNode node) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 

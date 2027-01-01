@@ -11,12 +11,12 @@ public class ElGamalPrivateKeyParameters : ElGamalKeyParameters
 
 	public ElGamalPrivateKeyParameters(BigInteger x, ElGamalParameters parameters) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(ElGamalPrivateKeyParameters other) { }
 
 	public BigInteger get_X() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

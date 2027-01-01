@@ -3,9 +3,9 @@
 public class CraftLobbyPlacePoints : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static CraftLobbyPlacePoints <专丝丁丕一丅且世与>k__BackingField; //Field offset: 0x0
+	private static CraftLobbyPlacePoints <丅丐丙七丐丌且东丒>k__BackingField; //Field offset: 0x0
 
-	public private static CraftLobbyPlacePoints 三丄丌丛丏丅与丗丏
+	public static CraftLobbyPlacePoints 丆丐丗丘与丒丟丛万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -21,6 +21,6 @@ public class CraftLobbyPlacePoints : MonoBehaviour
 	public static CraftLobbyPlacePoints get_instance() { }
 
 	[CompilerGenerated]
-	private static void 丌丄一下不东丛丈丆(CraftLobbyPlacePoints 丒丂丐丘丂三丅丐丕) { }
+	private static void 丄业东与专丒丕丞丂(CraftLobbyPlacePoints 丁丗世下七丒丑丏丒) { }
 
 }

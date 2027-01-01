@@ -17,7 +17,7 @@ public struct CancellationToken
 
 	}
 
-	private static readonly Action<Object> s_actionToActionObjShunt; //Field offset: 0x0
+	private static readonly Action<object> s_actionToActionObjShunt; //Field offset: 0x0
 	private readonly CancellationTokenSource _source; //Field offset: 0x0
 
 	public bool CanBeCanceled
@@ -41,7 +41,7 @@ public struct CancellationToken
 
 	public CancellationToken(bool canceled) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public bool Equals(CancellationToken other) { }
 
@@ -51,21 +51,21 @@ public struct CancellationToken
 
 	public static CancellationToken get_None() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	internal CancellationTokenRegistration InternalRegisterWithoutEC(Action<Object> callback, object state) { }
+	internal CancellationTokenRegistration InternalRegisterWithoutEC(Action<object> callback, object state) { }
 
 	public static bool op_Equality(CancellationToken left, CancellationToken right) { }
 
 	public static bool op_Inequality(CancellationToken left, CancellationToken right) { }
 
-	public CancellationTokenRegistration Register(Action<Object> callback, object state, bool useSynchronizationContext, bool useExecutionContext) { }
+	public CancellationTokenRegistration Register(Action<object> callback, object state, bool useSynchronizationContext, bool useExecutionContext) { }
 
-	public CancellationTokenRegistration Register(Action<Object> callback, object state) { }
+	public CancellationTokenRegistration Register(Action<object> callback, object state) { }
 
 	public CancellationTokenRegistration Register(Action callback) { }
 
-	public CancellationTokenRegistration Register(Action<Object> callback, object state, bool useSynchronizationContext) { }
+	public CancellationTokenRegistration Register(Action<object> callback, object state, bool useSynchronizationContext) { }
 
 	public void ThrowIfCancellationRequested() { }
 

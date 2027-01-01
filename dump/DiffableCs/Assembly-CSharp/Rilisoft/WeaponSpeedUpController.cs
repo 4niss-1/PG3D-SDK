@@ -3,42 +3,42 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 internal sealed class WeaponSpeedUpController : AdsRewardWatchController
 {
-	private const string 万上七专丝丗丕丛丏; //Field offset: 0x0
-	private static WeaponSpeedUpController 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	private const string 上一丄丆丂万丅丑不; //Field offset: 0x0
+	private static WeaponSpeedUpController 丈专丑丂丝丘丕世丏; //Field offset: 0x0
 
-	internal static WeaponSpeedUpController 下专专丆丞下东丂万
-	{
-		internal get { } //Length: 78
-	}
-
-	protected virtual string 东丈丕丘丟丅丒三丙
+	protected override string 丕丛丁丑业丈与万丁
 	{
 		 get { } //Length: 44
+	}
+
+	internal static WeaponSpeedUpController 丞丙丞丈东丝丛丅专
+	{
+		 get { } //Length: 78
 	}
 
 	private static WeaponSpeedUpController() { }
 
 	private WeaponSpeedUpController() { }
 
-	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
+	public override void AccrueReward(int 丂上丟三东七世丕与) { }
 
 	public bool AreAdcAvailable() { }
 
 	private void Awake() { }
 
-	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
+	public override void ResetReward(int 丂上丟三东七世丕与) { }
 
-	public void SetRewardParent(GameObject 上丈丛丕丙三丆下丙) { }
+	public void SetRewardParent(GameObject 丄丝丑东丞丆丈不丞) { }
 
-	public virtual bool TryShowAdcInterface() { }
+	public override bool TryShowAdcInterface() { }
 
-	internal static KeyValuePair<DateTime, Int32> 七与专且且丏与上丄() { }
+	internal static KeyValuePair<DateTime, int> 丈丆上与丗三不丌七() { }
 
-	protected virtual string 丒且万业丒不丌业丛() { }
+	internal static WeaponSpeedUpController 与丟丏丏丌丛丟专丝() { }
 
-	internal static WeaponSpeedUpController 专丅丈丅丗七一丕丛() { }
+	protected override string 丒业丑丈丝丅且丑上() { }
 
 	[CompilerGenerated]
-	private void 业丈世丈丞业万与丐(object 丈丌与东不丁丌丏东, 与丑丕丂丐丑万丝丌 世与丄不丕上世丄丆) { }
+	private void 且且丅丑专丘丑业丆(object 丄世下七丄丏丟下丗, 东不丏且丛丏丒不与 上丙丈下丆丞丕世丒) { }
 
 }

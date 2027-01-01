@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"SPViewComponentMainRewards"sv, "field"sv, "allItemListUI"sv, "private ItemListUI allItemListUI; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"SPViewComponentMainRewards"sv, "field"sv, "currencyItemListUI"sv, "private ItemListUI currencyItemListUI; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPViewComponentMainRewards"sv, "method"sv, "SPViewComponentMainRewards"sv, "public SPViewComponentMainRewards() { }"sv, ""sv, 12, -1},
-    {"SPViewComponentMainRewards"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 14, -1},
-    {"SPViewComponentMainRewards"sv, "method"sv, "一丒丅业不丂丗丌丈"sv, "private List<七丗丛丁丗与三不万> 一丒丅业不丂丗丌丈(string 丘丝丛丌丌七丏东丗, 丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 16, -1},
+    {"SPViewComponentMainRewards"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 14, -1},
+    {"SPViewComponentMainRewards"sv, "method"sv, "万丏丕与丞丅东东丅"sv, "private List<丅万丟丂丆丙且一丂> 万丏丕与丞丅东东丅(string 且丕丝丘世丈三世且, 丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2390dc5591f4319e7352 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Photon/Hashtable.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"ExitGames.Client.Photon"sv, "class"sv, "Hashtable"sv, "public class Hashtable : Dictionary<Object, Object>"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
+    {"ExitGames.Client.Photon"sv, "class"sv, "Hashtable"sv, "public class Hashtable"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
     {"ExitGames.Client.Photon.Hashtable"sv, "property"sv, "Item"sv, "public object Item"sv, ""sv, 7, -1},
     {"ExitGames.Client.Photon.Hashtable.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 92"sv, ""sv, 9, -1},
     {"ExitGames.Client.Photon.Hashtable.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 88"sv, ""sv, 10, -1},
@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"ExitGames.Client.Photon.Hashtable"sv, "method"sv, "Hashtable"sv, "public Hashtable(int x) { }"sv, ""sv, 15, -1},
     {"ExitGames.Client.Photon.Hashtable"sv, "method"sv, "get_Item"sv, "public object get_Item(object key) { }"sv, ""sv, 17, -1},
     {"ExitGames.Client.Photon.Hashtable"sv, "method"sv, "set_Item"sv, "public void set_Item(object key, object value) { }"sv, ""sv, 19, -1},
-    {"ExitGames.Client.Photon.Hashtable"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 21, -1},
+    {"ExitGames.Client.Photon.Hashtable"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 21, -1},
 }};
 }

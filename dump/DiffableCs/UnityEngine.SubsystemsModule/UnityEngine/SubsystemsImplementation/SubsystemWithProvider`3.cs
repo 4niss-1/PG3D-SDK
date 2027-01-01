@@ -1,6 +1,6 @@
 namespace UnityEngine.SubsystemsImplementation;
 
-public abstract class SubsystemWithProvider : SubsystemWithProvider
+public abstract class SubsystemWithProvider`3 : SubsystemWithProvider
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -9,19 +9,19 @@ public abstract class SubsystemWithProvider : SubsystemWithProvider
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private TProvider <provider>k__BackingField; //Field offset: 0x0
 
-	protected private TProvider provider
+	protected internal TProvider provider
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	protected SubsystemWithProvider`3() { }
 
 	[CompilerGenerated]
-	protected private TProvider get_provider() { }
+	protected internal TProvider get_provider() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnStop() { }
+	protected override void OnStop() { }
 
 }

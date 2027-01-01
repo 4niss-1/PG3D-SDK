@@ -5,7 +5,7 @@ internal sealed class TemplateEventViewComponentFirstShow : TemplateEventViewCom
 	[SerializeField]
 	private List<GameObject> bannerView; //Field offset: 0x70
 	[SerializeField]
-	private 丒丁丗丝丛丝专世丟 bannerType; //Field offset: 0x78
+	private 七世丈世与丙下丟业 bannerType; //Field offset: 0x78
 	[SerializeField]
 	private bool autoSaveOnFirstShow; //Field offset: 0x7C
 	[SerializeField]
@@ -13,16 +13,16 @@ internal sealed class TemplateEventViewComponentFirstShow : TemplateEventViewCom
 
 	public TemplateEventViewComponentFirstShow() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	private void Start() { }
 
 	public void U_SetAsShown() { }
 
-	private void 丒丆不丕世丙且上丛() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 东一与丛丏一世一丐() { }
 
-	private void 丗丑三丗且且且丏七() { }
+	private void 丞丒丁业东业丕专丄() { }
 
 }

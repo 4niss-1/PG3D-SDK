@@ -37,12 +37,12 @@ public class Text : MaskableGraphic, ILayoutElement
 		 get { } //Length: 115
 	}
 
-	public override float flexibleHeight
+	public virtual float flexibleHeight
 	{
 		 get { } //Length: 9
 	}
 
-	public override float flexibleWidth
+	public virtual float flexibleWidth
 	{
 		 get { } //Length: 9
 	}
@@ -71,7 +71,7 @@ public class Text : MaskableGraphic, ILayoutElement
 		 set { } //Length: 87
 	}
 
-	public override int layoutPriority
+	public virtual int layoutPriority
 	{
 		 get { } //Length: 3
 	}
@@ -82,17 +82,17 @@ public class Text : MaskableGraphic, ILayoutElement
 		 set { } //Length: 96
 	}
 
-	public virtual Texture mainTexture
+	public override Texture mainTexture
 	{
 		 get { } //Length: 499
 	}
 
-	public override float minHeight
+	public virtual float minHeight
 	{
 		 get { } //Length: 4
 	}
 
-	public override float minWidth
+	public virtual float minWidth
 	{
 		 get { } //Length: 4
 	}
@@ -102,12 +102,12 @@ public class Text : MaskableGraphic, ILayoutElement
 		 get { } //Length: 363
 	}
 
-	public override float preferredHeight
+	public virtual float preferredHeight
 	{
 		 get { } //Length: 311
 	}
 
-	public override float preferredWidth
+	public virtual float preferredWidth
 	{
 		 get { } //Length: 284
 	}
@@ -136,7 +136,7 @@ public class Text : MaskableGraphic, ILayoutElement
 		 set { } //Length: 87
 	}
 
-	public override string text
+	public virtual string text
 	{
 		 get { } //Length: 8
 		 set { } //Length: 238
@@ -154,9 +154,9 @@ public class Text : MaskableGraphic, ILayoutElement
 
 	internal void AssignDefaultFontIfNecessary() { }
 
-	public override void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputHorizontal() { }
 
-	public override void CalculateLayoutInputVertical() { }
+	public virtual void CalculateLayoutInputVertical() { }
 
 	public void FontTextureChanged() { }
 
@@ -168,9 +168,9 @@ public class Text : MaskableGraphic, ILayoutElement
 
 	public TextGenerator get_cachedTextGeneratorForLayout() { }
 
-	public override float get_flexibleHeight() { }
+	public virtual float get_flexibleHeight() { }
 
-	public override float get_flexibleWidth() { }
+	public virtual float get_flexibleWidth() { }
 
 	public Font get_font() { }
 
@@ -180,21 +180,21 @@ public class Text : MaskableGraphic, ILayoutElement
 
 	public HorizontalWrapMode get_horizontalOverflow() { }
 
-	public override int get_layoutPriority() { }
+	public virtual int get_layoutPriority() { }
 
 	public float get_lineSpacing() { }
 
-	public virtual Texture get_mainTexture() { }
+	public override Texture get_mainTexture() { }
 
-	public override float get_minHeight() { }
+	public virtual float get_minHeight() { }
 
-	public override float get_minWidth() { }
+	public virtual float get_minWidth() { }
 
 	public float get_pixelsPerUnit() { }
 
-	public override float get_preferredHeight() { }
+	public virtual float get_preferredHeight() { }
 
-	public override float get_preferredWidth() { }
+	public virtual float get_preferredWidth() { }
 
 	public bool get_resizeTextForBestFit() { }
 
@@ -204,7 +204,7 @@ public class Text : MaskableGraphic, ILayoutElement
 
 	public bool get_supportRichText() { }
 
-	public override string get_text() { }
+	public virtual string get_text() { }
 
 	public VerticalWrapMode get_verticalOverflow() { }
 
@@ -212,11 +212,11 @@ public class Text : MaskableGraphic, ILayoutElement
 
 	public static Vector2 GetTextAnchorPivot(TextAnchor anchor) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnPopulateMesh(VertexHelper toFill) { }
+	protected override void OnPopulateMesh(VertexHelper toFill) { }
 
 	public void set_alignByGeometry(bool value) { }
 
@@ -240,10 +240,10 @@ public class Text : MaskableGraphic, ILayoutElement
 
 	public void set_supportRichText(bool value) { }
 
-	public override void set_text(string value) { }
+	public virtual void set_text(string value) { }
 
 	public void set_verticalOverflow(VerticalWrapMode value) { }
 
-	protected virtual void UpdateGeometry() { }
+	protected override void UpdateGeometry() { }
 
 }

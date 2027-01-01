@@ -7,7 +7,7 @@ internal interface IFileFormatReader
 
 	public bool ReadHeader(InputBuffer input) { }
 
-	public void UpdateWithBytesRead(Byte[] buffer, int offset, int bytesToCopy) { }
+	public void UpdateWithBytesRead(byte[] buffer, int offset, int bytesToCopy) { }
 
 	public void Validate() { }
 

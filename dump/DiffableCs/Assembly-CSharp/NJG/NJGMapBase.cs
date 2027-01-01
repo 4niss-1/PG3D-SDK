@@ -13,11 +13,11 @@ public class NJGMapBase : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丘专丗七世丐一三丝(Action a) { }
+		internal void 七业万丞一丅七丐丐(Action a) { }
 
 	}
 
-	internal class MapItemType
+	public class MapItemType
 	{
 		public bool enableInteraction; //Field offset: 0x10
 		public string type; //Field offset: 0x18
@@ -45,15 +45,15 @@ public class NJGMapBase : MonoBehaviour
 
 		public MapItemType() { }
 
-		public void 丈上下不万万专世丒(string 且七七丏丐丘丂与丕) { }
+		public void 一七丑丘与丟丄丐下(string 丝下丌丒丄丏丄上丗) { }
 
-		public void 不丟丁丕丂七三一丛(string 且七七丏丐丘丂与丕) { }
+		public void 万丆三上丑上丅世且(string 丝下丌丒丄丏丄上丗) { }
 
-		public void 专丗且丛丙丆万七下(string 且七七丏丐丘丂与丕) { }
+		public void 丏七丙丐丑丝业丁丟(string 丝下丌丒丄丏丄上丗) { }
 
 	}
 
-	internal class MapLevel
+	public class MapLevel
 	{
 		public string level; //Field offset: 0x10
 		public List<MapZone> zones; //Field offset: 0x18
@@ -65,7 +65,7 @@ public class NJGMapBase : MonoBehaviour
 
 	}
 
-	internal class MapZone
+	public class MapZone
 	{
 		public string type; //Field offset: 0x10
 		public Color color; //Field offset: 0x18
@@ -78,27 +78,32 @@ public class NJGMapBase : MonoBehaviour
 
 	}
 
-	internal enum 一上东一上丛丆丞丙 : int
+	public enum 一丌丛不丝丛丝丒丟
 	{
-		Skybox = 1,
-		Depth = 3,
-		Color = 2,
-		Nothing = 4,
+		ARGB32 = 5,
+		RGB24 = 3,
 	}
 
-	internal enum 丄丁业丗丙丏三下东 : int
-	{
-		XZDefault = 0,
-		XYSideScroller = 1,
-	}
-
-	internal enum 三丌丟丄丛上丛上丁 : int
+	public enum 一丟丝丝三丑丌东丄
 	{
 		TextureMask = 0,
 		ColorMask = 1,
 	}
 
-	internal enum 丌丛不丒丛丞丕丟丑 : int
+	public enum 丈丐一丕七三丐与丆
+	{
+		XZDefault = 0,
+		XYSideScroller = 1,
+	}
+
+	public enum 与丈不专丛一丑丙三
+	{
+		Once = 0,
+		ScreenChange = 1,
+		Dynamic = 2,
+	}
+
+	public enum 丑丆专不丕一丈丐万
 	{
 		General = 0,
 		Icons = 1,
@@ -106,40 +111,35 @@ public class NJGMapBase : MonoBehaviour
 		_LastDoNotUse = 3,
 	}
 
-	internal enum 业专丁丘业丟丑丁丄 : int
+	public enum 世丗丏东七丂丙丞丛
 	{
-		ARGB32 = 5,
-		RGB24 = 3,
-	}
-
-	internal enum 业丕丆世一丟与丂不 : int
-	{
-		Once = 0,
-		ScreenChange = 1,
-		Dynamic = 2,
+		Skybox = 1,
+		Depth = 3,
+		Color = 2,
+		Nothing = 4,
 	}
 
 	public const string VERSION; //Field offset: 0x0
-	private static NJGMapBase 丘丒丌丒专万丒不七; //Field offset: 0x0
-	private static GameObject 七世丏丈万且丞东丂; //Field offset: 0x8
+	private static NJGMapBase 与上丐丅丂业万丒丈; //Field offset: 0x0
+	private static GameObject 丟不三与万丄丄上丂; //Field offset: 0x8
 	[SerializeField]
 	public UIMiniMapBase miniMap; //Field offset: 0x20
 	[SerializeField]
 	public UIWorldMapBase worldMap; //Field offset: 0x28
-	public Action<String> onWorldNameChanged; //Field offset: 0x30
+	public Action<string> onWorldNameChanged; //Field offset: 0x30
 	[SerializeField]
 	public Color zoneColor; //Field offset: 0x38
 	public List<MapItemType> mapItems; //Field offset: 0x48
 	public List<MapLevel> levels; //Field offset: 0x50
 	[SerializeField]
-	public 业丕丆世一丟与丂不 renderMode; //Field offset: 0x58
+	public 与丈不专丛一丑丙三 renderMode; //Field offset: 0x58
 	public bool persistOnLevelLoad; //Field offset: 0x5C
 	public bool renderOnLevelLoad; //Field offset: 0x5D
 	public bool dontDestroy; //Field offset: 0x5E
 	[SerializeField]
 	public float dynamicRenderTime; //Field offset: 0x60
-	public 丄丁业丗丙丏三下东 orientation; //Field offset: 0x64
-	public 丌丛不丒丛丞丕丟丑 screen; //Field offset: 0x68
+	public 丈丐一丕七三丐与丆 orientation; //Field offset: 0x64
+	public 丑丆专不丕一丈丐万 screen; //Field offset: 0x68
 	[SerializeField]
 	public LayerMask renderLayers; //Field offset: 0x6C
 	[SerializeField]
@@ -174,9 +174,9 @@ public class NJGMapBase : MonoBehaviour
 	[SerializeField]
 	public TextureWrapMode mapWrapMode; //Field offset: 0x108
 	[SerializeField]
-	public 业专丁丘业丟丑丁丄 textureFormat; //Field offset: 0x10C
+	public 一丌丛不丝丛丝丒丟 textureFormat; //Field offset: 0x10C
 	[SerializeField]
-	public 一上东一上丛丆丞丙 cameraClearFlags; //Field offset: 0x110
+	public 世丗丏东七丂丙丞丛 cameraClearFlags; //Field offset: 0x110
 	public Color cameraBackgroundColor; //Field offset: 0x114
 	public bool transparentTexture; //Field offset: 0x124
 	public bool optimize; //Field offset: 0x125
@@ -185,75 +185,75 @@ public class NJGMapBase : MonoBehaviour
 	public int layer; //Field offset: 0x12C
 	public List<Action> queue; //Field offset: 0x130
 	public Camera mCam; //Field offset: 0x138
-	private Vector2 上丄丏业丘丑丛丕丌; //Field offset: 0x140
-	private Bounds 专丈丛丟丈东不丆丌; //Field offset: 0x148
+	private Vector2 丌丑且丈丈丙丛不丟; //Field offset: 0x140
+	private Bounds 三丞上丂东丐世七万; //Field offset: 0x148
 	[SerializeField]
 	private string mWorldName; //Field offset: 0x160
-	private string 与丐丕丞丏丅丂丝丒; //Field offset: 0x168
-	private Vector3 丂丂丐丞丒丑丙下一; //Field offset: 0x170
-	private Vector3 丅且下丆丘丏丄七丙; //Field offset: 0x17C
-	private float 丑一上下一丛丆丞丗; //Field offset: 0x188
-	private float 丐专丙丁丛丑丕丂丛; //Field offset: 0x18C
-	private Thread 丏丞丄丟丆丆丙与丌; //Field offset: 0x190
-	private float 业丏一丄世丗专丌丘; //Field offset: 0x198
-	private Terrain[] 丕丏丘丌丏不且丌上; //Field offset: 0x1A0
+	private string 专丅丘丅丂丆一下丝; //Field offset: 0x168
+	private Vector3 丛一丏丝东业七世三; //Field offset: 0x170
+	private Vector3 丕业丑丅丌业与下丟; //Field offset: 0x17C
+	private float 业丏丆丞不丄丂丌业; //Field offset: 0x188
+	private float 丏东东丄三丐丗世丁; //Field offset: 0x18C
+	private Thread 万上丗丑万三丗世丂; //Field offset: 0x190
+	private float 东七丌丂世丙与丟与; //Field offset: 0x198
+	private Terrain[] 丆上丛丕丞丆丌丕丗; //Field offset: 0x1A0
 
-	public override bool 一丞三且丞一丗三丅
+	public Vector2 丁丙专丛丘丕不七丘
 	{
-		 get { } //Length: 253
+		 get { } //Length: 143
+		 set { } //Length: 8
 	}
 
-	public float 丆上上东丛丟不万丄
+	public Vector3 七三业丂丛不不七丞
 	{
-		 get { } //Length: 175
+		 get { } //Length: 206
 	}
 
-	public static NJGMapBase 三丄丌丛丏丅与丗丏
+	public string[] 丅丒一丕七业丝丗丁
+	{
+		 get { } //Length: 475
+	}
+
+	public static NJGMapBase 丆丐丗丘与丒丟丛万
 	{
 		 get { } //Length: 391
 	}
 
-	public string 下丑不丗丞不丙万且
+	public string 丈上三不丕丘丐丆丁
 	{
 		 get { } //Length: 8
 		 set { } //Length: 124
 	}
 
-	public Vector3 丏世丂丝丒上三业专
+	public virtual bool 下丂上丐丕丆丆丁丗
 	{
-		 get { } //Length: 206
+		 get { } //Length: 253
 	}
 
-	public static GameObject 丏世丏丂世丄丑丁丐
+	public static GameObject 与丂一与丆丏且世丑
 	{
 		 get { } //Length: 196
 		 set { } //Length: 86
 	}
 
-	public float 丏丟丑世丗七且与且
-	{
-		 get { } //Length: 9
-	}
-
-	public String[] 丘丘三三一三与丘丝
-	{
-		 get { } //Length: 475
-	}
-
-	public float 业世丙丘丗丂世一丄
+	public float 世一不不丙丑丈世丞
 	{
 		 get { } //Length: 175
 	}
 
-	public Vector3 丝丝丒东三丈上丁三
+	public float 丘丂丅丞专七下丒丛
+	{
+		 get { } //Length: 175
+	}
+
+	public Vector3 业丄丛丙丏丌丛丏丞
 	{
 		 get { } //Length: 206
 	}
 
-	public Vector2 丟丞丈不丈丑丙东丝
+	public float 东与丅万三万丂丕业
 	{
-		 get { } //Length: 143
-		 set { } //Length: 8
+		 get { } //Length: 9
 	}
 
 	public NJGMapBase() { }
@@ -262,13 +262,13 @@ public class NJGMapBase : MonoBehaviour
 
 	public void CalcBounds() { }
 
-	public static T CreateAsset(string 不专丆下不丈丑下不) { }
+	public static T CreateAsset(string 丑专丕丏丐丛丏丏三) { }
 
 	public void GenerateMap() { }
 
-	public MapItemType Get(string 丟丆丆丐丝丙万丑且) { }
+	public MapItemType Get(string 丝下专丂下与丛东丏) { }
 
-	public MapItemType Get(int 丟丆丆丐丝丙万丑且) { }
+	public MapItemType Get(int 丝下专丂下与丛东丏) { }
 
 	public float get_aspect() { }
 
@@ -276,11 +276,11 @@ public class NJGMapBase : MonoBehaviour
 
 	public static NJGMapBase get_instance() { }
 
-	public override bool get_isMouseOver() { }
+	public virtual bool get_isMouseOver() { }
 
 	public Vector3 get_mapEulers() { }
 
-	public String[] get_mapItemTypes() { }
+	public string[] get_mapItemTypes() { }
 
 	public Vector3 get_mapOrigin() { }
 
@@ -292,57 +292,57 @@ public class NJGMapBase : MonoBehaviour
 
 	public static GameObject get_zonesRoot() { }
 
-	public bool GetAnimateOnAction(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetAnimateOnAction(int 丝下专丂下与丛东丏) { }
 
-	public bool GetAnimateOnVisible(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetAnimateOnVisible(int 丝下专丂下与丛东丏) { }
 
-	public int GetArrowDepth(int 丟丆丆丐丝丙万丑且) { }
+	public int GetArrowDepth(int 丝下专丂下与丛东丏) { }
 
-	public int GetArrowSize(int 丟丆丆丐丝丙万丑且) { }
+	public int GetArrowSize(int 丝下专丂下与丛东丏) { }
 
-	public int GetBorderSize(int 丟丆丆丐丝丙万丑且) { }
+	public int GetBorderSize(int 丝下专丂下与丛东丏) { }
 
-	public Color GetColor(int 丟丆丆丐丝丙万丑且) { }
+	public Color GetColor(int 丝下专丂下与丛东丏) { }
 
-	public bool GetCustom(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetCustom(int 丝下专丂下与丛东丏) { }
 
-	public bool GetCustomArrow(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetCustomArrow(int 丝下专丂下与丛东丏) { }
 
-	public bool GetCustomBorder(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetCustomBorder(int 丝下专丂下与丛东丏) { }
 
-	public int GetDepth(int 丟丆丆丐丝丙万丑且) { }
+	public int GetDepth(int 丝下专丂下与丛东丏) { }
 
-	public float GetFadeOutAfter(int 丟丆丆丐丝丙万丑且) { }
+	public float GetFadeOutAfter(int 丝下专丂下与丛东丏) { }
 
-	public bool GetHaveArrow(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetHaveArrow(int 丝下专丂下与丛东丏) { }
 
-	public bool GetInteraction(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetInteraction(int 丝下专丂下与丛东丏) { }
 
-	public String[] GetLevels() { }
+	public string[] GetLevels() { }
 
-	public bool GetLoopAnimation(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetLoopAnimation(int 丝下专丂下与丛东丏) { }
 
-	public int GetMapItemTypeIndex(string 丟丆丆丐丝丙万丑且) { }
+	public int GetMapItemTypeIndex(string 丝下专丂下与丛东丏) { }
 
-	public bool GetRotate(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetRotate(int 丝下专丂下与丛东丏) { }
 
-	public int GetSize(int 丟丆丆丐丝丙万丑且) { }
+	public int GetSize(int 丝下专丂下与丛东丏) { }
 
-	public bool GetUpdatePosition(int 丟丆丆丐丝丙万丑且) { }
+	public bool GetUpdatePosition(int 丝下专丂下与丛东丏) { }
 
-	public Color GetZoneColor(string 丈丐丑丌丕丒丏丂与, string 丒丑一且三业丗丏且) { }
+	public Color GetZoneColor(string 丕丘丆丛丁丛下丈丄, string 下丄丌丙丂丅一丐丏) { }
 
-	public String[] GetZones(string 丈丐丑丌丕丒丏丂与) { }
+	public string[] GetZones(string 丕丘丆丛丁丛下丈丄) { }
 
-	public static bool IsInRenderLayers(GameObject 丅丆丏丄七丂丑世七, LayerMask 丗丘丐丆丛丟三丑丟) { }
+	public static bool IsInRenderLayers(GameObject 丛且丈丕丅上下世不, LayerMask 丛丘专丈丒东丐丝丒) { }
 
-	public void set_mapSize(Vector2 丒丂丐丘丂三丅丐丕) { }
+	public void set_mapSize(Vector2 丁丗世下七丒丑丏丒) { }
 
-	public void set_worldName(string 丒丂丐丘丂三丅丐丕) { }
+	public void set_worldName(string 丁丗世下七丒丑丏丒) { }
 
-	public static void set_zonesRoot(GameObject 丒丂丐丘丂三丅丐丕) { }
+	public static void set_zonesRoot(GameObject 丁丗世下七丒丑丏丒) { }
 
-	public void SetTexture(Texture2D 三专不丌丛丘丏万丌) { }
+	public void SetTexture(Texture2D 万丄与丁丑世丅下与) { }
 
 	private void Start() { }
 
@@ -350,6 +350,6 @@ public class NJGMapBase : MonoBehaviour
 
 	public void UpdateRenderSize() { }
 
-	private void 专丘业丙丂丏上丝丒() { }
+	private void 丏丞上丈丞丐丏丄万() { }
 
 }

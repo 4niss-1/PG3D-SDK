@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.IO"sv, "class"sv, "CStreamReader"sv, "internal class CStreamReader : StreamReader"sv, ""sv, 3, -1},
     {"System.IO.CStreamReader"sv, "field"sv, "driver"sv, "private TermInfoDriver driver; //Field offset: 0x60"sv, ""sv, 5, 96},
     {"System.IO.CStreamReader"sv, "method"sv, "CStreamReader"sv, "public CStreamReader(Stream stream, Encoding encoding) { }"sv, ""sv, 7, -1},
-    {"System.IO.CStreamReader"sv, "method"sv, "Peek"sv, "public virtual int Peek() { }"sv, ""sv, 9, -1},
-    {"System.IO.CStreamReader"sv, "method"sv, "Read"sv, "public virtual int Read() { }"sv, ""sv, 11, -1},
-    {"System.IO.CStreamReader"sv, "method"sv, "Read"sv, "public virtual int Read(out Char[] dest, int index, int count) { }"sv, ""sv, 13, -1},
-    {"System.IO.CStreamReader"sv, "method"sv, "ReadLine"sv, "public virtual string ReadLine() { }"sv, ""sv, 15, -1},
-    {"System.IO.CStreamReader"sv, "method"sv, "ReadToEnd"sv, "public virtual string ReadToEnd() { }"sv, ""sv, 17, -1},
+    {"System.IO.CStreamReader"sv, "method"sv, "Peek"sv, "public override int Peek() { }"sv, ""sv, 9, -1},
+    {"System.IO.CStreamReader"sv, "method"sv, "Read"sv, "public override int Read() { }"sv, ""sv, 11, -1},
+    {"System.IO.CStreamReader"sv, "method"sv, "Read"sv, "public override int Read(out char[] dest, int index, int count) { }"sv, ""sv, 13, -1},
+    {"System.IO.CStreamReader"sv, "method"sv, "ReadLine"sv, "public override string ReadLine() { }"sv, ""sv, 15, -1},
+    {"System.IO.CStreamReader"sv, "method"sv, "ReadToEnd"sv, "public override string ReadToEnd() { }"sv, ""sv, 17, -1},
 }};
 }

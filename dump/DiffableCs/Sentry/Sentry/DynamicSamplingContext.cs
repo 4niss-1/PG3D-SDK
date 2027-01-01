@@ -4,22 +4,22 @@ namespace Sentry;
 [NullableContext(1)]
 internal class DynamicSamplingContext
 {
-	private readonly Dictionary<String, String> _items; //Field offset: 0x10
+	private readonly Dictionary<string, string> _items; //Field offset: 0x10
 
 	public bool IsEmpty
 	{
 		 get { } //Length: 76
 	}
 
-	public IReadOnlyDictionary<String, String> Items
+	public IReadOnlyDictionary<string, string> Items
 	{
 		 get { } //Length: 5
 	}
 
-	private DynamicSamplingContext(Dictionary<String, String> items) { }
+	private DynamicSamplingContext(Dictionary<string, string> items) { }
 
 	[NullableContext(2)]
-	private DynamicSamplingContext(SentryId traceId, string publicKey, Nullable<Boolean> sampled, Nullable<Double> sampleRate = null, Nullable<Double> sampleRand = null, string release = null, string environment = null, string transactionName = null, IReplaySession replaySession = null, string orgId = null) { }
+	private DynamicSamplingContext(SentryId traceId, string publicKey, Nullable<bool> sampled, Nullable<double> sampleRate = null, Nullable<double> sampleRand = null, string release = null, string environment = null, string transactionName = null, IReplaySession replaySession = null, string orgId = null) { }
 
 	[NullableContext(2)]
 	public static DynamicSamplingContext CreateFromBaggageHeader(BaggageHeader baggage, IReplaySession replaySession) { }
@@ -32,7 +32,7 @@ internal class DynamicSamplingContext
 
 	public bool get_IsEmpty() { }
 
-	public IReadOnlyDictionary<String, String> get_Items() { }
+	public IReadOnlyDictionary<string, string> get_Items() { }
 
 	[NullableContext(2)]
 	public void SetReplayId(IReplaySession replaySession) { }

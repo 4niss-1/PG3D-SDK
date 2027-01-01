@@ -1,30 +1,30 @@
 namespace Rilisoft;
 
-public class GameEventMostExpensiveItemsView : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌, 丁丗丝丄丈业丟不上<业丕丆三丁丏丒且丒, 不下东丂三丅专丑下>
+public class GameEventMostExpensiveItemsView : MonoBehaviour, 丏丆丑且一三不丌丂, 丛与丆丘世丅丌丛丄, 一丌丒与业丛丁丏不<丁不一丒丂丗丆东丂, 不三万三一丑丁丏丆>
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<GameEventItemContainer, GameEventItem> <>9__18_0; //Field offset: 0x8
-		public static Func<GameEventItem, Int32> <>9__18_1; //Field offset: 0x10
+		public static Func<GameEventItem, int> <>9__18_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal GameEventItem 与丟丅丁丘下丙丅丐(GameEventItemContainer c) { }
+		internal int 丕丝丛丗丌丁丐下丗(GameEventItem i) { }
 
-		internal int 世业七丂丌丅丆上丕(GameEventItem i) { }
+		internal GameEventItem 丟丂丌丁下丕不丄丂(GameEventItemContainer c) { }
 
 	}
 
 	[CompilerGenerated]
-	private 业丕丆三丁丏丒且丒 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x20
+	private 丁不一丒丂丗丆东丂 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private 不下东丂三丅专丑下 <丆丛东丂丛一与丂丄>k__BackingField; //Field offset: 0x28
+	private 不三万三一丑丁丏丆 <丛丄丄且东万不丗丘>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<GameEventItemData> 不一丞丄下丕丐世下; //Field offset: 0x30
+	private Action<GameEventItemData> 下丐丅与七丘三东丛; //Field offset: 0x30
 	[SerializeField]
 	private UIGrid _grid; //Field offset: 0x38
 	[SerializeField]
@@ -32,7 +32,7 @@ public class GameEventMostExpensiveItemsView : MonoBehaviour, 丘丟万丑下专
 	[SerializeField]
 	private UILabel _remainingRewardsLabel; //Field offset: 0x48
 
-	public event Action<GameEventItemData> 不一丞丄下丕丐世下
+	public event Action<GameEventItemData> 下丐丅与七丘三东丛
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -40,20 +40,7 @@ public class GameEventMostExpensiveItemsView : MonoBehaviour, 丘丟万丑下专
 		 remove { } //Length: 172
 	}
 
-	public override 不下东丂三丅专丑下 一丒丕丁丝世丘丒丝
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		 set { } //Length: 13
-	}
-
-	public override bool 丁丘东丑丅丙丒丂丘
-	{
-		 get { } //Length: 35
-	}
-
-	public private override 业丕丆三丁丏丒且丒 业三下丁不丌丏且东
+	public 丁不一丒丂丗丆东丂 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,38 +48,51 @@ public class GameEventMostExpensiveItemsView : MonoBehaviour, 丘丟万丑下专
 		private set { } //Length: 13
 	}
 
+	public bool 丕三与丂丂万下丏丝
+	{
+		 get { } //Length: 35
+	}
+
+	public 不三万三一丑丁丏丆 东业丛丛不上丐丈与
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 13
+	}
+
 	public GameEventMostExpensiveItemsView() { }
 
 	[CompilerGenerated]
-	public void add_OnItemClicked(Action<GameEventItemData> 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnItemClicked(Action<GameEventItemData> 丁丗世下七丒丑丏丒) { }
 
-	public override bool get___InterfaceEnabled() { }
-
-	[CompilerGenerated]
-	public override 业丕丆三丁丏丒且丒 get_Context() { }
+	public bool get___InterfaceEnabled() { }
 
 	[CompilerGenerated]
-	public override 不下东丂三丅专丑下 get_Parameter() { }
-
-	public override void HideWindow() { }
+	public 丁不一丒丂丗丆东丂 get_Context() { }
 
 	[CompilerGenerated]
-	public void remove_OnItemClicked(Action<GameEventItemData> 丒丂丐丘丂三丅丐丕) { }
+	public 不三万三一丑丁丏丆 get_Parameter() { }
+
+	public void HideWindow() { }
 
 	[CompilerGenerated]
-	public override void set_Parameter(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
-
-	public override void Setup(业丕丆三丁丏丒且丒 丅且下丛一丏世丗不, 不下东丂三丅专丑下 上丅丒丏一不丈不不) { }
-
-	public override void ShowWindow() { }
-
-	private void 丌且丘世丞丂万丒丂(GameEventItemGui 世上丑丅丛七丏七丂) { }
-
-	private List<GameEventItem> 不丒丕丄丘丂下不与() { }
-
-	private void 丛丘丞丟丟不丈不丛() { }
+	public void remove_OnItemClicked(Action<GameEventItemData> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(业丕丆三丁丏丒且丒 丒丂丐丘丂三丅丐丕) { }
+	public void set_Parameter(不三万三一丑丁丏丆 丁丗世下七丒丑丏丒) { }
+
+	public void Setup(丁不一丒丂丗丆东丂 丒专丐不丌丄丙丆丂, 不三万三一丑丁丏丆 丟丅七下丞丝丈丝丟) { }
+
+	public void ShowWindow() { }
+
+	private void 万丄丅丛丙丒丕丒丅(GameEventItemGui 世丘丂且丄丗一七世) { }
+
+	private List<GameEventItem> 且丂丆丞丂世丛丏丂() { }
+
+	private void 东丅丂丑丝丂丑七丝() { }
+
+	[CompilerGenerated]
+	private void 丞丕万下丅丘丐一东(丁不一丒丂丗丆东丂 丁丗世下七丒丑丏丒) { }
 
 }

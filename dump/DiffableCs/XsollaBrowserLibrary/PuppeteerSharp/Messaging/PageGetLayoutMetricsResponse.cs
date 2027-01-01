@@ -2,7 +2,7 @@ namespace PuppeteerSharp.Messaging;
 
 internal class PageGetLayoutMetricsResponse
 {
-	internal class Rect
+	public class Rect
 	{
 		[CompilerGenerated]
 		private decimal <Width>k__BackingField; //Field offset: 0x10

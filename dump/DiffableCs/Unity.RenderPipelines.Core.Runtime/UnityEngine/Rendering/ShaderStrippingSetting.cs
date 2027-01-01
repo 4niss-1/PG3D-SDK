@@ -5,7 +5,7 @@ namespace UnityEngine.Rendering;
 [SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
 public class ShaderStrippingSetting : IRenderPipelineGraphicsSettings
 {
-	public enum Version : int
+	internal enum Version
 	{
 		Initial = 0,
 	}
@@ -41,12 +41,12 @@ public class ShaderStrippingSetting : IRenderPipelineGraphicsSettings
 		 set { } //Length: 102
 	}
 
-	private override bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild
+	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public override int version
+	public int version
 	{
 		 get { } //Length: 4
 	}
@@ -59,7 +59,7 @@ public class ShaderStrippingSetting : IRenderPipelineGraphicsSettings
 
 	public bool get_stripRuntimeDebugShaders() { }
 
-	public override int get_version() { }
+	public int get_version() { }
 
 	public void set_exportShaderVariants(bool value) { }
 
@@ -67,6 +67,6 @@ public class ShaderStrippingSetting : IRenderPipelineGraphicsSettings
 
 	public void set_stripRuntimeDebugShaders(bool value) { }
 
-	private override bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild() { }
+	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild() { }
 
 }

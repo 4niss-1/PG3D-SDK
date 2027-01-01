@@ -50,7 +50,7 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 
 	}
 
-	public struct SwitchMagicOutputHIDBluetooth : IInputDeviceCommandInfo
+	internal struct SwitchMagicOutputHIDBluetooth : IInputDeviceCommandInfo
 	{
 		public const int kSize; //Field offset: 0x0
 		public InputDeviceCommand baseCommand; //Field offset: 0x0
@@ -61,7 +61,7 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 			 get { } //Length: 58
 		}
 
-		public override FourCC typeStatic
+		public FourCC typeStatic
 		{
 			 get { } //Length: 58
 		}
@@ -70,11 +70,11 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 
 		public static FourCC get_Type() { }
 
-		public override FourCC get_typeStatic() { }
+		public FourCC get_typeStatic() { }
 
 	}
 
-	public struct SwitchMagicOutputHIDUSB : IInputDeviceCommandInfo
+	internal struct SwitchMagicOutputHIDUSB : IInputDeviceCommandInfo
 	{
 		public const int kSize; //Field offset: 0x0
 		public InputDeviceCommand baseCommand; //Field offset: 0x0
@@ -85,7 +85,7 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 			 get { } //Length: 58
 		}
 
-		public override FourCC typeStatic
+		public FourCC typeStatic
 		{
 			 get { } //Length: 58
 		}
@@ -94,13 +94,13 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 
 		public static FourCC get_Type() { }
 
-		public override FourCC get_typeStatic() { }
+		public FourCC get_typeStatic() { }
 
 	}
 
-	public struct SwitchMagicOutputReport
+	internal struct SwitchMagicOutputReport
 	{
-		internal enum CommandIdType : int
+		public enum CommandIdType
 		{
 			Status = 1,
 			Handshake = 2,
@@ -108,7 +108,7 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 			ForceUSB = 4,
 		}
 
-		public enum ReportType : int
+		internal enum ReportType
 		{
 			Magic = 128,
 		}
@@ -153,7 +153,7 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "home", displayName = "Home")]
@@ -162,7 +162,7 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	private static SwitchProControllerHID() { }
@@ -175,19 +175,19 @@ public class SwitchProControllerHID : Gamepad, IInputStateCallbackReceiver, IEve
 	[CompilerGenerated]
 	public ButtonControl get_homeButton() { }
 
-	public override bool GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
+	public bool GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
 
 	private void HandshakeRestart() { }
 
 	private void HandshakeTick() { }
 
-	protected virtual void OnAdded() { }
+	protected override void OnAdded() { }
 
-	public override void OnNextUpdate() { }
+	public void OnNextUpdate() { }
 
-	public override void OnStateEvent(InputEventPtr eventPtr) { }
+	public void OnStateEvent(InputEventPtr eventPtr) { }
 
-	public override bool PreProcessEvent(InputEventPtr eventPtr) { }
+	public bool PreProcessEvent(InputEventPtr eventPtr) { }
 
 	[CompilerGenerated]
 	protected void set_captureButton(ButtonControl value) { }

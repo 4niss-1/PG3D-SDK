@@ -47,7 +47,7 @@ public class SmartSettings
 
 	public ErrorAction get_ParseErrorAction() { }
 
-	internal IEqualityComparer<String> GetCaseSensitivityComparer() { }
+	internal IEqualityComparer<string> GetCaseSensitivityComparer() { }
 
 	internal StringComparison GetCaseSensitivityComparison() { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b288abc87a9a9b403e13 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/PerformanceMode.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.AdaptivePerformance"sv, "enum"sv, "PerformanceMode"sv, "public enum PerformanceMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.AdaptivePerformance"sv, "enum"sv, "PerformanceMode"sv, "public enum PerformanceMode"sv, ""sv, 3, -1},
     {"UnityEngine.AdaptivePerformance.PerformanceMode"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AdaptivePerformance.PerformanceMode"sv, "enum_value"sv, "Standard"sv, "Standard = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AdaptivePerformance.PerformanceMode"sv, "enum_value"sv, "Optimize"sv, "Optimize = 2,"sv, ""sv, 7, -1},

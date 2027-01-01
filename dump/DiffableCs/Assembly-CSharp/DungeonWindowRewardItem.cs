@@ -4,10 +4,10 @@ public class DungeonWindowRewardItem : MonoBehaviour
 {
 	public UITexture rewardIcon; //Field offset: 0x20
 	public UILabel rewardLabel; //Field offset: 0x28
-	private 丙万丌丆专下世丕专 丕七丏丞丕丏业丗万; //Field offset: 0x30
+	private 丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁; //Field offset: 0x30
 
 	public DungeonWindowRewardItem() { }
 
-	internal void 七丝七丝万丂万丄丈(丙万丌丆专下世丕专 丛丏业丂丞上丁下丒) { }
+	internal void 东丅丅丄与丙丙丑丒(丝上丝丕丞万三专丕 七丟丛丆不丈丙丐丄) { }
 
 }

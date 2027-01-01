@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/AnimationRunner.cs"s
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "AnimationRunner"sv, "internal abstract class AnimationRunner : MonoBehaviour"sv, ""sv, 3, -1},
     {"AnimationRunner"sv, "method"sv, "AnimationRunner"sv, "protected AnimationRunner() { }"sv, ""sv, 6, -1},
-    {"AnimationRunner"sv, "method"sv, "丝万丕七丂丗丑丑丆"sv, "internal abstract void 丝万丕七丂丗丑丑丆(Action 与丅丞专丆丈丄且丞) { }"sv, ""sv, 8, -1},
+    {"AnimationRunner"sv, "method"sv, "上业下丗业且万东丕"sv, "internal abstract void 上业下丗业且万东丕(Action 丈七丅丌业丏丒丑不) { }"sv, ""sv, 8, -1},
 }};
 }

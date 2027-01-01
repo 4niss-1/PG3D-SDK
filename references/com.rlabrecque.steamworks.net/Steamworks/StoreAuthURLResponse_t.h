@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamw
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Steamworks"sv, "struct"sv, "StoreAuthURLResponse_t"sv, "public struct StoreAuthURLResponse_t"sv, "[CallbackIdentity(165)]"sv, 4, -1},
     {"Steamworks.StoreAuthURLResponse_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Steamworks.StoreAuthURLResponse_t"sv, "field"sv, "m_szURL_"sv, "private Byte[] m_szURL_; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Steamworks.StoreAuthURLResponse_t"sv, "field"sv, "m_szURL_"sv, "private byte[] m_szURL_; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.StoreAuthURLResponse_t"sv, "property"sv, "m_szURL"sv, "public string m_szURL"sv, ""sv, 9, -1},
     {"Steamworks.StoreAuthURLResponse_t.m_szURL"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 11, -1},
     {"Steamworks.StoreAuthURLResponse_t.m_szURL"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 12, -1},

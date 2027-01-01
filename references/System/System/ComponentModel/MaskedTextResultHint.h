@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cb19e0f056ed8155de30 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/MaskedTextResultHint.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"System.ComponentModel"sv, "enum"sv, "MaskedTextResultHint"sv, "public enum MaskedTextResultHint : int"sv, ""sv, 3, -1},
+    {"System.ComponentModel"sv, "enum"sv, "MaskedTextResultHint"sv, "public enum MaskedTextResultHint"sv, ""sv, 3, -1},
     {"System.ComponentModel.MaskedTextResultHint"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.ComponentModel.MaskedTextResultHint"sv, "enum_value"sv, "CharacterEscaped"sv, "CharacterEscaped = 1,"sv, ""sv, 6, -1},
     {"System.ComponentModel.MaskedTextResultHint"sv, "enum_value"sv, "NoEffect"sv, "NoEffect = 2,"sv, ""sv, 7, -1},

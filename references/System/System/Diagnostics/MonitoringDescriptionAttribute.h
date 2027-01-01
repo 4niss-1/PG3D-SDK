@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Diagnostics/MonitoringDescriptionAttribute.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Diagnostics"sv, "class"sv, "MonitoringDescriptionAttribute"sv, "public class MonitoringDescriptionAttribute : DescriptionAttribute"sv, "[AttributeUsage(AttributeTargets::All (32767))]"sv, 4, -1},
-    {"System.Diagnostics.MonitoringDescriptionAttribute"sv, "property"sv, "Description"sv, "public virtual string Description"sv, ""sv, 7, -1},
+    {"System.Diagnostics.MonitoringDescriptionAttribute"sv, "property"sv, "Description"sv, "public override string Description"sv, ""sv, 7, -1},
     {"System.Diagnostics.MonitoringDescriptionAttribute.Description"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.Diagnostics.MonitoringDescriptionAttribute"sv, "method"sv, "MonitoringDescriptionAttribute"sv, "public MonitoringDescriptionAttribute(string description) { }"sv, ""sv, 12, -1},
-    {"System.Diagnostics.MonitoringDescriptionAttribute"sv, "method"sv, "get_Description"sv, "public virtual string get_Description() { }"sv, ""sv, 14, -1},
+    {"System.Diagnostics.MonitoringDescriptionAttribute"sv, "method"sv, "get_Description"sv, "public override string get_Description() { }"sv, ""sv, 14, -1},
 }};
 }

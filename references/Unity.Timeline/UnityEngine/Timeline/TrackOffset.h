@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9a591248b39cdd47041a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/TrackOffset.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Timeline"sv, "enum"sv, "TrackOffset"sv, "public enum TrackOffset : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Timeline"sv, "enum"sv, "TrackOffset"sv, "public enum TrackOffset"sv, ""sv, 3, -1},
     {"UnityEngine.Timeline.TrackOffset"sv, "enum_value"sv, "ApplyTransformOffsets"sv, "ApplyTransformOffsets = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Timeline.TrackOffset"sv, "enum_value"sv, "ApplySceneOffsets"sv, "ApplySceneOffsets = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.TrackOffset"sv, "enum_value"sv, "Auto"sv, "Auto = 2,"sv, ""sv, 7, -1},

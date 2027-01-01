@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"CubicId.Sdk.Core.Models.TokenData"sv, "field"sv, "expiresIn"sv, "public int expiresIn; //Field offset: 0x8"sv, "[JsonProperty(\"expires_in\")]"sv, 8, 8},
     {"CubicId.Sdk.Core.Models.TokenData"sv, "field"sv, "tokenStartTime"sv, "internal DateTime tokenStartTime; //Field offset: 0x10"sv, "[JsonProperty(\"start_time\")]"sv, 10, 16},
     {"CubicId.Sdk.Core.Models.TokenData"sv, "property"sv, "IsExpired"sv, "internal bool IsExpired"sv, ""sv, 12, -1},
-    {"CubicId.Sdk.Core.Models.TokenData.IsExpired"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 14, -1},
+    {"CubicId.Sdk.Core.Models.TokenData.IsExpired"sv, "accessor"sv, "get"sv, "get { } //Length: 117"sv, ""sv, 14, -1},
     {"CubicId.Sdk.Core.Models.TokenData"sv, "method"sv, "get_IsExpired"sv, "internal bool get_IsExpired() { }"sv, ""sv, 17, -1},
 }};
 }

@@ -3,7 +3,7 @@
 [CreateAssetMenu(fileName = "InvisExcludeConfig", menuName = "ScriptableObjects/InvisExcludeConfig", order = 10)]
 public sealed class InvisExcludeConfig : ScriptableObject
 {
-	internal class CustomInvisMaterialConfig
+	public class CustomInvisMaterialConfig
 	{
 		public Material TargetMaterial; //Field offset: 0x10
 		public InvisShaderConfig shaderConfig; //Field offset: 0x18
@@ -14,7 +14,7 @@ public sealed class InvisExcludeConfig : ScriptableObject
 
 	}
 
-	internal class InvisShaderConfig
+	public class InvisShaderConfig
 	{
 		public Shader Shader; //Field offset: 0x10
 		public bool isOverrideQueue; //Field offset: 0x18
@@ -31,8 +31,8 @@ public sealed class InvisExcludeConfig : ScriptableObject
 
 	}
 
-	public List<String> MaterialsToExclude; //Field offset: 0x18
-	public List<String> ShadersToExclude; //Field offset: 0x20
+	public List<string> MaterialsToExclude; //Field offset: 0x18
+	public List<string> ShadersToExclude; //Field offset: 0x20
 	[Header("Все шейдеры из списка ниже не будут заменяться для инвиза, у них просто будет включаться прозрачность")]
 	public List<InvisShaderConfig> IncludeShaderConfigs; //Field offset: 0x28
 	public InvisShaderConfig DefaultInvisConfig; //Field offset: 0x30

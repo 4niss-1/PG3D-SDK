@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0029904e443a6e8e28ea {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/StereoTargetEyeMask.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "StereoTargetEyeMask"sv, "public enum StereoTargetEyeMask : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "StereoTargetEyeMask"sv, "public enum StereoTargetEyeMask"sv, ""sv, 3, -1},
     {"UnityEngine.StereoTargetEyeMask"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.StereoTargetEyeMask"sv, "enum_value"sv, "Left"sv, "Left = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.StereoTargetEyeMask"sv, "enum_value"sv, "Right"sv, "Right = 2,"sv, ""sv, 7, -1},

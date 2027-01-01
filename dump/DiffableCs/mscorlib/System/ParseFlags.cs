@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-internal enum ParseFlags : int
+internal enum ParseFlags
 {
 	HaveYear = 1,
 	HaveMonth = 2,

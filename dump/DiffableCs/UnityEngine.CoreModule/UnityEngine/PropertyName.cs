@@ -9,11 +9,11 @@ public struct PropertyName : IEquatable<PropertyName>
 
 	public PropertyName(PropertyName other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(PropertyName other) { }
+	public bool Equals(PropertyName other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool IsNullOrEmpty(PropertyName prop) { }
 
@@ -21,6 +21,6 @@ public struct PropertyName : IEquatable<PropertyName>
 
 	public static PropertyName op_Implicit(string name) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

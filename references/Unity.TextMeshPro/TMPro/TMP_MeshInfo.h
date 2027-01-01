@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"TMPro.TMP_MeshInfo"sv, "field"sv, "uvs0"sv, "public Vector4[] uvs0; //Field offset: 0x28"sv, ""sv, 14, 40},
     {"TMPro.TMP_MeshInfo"sv, "field"sv, "uvs2"sv, "public Vector2[] uvs2; //Field offset: 0x30"sv, ""sv, 15, 48},
     {"TMPro.TMP_MeshInfo"sv, "field"sv, "colors32"sv, "public Color32[] colors32; //Field offset: 0x38"sv, ""sv, 16, 56},
-    {"TMPro.TMP_MeshInfo"sv, "field"sv, "triangles"sv, "public Int32[] triangles; //Field offset: 0x40"sv, ""sv, 17, 64},
+    {"TMPro.TMP_MeshInfo"sv, "field"sv, "triangles"sv, "public int[] triangles; //Field offset: 0x40"sv, ""sv, 17, 64},
     {"TMPro.TMP_MeshInfo"sv, "field"sv, "material"sv, "public Material material; //Field offset: 0x48"sv, ""sv, 18, 72},
     {"TMPro.TMP_MeshInfo"sv, "method"sv, "TMP_MeshInfo"sv, "private static TMP_MeshInfo() { }"sv, ""sv, 20, -1},
     {"TMPro.TMP_MeshInfo"sv, "method"sv, "TMP_MeshInfo"sv, "public TMP_MeshInfo(Mesh mesh, int size) { }"sv, ""sv, 22, -1},
@@ -34,7 +34,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"TMPro.TMP_MeshInfo"sv, "method"sv, "ResizeMeshInfo"sv, "public void ResizeMeshInfo(int size) { }"sv, ""sv, 36, -1},
     {"TMPro.TMP_MeshInfo"sv, "method"sv, "ResizeMeshInfo"sv, "public void ResizeMeshInfo(int size, bool isVolumetric) { }"sv, ""sv, 38, -1},
     {"TMPro.TMP_MeshInfo"sv, "method"sv, "SortGeometry"sv, "public void SortGeometry(VertexSortingOrder order) { }"sv, ""sv, 40, -1},
-    {"TMPro.TMP_MeshInfo"sv, "method"sv, "SortGeometry"sv, "public void SortGeometry(IList<Int32> sortingOrder) { }"sv, ""sv, 42, -1},
+    {"TMPro.TMP_MeshInfo"sv, "method"sv, "SortGeometry"sv, "public void SortGeometry(IList<int> sortingOrder) { }"sv, ""sv, 42, -1},
     {"TMPro.TMP_MeshInfo"sv, "method"sv, "SwapVertexData"sv, "public void SwapVertexData(int src, int dst) { }"sv, ""sv, 44, -1},
 }};
 }

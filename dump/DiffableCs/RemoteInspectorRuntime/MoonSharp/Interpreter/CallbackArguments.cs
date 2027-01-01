@@ -14,7 +14,7 @@ internal class CallbackArguments
 		 get { } //Length: 4
 	}
 
-	public private bool IsMethodCall
+	public bool IsMethodCall
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

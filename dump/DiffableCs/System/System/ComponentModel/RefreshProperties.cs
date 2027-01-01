@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum RefreshProperties : int
+public enum RefreshProperties
 {
 	None = 0,
 	All = 1,

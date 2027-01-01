@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f25429fbfe7253ab311a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/CalendarId.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
-    {"System.Globalization"sv, "enum"sv, "CalendarId"sv, "internal enum CalendarId : ushort"sv, ""sv, 3, -1},
+    {"System.Globalization"sv, "enum"sv, "CalendarId"sv, "internal enum CalendarId"sv, ""sv, 3, -1},
     {"System.Globalization.CalendarId"sv, "enum_value"sv, "UNINITIALIZED_VALUE"sv, "UNINITIALIZED_VALUE = 0,"sv, ""sv, 5, -1},
     {"System.Globalization.CalendarId"sv, "enum_value"sv, "GREGORIAN"sv, "GREGORIAN = 1,"sv, ""sv, 6, -1},
     {"System.Globalization.CalendarId"sv, "enum_value"sv, "GREGORIAN_US"sv, "GREGORIAN_US = 2,"sv, ""sv, 7, -1},

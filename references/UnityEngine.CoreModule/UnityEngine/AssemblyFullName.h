@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.AssemblyFullName"sv, "field"sv, "Version"sv, "public AssemblyVersion Version; //Field offset: 0x8"sv, "[NativeName(\"version\")]"sv, 10, 8},
     {"UnityEngine.AssemblyFullName"sv, "field"sv, "PublicKeyToken"sv, "public string PublicKeyToken; //Field offset: 0x10"sv, "[NativeName(\"publicKeyToken\")]"sv, 12, 16},
     {"UnityEngine.AssemblyFullName"sv, "field"sv, "Culture"sv, "public string Culture; //Field offset: 0x18"sv, "[NativeName(\"culture\")]"sv, 14, 24},
-    {"UnityEngine.AssemblyFullName"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.AssemblyFullName"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.AssemblyFullName"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.AssemblyFullName"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.AssemblyFullName"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.AssemblyFullName"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 20, -1},
 }};
 }

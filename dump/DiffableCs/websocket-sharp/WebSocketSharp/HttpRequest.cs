@@ -17,6 +17,6 @@ internal class HttpRequest : HttpBase
 
 	public void SetCookies(CookieCollection cookies) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

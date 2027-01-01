@@ -6,7 +6,7 @@ internal abstract class ByRefUpdater
 
 	public ByRefUpdater(int argumentIndex) { }
 
-	public override void UndefineTemps(InstructionList instructions, LocalVariables locals) { }
+	public virtual void UndefineTemps(InstructionList instructions, LocalVariables locals) { }
 
 	public abstract void Update(InterpretedFrame frame, object value) { }
 

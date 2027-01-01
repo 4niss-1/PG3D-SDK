@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c5152c53ae979172b1ba {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/Formatters/Binary/InternalMemberValueE.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Runtime.Serialization.Formatters.Binary"sv, "enum"sv, "InternalMemberValueE"sv, "internal enum InternalMemberValueE : int"sv, ""sv, 3, -1},
+    {"System.Runtime.Serialization.Formatters.Binary"sv, "enum"sv, "InternalMemberValueE"sv, "internal enum InternalMemberValueE"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.Formatters.Binary.InternalMemberValueE"sv, "enum_value"sv, "Empty"sv, "Empty = 0,"sv, ""sv, 5, -1},
     {"System.Runtime.Serialization.Formatters.Binary.InternalMemberValueE"sv, "enum_value"sv, "InlineValue"sv, "InlineValue = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.Serialization.Formatters.Binary.InternalMemberValueE"sv, "enum_value"sv, "Nested"sv, "Nested = 2,"sv, ""sv, 7, -1},

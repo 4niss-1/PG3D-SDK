@@ -1,12 +1,12 @@
 namespace FluentValidation.Internal;
 
-public class IncludeRule : PropertyRule, IIncludeRule
+public class IncludeRule`1 : PropertyRule, IIncludeRule
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
-		public static Func<Object, Object> <>9__0_0; //Field offset: 0x0
+		public static Func<object, object> <>9__0_0; //Field offset: 0x0
 
 		private static <>c() { }
 
@@ -20,16 +20,16 @@ public class IncludeRule : PropertyRule, IIncludeRule
 	private struct <ValidateAsync>d__5 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<IEnumerable`1<ValidationFailure>> <>t__builder; //Field offset: 0x0
+		public AsyncTaskMethodBuilder<IEnumerable<ValidationFailure>> <>t__builder; //Field offset: 0x0
 		public IValidationContext context; //Field offset: 0x0
 		public IncludeRule<T> <>4__this; //Field offset: 0x0
 		public CancellationToken cancellation; //Field offset: 0x0
-		private TaskAwaiter<IEnumerable`1<ValidationFailure>> <>u__1; //Field offset: 0x0
+		private TaskAwaiter<IEnumerable<ValidationFailure>> <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -38,13 +38,13 @@ public class IncludeRule : PropertyRule, IIncludeRule
 
 	[CompilerGenerated]
 	[DebuggerHidden]
-	private Task<IEnumerable`1<ValidationFailure>> <>n__0(IValidationContext context, CancellationToken cancellation) { }
+	private Task<IEnumerable<ValidationFailure>> <>n__0(IValidationContext context, CancellationToken cancellation) { }
 
 	public static IncludeRule<T> Create(IValidator<T> validator, Func<CascadeMode> cascadeModeThunk) { }
 
-	public virtual IEnumerable<ValidationFailure> Validate(IValidationContext context) { }
+	public override IEnumerable<ValidationFailure> Validate(IValidationContext context) { }
 
 	[AsyncStateMachine(typeof(<ValidateAsync>d__5))]
-	public virtual Task<IEnumerable`1<ValidationFailure>> ValidateAsync(IValidationContext context, CancellationToken cancellation) { }
+	public override Task<IEnumerable<ValidationFailure>> ValidateAsync(IValidationContext context, CancellationToken cancellation) { }
 
 }

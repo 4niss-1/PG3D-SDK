@@ -34,7 +34,7 @@ internal class GradientSettingsAtlas : IDisposable
 		 get { } //Length: 7
 	}
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -44,10 +44,10 @@ internal class GradientSettingsAtlas : IDisposable
 
 	internal int length
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
-	public private bool MustCommit
+	public bool MustCommit
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -63,9 +63,9 @@ internal class GradientSettingsAtlas : IDisposable
 
 	public void Commit() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public Texture2D get_atlas() { }
 

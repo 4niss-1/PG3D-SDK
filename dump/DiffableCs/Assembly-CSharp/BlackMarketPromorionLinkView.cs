@@ -9,8 +9,8 @@ internal sealed class BlackMarketPromorionLinkView : PGBehaviour
 
 	public BlackMarketPromorionLinkView() { }
 
-	internal void 丘丅业丅不丑丟丗丟(int 且专丆丑与丂丟不与) { }
+	internal void 丅丞与业世七丂万丂(int 下上丞丐专三丁三丕) { }
 
-	internal void 丘丅业丅不丑丟丗丟(万且上三世丆丆下丐 业丕丟三万不丈丑丛, 万且上三世丆丆下丐 世丒三不七专不丁丙) { }
+	internal void 丅丞与业世七丂万丂(丐丏丕丑丛不丗丄万 与业丁丗丟丅丁丏丝, 丐丏丕丑丛不丗丄万 丆丝上丒上丒东上丕) { }
 
 }

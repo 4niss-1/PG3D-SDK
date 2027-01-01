@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a0fa10f8d7bd58dfe142 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/InlineValidator`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"FluentValidation"sv, "class"sv, "InlineValidator"sv, "public class InlineValidator : AbstractValidator<T>"sv, ""sv, 3, -1},
-    {"FluentValidation.InlineValidator"sv, "method"sv, "InlineValidator`1"sv, "public InlineValidator`1() { }"sv, ""sv, 6, -1},
+    {"FluentValidation"sv, "class"sv, "InlineValidator`1"sv, "public class InlineValidator`1"sv, ""sv, 3, -1},
+    {"FluentValidation.InlineValidator`1"sv, "method"sv, "InlineValidator`1"sv, "public InlineValidator`1() { }"sv, ""sv, 6, -1},
 }};
 }

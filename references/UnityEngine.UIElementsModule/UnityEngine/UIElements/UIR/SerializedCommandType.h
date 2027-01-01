@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_320a7c20aa95652a6258 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/SerializedCommandType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "SerializedCommandType"sv, "internal enum SerializedCommandType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "SerializedCommandType"sv, "internal enum SerializedCommandType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.SerializedCommandType"sv, "enum_value"sv, "DrawRanges"sv, "DrawRanges = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UIR.SerializedCommandType"sv, "enum_value"sv, "SetTexture"sv, "SetTexture = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.UIR.SerializedCommandType"sv, "enum_value"sv, "ApplyBatchProps"sv, "ApplyBatchProps = 2,"sv, ""sv, 7, -1},

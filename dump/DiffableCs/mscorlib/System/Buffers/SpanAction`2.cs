@@ -1,10 +1,10 @@
 namespace System.Buffers;
 
-public sealed class SpanAction : MulticastDelegate
+public delegate SpanAction`2
 {
 
-	public SpanAction`2(object object, IntPtr method) { }
+	public SpanAction`2(object object, nint method) { }
 
-	public override void Invoke(Span<T> span, TArg arg) { }
+	public virtual void Invoke(Span<T> span, TArg arg) { }
 
 }

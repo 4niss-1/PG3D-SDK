@@ -11,12 +11,12 @@ public class FileAttachmentContent : IAttachmentContent
 	internal string FilePath
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[CompilerGenerated]
 	internal string get_FilePath() { }
 
-	public override Stream GetStream() { }
+	public Stream GetStream() { }
 
 }

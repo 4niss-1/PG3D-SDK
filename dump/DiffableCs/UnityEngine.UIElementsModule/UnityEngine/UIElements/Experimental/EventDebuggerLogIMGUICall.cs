@@ -5,6 +5,6 @@ internal struct EventDebuggerLogIMGUICall : IDisposable
 
 	public EventDebuggerLogIMGUICall(EventBase evt) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

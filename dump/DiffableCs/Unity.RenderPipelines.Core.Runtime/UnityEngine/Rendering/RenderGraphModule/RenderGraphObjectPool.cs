@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.RenderGraphModule;
 
 public sealed class RenderGraphObjectPool
 {
-	private class SharedObjectPool : SharedObjectPoolBase
+	private class SharedObjectPool`1 : SharedObjectPoolBase
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -26,7 +26,7 @@ public sealed class RenderGraphObjectPool
 
 		private static ObjectPool<T> AllocatePool() { }
 
-		public virtual void Clear() { }
+		public override void Clear() { }
 
 		public static T Get() { }
 
@@ -39,13 +39,13 @@ public sealed class RenderGraphObjectPool
 
 		public SharedObjectPoolBase() { }
 
-		public override void Clear() { }
+		public virtual void Clear() { }
 
 	}
 
 	private static DynamicArray<SharedObjectPoolBase> s_AllocatedPools; //Field offset: 0x0
-	private Dictionary<ValueTuple`2<Type, Int32>, Stack`1<Object>> m_ArrayPool; //Field offset: 0x10
-	private List<ValueTuple`2<Object, ValueTuple`2<Type, Int32>>> m_AllocatedArrays; //Field offset: 0x18
+	private Dictionary<ValueTuple<Type, int>, Stack<object>> m_ArrayPool; //Field offset: 0x10
+	private List<ValueTuple<object, ValueTuple<Type, int>>> m_AllocatedArrays; //Field offset: 0x18
 	private List<MaterialPropertyBlock> m_AllocatedMaterialPropertyBlocks; //Field offset: 0x20
 
 	private static RenderGraphObjectPool() { }

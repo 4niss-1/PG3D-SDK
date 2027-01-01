@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Ads/InstallReferrer/InstallReferrerClient.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"HuaweiMobileServices.Ads.InstallReferrer"sv, "class"sv, "InstallReferrerClient"sv, "public class InstallReferrerClient : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Ads.InstallReferrer.InstallReferrerClient"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Ads.InstallReferrer.InstallReferrerClient"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Ads.InstallReferrer.InstallReferrerClient.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Ads.InstallReferrer.InstallReferrerClient.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Ads.InstallReferrer.InstallReferrerClient.Builder"sv, "method"sv, "Build"sv, "public InstallReferrerClient Build() { }"sv, ""sv, 12, -1},

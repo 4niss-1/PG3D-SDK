@@ -6,16 +6,16 @@ internal sealed class SetArmoryCellContainer : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<CategoryNames, String>, CategoryNames> <>9__25_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<CategoryNames, String>, CategoryNames> <>9__26_0; //Field offset: 0x10
+		public static Func<KeyValuePair<CategoryNames, string>, CategoryNames> <>9__25_0; //Field offset: 0x8
+		public static Func<KeyValuePair<CategoryNames, string>, CategoryNames> <>9__26_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal CategoryNames 丂丑丕丞丑丌一丕丅(KeyValuePair<CategoryNames, String> kvp) { }
+		internal CategoryNames 下一丙丅丂丛丏业一(KeyValuePair<CategoryNames, string> kvp) { }
 
-		internal CategoryNames 丏丁丑丕丌三丌下且(KeyValuePair<CategoryNames, String> kvp) { }
+		internal CategoryNames 丛丞一丂丄上丄专丙(KeyValuePair<CategoryNames, string> kvp) { }
 
 	}
 
@@ -40,47 +40,47 @@ internal sealed class SetArmoryCellContainer : MonoBehaviour
 	public GameObject craftedBg4; //Field offset: 0x88
 	public GameObject craftedBg5; //Field offset: 0x90
 
-	private UIBasicSprite 丅丂万丕丙专与下丆
+	private UIBasicSprite 上丂专丌丆丙丐且东
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	private UIBasicSprite 丌丟与丑世丕丂业丌
+	private UIBasicSprite 与专丝丌丘丁东丂丂
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	private UIBasicSprite 世丛丒丂丛丄上下丏
+	private UIBasicSprite 丗丗万丏丛丅丈丝丟
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	private UIBasicSprite 丘业丅丆万丑丌丘丈
+	private UIBasicSprite 世丅下上丘丁丙一丗
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	private UIBasicSprite 业丑丛丛三丘业丄专
+	private UIBasicSprite 丞丛丑专专丕东丂专
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public SetArmoryCellContainer() { }
 
 	public void ResetContainer() { }
 
-	internal void 丅丏上丌丙且丁下丟(丞丄丕一上丂丟世丅 丕丕丅三丙不与丌丞) { }
+	private UIBasicSprite 丂丑万丟丐一不与世() { }
 
-	private UIBasicSprite 丌且世上丙丙丗一丟() { }
+	internal void 丅丞与业世七丂万丂(七业丄上世丞丁世丙 丆丂专上丄丄且丟丗) { }
 
-	private UIBasicSprite 丏丅业丆与丞丁上东() { }
+	private UIBasicSprite 万世七丒丑与丟丕丝() { }
 
-	private UIBasicSprite 专丕万丆丞丗上丞丈() { }
+	private UIBasicSprite 下世东丞三丗丁丙下() { }
 
-	private UIBasicSprite 且丌七东万且丕丒且() { }
+	private UIBasicSprite 与丝丛丏丞丒丑东丈() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丞丄丕一上丂丟世丅 丕丕丅三丙不与丌丞) { }
+	private UIBasicSprite 业丄业丘丐丑七丘丒() { }
 
-	private UIBasicSprite 丛丈万上七丒丁世丆() { }
+	internal void 丛丏丐世丙丞七世丘(七业丄上世丞丁世丙 丆丂专上丄丄且丟丗) { }
 
 }

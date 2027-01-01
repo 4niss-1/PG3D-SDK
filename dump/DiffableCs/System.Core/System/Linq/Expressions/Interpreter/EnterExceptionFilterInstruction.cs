@@ -4,12 +4,12 @@ internal sealed class EnterExceptionFilterInstruction : Instruction
 {
 	internal static readonly EnterExceptionFilterInstruction Instance; //Field offset: 0x0
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -18,11 +18,11 @@ internal sealed class EnterExceptionFilterInstruction : Instruction
 
 	private EnterExceptionFilterInstruction() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
 	[ExcludeFromCodeCoverage]
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

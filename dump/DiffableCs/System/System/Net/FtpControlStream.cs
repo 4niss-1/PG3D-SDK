@@ -14,7 +14,7 @@ internal class FtpControlStream : CommandStream
 
 	}
 
-	private enum GetPathOption : int
+	private enum GetPathOption
 	{
 		Normal = 0,
 		AssumeFilename = 1,
@@ -45,38 +45,38 @@ internal class FtpControlStream : CommandStream
 
 	internal string BannerMessage
 	{
-		internal get { } //Length: 40
+		 get { } //Length: 40
 	}
 
 	internal long ContentLength
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal NetworkCredential Credentials
 	{
-		internal get { } //Length: 184
-		internal set { } //Length: 165
+		 get { } //Length: 184
+		 set { } //Length: 165
 	}
 
 	internal string ExitMessage
 	{
-		internal get { } //Length: 40
+		 get { } //Length: 40
 	}
 
 	internal DateTime LastModified
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal Uri ResponseUri
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal string WelcomeMessage
 	{
-		internal get { } //Length: 40
+		 get { } //Length: 40
 	}
 
 	private static FtpControlStream() { }
@@ -87,11 +87,11 @@ internal class FtpControlStream : CommandStream
 
 	private static void AcceptCallback(IAsyncResult asyncResult) { }
 
-	protected virtual PipelineEntry[] BuildCommandsList(WebRequest req) { }
+	protected override PipelineEntry[] BuildCommandsList(WebRequest req) { }
 
-	protected virtual bool CheckValid(ResponseDescription response, ref int validThrough, ref int completeLength) { }
+	protected override bool CheckValid(ResponseDescription response, ref int validThrough, ref int completeLength) { }
 
-	protected virtual void ClearState() { }
+	protected override void ClearState() { }
 
 	private static void ConnectCallback(IAsyncResult asyncResult) { }
 
@@ -135,7 +135,7 @@ internal class FtpControlStream : CommandStream
 
 	private TriState IsFtpDataStreamWriteable() { }
 
-	protected virtual PipelineInstruction PipelineCallback(PipelineEntry entry, ResponseDescription response, bool timeout, ref Stream stream) { }
+	protected override PipelineInstruction PipelineCallback(PipelineEntry entry, ResponseDescription response, bool timeout, ref Stream stream) { }
 
 	private PipelineInstruction QueueOrCreateDataConection(PipelineEntry entry, ResponseDescription response, bool timeout, ref Stream stream, out bool isSocketReady) { }
 
